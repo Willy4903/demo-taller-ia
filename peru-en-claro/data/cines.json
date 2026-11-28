@@ -1,5 +1,5 @@
 {
- "corte": "2026-11-27T14:43:56-05:00",
+ "corte": "2026-11-28T13:35:32-05:00",
  "peliculas": [
   {
    "id": "amilcar",
@@ -68,7 +68,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/clayface",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -77,10 +86,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/clayface",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Lima"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Lima",
@@ -92,14 +97,17 @@
        "Trujillo"
       ],
       "2026-11-30": [
+       "Arequipa",
        "Lima",
        "Trujillo"
       ],
       "2026-12-01": [
+       "Arequipa",
        "Lima",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
        "Lima",
        "Trujillo"
       ]
@@ -123,16 +131,10 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/coquito-la-pelicula",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
@@ -140,21 +142,31 @@
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
-       "Lima"
+       "Huancayo",
+       "Huanuco",
+       "Lima",
+       "Piura"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -163,9 +175,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -187,7 +196,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -201,6 +210,39 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Puno",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -208,11 +250,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1160",
      "dias": {
-      "2026-11-27": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -244,7 +281,7 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Barranca",
        "Cajamarca",
        "Cañete",
@@ -255,21 +292,14 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
+      "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
-      ],
-      "2026-11-29": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima"
       ],
       "2026-11-30": [
        "Cajamarca",
@@ -298,23 +328,13 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-11-27": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
       "2026-11-28": [
        "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto",
        "Tingo María"
@@ -376,12 +396,17 @@
       "2026-11-28": [
        "Barranca",
        "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-11-29": [
        "Cajamarca",
+       "Cañete",
+       "Huaral",
        "Iquitos",
        "Lima"
       ]
@@ -396,6 +421,7 @@
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto"
       ],
@@ -466,9 +492,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1145",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-12-01": [
        "Lima"
       ]
@@ -497,7 +520,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/ebenezer-los-fantasmas-de-la-navidad",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Chiclayo",
        "Cusco",
@@ -505,6 +528,26 @@
        "Lima",
        "Pucallpa",
        "Puno"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Lima",
+       "Pucallpa",
+       "Puno"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cusco",
+       "Lima"
       ]
      }
     },
@@ -512,35 +555,37 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/ebenezer-los-fantasmas-de-la-navidad",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Trujillo"
       ],
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Trujillo"
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
        "Trujillo"
       ]
@@ -550,10 +595,10 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/ebenezer-los-fantasmas-de-la-navidad-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Lima"
       ],
-      "2026-11-28": [
+      "2026-11-29": [
        "Lima"
       ]
      }
@@ -562,10 +607,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1130",
      "dias": {
-      "2026-11-27": [
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Lima",
        "Tumbes"
@@ -592,9 +633,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -632,7 +670,20 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/el-corazon-de-la-bestia",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Cusco",
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Cusco",
+       "Lima"
+      ],
+      "2026-12-01": [
        "Cusco",
        "Lima"
       ]
@@ -645,18 +696,29 @@
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
+       "Lima",
        "Trujillo"
       ],
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Lima",
        "Trujillo"
       ],
       "2026-11-30": [
+       "Arequipa",
+       "Huancayo",
+       "Lima",
        "Trujillo"
       ],
       "2026-12-01": [
+       "Arequipa",
+       "Huancayo",
+       "Lima",
        "Trujillo"
+      ],
+      "2026-12-02": [
+       "Lima"
       ]
      }
     },
@@ -699,9 +761,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -723,12 +782,38 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/el-gato-con-sombrero",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Chiclayo",
        "Cusco",
        "Huancayo",
-       "Lima"
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Tacna"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Tacna"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cusco",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -736,15 +821,10 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/el-gato-con-sombrero",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
@@ -752,19 +832,27 @@
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
       ],
       "2026-11-30": [
+       "Arequipa",
+       "Huancayo",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
-       "Lima"
+       "Arequipa",
+       "Huancayo",
+       "Lima",
+       "Piura"
       ],
       "2026-12-02": [
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -773,9 +861,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1079",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -797,10 +882,6 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/el-gato-con-sombrero-dob",
      "dias": {
-      "2026-11-27": [
-       "Iquitos",
-       "Lima"
-      ],
       "2026-11-28": [
        "Iquitos",
        "Lima"
@@ -812,9 +893,6 @@
        "Iquitos"
       ],
       "2026-12-01": [
-       "Iquitos"
-      ],
-      "2026-12-02": [
        "Iquitos"
       ]
      }
@@ -823,10 +901,6 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/el-gato-con-sombrero-dob",
      "dias": {
-      "2026-11-27": [
-       "Lima",
-       "Tarapoto"
-      ],
       "2026-11-28": [
        "Lima",
        "Tarapoto"
@@ -844,7 +918,6 @@
        "Tarapoto"
       ],
       "2026-12-02": [
-       "Lima",
        "Tarapoto"
       ]
      }
@@ -866,9 +939,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -890,7 +960,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/ellas",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -899,14 +978,22 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/ellas",
      "dias": {
-      "2026-11-27": [
-       "Huancayo"
-      ],
       "2026-11-28": [
-       "Huancayo"
+       "Huancayo",
+       "Lima"
       ],
       "2026-11-29": [
-       "Huancayo"
+       "Huancayo",
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Lima"
+      ],
+      "2026-12-02": [
+       "Lima"
       ]
      }
     }
@@ -926,9 +1013,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -963,9 +1047,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -987,7 +1068,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/flywheel-vida-con-proposito",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -1060,9 +1150,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -1084,9 +1171,28 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/godzilla-minus-zero",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Chiclayo",
+       "Cusco",
+       "Juliaca",
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Juliaca",
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Arequipa",
        "Cusco",
        "Juliaca",
        "Lima"
@@ -1097,11 +1203,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/godzilla-minus-zero",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Lima",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
@@ -1115,14 +1216,19 @@
        "Trujillo"
       ],
       "2026-11-30": [
+       "Arequipa",
+       "Huancayo",
        "Lima",
        "Trujillo"
       ],
       "2026-12-01": [
+       "Arequipa",
+       "Huancayo",
        "Lima",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
        "Lima",
        "Trujillo"
       ]
@@ -1172,9 +1278,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -1196,7 +1299,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/hechizo-bienvenidos-a-hexe",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -1210,6 +1313,39 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Puno",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -1217,7 +1353,7 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/hechizo-bienvenidos-a-hexe",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Huancayo",
        "Huanuco",
@@ -1225,31 +1361,34 @@
        "Piura",
        "Trujillo"
       ],
-      "2026-11-28": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
-       "Lima"
+       "Huancayo",
+       "Huanuco",
+       "Lima",
+       "Piura"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -1258,11 +1397,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1136",
      "dias": {
-      "2026-11-27": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -1294,7 +1428,7 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Barranca",
        "Cajamarca",
        "Cañete",
@@ -1305,17 +1439,9 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
       "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
@@ -1324,18 +1450,21 @@
       ],
       "2026-11-30": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
@@ -1346,23 +1475,13 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
      "dias": {
-      "2026-11-27": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
       "2026-11-28": [
        "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto",
        "Tingo María"
@@ -1426,12 +1545,18 @@
       "2026-11-28": [
        "Barranca",
        "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
        "Iquitos",
+       "Jaén",
        "Lima",
        "Pisco"
       ],
       "2026-11-29": [
        "Cajamarca",
+       "Cañete",
+       "Huaral",
        "Iquitos",
        "Lima"
       ]
@@ -1445,6 +1570,7 @@
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Tarapoto"
       ],
       "2026-11-29": [
@@ -1496,7 +1622,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/josephine-fragmentos-de-un-crimen",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -1581,9 +1716,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1143",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-12-02": [
        "Lima"
       ]
@@ -1635,7 +1767,8 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Barranca",
        "Cajamarca",
        "Cañete",
        "Chincha",
@@ -1645,36 +1778,31 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
+      "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
-      "2026-11-29": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima"
-      ],
       "2026-11-30": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
-       "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
@@ -1685,23 +1813,13 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
-      "2026-11-27": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
       "2026-11-28": [
        "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto",
        "Tingo María"
@@ -1749,9 +1867,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -1773,7 +1888,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -1785,6 +1900,36 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Puno",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -1792,13 +1937,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/la-gran-sangre-ojo-x-ojo",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
@@ -1814,15 +1952,23 @@
        "Trujillo"
       ],
       "2026-11-30": [
+       "Arequipa",
+       "Huancayo",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
+       "Arequipa",
+       "Huancayo",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -1831,10 +1977,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1146",
      "dias": {
-      "2026-11-27": [
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Lima",
        "Tumbes"
@@ -1952,9 +2094,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -1976,7 +2115,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/la-nueva-focker",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -1990,6 +2129,39 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Puno",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -1997,7 +2169,7 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/la-nueva-focker",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Huancayo",
        "Huanuco",
@@ -2005,32 +2177,35 @@
        "Piura",
        "Trujillo"
       ],
-      "2026-11-28": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -2039,11 +2214,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1137",
      "dias": {
-      "2026-11-27": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -2075,7 +2245,7 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/la-nueva-focker-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Barranca",
        "Cajamarca",
        "Cañete",
@@ -2086,17 +2256,9 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
       "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
@@ -2104,18 +2266,21 @@
       ],
       "2026-11-30": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
@@ -2126,25 +2291,16 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/la-nueva-focker-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Callao",
        "Chimbote",
+       "Ilo",
        "Lima",
        "Moquegua",
        "Sullana",
        "Tarapoto"
       ],
-      "2026-11-28": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Sullana",
-       "Tarapoto"
-      ],
       "2026-11-29": [
-       "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
@@ -2153,7 +2309,6 @@
        "Tarapoto"
       ],
       "2026-11-30": [
-       "Ayacucho",
        "Callao",
        "Chimbote",
        "Lima",
@@ -2161,7 +2316,6 @@
        "Tarapoto"
       ],
       "2026-12-01": [
-       "Ayacucho",
        "Callao",
        "Chimbote",
        "Lima",
@@ -2169,7 +2323,6 @@
        "Tarapoto"
       ],
       "2026-12-02": [
-       "Ayacucho",
        "Callao",
        "Chimbote",
        "Lima",
@@ -2195,7 +2348,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/la-tribu",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -2223,7 +2385,7 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/juegos-del-hambre-amanecer-cosecha",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Huancayo",
        "Huanuco",
@@ -2231,32 +2393,35 @@
        "Piura",
        "Trujillo"
       ],
-      "2026-11-28": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-29": [
        "Arequipa",
        "Huancayo",
+       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -2265,11 +2430,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1131",
      "dias": {
-      "2026-11-27": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -2301,9 +2461,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -2325,7 +2482,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -2339,6 +2496,39 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Puno",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -2346,7 +2536,7 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Barranca",
        "Cajamarca",
        "Cañete",
@@ -2357,36 +2547,32 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
+      "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
-      "2026-11-29": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima"
-      ],
       "2026-11-30": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
@@ -2397,23 +2583,13 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
      "dias": {
-      "2026-11-27": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
       "2026-11-28": [
        "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto",
        "Tingo María"
@@ -2462,6 +2638,39 @@
    "recomendada": "Para seguir la historia de Panem desde la perspectiva del joven Haymitch."
   },
   {
+   "id": "madre siniestra",
+   "titulo": "Madre Siniestra",
+   "generos": [
+    "Terror"
+   ],
+   "sinopsis": "La historia sigue a Bela, una joven que comienza a vincularse con una presencia oscura dentro de su hogar: una entidad siniestra que adopta la apariencia de su madre y la arrastra a un mundo donde el amor, el miedo y lo…",
+   "reparto": [],
+   "origen": "",
+   "cines": [
+    {
+     "cadena": "Cineplanet",
+     "url": "https://www.cineplanet.com.pe/peliculas/madre-siniestra",
+     "dias": {
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Lima"
+      ]
+     }
+    }
+   ],
+   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003063?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "fuente_sinopsis": "Cineplanet",
+   "nueva_desde": "2026-11-28"
+  },
+  {
    "id": "minotauro",
    "titulo": "Minotauro",
    "generos": [
@@ -2475,7 +2684,16 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/minotauro",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
        "Lima"
       ]
      }
@@ -2496,9 +2714,6 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/monstruo-infernal-dob",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ]
@@ -2508,10 +2723,10 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/monstruo-infernal-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Lima"
       ],
-      "2026-11-28": [
+      "2026-11-29": [
        "Lima"
       ]
      }
@@ -2610,18 +2825,59 @@
      }
     },
     {
+     "cadena": "Cineplanet",
+     "url": "https://www.cineplanet.com.pe/peliculas/olaya",
+     "dias": {
+      "2026-12-02": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/olaya",
      "dias": {
       "2026-12-02": [
+       "Arequipa",
        "Lima",
+       "Piura",
        "Trujillo"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/olaya",
+     "dias": {
+      "2026-12-02": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/olaya",
+     "dias": {
+      "2026-12-02": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Lima",
+       "Moquegua"
       ]
      }
     }
    ],
-   "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010034.jpg",
-   "fuente_sinopsis": "Cinemark",
+   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "fuente_sinopsis": "Cineplanet",
    "nueva_desde": "2026-11-26"
   },
   {
@@ -2738,7 +2994,13 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/pinocho-sin-cuerdas",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Chiclayo"
+      ],
+      "2026-11-29": [
+       "Chiclayo"
+      ],
+      "2026-11-30": [
        "Chiclayo"
       ]
      }
@@ -2758,7 +3020,8 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/ramayana-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Barranca",
        "Cañete",
        "Chincha",
        "Huaral",
@@ -2766,31 +3029,26 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
       "2026-11-29": [
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Lima"
       ],
       "2026-11-30": [
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
        "Iquitos",
-       "Lima",
        "Pisco"
       ]
      }
@@ -2799,11 +3057,6 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/ramayana-dob",
      "dias": {
-      "2026-11-27": [
-       "Ilo",
-       "Lima",
-       "Tarapoto"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -2847,9 +3100,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1159",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -2871,9 +3121,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -2895,13 +3142,32 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/ramayana-el-nacimiento-de-una-leyenda",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Chiclayo",
        "Cusco",
        "Huancayo",
        "Lima",
        "Tacna"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Lima",
+       "Tacna"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cusco",
+       "Lima"
       ]
      }
     }
@@ -2925,9 +3191,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/ramayana-nacimiento-de-una-leyenda",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -2965,11 +3228,29 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/ratoncitos-en-apuros",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Chiclayo",
        "Cusco",
        "Huancayo",
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Chiclayo",
+       "Cusco",
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cusco",
        "Lima"
       ]
      }
@@ -2978,10 +3259,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/ratoncitos-en-apuros",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Lima"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
@@ -2989,16 +3266,23 @@
        "Piura"
       ],
       "2026-11-29": [
-       "Arequipa",
        "Huancayo",
        "Lima",
        "Piura"
       ],
       "2026-11-30": [
-       "Arequipa"
+       "Huancayo",
+       "Lima",
+       "Piura"
       ],
       "2026-12-01": [
-       "Arequipa"
+       "Huancayo",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-02": [
+       "Lima",
+       "Piura"
       ]
      }
     }
@@ -3338,7 +3622,10 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/el-bosque-salvaje-wildwood",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
        "Lima"
       ]
      }
@@ -3347,7 +3634,19 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/wildwood-el-bosque-salvaje",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Lima"
+      ],
+      "2026-11-29": [
+       "Lima"
+      ],
+      "2026-11-30": [
+       "Lima"
+      ],
+      "2026-12-01": [
+       "Lima"
+      ],
+      "2026-12-02": [
        "Lima"
       ]
      }
@@ -3373,9 +3672,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
@@ -3397,7 +3693,7 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/yo-soy-rocky",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
        "Arequipa",
        "Cajamarca",
        "Chiclayo",
@@ -3410,6 +3706,38 @@
        "Pucallpa",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-11-29": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huancayo",
+       "Huánuco",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Tacna",
+       "Trujillo"
+      ],
+      "2026-11-30": [
+       "Arequipa",
+       "Cajamarca",
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-01": [
+       "Arequipa",
+       "Cajamarca",
+       "Cusco",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura"
       ]
      }
     },
@@ -3417,13 +3745,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/yo-soy-rocky",
      "dias": {
-      "2026-11-27": [
-       "Arequipa",
-       "Huancayo",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-11-28": [
        "Arequipa",
        "Huancayo",
@@ -3440,16 +3761,25 @@
       ],
       "2026-11-30": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-01": [
        "Arequipa",
+       "Huancayo",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2026-12-02": [
+       "Arequipa",
+       "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ]
      }
@@ -3458,10 +3788,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1152",
      "dias": {
-      "2026-11-27": [
-       "Lima",
-       "Tumbes"
-      ],
       "2026-11-28": [
        "Ilo",
        "Lima",
@@ -3493,7 +3819,8 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/yo-soy-rocky-dob",
      "dias": {
-      "2026-11-27": [
+      "2026-11-28": [
+       "Barranca",
        "Cajamarca",
        "Cañete",
        "Chincha",
@@ -3503,36 +3830,32 @@
        "Lima",
        "Pisco"
       ],
-      "2026-11-28": [
-       "Barranca",
+      "2026-11-29": [
        "Cajamarca",
+       "Cañete",
        "Huaral",
        "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
-      "2026-11-29": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima"
-      ],
       "2026-11-30": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-01": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
       ],
       "2026-12-02": [
        "Cajamarca",
+       "Huaral",
        "Iquitos",
        "Lima",
        "Pisco"
@@ -3543,20 +3866,12 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/yo-soy-rocky-dob",
      "dias": {
-      "2026-11-27": [
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto"
-      ],
       "2026-11-28": [
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
+       "Moquegua",
        "Sullana",
        "Tarapoto"
       ],
@@ -3583,8 +3898,6 @@
        "Tarapoto"
       ],
       "2026-12-02": [
-       "Callao",
-       "Chimbote",
        "Lima",
        "Sullana",
        "Tarapoto"
@@ -3606,9 +3919,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-11-27": [
-       "Lima"
-      ],
       "2026-11-28": [
        "Lima"
       ],
