@@ -1,16 +1,16 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, 8 veces al día, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-11-29T11:56:13Z",
+ "generado": "2026-11-29T18:41:38Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 10,
    "ultima_nota": "2026-11-21T15:48:55Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -18,10 +18,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-11-29T11:56:13Z",
-   "n": 8,
-   "ultima_nota": "2026-11-29T09:13:15Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "comprobado": "2026-11-29T18:41:38Z",
+   "n": 7,
+   "ultima_nota": "2026-11-29T15:13:16Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Convoca": {
    "ok": true,
@@ -29,10 +29,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-11-29T11:56:13Z",
-   "n": 3,
+   "comprobado": "2026-11-29T18:41:38Z",
+   "n": 2,
    "ultima_nota": "2026-11-26T05:08:34Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -40,81 +40,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-28T00:36:29Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T17:00:18Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Wayka": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
-   "comprobado": "2026-11-29T11:56:13Z",
-   "ultimo_ok": "2026-11-29T08:49:40Z",
-   "ultima_nota": "2026-11-26T20:42:55Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://wayka.pe/feed/",
+   "comprobado": "2026-11-29T18:41:38Z",
+   "n": 5,
+   "ultima_nota": "2026-11-26T20:42:55Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-28T17:04:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T14:00:00Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 12,
    "ultima_nota": "2026-11-24T02:00:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-28T14:53:12Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T16:21:55Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
    "ultima_nota": "2026-11-29T01:32:01Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:45:21Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:40:49Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:51:05Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:40:37Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:49:03Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:39:00Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "La República": {
    "ok": true,
@@ -122,28 +123,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T02:14:04Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T13:58:11Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:12:48Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:35:45Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:00:01Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:32:07Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Expreso": {
    "ok": true,
@@ -151,132 +152,185 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:17:40Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T14:12:56Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-28T22:14:51Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T17:20:19Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:03:53Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T14:05:05Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T10:59:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T17:47:00Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T04:40:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:30:00Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T11:50:41Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T18:35:22Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "ONU Noticias": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-11-29T11:56:13Z",
-   "n": 15,
-   "ultima_nota": "2026-11-28T12:00:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "comprobado": "2026-11-29T18:41:38Z",
+   "ultimo_ok": "2026-11-29T11:56:13Z",
+   "ultima_nota": "2026-11-28T12:00:00Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
    "ultima_nota": "2026-11-29T08:30:07Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T04:00:04Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T17:48:30Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
    "ultima_nota": "2026-11-29T11:00:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
    "ultima_nota": "2026-11-29T05:22:23Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
    "ultima_nota": "2026-11-28T19:28:04Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-11-29T11:56:13Z",
+   "comprobado": "2026-11-29T18:41:38Z",
    "n": 15,
-   "ultima_nota": "2026-11-29T02:37:00Z",
-   "ultimo_ok": "2026-11-29T11:56:13Z"
+   "ultima_nota": "2026-11-29T16:57:15Z",
+   "ultimo_ok": "2026-11-29T18:41:38Z"
   }
  },
  "items": [
   {
-   "id": "36e2223719",
+   "id": "421dcb56b2",
    "sector": "politica",
-   "titulo": "Elecciones Generales en España 2026 EN VIVO: última hora de Sánchez, Núñez Feijóo, Abascal y más noticias",
-   "resumen": "Elecciones Generales en España 2026 EN VIVO",
+   "titulo": "Ministro Vinelli exhorta a población no dañar mangueras de evacuación en Piura",
+   "resumen": "El ministro de Desarrollo Agrario y Riego y presidente del Comando FEN, Marco Vinelli, exhortó a la población de Piura a no transitar con vehículos sobre las mangueras utilizadas para evacuar el agua acumulada en la urbanización Ignacio Merino, debido a que los daños en estos…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-ministro-vinelli-exhorta-a-poblacion-no-danar-mangueras-evacuacion-piura-1101905.aspx",
+   "fecha": "2026-11-29T18:40:49Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335750W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El ministro de Desarrollo Agrario y Riego y presidente del Comando FEN, Marco Vinelli, exhortó a la población de Piura a no transitar con vehículos sobre las mangueras utilizadas para evacuar el agua acumulada en la urbanización Ignacio Merino, debido a que los daños en estos…",
+   "puntos": [
+    "El ministro de Desarrollo Agrario y Riego y presidente del Comando FEN, Marco Vinelli, exhortó a la población de Piura a no transitar con vehículos sobre las mangueras utilizadas para evacuar el agua acumulada en la urbanización Ignacio Merino, debido a que los daños en estos…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-ministro-vinelli-exhorta-a-poblacion-no-danar-mangueras-evacuacion-piura-1101905.aspx"
+  },
+  {
+   "id": "2c41f9cff8",
+   "sector": "nino",
+   "titulo": "Tony Rosado revela que su casa en Piura se llenó de agua por las fuertes lluvias",
+   "resumen": "El artista contó que sus familiares están asustados por las fuertes lluvias que se viene presentando en la región Piura ante el Fenómeno El Niño.",
    "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/espana/elecciones-generales-en-espana-2026-29n-en-vivo-a-que-hora-inician-las-votaciones-quienes-son-los-candidatos-y-mas-detalles-de-ultima-hora-pedro-sanchez-alberto-nunez-feijoo-abascal-lbposting-noticia/",
-   "fecha": "2026-11-29T11:51:05Z",
+   "url": "https://elcomercio.pe/tvmas/farandula/tony-rosado-revela-que-su-casa-en-piura-se-lleno-de-agua-por-las-fuertes-lluvias-ultimas-noticia/",
+   "fecha": "2026-11-29T18:40:37Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/AJXSON5UWZAJRGP53ZLOVAMTOI.jpg?auth=e161885f518772f78f216d7a6e850d188244d8d08f229dbbbf7213f864e51332&smart=true&width=1210&height=647",
+   "imagen": "https://elcomercio.pe/resizer/v2/5PNZUWBDTVFFVJEQZDRR76OR3M.jpg?auth=36f099f0f0660d1425b0afbbd8f3160ec3d2f5563753ef1dd894f6ef45e410d3&smart=true&width=1200&height=776",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El artista contó que sus familiares están asustados por las fuertes lluvias que se viene presentando en la región Piura ante el Fenómeno El Niño. Tony Rosado contó que su vivienda, ubicada en Piura , resultó afectada por las intensas lluvias que se registran en la región debido al Fenómeno El Niño .",
+   "puntos": [
+    "El artista contó que sus familiares están asustados por las fuertes lluvias que se viene presentando en la región Piura ante el Fenómeno El Niño.",
+    "Tony Rosado contó que su vivienda, ubicada en Piura , resultó afectada por las intensas lluvias que se registran en la región debido al Fenómeno El Niño .",
+    "El artista explicó que, aunque no llegó a producirse una inundación completa en su propiedad, el agua ingresó a varios espacios de la casa."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/tvmas/farandula/tony-rosado-revela-que-su-casa-en-piura-se-lleno-de-agua-por-las-fuertes-lluvias-ultimas-noticia/"
+  },
+  {
+   "id": "3090e298c5",
+   "sector": "politica",
+   "titulo": "🗳️​ ¿Qué documentos necesito para votar en las elecciones de España 2026?",
+   "resumen": "Conoce qué documentos necesitas para votar en las elecciones generales de España del 29 de noviembre de 2026. Revisa si puedes presentar el DNI, pasaporte, carnet de conducir o DNI digital.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/que-documentos-necesito-para-votar-en-las-elecciones-de-espana-2026-dni-pasaporte-y-otras-identificaciones-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T18:39:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/TNL42C2CJ5HLTAEMRMJKJ2EBPI.jpg?auth=a4293ee5e22ea1862a569d2c486ee721cdfba56a10ba1638aadec98cb19a7c1e&smart=true&width=2400&height=1620",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -285,23 +339,2757 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Seguir en Guardar Por Redacción EC 29/11/2026, 06:54 a.m. 06:54 Pedro Sánchez pidió una gran participación porque, cuanto mayor sea, \"mejor se verá reflejado el sentir y la voluntad de los ciudadanos en el próximo Parlamento\" y \"mayor fuerza tendrá el Gobierno\" para continuar sus políticas.",
+   "sintesis": "Conoce qué documentos necesitas para votar en las elecciones generales de España del 29 de noviembre de 2026. Revisa si puedes presentar el DNI, pasaporte, carnet de conducir o DNI digital.",
    "puntos": [
-    "Seguir en Guardar Por Redacción EC 29/11/2026, 06:54 a.m.",
-    "06:54 Pedro Sánchez pidió una gran participación porque, cuanto mayor sea, \"mejor se verá reflejado el sentir y la voluntad de los ciudadanos en el próximo Parlamento\" y \"mayor fuerza tendrá el Gobierno\" para continuar sus políticas.",
-    "\"Veo una movilización histórica y tengo buenas sensaciones\", indicó el líder socialista, quien esta vez no acudió a votar con su esposa, Begoña Gómez, quien votó por correo."
+    "Conoce qué documentos necesitas para votar en las elecciones generales de España del 29 de noviembre de 2026.",
+    "Revisa si puedes presentar el DNI, pasaporte, carnet de conducir o DNI digital."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre de 2026",
+     "t": "fecha",
+     "c": "Conoce qué documentos necesitas para votar en las elecciones generales de España del 29 de noviembre de 2026."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mix/respuestas/que-documentos-necesito-para-votar-en-las-elecciones-de-espana-2026-dni-pasaporte-y-otras-identificaciones-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "9ec2892c54",
+   "sector": "politica",
+   "titulo": "🕗 ¿A qué hora son las elecciones en España 2026? Horarios de cierre",
+   "resumen": "Revisa los horarios de apertura y cierre de las elecciones en España que se realizan hoy 29 de noviembre.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/a-que-hora-abren-y-cierran-los-colegios-electorales-en-espana-este-29-de-noviembre-horario-de-votacion-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T18:38:54Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/PKUR6SAU6NHERO45US6ZXREA2Q.png?auth=a010e4152b8dd851ea5637279d3cfd202bcb5a4ebd1c8ca2020c78e7dcf14e59&smart=true&width=2320&height=1320",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Revisa los horarios de apertura y cierre de las elecciones en España que se realizan hoy 29 de noviembre.",
+   "puntos": [
+    "Revisa los horarios de apertura y cierre de las elecciones en España que se realizan hoy 29 de noviembre."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Revisa los horarios de apertura y cierre de las elecciones en España que se realizan hoy 29 de noviembre."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mix/respuestas/a-que-hora-abren-y-cierran-los-colegios-electorales-en-espana-este-29-de-noviembre-horario-de-votacion-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "b6c471f691",
+   "sector": "politica",
+   "titulo": "⭕​ Resultados de las elecciones del 29N EN DIRECTO — consulta quién va ganando las elecciones en España online",
+   "resumen": "Consulta quién ha finalizado como ganador de las Elecciones del 29N EN DIRECTO y cómo quedaron las elecciones en España este fin de semana.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/respuestas/es/resultados-de-las-elecciones-del-29n-en-directo-consulta-quien-va-ganando-las-elecciones-en-espana-en-vivo-hoy-pedro-sanchez-vs-alberto-nunez-feijoo-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T18:36:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GOMAWGKLTRD45PQBMC64IHVBSU.jpg?auth=1868295ccef9e4c33a09295dd38ab457751e29dba4172804133b114662acb1ba&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Consulta quién ha finalizado como ganador de las Elecciones del 29N EN DIRECTO y cómo quedaron las elecciones en España este fin de semana. Este domingo 29 de noviembre, se conocerán los resultados de las Elecciones en España, donde Alberto Núñez y Pedro Sánchez pelean codo a codo por quedarse con el mandato de una de las potencias de la Unión Europea.",
+   "puntos": [
+    "Consulta quién ha finalizado como ganador de las Elecciones del 29N EN DIRECTO y cómo quedaron las elecciones en España este fin de semana.",
+    "Este domingo 29 de noviembre, se conocerán los resultados de las Elecciones en España, donde Alberto Núñez y Pedro Sánchez pelean codo a codo por quedarse con el mandato de una de las potencias de la Unión Europea.",
+    "A continuación, te dejaré con los resultados completos de las elecciones del 29N y quién ha ganado las elecciones en España ."
+   ],
+   "datos": [
+    {
+     "v": "80%",
+     "t": "porcentaje",
+     "c": "Es más que posible que la participación supere el 80% de 1982. https://t.co/W57z2ygwuh"
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Este domingo 29 de noviembre, se conocerán los resultados de las Elecciones en España…"
+    }
    ],
    "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/espana/elecciones-generales-en-espana-2026-29n-en-vivo-a-que-hora-inician-las-votaciones-quienes-son-los-candidatos-y-mas-detalles-de-ultima-hora-pedro-sanchez-alberto-nunez-feijoo-abascal-lbposting-noticia/"
+   "url_medio": "https://elcomercio.pe/mag/respuestas/es/resultados-de-las-elecciones-del-29n-en-directo-consulta-quien-va-ganando-las-elecciones-en-espana-en-vivo-hoy-pedro-sanchez-vs-alberto-nunez-feijoo-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "dd21c5b2e3",
+   "sector": "politica",
+   "titulo": "Empate de infarto: Arsenal y Manchester City repartieron puntos 2-2 en la fecha 12 de la Premier League",
+   "resumen": "Arsenal y Manchester City empataron 2-2 en un partidazo de Premier League, marcado por goles, tensión y una polémica mano que el VAR no sancionó.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/arsenal-vs-manchester-city-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-12-premier-league-2026-via-espn-disney-partidos-de-hoy-noticia-1720290",
+   "fecha": "2026-11-29T18:35:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/493049_1934391.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Arsenal y Manchester City empataron 2-2 en un partidazo de Premier League, marcado por goles, tensión y una polémica mano que el VAR no sancionó. Arsenal y Manchester City protagonizaron un intenso empate 2-2 por la Premier League, en un encuentro que enfrentó a dos de los principales protagonistas de la parte alta de la clasificación.",
+   "puntos": [
+    "Arsenal y Manchester City empataron 2-2 en un partidazo de Premier League, marcado por goles, tensión y una polémica mano que el VAR no sancionó.",
+    "Arsenal y Manchester City protagonizaron un intenso empate 2-2 por la Premier League, en un encuentro que enfrentó a dos de los principales protagonistas de la parte alta de la clasificación.",
+    "El resultado dejó un punto para cada equipo después de un partido que tuvo emociones, goles, una definición en los minutos finales y una polémica jugada que pudo ser penal a favor del City."
+   ],
+   "datos": [
+    {
+     "v": "2-2",
+     "t": "marcador",
+     "c": "Empate de infarto: Arsenal y Manchester City repartieron puntos 2-2 en la fecha 12 de la Premier League."
+    },
+    {
+     "v": "0-1",
+     "t": "marcador",
+     "c": "Erling Haaland apareció para convertir y poner el 0-1 a favor del cuadro visitante, que consiguió trasladar al…"
+    },
+    {
+     "v": "1-1",
+     "t": "marcador",
+     "c": "Kai Havertz fue el encargado de marcar el 1-1, devolviendo al conjunto local al partido y dejando todo abierto para la segunda mitad.."
+    },
+    {
+     "v": "1-2",
+     "t": "marcador",
+     "c": "A los 48 minutos, Enzo Fernández volvió a poner en ventaja al equipo visitante con el 1-2."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/arsenal-vs-manchester-city-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-12-premier-league-2026-via-espn-disney-partidos-de-hoy-noticia-1720290"
+  },
+  {
+   "id": "654d1cbd7f",
+   "sector": "mundo",
+   "titulo": "Informe desde Madrid: lo que se espera tras el cierre de urnas",
+   "resumen": "Tras el cierre de urnas, los principales candidatos, Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal y Ada Colau, se dirigirán cada uno a sus sedes de campaña, donde esperarán los primeros resultados. No se conocerá un presidente de Gobierno este 29 de noviembre, pero sí…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-informe-desde-madrid-lo-que-se-espera-tras-el-cierre-de-urnas",
+   "fecha": "2026-11-29T18:35:22Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/0ee6b266-ec21-11f1-9bb5-f9cf020caef6/w:1024/p:16x9/ES-20261129-100429-100614-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Tras el cierre de urnas, los principales candidatos, Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal y Ada Colau, se dirigirán cada uno a sus sedes de campaña, donde esperarán los primeros resultados.… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "Tras el cierre de urnas, los principales candidatos, Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal y Ada Colau, se dirigirán cada uno a sus sedes de campaña, donde esperarán los primeros resultados.…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "No se conocerá un presidente de Gobierno este 29 de noviembre, pero sí se conocerán las tendencias del Parlamento."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-informe-desde-madrid-lo-que-se-espera-tras-el-cierre-de-urnas"
+  },
+  {
+   "id": "70e3c6e55f",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Venezuela hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-hoy-en-venezuela-ultimos-sismos-del-29-y-30-de-noviembre-hora-epicentro-y-magnitud-segun-reporte-del-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+   "fecha": "2026-11-29T18:35:06Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/2APWRD4EDVAOFKJLA2M3DKDVXA.jpg?auth=dc7e425c852b3d1200a203bee3841a6e9b06518c8a083e6f7649a3b0625caa77&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+    "Momentos clave 2026-11-28 23:22:04 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+   ],
+   "datos": [
+    {
+     "v": "25%",
+     "t": "porcentaje",
+     "c": "El peso ideal no debe superar el 25% del peso corporal de la persona que la va a cargar…"
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Temblor en Venezuela hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-hoy-en-venezuela-ultimos-sismos-del-29-y-30-de-noviembre-hora-epicentro-y-magnitud-segun-reporte-del-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+  },
+  {
+   "id": "4b53b81d74",
+   "sector": "politica",
+   "titulo": "Premier League: Arsenal y Manchester City igualaron 2 a 2",
+   "resumen": "Arsenal vs Manchester City se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-enfrenta-a-manchester-city-buscando-seguir-en-la-cima-de-la-tabla-noticia-1720244",
+   "fecha": "2026-11-29T18:35:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/1934410.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Arsenal vs Manchester City se enfrentaron por la Inglaterra - Premier League. Aquí todos los detalles y resumen del encuentro.",
+   "puntos": [
+    "Arsenal vs Manchester City se enfrentaron por la Inglaterra - Premier League.",
+    "Aquí todos los detalles y resumen del encuentro.",
+    "En el partido que jugaron este domingo en el Emirates Stadium, los Gunners y los Citizens no lograron sacarse ventaja a pesar de haber convertido dos veces cada uno en el encuentro correspondiente a la fecha 12."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-enfrenta-a-manchester-city-buscando-seguir-en-la-cima-de-la-tabla-noticia-1720244"
+  },
+  {
+   "id": "b616990d57",
+   "sector": "coyuntura",
+   "titulo": "Carlos III y el príncipe Harry se reunieron en secreto en el castillo de Balmoral",
+   "resumen": "Carlos III recibió al príncipe Harry en Balmoral para conversar a solas y mantener una relación cordial tras años de tensiones familiares.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mundo/europa/carlos-iii-y-el-principe-harry-se-reunieron-en-secreto-en-el-castillo-de-balmoral-reino-unido-ultimas-noticia/",
+   "fecha": "2026-11-29T18:34:58Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/WIJ6EQD3L5BL3GHQBVWLMYRZBU.jpg?auth=a5a2f75497b4d76517ffb0f011b0bc073163241cd48c71c2db007223b50c81fb&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Carlos III recibió al príncipe Harry en Balmoral para conversar a solas y mantener una relación cordial tras años de tensiones familiares. El rey británico Carlos III mantuvo una reunión secreta con su hijo menor, el príncipe Harry , en el castillo de Balmoral, en Escocia, en un intento por “mantener una buena relación”, después de que el duque de Sussex decidiera regresar al Reino Unido en septiembre, revela el tabloide The Sun on Sunday.",
+   "puntos": [
+    "Carlos III recibió al príncipe Harry en Balmoral para conversar a solas y mantener una relación cordial tras años de tensiones familiares.",
+    "El rey británico Carlos III mantuvo una reunión secreta con su hijo menor, el príncipe Harry , en el castillo de Balmoral, en Escocia, en un intento por “mantener una buena relación”, después de que el duque de Sussex decidiera regresar al Reino Unido en septiembre, revela el tabloide The Sun on Sunday.",
+    "Este ha sido el primer encuentro cara a cara desde que Enrique y su familia -Meghan y sus dos hijos- volvieran al Reino Unido tras varios años viviendo en California."
+   ],
+   "datos": [
+    {
+     "v": "78 años",
+     "t": "cantidad",
+     "c": "Según la información del tabloide británico, Carlos III, de 78 años, invitó a su hijo a pasar un tiempo a solas con él en la…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mundo/europa/carlos-iii-y-el-principe-harry-se-reunieron-en-secreto-en-el-castillo-de-balmoral-reino-unido-ultimas-noticia/"
+  },
+  {
+   "id": "adb38335b8",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Perú hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta",
+   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/temblor-hoy-en-peru-en-vivo-ultimos-sismos-29-y-30-de-noviembre-2026-hora-epicentro-y-magnitud-segun-el-igp-instituto-geofisico-del-peru-lima-junin-pasco-lbposting-noticia/",
+   "fecha": "2026-11-29T18:34:08Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/6NRQQBJDTNDD3OQKEBJSBKJJN4.jpeg?auth=79eb1049d6244f3e9a476ca7744f4517ce1041a5d95cadaae62b8f51213c016d&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-11-28 22:37:47 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Temblor en Perú hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/temblor-hoy-en-peru-en-vivo-ultimos-sismos-29-y-30-de-noviembre-2026-hora-epicentro-y-magnitud-segun-el-igp-instituto-geofisico-del-peru-lima-junin-pasco-lbposting-noticia/"
+  },
+  {
+   "id": "eaea53bdaa",
+   "sector": "coyuntura",
+   "titulo": "La Tinka hoy, domingo 29 de noviembre: a qué hora es el sorteo, cuánto está el Pozo Millonario y dónde ver en vivo",
+   "resumen": "La Tinka EN VIVO: resultados y sorteo del domingo 29 de noviembre que tiene un Pozo Millonario de S/12′006,752. Revisa también la bolilla del Sí o Sí.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-domingo-29-de-noviembre-en-vivo-resultados-del-ultimo-sorteo-y-jugada-ganadora-tinkanet-pozo-millonario-loteria-si-o-si-boliyapa-intralot-lbposting-noticia/",
+   "fecha": "2026-11-29T18:33:16Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/K4FFNPOXWZERBHHD3TNWYJUUAM.png?auth=7e8ba6ddd97c1a130b4255372cc5a0facab6e07c82d86183181f015a398fd7f5&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La Tinka EN VIVO: resultados y sorteo del domingo 29 de noviembre que tiene un Pozo Millonario de S/12′006,752. Además, revisa los resultados y ganadores del Sí o Sí.",
+   "puntos": [
+    "La Tinka EN VIVO: resultados y sorteo del domingo 29 de noviembre que tiene un Pozo Millonario de S/12′006,752.",
+    "Además, revisa los resultados y ganadores del Sí o Sí.",
+    "Disfruta de todos los sorteos EN VIVO todos los miércoles y domingos a las 10:50 PM por América TV desde tu televisión y en Facebook o YouTube en tu celular o laptop."
+   ],
+   "datos": [
+    {
+     "v": "S/12",
+     "t": "monto",
+     "c": "La Tinka EN VIVO: resultados y sorteo del domingo 29 de noviembre que tiene un Pozo Millonario de S/12′006,752."
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "La Tinka hoy, domingo 29 de noviembre: a qué hora es el sorteo, cuánto está el Pozo Millonario y dónde ver en vivo."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-domingo-29-de-noviembre-en-vivo-resultados-del-ultimo-sorteo-y-jugada-ganadora-tinkanet-pozo-millonario-loteria-si-o-si-boliyapa-intralot-lbposting-noticia/"
+  },
+  {
+   "id": "486963ce86",
+   "sector": "economia",
+   "titulo": "Este es el top 10 de las canciones de K-pop más populares del momento en iTunes Perú",
+   "resumen": "La industria del K-pop representa ingresos multimillonarios para Corea del Sur y ha impulsado de manera significativa las exportaciones tanto musicales como televisivas del país",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/este-es-el-top-10-de-las-canciones-de-k-pop-mas-populares-del-momento-en-itunes-peru/",
+   "fecha": "2026-11-29T18:32:07Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/3IAJK7RY5NDWLPZ37FSDZLQ7NA.jpg?auth=7994ca0b1d72baebe16133e190087d0972232a76ac7cdc8a6bef4e85e67d64a6&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La industria del K-pop representa ingresos multimillonarios para Corea del Sur y ha impulsado de manera significativa las exportaciones tanto musicales como televisivas del país El mundo del K-pop es altamente competitivo y cada semana diversos grupos realizan nuevos lanzamientos con el sueño de ser el próximo gran hit del momento. (Infobae/Jovani Pérez) 29 Nov, 2026 01:32 p. m.",
+   "puntos": [
+    "La industria del K-pop representa ingresos multimillonarios para Corea del Sur y ha impulsado de manera significativa las exportaciones tanto musicales como televisivas del país",
+    "El mundo del K-pop es altamente competitivo y cada semana diversos grupos realizan nuevos lanzamientos con el sueño de ser el próximo gran hit del momento. (Infobae/Jovani Pérez) 29 Nov, 2026 01:32 p. m.",
+    "Con sus coreografías perfectamente coordinadas, sus canciones pegadizas y la mezcla de géneros y estilos que los conforman, es de esperarse que muchas plataformas de streaming muestren interés en medir el impacto del K-pop y realicen listas como el Top de canciones de K-pop de iTunes."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/este-es-el-top-10-de-las-canciones-de-k-pop-mas-populares-del-momento-en-itunes-peru/"
+  },
+  {
+   "id": "630a0640b8",
+   "sector": "politica",
+   "titulo": "PCM expresa condolencias a familiares y compañeros de militares fallecidos en el Vraem",
+   "resumen": "La Presidencia del Consejo de Ministros (PCM) expresó hoy sus condolencias a los familiares y compañeros de armas de los militares de la Fuerza Aérea del Perú y del Ejército del Perú, quienes perdieron la vida en el cumplimiento en una operación en el Valle de los Ríos…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-pcm-expresa-condolencias-a-familiares-y-companeros-militares-fallecidos-el-vraem-1101904.aspx",
+   "fecha": "2026-11-29T18:31:45Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335731W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La Presidencia del Consejo de Ministros (PCM) expresó hoy sus condolencias a los familiares y compañeros de armas de los militares de la Fuerza Aérea del Perú y del Ejército del Perú, quienes perdieron la vida en el cumplimiento en una operación en el Valle de los Ríos…",
+   "puntos": [
+    "La Presidencia del Consejo de Ministros (PCM) expresó hoy sus condolencias a los familiares y compañeros de armas de los militares de la Fuerza Aérea del Perú y del Ejército del Perú, quienes perdieron la vida en el cumplimiento en una operación en el Valle de los Ríos…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-pcm-expresa-condolencias-a-familiares-y-companeros-militares-fallecidos-el-vraem-1101904.aspx"
+  },
+  {
+   "id": "2531777e46",
+   "sector": "politica",
+   "titulo": "Con Noriega y Carrillo, Corinthians vs Gremio: hora y canal para seguir el partido por el descenso del Brasileirao",
+   "resumen": "Corinthians vs Santos EN VIVO: revisa los horarios, canales TV y dónde ver la transmisión ONLINE del partido por la fecha 37 del Brasileirao 2026.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-hoy-con-erick-noriega-y-andre-carrillo-horarios-canales-tv-y-donde-ver-el-partido-por-el-descenso-del-brasileirao-2026-noticia/",
+   "fecha": "2026-11-29T18:31:27Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/ZX3ODOH4JJEI5BPJULBGRE5LWE.png?auth=9c3fb977e7f810d82922985beb343eb9c9f6039a4caae147eac5e1a38a98bdd8&smart=true&width=1200&height=680",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Corinthians vs Santos EN VIVO: revisa los horarios, canales TV y dónde ver la transmisión ONLINE del partido por la fecha 37 del Brasileirao 2026. Corinthians y Gremio se enfrentan este domingo 29 de noviembre en el Neo Química Arena, desde las 4:30 p. m. (hora peruana), por la fecha 37 del Brasileirao 2026.",
+   "puntos": [
+    "Corinthians vs Santos EN VIVO: revisa los horarios, canales TV y dónde ver la transmisión ONLINE del partido por la fecha 37 del Brasileirao 2026.",
+    "Corinthians y Gremio se enfrentan este domingo 29 de noviembre en el Neo Química Arena, desde las 4:30 p. m. (hora peruana), por la fecha 37 del Brasileirao 2026.",
+    "El equipo de Erick Noriega afronta un compromiso decisivo en su lucha por mantenerse fuera de la zona de descenso."
+   ],
+   "datos": [
+    {
+     "v": "41 puntos",
+     "t": "cantidad",
+     "c": "Con 41 puntos en la clasificación, el conjunto de Porto Alegre necesita…"
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Corinthians y Gremio se enfrentan este domingo 29 de noviembre en el Neo Química Arena, desde las 4:30 p. m. (hora…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/deporte-total/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-hoy-con-erick-noriega-y-andre-carrillo-horarios-canales-tv-y-donde-ver-el-partido-por-el-descenso-del-brasileirao-2026-noticia/"
+  },
+  {
+   "id": "bca8377a36",
+   "sector": "nino",
+   "titulo": "Lluvias en Perú por El Niño: EN VIVO: pronósticos y reportes meteorológicos del Senamhi",
+   "resumen": "Lluvias en Piura y regiones por El Niño EN VIVO HOY.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/",
+   "fecha": "2026-11-29T18:31:20Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/XCF6IKKVZNBJXM524ULXJFKD7E.jpg?auth=f94acd90ec757e25bcac3a0f9b37db3dfb7214e52a4657e05f9c9319141b2317&smart=true&width=1200&height=640",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Lluvias en Piura y regiones por El Niño EN VIVO HOY. Piura amanece este domingo con calles y comercios inundados tras las fuertes lluvias",
+   "puntos": [
+    "Lluvias en Piura y regiones por El Niño EN VIVO HOY.",
+    "Piura amanece este domingo con calles y comercios inundados tras las fuertes lluvias",
+    "MTC declara en emergencia seis aeropuertos del país ante posible impacto del Fenómeno El Niño"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/"
+  },
+  {
+   "id": "79bd76b6c7",
+   "sector": "politica",
+   "titulo": "Partidos de hoy, domingo 29 de noviembre de 2026: programación, canales TV y resultados en vivo",
+   "resumen": "La jornada reúne definiciones en el fútbol peruano, partidos de LaLiga y la Premier League, además de posibles apariciones de jugadores nacionales en clubes del extranjero",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/partidos-de-hoy-domingo-29-de-noviembre-de-2026-programacion-canales-tv-y-resultados-en-vivo/",
+   "fecha": "2026-11-29T18:30:07Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/V26DKYZP2JGRROXLVRKQ5LIH6U.png?auth=6972c54570c157e2b9ecd6e27a5d166d31149c8ebfab808d1a6e73c2b279bbea&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La jornada reúne definiciones en el fútbol peruano, partidos de LaLiga y la Premier League, además de posibles apariciones de jugadores nacionales en clubes del extranjero EST Guardar La programación de partidos de hoy domingo 29 de noviembre incluye definiciones en el fútbol peruano, encuentros de las grandes ligas europeas y opciones de participación para jugadores nacionales que actúan en el exterior.",
+   "puntos": [
+    "La jornada reúne definiciones en el fútbol peruano, partidos de LaLiga y la Premier League, además de posibles apariciones de jugadores nacionales en clubes del extranjero",
+    "EST Guardar La programación de partidos de hoy domingo 29 de noviembre incluye definiciones en el fútbol peruano, encuentros de las grandes ligas europeas y opciones de participación para jugadores nacionales que actúan en el exterior.",
+    "El principal encuentro de la Liga 1 enfrentará a Sport Huancayo y Universitario de Deportes en la ciudad ‘incontrastable’ ."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre de 2026",
+     "t": "fecha",
+     "c": "Partidos de hoy, domingo 29 de noviembre de 2026: programación, canales TV y resultados en vivo."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/partidos-de-hoy-domingo-29-de-noviembre-de-2026-programacion-canales-tv-y-resultados-en-vivo/"
+  },
+  {
+   "id": "f8dd95855a",
+   "sector": "coyuntura",
+   "titulo": "Beto Ortiz se graduó de la universidad: “No importa cuándo ni en qué orden hagas las cosas”",
+   "resumen": "El conductor de televisión recibió su diploma de bachiller en Comunicaciones luego de cuatro décadas desde su ingreso a la facultad.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/tvmas/farandula/beto-ortiz-se-graduo-de-la-universidad-no-importa-cuando-ni-en-que-orden-hagas-las-cosas-ultimas-noticia/",
+   "fecha": "2026-11-29T18:30:06Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/QITAZWC7FVA57NX4KZLHWDGHMI.jpg?auth=31a34ee54ecbfe17c6fe48971c55b745e90dd423bf5ad47c52a4abbe3c655729&smart=true&width=1214&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El conductor de televisión recibió su diploma de bachiller en Comunicaciones luego de cuatro décadas desde su ingreso a la facultad. Beto Ortiz se graduó como bachiller en Comunicaciones a los 58 años , luego de completar una etapa académica que había quedado pendiente durante cuatro décadas desde su ingreso a la Universidad de Lima hace 40 años.",
+   "puntos": [
+    "El conductor de televisión recibió su diploma de bachiller en Comunicaciones luego de cuatro décadas desde su ingreso a la facultad.",
+    "Beto Ortiz se graduó como bachiller en Comunicaciones a los 58 años , luego de completar una etapa académica que había quedado pendiente durante cuatro décadas desde su ingreso a la Universidad de Lima hace 40 años.",
+    "La ceremonia se realizó el sábado 28 de noviembre en la institución a la que ingresó cuando era joven y donde decidió retomar sus estudios después de construir una trayectoria profesional en la televisión ."
+   ],
+   "datos": [
+    {
+     "v": "58 años",
+     "t": "cantidad",
+     "c": "Beto Ortiz se graduó como bachiller en Comunicaciones a los 58 años , luego de completar una etapa académica que había quedado…"
+    },
+    {
+     "v": "40 años",
+     "t": "cantidad",
+     "c": "…décadas desde su ingreso a la Universidad de Lima hace 40 años.."
+    },
+    {
+     "v": "37 años",
+     "t": "cantidad",
+     "c": "Hace 37 años comencé a trabajar como periodista."
+    },
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "La ceremonia se realizó el sábado 28 de noviembre en la institución a la que ingresó cuando era joven y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/tvmas/farandula/beto-ortiz-se-graduo-de-la-universidad-no-importa-cuando-ni-en-que-orden-hagas-las-cosas-ultimas-noticia/"
+  },
+  {
+   "id": "60f2d631bd",
+   "sector": "coyuntura",
+   "titulo": "Liga de Francia: Derrota de Stade Rennes ante Toulouse a pesar del doblete de Esteban Lepaul",
+   "resumen": "Toulouse vs Stade Rennes se enfrentaron por la Francia - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-stade-rennes-visita-a-toulouse-por-la-fecha-12-noticia-1720243",
+   "fecha": "2026-11-29T18:30:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/1934407.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Toulouse vs Stade Rennes se enfrentaron por la Francia - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "puntos": [
+    "Toulouse vs Stade Rennes se enfrentaron por la Francia - Primera División.",
+    "Aquí todos los detalles y resumen del encuentro.",
+    "En la fecha 12 de la Ligue 1, el delantero Esteban Lepaul de Stade Rennes aportó dos goles, pero no alcanzaron para evitar la caída 2 a 3 de su equipo frente a Toulouse."
+   ],
+   "datos": [
+    {
+     "v": "4-4",
+     "t": "marcador",
+     "c": "…de Toulouse, Jens Berthel Askou, planteó una estrategia 4-4-2 con Guillaume Restes en el arco; Ismail Diallo, Mark…"
+    },
+    {
+     "v": "5-3",
+     "t": "marcador",
+     "c": "…por Sébastien Tambouret se pararon con un esquema 5-3-2 con Kilian Belazzoug bajo los tres palos; Quentin…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-stade-rennes-visita-a-toulouse-por-la-fecha-12-noticia-1720243"
+  },
+  {
+   "id": "042382451a",
+   "sector": "coyuntura",
+   "titulo": "La Libertad: restablecen acceso hacia el distrito de Lucma tras huaico",
+   "resumen": "Tras varias horas de intenso trabajo con maquinaria pesada, las autoridades de la región La Libertad lograron restablecer la conectividad hacia el distrito de Lucma, en la provincia de Gran Chimú.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-la-libertad-restablecen-acceso-hacia-distrito-lucma-tras-huaico-1101902.aspx",
+   "fecha": "2026-11-29T18:30:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335721W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Tras varias horas de intenso trabajo con maquinaria pesada, las autoridades de la región La Libertad lograron restablecer la conectividad hacia el distrito de Lucma, en la provincia de Gran Chimú.",
+   "puntos": [
+    "Tras varias horas de intenso trabajo con maquinaria pesada, las autoridades de la región La Libertad lograron restablecer la conectividad hacia el distrito de Lucma, en la provincia de Gran Chimú."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-la-libertad-restablecen-acceso-hacia-distrito-lucma-tras-huaico-1101902.aspx"
+  },
+  {
+   "id": "d99d337f6b",
+   "sector": "deporte",
+   "titulo": "Sport Huancayo vs. Universitario En Vivo: a qué hora juegan y en qué canal ver semifinal ida de la Liga 1",
+   "resumen": "Sport Huancayo vs. Universitario EN VIVO: sigue la transmisión del partido por la semifinal ida de la Liga 1 desde el estadio IPD Huancayo.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sport-huancayo-vs-universitario-en-vivo-hoy-horarios-canales-tv-y-donde-ver-semifinal-ida-de-la-liga-1-lbposting-noticia/",
+   "fecha": "2026-11-29T18:30:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/EBVZW3MNFRANDAA4FERXATTR54.jpg?auth=462fc7b7037ef25d1d3833c123e54223a8ee32b7a94afc3bc33276636f974249&smart=true&width=1600&height=900",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Universitario EN VIVO: sigue la transmisión del partido por la semifinal ida de la Liga 1 desde el estadio IPD Huancayo. Seguir en Guardar Por Joao Muñoz Tineo 29/11/2026, 01:30 p.m.",
+   "puntos": [
+    "Universitario EN VIVO: sigue la transmisión del partido por la semifinal ida de la Liga 1 desde el estadio IPD Huancayo.",
+    "Seguir en Guardar Por Joao Muñoz Tineo 29/11/2026, 01:30 p.m.",
+    "Universitario Previa El conjunto local llega con el envión anímico de haberse coronado ganador del Torneo Clausura hace apenas una semana, cerrando la fase regular en su punto más alto de rendimiento."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre de 2026",
+     "t": "fecha",
+     "c": "…Huancayo y Universitario de Deportes inician hoy, domingo 29 de noviembre de 2026, a las 3:00 p. m., la serie semifinal de ida de la Liga 1…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/sport-huancayo-vs-universitario-en-vivo-hoy-horarios-canales-tv-y-donde-ver-semifinal-ida-de-la-liga-1-lbposting-noticia/"
+  },
+  {
+   "id": "4730a92b7f",
+   "sector": "politica",
+   "titulo": "Oscar Reto, presidente de la Cámara de Diputados: “El Reinfo es un problema muy complejo, pero tengo que ser imparcial”",
+   "resumen": "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/politica/oscar-reto-presidente-de-la-camara-de-diputados-el-reinfo-es-un-problema-muy-complejo-pero-tengo-que-ser-imparcial-noticia/",
+   "fecha": "2026-11-29T18:30:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/NXBMMA5435BVTARN732UQH2UKU.jpg?auth=c2826081cbe70c21ab8ebcc9cd6f325d680a12743b304fa3662b08f86f39de36&smart=true&width=1280&height=853",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "seccion_nacional_fuente"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/oscar-reto-presidente-de-la-camara-de-diputados-el-reinfo-es-un-problema-muy-complejo-pero-tengo-que-ser-imparcial-noticia/",
+   "sintesis": "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para operar debe ser o no eliminado. En entrevista con El Comercio , Reto también sostuvo que otorgar facultades para legislar al gobierno de Keiko Fujimori “creó un punto de desencuentro entre senadores y diputados, eso no se ha resuelto”.",
+   "puntos": [
+    "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para operar debe ser o no eliminado.",
+    "En entrevista con El Comercio , Reto también sostuvo que otorgar facultades para legislar al gobierno de Keiko Fujimori “creó un punto de desencuentro entre senadores y diputados, eso no se ha resuelto”.",
+    "— En cuatro meses, el Congreso solo tiene una ley publicada en El Peruano: la delegación de facultades al gobierno."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "8175d8d6df",
+   "sector": "mundo",
+   "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+   "resumen": "A las 14.00, habían votado más del 45,7% ya el máximo en democracia | Sánchez ve “una movilización histórica” y Feijóo pide votar “con memoria”",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fecha": "2026-11-29T18:30:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/J3PAOZN3PZCX5JLSWCJTKZCHFY.jpg?auth=9abd6e5c9fd2a19377215e2e74c855e37bd6c02d0a45e145e2c59e158ae102f2",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "A las 14.00, habían votado más del 45,7% ya el máximo en democracia | Sánchez ve “una movilización histórica” y Feijóo pide votar “con memoria”",
+   "puntos": [
+    "A las 14.00, habían votado más del 45,7% ya el máximo en democracia | Sánchez ve “una movilización histórica” y Feijóo pide votar “con memoria”"
+   ],
+   "datos": [
+    {
+     "v": "68,1%",
+     "t": "porcentaje",
+     "c": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023."
+    },
+    {
+     "v": "45,7%",
+     "t": "porcentaje",
+     "c": "A las 14.00, habían votado más del 45,7% ya el máximo en democracia | Sánchez ve “una movilización…"
+    },
+    {
+     "v": "15 puntos",
+     "t": "cantidad",
+     "c": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023."
+    }
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "e59910ee42",
+   "sector": "deporte",
+   "titulo": "¿En qué canales puedo ver Sport Huancayo vs. Universitario EN VIVO y dónde transmiten ONLINE la semifinal ida de la Liga 1?",
+   "resumen": "Revisa qué canales TV transmiten el partido de Sport Huancayo vs. Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/donde-ver-sport-huancayo-vs-universitario-en-vivo-gratis-hoy-a-que-hora-juegan-y-en-que-canales-tv-transmiten-online-semifinal-ida-de-liga-1-noticia/",
+   "fecha": "2026-11-29T18:29:57Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/V36OTJWQSJF77BPPY4XXRIFRTI.jpg?auth=31c38bb4cba4003a9a49ebe372b13d88047f31ff1e30c0636fa6d482aa05a66c&smart=true&width=1600&height=900",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/donde-ver-sport-huancayo-vs-universitario-en-vivo-gratis-hoy-a-que-hora-juegan-y-en-que-canales-tv-transmiten-online-semifinal-ida-de-liga-1-noticia/",
+   "sintesis": "Revisa qué canales TV transmiten el partido de Sport Huancayo vs. Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
+   "puntos": [
+    "Revisa qué canales TV transmiten el partido de Sport Huancayo vs.",
+    "Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
+    "El partido se jugará este domingo 29 de noviembre del 2026 a partir de las 3:00 PM (hora peruana)."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "El partido se jugará este domingo 29 de noviembre del 2026 a partir de las 3:00 PM (hora peruana)."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "d2a9bb2ea0",
+   "sector": "coyuntura",
+   "titulo": "Colonos queman garaje con 30 coches en Hebrón, Cisjordania, tras intentar incendiar casas",
+   "resumen": "Unos 30 vehículos fueron incendiados por colonos israelíes en Cisjordania. El ataque también afectó propiedades palestinas y generó daños materiales.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mundo/oriente-medio/colonos-queman-garaje-con-30-coches-en-hebron-cisjordania-tras-intentar-incendiar-casas-ultimas-noticia/",
+   "fecha": "2026-11-29T18:29:35Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/MJTWPQTKTRFGDL3HCPNJNBDF7I.jpg?auth=eb5ab80b999693613a34496a9d1c0d57b671315e886d56739f28a19ab5b461fe&smart=true&width=1200&height=801",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Unos 30 vehículos fueron incendiados por colonos israelíes en Cisjordania. El ataque también afectó propiedades palestinas y generó daños materiales.",
+   "puntos": [
+    "Unos 30 vehículos fueron incendiados por colonos israelíes en Cisjordania.",
+    "El ataque también afectó propiedades palestinas y generó daños materiales.",
+    "Un grupo de más de una treintena de colonos israelíes quemó en la madrugada de este domingo un garaje con 30 coches en la localidad palestina de Surif, al norte de Hebrón (sur de Cisjordania ocupada), después de intentar llegar a varias viviendas para incendiarlas, informó a EFE el alcalde de la localidad, Hazem Gneimat."
+   ],
+   "datos": [
+    {
+     "v": "60.000 dólares",
+     "t": "cantidad",
+     "c": "…de la Defensa Civil palestina, y las pérdidas superan los 60.000 dólares, según una primera estimación."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mundo/oriente-medio/colonos-queman-garaje-con-30-coches-en-hebron-cisjordania-tras-intentar-incendiar-casas-ultimas-noticia/"
+  },
+  {
+   "id": "5cec91d0ab",
+   "sector": "economia",
+   "titulo": "Imparables: bancos en Perú ganan S/13.720 millones hasta octubre con una morosidad que toca mínimos de una década",
+   "resumen": "No obstante, el sistema bancario mantiene una cobertura de provisiones de 185% sobre la cartera atrasada, ante el riesgo de un deterioro de la calidad crediticia vinculado con El Niño",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/imparables-bancos-en-peru-ganan-s13720-millones-hasta-octubre-con-una-morosidad-que-toca-minimos-de-una-decada/",
+   "fecha": "2026-11-29T18:29:35Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/C7W63TQIUBBS7OK2MUCQG5IKOQ.jpg?auth=c6344ff99c719859c33ed7c20644da2922264749ac806a996e5a5f223ae53a8c&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "No obstante, el sistema bancario mantiene una cobertura de provisiones de 185% sobre la cartera atrasada, ante el riesgo de un deterioro de la calidad crediticia vinculado con El Niño La evolución de las utilidades financieras hasta marzo de 2027 dependerá del impacto económico de El Niño.",
+   "puntos": [
+    "No obstante, el sistema bancario mantiene una cobertura de provisiones de 185% sobre la cartera atrasada, ante el riesgo de un deterioro de la calidad crediticia vinculado con El Niño",
+    "La evolución de las utilidades financieras hasta marzo de 2027 dependerá del impacto económico de El Niño.",
+    "EST Guardar Los bancos privados acumularon ganancias netas por S/ 13.720 millones entre enero y octubre de 2026 , un aumento interanual de 15,8%, según cifras de la Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones (SBS) ."
+   ],
+   "datos": [
+    {
+     "v": "S/13.720 millones",
+     "t": "monto",
+     "c": "Imparables: bancos en Perú ganan S/13.720 millones hasta octubre con una morosidad que toca mínimos de una década."
+    },
+    {
+     "v": "S/ 13.720 millones",
+     "t": "monto",
+     "c": "…Guardar Los bancos privados acumularon ganancias netas por S/ 13.720 millones entre enero y octubre de 2026 , un aumento interanual de…"
+    },
+    {
+     "v": "185%",
+     "t": "porcentaje",
+     "c": "…sistema bancario mantiene una cobertura de provisiones de 185% sobre la cartera atrasada, ante el riesgo de un deterioro…"
+    },
+    {
+     "v": "15,8%",
+     "t": "porcentaje",
+     "c": "…entre enero y octubre de 2026 , un aumento interanual de 15,8%, según cifras de la Superintendencia de Banca, Seguros y…"
+    },
+    {
+     "v": "13%",
+     "t": "porcentaje",
+     "c": "Las colocaciones crediticias aumentaron 13% interanual en octubre."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/imparables-bancos-en-peru-ganan-s13720-millones-hasta-octubre-con-una-morosidad-que-toca-minimos-de-una-decada/"
+  },
+  {
+   "id": "5900ed11a3",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Chile hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-29-y-30-de-noviembre-hora-exacta-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-socaire-ollague-lbposting-noticia/",
+   "fecha": "2026-11-29T18:29:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/S5QQ74AQTVGMNDQTIRDAFPXSG4.jpeg?auth=c685d0850882e1185e94c683e137b7204ecc62bb3103b60f17d6a30ce764c75c&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-11-28 23:10:37 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Temblor en Chile hoy, domingo 29 de noviembre: epicentro, magnitud y hora exacta."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-29-y-30-de-noviembre-hora-exacta-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-socaire-ollague-lbposting-noticia/"
+  },
+  {
+   "id": "7cdea80e06",
+   "sector": "coyuntura",
+   "titulo": "Expertos en sueño revelan por qué algunas personas necesitan el televisor o música de fondo para concentrarse o dormir",
+   "resumen": "Descubre por qué el silencio absoluto puede dificultar el enfoque o el descanso y cómo el enmascaramiento auditivo, el ruido blanco o marrón y la estimulación sensorial ayudan a regular la mente según la psicología cognitiva y Frontiers in Neurology.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/por-que/expertos-en-sueno-revelan-por-que-algunas-personas-necesitan-el-televisor-o-musica-de-fondo-para-concentrarse-o-dormir-tdpe-noticia/",
+   "fecha": "2026-11-29T18:27:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/3AUD7J3ZQREW7BP4P2TJTPB664.png?auth=1b4763b0a709ffdc075b5f5852818b21112fc60511dae9b158d512f2b76aa83f&smart=true&width=1106&height=602",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Descubre por qué el silencio absoluto puede dificultar el enfoque o el descanso y cómo el enmascaramiento auditivo, el ruido blanco o marrón y la estimulación sensorial ayudan a regular la mente según la psicología cognitiva y Frontiers in Neurology. Para una gran parte de la población, el silencio absoluto es la condición indispensable para estudiar, trabajar o conciliar el sueño.",
+   "puntos": [
+    "Descubre por qué el silencio absoluto puede dificultar el enfoque o el descanso y cómo el enmascaramiento auditivo, el ruido blanco o marrón y la estimulación sensorial ayudan a regular la mente según la psicología cognitiva y Frontiers in Neurology.",
+    "Para una gran parte de la población, el silencio absoluto es la condición indispensable para estudiar, trabajar o conciliar el sueño.",
+    "Sin embargo, para otro grupo igualmente numeroso, una habitación completamente muda resulta incómoda, abrumadora e incluso contraproducente."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/por-que/expertos-en-sueno-revelan-por-que-algunas-personas-necesitan-el-televisor-o-musica-de-fondo-para-concentrarse-o-dormir-tdpe-noticia/"
+  },
+  {
+   "id": "77853b5f38",
+   "sector": "deporte",
+   "titulo": "Alex Valera resalta entre los mejores delanteros de Sudamérica: comparte ránking con Eryc Castillo y Facundo Callejo",
+   "resumen": "El rendimiento del peruano lo instaló entre los finalizadores destacados de la región, en una nómina que reunió a la ‘Culebra’ y al ‘Torero’, también artilleros de la Liga 1 2026",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/alex-valera-resalta-entre-los-mejores-delanteros-de-sudamerica-comparte-ranking-con-eryc-castillo-y-facundo-callejo/",
+   "fecha": "2026-11-29T18:26:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/OCKEVGGYTBEJHOJCEXQS4KLD74.png?auth=e0126666effd435e0fabdb5b3e83b49ab0e711945b40ba88a5fbb9b3692fa1d2&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El rendimiento del peruano lo instaló entre los finalizadores destacados de la región, en una nómina que reunió a la ‘Culebra’ y al ‘Torero’, también artilleros de la Liga 1 2026 EST Guardar La temporada de la Liga 1 2026 aún no ha concluido, pero tres futbolistas del campeonato local quedaron destacados por sus actuaciones en el vigente curso: Alex Valera aparece entre los mejores finalizadores de Sudamérica, acompañado por Eryc Castillo y Facundo Callejo .",
+   "puntos": [
+    "El rendimiento del peruano lo instaló entre los finalizadores destacados de la región, en una nómina que reunió a la ‘Culebra’ y al ‘Torero’, también artilleros de la Liga 1 2026",
+    "EST Guardar La temporada de la Liga 1 2026 aún no ha concluido, pero tres futbolistas del campeonato local quedaron destacados por sus actuaciones en el vigente curso: Alex Valera aparece entre los mejores finalizadores de Sudamérica, acompañado por Eryc Castillo y Facundo Callejo .",
+    "Se trata de una clasificación difundida por el Centro Internacional de Estudios del Deporte (CIES), en colaboración con IMPECT (empresa de Catapult), bajo un índice enfocado en el rendimiento de los centrodelanteros frente al arco."
+   ],
+   "datos": [
+    {
+     "v": "81,5 puntos",
+     "t": "cantidad",
+     "c": "El ‘Cholo’ ocupó el quinto lugar del ránking continental con 81,5 puntos ."
+    },
+    {
+     "v": "80,4 puntos",
+     "t": "cantidad",
+     "c": "En tanto, Eryc Castillo quedó sexto con 80,4 puntos ."
+    },
+    {
+     "v": "80,2 puntos",
+     "t": "cantidad",
+     "c": "El octavo lugar fue para el brasileño Gabriel Barbosa , conocido como Gabigol , con 80,2 puntos en Santos de Brasil ."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/alex-valera-resalta-entre-los-mejores-delanteros-de-sudamerica-comparte-ranking-con-eryc-castillo-y-facundo-callejo/"
+  },
+  {
+   "id": "608df165ac",
+   "sector": "mundo",
+   "titulo": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
+   "resumen": "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado. Cinco comunidades autónomas superan el 70% de participación",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
+   "fecha": "2026-11-29T18:24:41Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/H63AVCX3XZELVHGKBRG356GKGM.jpg?auth=03a7fdfcc8713acd3e3e7595adfaf422b733b1aa89915d578e0dedcd2b0dba55",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado. Cinco comunidades autónomas superan el 70% de participación",
+   "puntos": [
+    "El porcentaje es casi cinco puntos superior al máximo de la serie histórica, de marzo de 1996, tras un salto de 15 puntos respecto a 2023, el mayor registrado.",
+    "Cinco comunidades autónomas superan el 70% de participación",
+    "La participación histórica en las elecciones generales de este domingo sigue al alza respecto a otros comicios."
+   ],
+   "datos": [
+    {
+     "v": "68,2%",
+     "t": "porcentaje",
+     "c": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado."
+    },
+    {
+     "v": "70%",
+     "t": "porcentaje",
+     "c": "Cinco comunidades autónomas superan el 70% de participación."
+    },
+    {
+     "v": "63,4%",
+     "t": "porcentaje",
+     "c": "…marzo de 1996, cuando a la misma hora ya había votado el 63,4% de los electores."
+    },
+    {
+     "v": "53,1%",
+     "t": "porcentaje",
+     "c": "La cifra de este 29N supone una subida de 15 puntos respecto al 53,1% registrado en las generales de 2023 a las 18.00."
+    },
+    {
+     "v": "60%",
+     "t": "porcentaje",
+     "c": "…de las 18.00 se registra una movilización por encima del 60%."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html"
+  },
+  {
+   "id": "d79e5283a5",
+   "sector": "mundo",
+   "titulo": "Pakistán anuncia envío de tropas a Arabia Saudita mientras hutíes amenazan puertos del Mar Rojo",
+   "resumen": "Islamabad activó un tratado de defensa conjunta con Riad, mediante el cual envió un número no revelado de soldados al reino, en momentos en los que este se enfrenta a una fuerte escalada en su conflicto entre entre Arabia Saudita y los rebeldes hutíes de Yemen. La milicia…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/medio-oriente/20261129-pakist%C3%A1n-anuncia-env%C3%ADo-de-tropas-a-arabia-saudita-mientras-hut%C3%ADes-amenazan-puertos-del-mar-rojo",
+   "fecha": "2026-11-29T18:24:29Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/b3717d7c-eaf3-11f1-bab4-81bc2b1dcd65/w:1024/p:16x9/%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Islamabad activó un tratado de defensa conjunta con Riad, mediante el cual envió un número no revelado de soldados al reino, en momentos en los que este se enfrenta a una fuerte escalada en su conflicto… La milicia respaldada por Irán ha instado a los buques petroleros a abandonar de inmediato los puertos sauditas del mar Rojo ante posibles ataques.",
+   "puntos": [
+    "Islamabad activó un tratado de defensa conjunta con Riad, mediante el cual envió un número no revelado de soldados al reino, en momentos en los que este se enfrenta a una fuerte escalada en su conflicto…",
+    "La milicia respaldada por Irán ha instado a los buques petroleros a abandonar de inmediato los puertos sauditas del mar Rojo ante posibles ataques.",
+    "Primera modificación: 29/11/2026 - 19:24 Última modificación: 29/11/2026 - 19:24"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/medio-oriente/20261129-pakist%C3%A1n-anuncia-env%C3%ADo-de-tropas-a-arabia-saudita-mientras-hut%C3%ADes-amenazan-puertos-del-mar-rojo"
+  },
+  {
+   "id": "f89ea00a4c",
+   "sector": "economia",
+   "titulo": "Más de 680 distritos de la costa norte y la sierra del Perú enfrentan riesgo de huaicos para los próximos días",
+   "resumen": "Las autoridades meteorológicas y de defensa civil advirtieron sobre precipitaciones extremas que golpearán la sierra y el litoral norte durante tres jornadas continuas, amenazando la estabilidad de diversos terrenos comunales",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/mas-de-680-distritos-de-la-costa-norte-y-la-sierra-del-peru-enfrentan-riesgo-de-huaicos-para-los-proximos-dias/",
+   "fecha": "2026-11-29T18:23:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/CWPHZ3HPM5H3JAD4TMQPCWW5RY.jpg?auth=bbd05880c147a5ef52092f3fbd85356405142207dd8c849c9723b32cf15d4778&smart=true&width=1800&height=1200",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Las autoridades meteorológicas y de defensa civil advirtieron sobre precipitaciones extremas que golpearán la sierra y el litoral norte durante tres jornadas continuas, amenazando la estabilidad de diversos terrenos comunales Cenepred elaboró el informe de riesgos a partir del aviso meteorológico emitido por el Senamhi. (Andina) 29 Nov, 2026 01:23 p. m.",
+   "puntos": [
+    "Las autoridades meteorológicas y de defensa civil advirtieron sobre precipitaciones extremas que golpearán la sierra y el litoral norte durante tres jornadas continuas, amenazando la estabilidad de diversos terrenos comunales",
+    "Cenepred elaboró el informe de riesgos a partir del aviso meteorológico emitido por el Senamhi. (Andina) 29 Nov, 2026 01:23 p. m.",
+    "EST Guardar Un total de 686 distritos de la costa norte y la sierra se encuentran en riesgo de deslizamientos, huaicos y otros movimientos en masa ante la continuidad de las precipitaciones de moderada a extrema intensidad previstas entre el lunes 30 de noviembre y el miércoles 2 de diciembre."
+   ],
+   "datos": [
+    {
+     "v": "30 de noviembre",
+     "t": "fecha",
+     "c": "…de moderada a extrema intensidad previstas entre el lunes 30 de noviembre y el miércoles 2 de diciembre.."
+    },
+    {
+     "v": "2 de diciembre",
+     "t": "fecha",
+     "c": "…previstas entre el lunes 30 de noviembre y el miércoles 2 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/mas-de-680-distritos-de-la-costa-norte-y-la-sierra-del-peru-enfrentan-riesgo-de-huaicos-para-los-proximos-dias/"
+  },
+  {
+   "id": "b383c5e235",
+   "sector": "mundo",
+   "titulo": "Pedro Sánchez: un balance de los logros y fracasos de sus ocho años en la Moncloa",
+   "resumen": "Pedro Sánchez llegó al poder en junio de 2018 tras una moción de censura. Ganó dos elecciones en 2019 y retuvo el Gobierno en 2023 pese a quedar segundo. Ocho años después, el líder del Partido Socialista Obrero Español destaca sus logros en ámbitos económicos y sociales, como…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-pedro-s%C3%A1nchez-un-balance-de-los-logros-y-fracasos-de-sus-ocho-a%C3%B1os-en-la-moncloa",
+   "fecha": "2026-11-29T18:22:04Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/6301d76a-ec1f-11f1-b85b-f9cf020caef6/w:1024/p:16x9/ES-20261129-083840-084054-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Pedro Sánchez llegó al poder en junio de 2018 tras una moción de censura. Ganó dos elecciones en 2019 y retuvo el Gobierno en 2023 pese a quedar segundo.",
+   "puntos": [
+    "Pedro Sánchez llegó al poder en junio de 2018 tras una moción de censura.",
+    "Ganó dos elecciones en 2019 y retuvo el Gobierno en 2023 pese a quedar segundo.",
+    "Ocho años después, el líder del Partido Socialista…"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-pedro-s%C3%A1nchez-un-balance-de-los-logros-y-fracasos-de-sus-ocho-a%C3%B1os-en-la-moncloa"
+  },
+  {
+   "id": "0c9be7c298",
+   "sector": "nino",
+   "titulo": "¿Qué es la sensación térmica? Senamhi explica por qué sentimos tanto calor en Lima",
+   "resumen": "¿Alguna vez has sentido más frío o calor de lo que indica el termómetro? Esto ocurre porque la temperatura del aire no siempre coincide con la que percibe nuestro cuerpo. El Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI) explica que esta diferencia se conoce…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-que-es-sensacion-termica-senamhi-explica-por-sentimos-tanto-calor-lima-1101587.aspx",
+   "fecha": "2026-11-29T18:17:02Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/03/25/001265865W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "¿Alguna vez has sentido más frío o calor de lo que indica el termómetro? Esto ocurre porque la temperatura del aire no siempre coincide con la que percibe nuestro cuerpo.",
+   "puntos": [
+    "¿Alguna vez has sentido más frío o calor de lo que indica el termómetro?",
+    "Esto ocurre porque la temperatura del aire no siempre coincide con la que percibe nuestro cuerpo.",
+    "El Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI) explica que esta diferencia se conoce…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-que-es-sensacion-termica-senamhi-explica-por-sentimos-tanto-calor-lima-1101587.aspx"
+  },
+  {
+   "id": "f390cf245d",
+   "sector": "coyuntura",
+   "titulo": "Corinthians vs Gremio en vivo con Carrillo y Noriega: ¿a qué hora y dónde ver en directo la fecha 37 del Brasileirao?",
+   "resumen": "Ambos equipos llegan igualados con 41 puntos y conscientes de que una victoria representaría un paso decisivo para mantenerse en el Brasileirao.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-37-brasileirao-via-l1-play-partidos-de-hoy-noticia-1720298",
+   "fecha": "2026-11-29T18:15:14Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/28/063506_1934100.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Ambos equipos llegan igualados con 41 puntos y conscientes de que una victoria representaría un paso decisivo para mantenerse en el Brasileirao. Corinthians de André Carrillo y Gremio de Erick Noriega disputarán este domingo un encuentro decisivo en la penúltima jornada del Brasileirao, que puede dejar a uno de los dos históricos clubes al borde del descenso.",
+   "puntos": [
+    "Ambos equipos llegan igualados con 41 puntos y conscientes de que una victoria representaría un paso decisivo para mantenerse en el Brasileirao.",
+    "Corinthians de André Carrillo y Gremio de Erick Noriega disputarán este domingo un encuentro decisivo en la penúltima jornada del Brasileirao, que puede dejar a uno de los dos históricos clubes al borde del descenso.",
+    "Corinthians parte con ventaja, pues ocupa la decimoquinta posición en la clasificación por diferencia de goles."
+   ],
+   "datos": [
+    {
+     "v": "41 puntos",
+     "t": "cantidad",
+     "c": "Ambos equipos llegan igualados con 41 puntos y conscientes de que una victoria representaría un paso…"
+    },
+    {
+     "v": "1-1",
+     "t": "marcador",
+     "c": "Corinthians llega a esta instancia tras empatar 1-1 ante Atlético Mineiro."
+    },
+    {
+     "v": "2-0",
+     "t": "marcador",
+     "c": "Por su parte, Gremio venció 2-0 a Santos.."
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "El partido está programado para el domingo 29 de noviembre en el Neo Química Arena."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/peruanos-en-el-mundo/corinthians-vs-gremio-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-37-brasileirao-via-l1-play-partidos-de-hoy-noticia-1720298"
+  },
+  {
+   "id": "44c64fe320",
+   "sector": "coyuntura",
+   "titulo": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones",
+   "resumen": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "fecha": "2026-11-29T18:13:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/7ZFS6XU7MJH6FGRBH2WOCW2M3Q.JPG?auth=04db803f073756c7443d9ec0082db004f0be9288d5cef56e855369c479c15f1d&smart=true&width=1280&height=720",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "sintesis": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las intensas lluvias e inundaciones en Piura.",
+   "puntos": [
+    "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada",
+    "La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las intensas lluvias e inundaciones en Piura.",
+    "Tras llegar a la región la noche del viernes, la mandataria recorrió la urbanización Chical, donde revisó las labores de auxilio y recibió los pedidos de ayuda de los vecinos afectados."
+   ],
+   "datos": [
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "7c23dd29e4",
+   "sector": "coyuntura",
+   "titulo": "Jonatan Rojas responde a Luciana Roy luego de asegurar que su ‘mamitis’ afectó su relación: “Es algo personal”",
+   "resumen": "El cantante de cumbia se refirió a las palabras de su expareja y resaltó que en su carrera ha preferido no hablar de su vida privada",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/jonatan-rojas-responde-a-luciana-roy-luego-de-asegurar-que-su-mamitis-afecto-su-relacion-es-algo-personal/",
+   "fecha": "2026-11-29T18:10:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/5TE4I4NH3RHIZNO337JINTCNJU.jpg?auth=35989c14e02aa7aaa41414ae595029d1f9419b255f2ee6ebb54dce2850486008&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El cantante de cumbia se refirió a las palabras de su expareja y resaltó que en su carrera ha preferido no hablar de su vida privada El cantante Jonatan Rojas ofrece declaraciones ante la prensa respecto a los comentarios emitidos por su expareja Luciana Roy sobre su entorno familiar y personal.",
+   "puntos": [
+    "El cantante de cumbia se refirió a las palabras de su expareja y resaltó que en su carrera ha preferido no hablar de su vida privada",
+    "El cantante Jonatan Rojas ofrece declaraciones ante la prensa respecto a los comentarios emitidos por su expareja Luciana Roy sobre su entorno familiar y personal.",
+    "EST Guardar Jonatan Rojas respondió a las declaraciones de Luciana Roy sobre las razones que habrían llevado al final de su relación."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/jonatan-rojas-responde-a-luciana-roy-luego-de-asegurar-que-su-mamitis-afecto-su-relacion-es-algo-personal/"
+  },
+  {
+   "id": "37d9736d09",
+   "sector": "mundo",
+   "titulo": "Informe desde Madrid: los bulos de los discursos de los partidos de la derecha",
+   "resumen": "La campaña electoral de las elecciones anticipada estuvo marcada por los bulos de los candidatos, especialmente por los líderes de los partidos de derecha y de extrema derecha. Mientras el líder del PP, Alberto Núñez Feijóo, expresaba su desconfianza en el sistema del voto por…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-informe-desde-madrid-los-bulos-de-los-discursos-de-los-partidos-de-la-derecha",
+   "fecha": "2026-11-29T18:07:31Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/ce50d074-ec1b-11f1-be18-77d069279b82/w:1024/p:16x9/ES-20261129-083610-083809-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La campaña electoral de las elecciones anticipada estuvo marcada por los bulos de los candidatos, especialmente por los líderes de los partidos de derecha y de extrema derecha. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "La campaña electoral de las elecciones anticipada estuvo marcada por los bulos de los candidatos, especialmente por los líderes de los partidos de derecha y de extrema derecha.",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-informe-desde-madrid-los-bulos-de-los-discursos-de-los-partidos-de-la-derecha"
+  },
+  {
+   "id": "ed8f9952e6",
+   "sector": "coyuntura",
+   "titulo": "Lluvias en Perú aún golpean y ponen en jaque a 686 distritos en costa norte y sierra",
+   "resumen": "Indeci exhortó a las autoridades de los gobiernos regionales y locales a verificar que las rutas de evacuación se encuentren despejadas y debidamente señalizadas. ¿Dónde están los distritos con más riesgo?",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/lluvias-en-peru-aun-golpean-y-ponen-en-jaque-a-686-distritos-en-costa-norte-y-sierra-noticia/",
+   "fecha": "2026-11-29T18:04:20Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/CC3JPLDPLJA3JKZ5YWKJTIJN6I.png?auth=e60ad70494134142340a0dad86e25473fb46936987ff3096c574a8c63e9f8b09&smart=true&width=1536&height=1024",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Indeci exhortó a las autoridades de los gobiernos regionales y locales a verificar que las rutas de evacuación se encuentren despejadas y debidamente señalizadas. ¿Dónde están los distritos con más riesgo?",
+   "puntos": [
+    "Indeci exhortó a las autoridades de los gobiernos regionales y locales a verificar que las rutas de evacuación se encuentren despejadas y debidamente señalizadas.",
+    "¿Dónde están los distritos con más riesgo?",
+    "El Instituto Nacional de Defensa Civil (Indeci) informó que 686 distritos de la costa norte y sierra se encuentran en riesgo de verse afectados por deslizamientos, huaicos u otros tipos de movimientos en masa, según el escenario de riesgo elaborado por el Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres (Cenepred)."
+   ],
+   "datos": [
+    {
+     "v": "30 de noviembre",
+     "t": "fecha",
+     "c": "…las precipitaciones de moderada a extrema intensidad del 30 de noviembre al 2 de diciembre .."
+    },
+    {
+     "v": "2 de diciembre",
+     "t": "fecha",
+     "c": "…de moderada a extrema intensidad del 30 de noviembre al 2 de diciembre .."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/peru/lluvias-en-peru-aun-golpean-y-ponen-en-jaque-a-686-distritos-en-costa-norte-y-sierra-noticia/"
+  },
+  {
+   "id": "8128f523d4",
+   "sector": "tecnologia",
+   "titulo": "Terror en Huarua: detienen a hermanos que liderían una organización criminal vinculados a 12 asesinatos",
+   "resumen": "Los investigados fueron intervenidos dentro de un hotel de la Panamericana Norte, donde los agentes hallaron armas, municiones, celulares y dinero en efectivo",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/terror-en-huarua-detienen-a-hermanos-que-liderian-una-organizacion-criminal-vinculados-a-12-asesinatos/",
+   "fecha": "2026-11-29T18:02:36Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/E64FILDQRNGZFO723C6RI4QYHI.jpg?auth=67bfeeb074637dfbd9fefccaf5ce7d1e4ea98d5e90939fb6d1caed89297f7645&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Los investigados fueron intervenidos dentro de un hotel de la Panamericana Norte, donde los agentes hallaron armas, municiones, celulares y dinero en efectivo EST Guardar La Justicia ordenó nueve meses de prisión preventiva para Javier y Diego Picón , investigados como presuntos cabecillas de la organización criminal ‘ Los Holligans del Norte Chico’ , a la que la Policía atribuye 12 asesinatos cometidos en la provincia de Huaura desde 2024.",
+   "puntos": [
+    "Los investigados fueron intervenidos dentro de un hotel de la Panamericana Norte, donde los agentes hallaron armas, municiones, celulares y dinero en efectivo",
+    "EST Guardar La Justicia ordenó nueve meses de prisión preventiva para Javier y Diego Picón , investigados como presuntos cabecillas de la organización criminal ‘ Los Holligans del Norte Chico’ , a la que la Policía atribuye 12 asesinatos cometidos en la provincia de Huaura desde 2024.",
+    "Javier Picón, de 46 años y conocido como “Rayo”, y su hermano Diego, de 32, fueron detenidos en el sector Los Jardines de Santa María, dentro de un hotel situado en el kilómetro 153 de la Panamericana Norte."
+   ],
+   "datos": [
+    {
+     "v": "S/ 610",
+     "t": "monto",
+     "c": "Durante el operativo, los agentes incautaron dos pistolas, 77 municiones, cinco teléfonos celulares y S/ 610 en efectivo ."
+    },
+    {
+     "v": "46 años",
+     "t": "cantidad",
+     "c": "Javier Picón, de 46 años y conocido como “Rayo”, y su hermano Diego, de 32, fueron…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/terror-en-huarua-detienen-a-hermanos-que-liderian-una-organizacion-criminal-vinculados-a-12-asesinatos/"
+  },
+  {
+   "id": "7ab145880c",
+   "sector": "deporte",
+   "titulo": "Fórmula 1: Italiano Kimi Antonelli ganó el Gran Premio de Catar",
+   "resumen": "El italiano Kimi Antonelli ganó este domingo el Gran Premio de Catar, la penúltima prueba del campeonato del mundo de Fórmula 1, al término de una carrera sin grandes emociones en el circuito de Lusail.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-formula-1-italiano-kimi-antonelli-gano-gran-premio-catar-1101901.aspx",
+   "fecha": "2026-11-29T18:00:44Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335722W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El italiano Kimi Antonelli ganó este domingo el Gran Premio de Catar, la penúltima prueba del campeonato del mundo de Fórmula 1, al término de una carrera sin grandes emociones en el circuito de Lusail.",
+   "puntos": [
+    "El italiano Kimi Antonelli ganó este domingo el Gran Premio de Catar, la penúltima prueba del campeonato del mundo de Fórmula 1, al término de una carrera sin grandes emociones en el circuito de Lusail."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-formula-1-italiano-kimi-antonelli-gano-gran-premio-catar-1101901.aspx"
+  },
+  {
+   "id": "781ca04fd8",
+   "sector": "salud",
+   "titulo": "Piura: EsSalud refuerza supervisión de atención en establecimientos ante intensas lluvias",
+   "resumen": "Ante las intensas lluvias que se registran en Piura, el Seguro Social de Salud (EsSalud) continúa recorriendo sus distintos establecimientos en la región, con el objetivo de supervisar las acciones de respuesta sanitaria y asegurar la continuidad de los servicios médicos en…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-piura-essalud-refuerza-supervision-atencion-establecimientos-ante-intensas-lluvias-1101898.aspx",
+   "fecha": "2026-11-29T18:00:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335719W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Ante las intensas lluvias que se registran en Piura, el Seguro Social de Salud (EsSalud) continúa recorriendo sus distintos establecimientos en la región, con el objetivo de supervisar las acciones de respuesta sanitaria y asegurar la continuidad de los servicios médicos en…",
+   "puntos": [
+    "Ante las intensas lluvias que se registran en Piura, el Seguro Social de Salud (EsSalud) continúa recorriendo sus distintos establecimientos en la región, con el objetivo de supervisar las acciones de respuesta sanitaria y asegurar la continuidad de los servicios médicos en…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-piura-essalud-refuerza-supervision-atencion-establecimientos-ante-intensas-lluvias-1101898.aspx"
+  },
+  {
+   "id": "dfc499c40e",
+   "sector": "economia",
+   "titulo": "Café peruano: envíos caen, mientras necesita fortalecer su competitividad para sostenerse",
+   "resumen": "De acuerdo con cifras de la Sunat, a septiembre, las exportaciones de café (en grano verde) sumaron US$ 969 millones, una caída de 2.9%. En el mismo periodo, el volumen exportado se redujo un 2%, hasta las 138,224 toneladas.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/",
+   "fecha": "2026-11-29T17:59:53Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/ON7NPWJBMNBDVPCNYOC4ZL27MM.jpg?auth=216a29d874451526f75dd4a4af05274ef1c5e3ac208e1aca51a029caebf3cc87&smart=true&width=611&height=458",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "De acuerdo con cifras de la Sunat, a septiembre, las exportaciones de café (en grano verde) sumaron US$ 969 millones, una caída de 2.9%. En el mismo periodo, el volumen exportado se redujo un 2%, hasta las 138,224 toneladas.",
+   "puntos": [
+    "De acuerdo con cifras de la Sunat, a septiembre, las exportaciones de café (en grano verde) sumaron US$ 969 millones, una caída de 2.9%.",
+    "En el mismo periodo, el volumen exportado se redujo un 2%, hasta las 138,224 toneladas.",
+    "Las exportaciones de café peruano alcanzaron un récord de US$ 1,796 millones en 2025, según el Ministerio de Desarrollo Agrario y Riego (Midagri)."
+   ],
+   "datos": [
+    {
+     "v": "US$ 969 millones",
+     "t": "monto",
+     "c": "De acuerdo con cifras de la Sunat, a septiembre, las exportaciones de café (en grano verde) sumaron US$ 969 millones, una caída de 2.9%."
+    },
+    {
+     "v": "US$ 1,796 millones",
+     "t": "monto",
+     "c": "Las exportaciones de café peruano alcanzaron un récord de US$ 1,796 millones en 2025, según el Ministerio de Desarrollo Agrario y Riego…"
+    },
+    {
+     "v": "US$ 481 millones",
+     "t": "monto",
+     "c": "…49.7% de las exportaciones nacionales de café verde, con US$ 481 millones, aunque registró una disminución de 5.7%.."
+    },
+    {
+     "v": "US$ 121 millones",
+     "t": "monto",
+     "c": "Por su parte, Junín exportó US$ 121 millones (-3.7%) y Amazonas, US$ 83 millones (-11.9%)."
+    },
+    {
+     "v": "US$ 83 millones",
+     "t": "monto",
+     "c": "Por su parte, Junín exportó US$ 121 millones (-3.7%) y Amazonas, US$ 83 millones (-11.9%)."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/cafe-peruano-envios-caen-mientras-necesita-fortalecer-su-competitividad-para-sostenerse-noticia/"
+  },
+  {
+   "id": "dd52219b20",
+   "sector": "deporte",
+   "titulo": "Universitario vs Sport Huancayo EN VIVO HOY: minuto a minuto del partido por semifinal ida de Liga 1 2026",
+   "resumen": "Los ‘cremas’ buscarán recuperarse tras la goleada que sufrieron en la última fecha del Torneo Clausura. El ‘rojo matador’ contará con la ventaja de la altura y parte como favorito para imponerse en este primer encuentro. Sigue todas las incidencias",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/universitario-vs-sport-huancayo-en-vivo-hoy-minuto-a-minuto-partido-semifinal-ida-liga-1-2026-goles-resumen-resultado/",
+   "fecha": "2026-11-29T17:59:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/EEONIUVN65BG7FL2N6FLM6QW5I.jpg?auth=f0d674db902a5054c40b8c09a5e686edb8189b75dbd3674e42a4610627cab63e&smart=true&width=1201&height=629",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los ‘cremas’ buscarán recuperarse tras la goleada que sufrieron en la última fecha del Torneo Clausura. El ‘rojo matador’ contará con la ventaja de la altura y parte como favorito para imponerse en este primer encuentro.",
+   "puntos": [
+    "Los ‘cremas’ buscarán recuperarse tras la goleada que sufrieron en la última fecha del Torneo Clausura.",
+    "El ‘rojo matador’ contará con la ventaja de la altura y parte como favorito para imponerse en este primer encuentro.",
+    "Sigue todas las incidencias Por Miguel Solis Ruiz"
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "Universitario de Deportes visitará hoy, domingo 29 de noviembre, a Sport Huancayo en la primera semifinal de la Liga 1 2026 ."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/universitario-vs-sport-huancayo-en-vivo-hoy-minuto-a-minuto-partido-semifinal-ida-liga-1-2026-goles-resumen-resultado/"
+  },
+  {
+   "id": "bad3049e32",
+   "sector": "nino",
+   "titulo": "ONPE confirma que material electoral en Piura y Tumbes no fueron afectados por las lluvias e inundaciones del Fenómeno El Niño",
+   "resumen": "Los insumos que se usarán en la segunda vuelta electoral en ambas regiones llegaron con dos días de anticipación ante el avance de El Niño en la zona norte del Perú",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/onpe-confirma-que-material-electoral-en-piura-y-tumbes-no-fueron-afectados-por-las-lluvias-e-inundaciones-del-fenomeno-el-nino/",
+   "fecha": "2026-11-29T17:57:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/5BSPVVUNMJCJ7IQKG22Z2J5VE4.png?auth=5b17e8745afbca0a1dacafe997642ac16fd57065073e7195f3aaf7bb37f653d2&smart=true&width=1020&height=574",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los insumos que se usarán en la segunda vuelta electoral en ambas regiones llegaron con dos días de anticipación ante el avance de El Niño en la zona norte del Perú Según Paul Cárdenas, asesor de la jefatura nacional de la ONPE, las oficinas y los locales de votación monitoreados seguían en condiciones de operar a pesar de los daños generados por las lluvias en ambas regiones.",
+   "puntos": [
+    "Los insumos que se usarán en la segunda vuelta electoral en ambas regiones llegaron con dos días de anticipación ante el avance de El Niño en la zona norte del Perú",
+    "Según Paul Cárdenas, asesor de la jefatura nacional de la ONPE, las oficinas y los locales de votación monitoreados seguían en condiciones de operar a pesar de los daños generados por las lluvias en ambas regiones.",
+    "La jornada electoral de la semana siguiente definirá quiénes serán los próximos gobernadores y vicegobernadores en 15 regiones ."
+   ],
+   "datos": [
+    {
+     "v": "27 de noviembre",
+     "t": "fecha",
+     "c": "El balance se elaboró con información recogida hasta las 9h del viernes 27 de noviembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/onpe-confirma-que-material-electoral-en-piura-y-tumbes-no-fueron-afectados-por-las-lluvias-e-inundaciones-del-fenomeno-el-nino/"
+  },
+  {
+   "id": "c6b2cc6ab1",
+   "sector": "deporte",
+   "titulo": "Se confirmó el rival de Perú en la Copa Davis 2027: así se jugará la primera ronda de los Qualifiers",
+   "resumen": "El equipo capitaneado por Luis Horna afrontará el desafío en condición de visitante ante un combinado que alcanzó las semifinales de la última edición del torneo",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/se-confirmo-el-rival-de-peru-en-la-copa-davis-2027-asi-se-jugara-la-primera-ronda-de-los-qualifiers/",
+   "fecha": "2026-11-29T17:57:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/I6QZKHO2INAR7IN445LDC2DUJA.png?auth=c82d9e2dbf6849cb14a9138ae132d5493ae8051498dcba475bc2884ef1ecb2ed&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El equipo capitaneado por Luis Horna afrontará el desafío en condición de visitante ante un combinado que alcanzó las semifinales de la última edición del torneo La selección peruana de tenis enfrentará a Gran Bretaña en la primera ronda de los Qualifiers de la Copa Davis 2027.",
+   "puntos": [
+    "El equipo capitaneado por Luis Horna afrontará el desafío en condición de visitante ante un combinado que alcanzó las semifinales de la última edición del torneo",
+    "La selección peruana de tenis enfrentará a Gran Bretaña en la primera ronda de los Qualifiers de la Copa Davis 2027.",
+    "Crédito: Davis Cup 29 Nov, 2026 12:52 p. m."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "…de acuerdo con el sorteo realizado este domingo 29 de noviembre en Bolonia, Italia."
+    },
+    {
+     "v": "7 de febrero de 2027",
+     "t": "fecha",
+     "c": "La serie está programada para disputarse entre el 5 y el 7 de febrero de 2027 en territorio británico."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/se-confirmo-el-rival-de-peru-en-la-copa-davis-2027-asi-se-jugara-la-primera-ronda-de-los-qualifiers/"
+  },
+  {
+   "id": "b4b31f0657",
+   "sector": "politica",
+   "titulo": "🗳️ Quién va ganando las elecciones generales 29N en España EN DIRECTO hoy - resultados en vivo entre Pedro Sánchez y Alberto Núñez Feijóo",
+   "resumen": "¿Quién va ganando las elecciones de España 2026? Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/quien-va-ganando-las-elecciones-generales-29n-en-espana-2026-en-vivo-hoy-resultados-en-directo-pedro-sanchez-vs-alberto-nunez-feijoo-como-van-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T17:56:13Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/XYBCMCOVARCFPA3WPL2QR2S57M.jpg?auth=d344cd68af3d063dfa5fd778aea135203e804f4aacc70b3155832c7c80c57296&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/quien-va-ganando-las-elecciones-generales-29n-en-espana-2026-en-vivo-hoy-resultados-en-directo-pedro-sanchez-vs-alberto-nunez-feijoo-como-van-nnda-nnrt-noticia/",
+   "sintesis": "¿Quién va ganando las elecciones de España 2026? Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
+   "puntos": [
+    "¿Quién va ganando las elecciones de España 2026?",
+    "Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
+    "Noé Yactayo 29/11/2026 06H49 Respuestas Noé Yactayo 29/11/2026 06H49 Los españoles acuden a las urnas este domingo 29 de noviembre de 2026 para elegir a sus representantes en el Congreso y el Senado."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre de 2026",
+     "t": "fecha",
+     "c": "…06H49 Los españoles acuden a las urnas este domingo 29 de noviembre de 2026 para elegir a sus representantes en el Congreso y el…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "40f385352f",
+   "sector": "coyuntura",
+   "titulo": "Lluvia de “extrema intensidad” al norte del Perú: se prevén 3 días de tormenta",
+   "resumen": "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/lluvia-de-extrema-intensidad-al-norte-del-peru-fen-se-preven-3-dias-de-tormenta-noticia/",
+   "fecha": "2026-11-29T17:55:48Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/KTV3WH67JVAIVCQIZP2E4KNARA.jpg?auth=8100847b32456658342932ea1e0985be1fd42119b4563a54661a16f46c7f88e5&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre. Este evento estará acompañado de descargas eléctricas, ráfagas de viento, granizo y nevadas.",
+   "puntos": [
+    "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre.",
+    "Este evento estará acompañado de descargas eléctricas, ráfagas de viento, granizo y nevadas.",
+    "En detalle, el lunes 30 de noviembre, se prevén acumulados de lluvia entre 10 y 100 milímetros por día en la costa norte; entre 5 y 55 milímetros por día en la sierra norte; entre 5 y 25 milímetros por día en la sierra centro y valores cercanos a 20 milímetros por día en la sierra sur."
+   ],
+   "datos": [
+    {
+     "v": "3 días",
+     "t": "cantidad",
+     "c": "Lluvia de “extrema intensidad” al norte del Perú: se prevén 3 días de tormenta."
+    },
+    {
+     "v": "45 km",
+     "t": "cantidad",
+     "c": "…y ráfagas de viento con velocidades cercanas a los 45 km/h.."
+    },
+    {
+     "v": "30 de noviembre",
+     "t": "fecha",
+     "c": "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre.."
+    },
+    {
+     "v": "2 de diciembre",
+     "t": "fecha",
+     "c": "Senamhi pronostica lluvias de moderada a extrema intensidad en la costa norte y sierra del Perú del 30 de noviembre al 2 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/lluvia-de-extrema-intensidad-al-norte-del-peru-fen-se-preven-3-dias-de-tormenta-noticia/"
+  },
+  {
+   "id": "bf40cafa36",
+   "sector": "mundo",
+   "titulo": "Las elecciones generales del 29N, en directo |La participación alcanza récord a las 18h",
+   "resumen": "Sigue con EL PAÍS la noche electoral con el análisis de nuestros especialistas y todos los sondeos y resultados minuto a minuto",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
+   "fecha": "2026-11-29T17:55:29Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/OWUXFWIC5FFSDBYKNAI4GO5OFI.jpg?auth=ac11f6280ddaf67ff4db346aa0311be0cf71182cd88c882d6f3b1fc3f1645df6",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Sigue con EL PAÍS la noche electoral con el análisis de nuestros especialistas y todos los sondeos y resultados minuto a minuto",
+   "puntos": [
+    "Sigue con EL PAÍS la noche electoral con el análisis de nuestros especialistas y todos los sondeos y resultados minuto a minuto"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "ab86aa6846",
+   "sector": "politica",
+   "titulo": "Jefe de Indeci exhorta a autoridades de Piura a coordinar acciones con el Ejecutivo para registro de afectados por lluvias",
+   "resumen": "El funcionario señaló la necesidad de que las autoridades distritales mantengan la coordinación con el Ejecutivo para la evaluación de daños, pues algunas municipalidades han registrado retrasos en este proceso. Por ello, pidió mayor participación de los gobiernos locales.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/jefe-de-indeci-exhorta-a-autoridades-de-piura-a-coordinar-acciones-con-el-ejecutivo-para-registro-de-afectados-por-lluvias-noticia-1720391",
+   "fecha": "2026-11-29T17:52:54Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/ura-2026-11-29-12-24-58-9214-1934400mp4_1934401.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El funcionario señaló la necesidad de que las autoridades distritales mantengan la coordinación con el Ejecutivo para la evaluación de daños, pues algunas municipalidades han registrado retrasos en este proceso. Por ello, pidió mayor participación de los gobiernos locales.",
+   "puntos": [
+    "El funcionario señaló la necesidad de que las autoridades distritales mantengan la coordinación con el Ejecutivo para la evaluación de daños, pues algunas municipalidades han registrado retrasos en este proceso.",
+    "Por ello, pidió mayor participación de los gobiernos locales.",
+    "En diálogo con RPP, precisó que se viene coordinando con las autoridades para la evacuación de la población en distintos sectores y la distribución de alimentos y agua potable, con más de 1 000 toneladas de bienes disponibles para atender a los afectados."
+   ],
+   "datos": [
+    {
+     "v": "1 000 toneladas",
+     "t": "cantidad",
+     "c": "…y la distribución de alimentos y agua potable, con más de 1 000 toneladas de bienes disponibles para atender a los afectados.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/jefe-de-indeci-exhorta-a-autoridades-de-piura-a-coordinar-acciones-con-el-ejecutivo-para-registro-de-afectados-por-lluvias-noticia-1720391"
+  },
+  {
+   "id": "e1fa631526",
+   "sector": "mundo",
+   "titulo": "Los líderes de los partidos españoles votaron y se pronuncian sobre el futuro del país",
+   "resumen": "España define su futuro político en las urnas. Pedro Sánchez se enfrenta a un complejo escenario en el que podría perder la mayoría parlamentaria, lo que pondría fin a sus ocho años en la Moncloa, pero se mostró optimista tras efectuar su voto. Su principal rival, Alberto Núñez…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-los-l%C3%ADderes-de-los-partidos-espa%C3%B1oles-votaron-y-se-pronuncian-sobre-el-futuro-del-pa%C3%ADs",
+   "fecha": "2026-11-29T17:52:18Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/fd260eea-ec17-11f1-bc22-174dac1c1bf0/w:1024/p:16x9/ES-20261129-083146-083335-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "España define su futuro político en las urnas. Pedro Sánchez se enfrenta a un complejo escenario en el que podría perder la mayoría parlamentaria, lo que pondría fin a sus ocho años en la Moncloa, pero…",
+   "puntos": [
+    "España define su futuro político en las urnas.",
+    "Pedro Sánchez se enfrenta a un complejo escenario en el que podría perder la mayoría parlamentaria, lo que pondría fin a sus ocho años en la Moncloa, pero…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-los-l%C3%ADderes-de-los-partidos-espa%C3%B1oles-votaron-y-se-pronuncian-sobre-el-futuro-del-pa%C3%ADs"
+  },
+  {
+   "id": "bff9c24fbf",
+   "sector": "coyuntura",
+   "titulo": "Piura: así es la labor de los agentes de Salvataje de la PNP ante inundaciones en la región [VIDEO]",
+   "resumen": "En lo que va de la emergencia por las intensas lluvias, la Unidad de Salvataje de la Policía Nacional ha logrado evacuar a cerca de 950 personas en embarcaciones con motor fuera de borda. Los efectivos también apoyan en el reparto de víveres y agua en sectores anegados como…",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/videos/actualidad/piura-conocemos-la-labor-de-los-agentes-de-salvataje-de-la-pnp-ante-inundaciones-noticia-1720404",
+   "fecha": "2026-11-29T17:50:25Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/ura-2026-11-29-12-24-58-9214-1-1934396mp4_1934397.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "En lo que va de la emergencia por las intensas lluvias, la Unidad de Salvataje de la Policía Nacional ha logrado evacuar a cerca de 950 personas en embarcaciones con motor fuera de borda. Los efectivos también apoyan en el reparto de víveres y agua en sectores anegados como…",
+   "puntos": [
+    "En lo que va de la emergencia por las intensas lluvias, la Unidad de Salvataje de la Policía Nacional ha logrado evacuar a cerca de 950 personas en embarcaciones con motor fuera de borda.",
+    "Los efectivos también apoyan en el reparto de víveres y agua en sectores anegados como…"
+   ],
+   "datos": [
+    {
+     "v": "950 personas",
+     "t": "cantidad",
+     "c": "…de la Policía Nacional ha logrado evacuar a cerca de 950 personas en embarcaciones con motor fuera de borda."
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://rpp.pe/videos/actualidad/piura-conocemos-la-labor-de-los-agentes-de-salvataje-de-la-pnp-ante-inundaciones-noticia-1720404"
+  },
+  {
+   "id": "7f584a0918",
+   "sector": "economia",
+   "titulo": "Un submarino nuclear y una conspiración que podría cambiarlo todo se cruzan en “Trinity”, la nueva serie de Netflix",
+   "resumen": "Descubre de qué trata \"Trinity\", el thriller naval de Jed Mercurio, quién lo protagoniza y cuándo llega la serie a Netflix.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/tendencias-mix/un-submarino-nuclear-y-una-conspiracion-que-podria-cambiarlo-todo-se-cruzan-en-trinity-la-nueva-serie-de-netflix-nnda-nnlt-noticia/",
+   "fecha": "2026-11-29T17:48:31Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/FFII7EFJFFD7LMFEZZBAQ4TPPQ.jpg?auth=91bdb328d40e95505e71d8e8af490eb1aac05d0b68506740064ee8bfdcea147a&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Descubre de qué trata \"Trinity\", el thriller naval de Jed Mercurio, quién lo protagoniza y cuándo llega la serie a Netflix. Un submarino nuclear , un carismático secretario de Defensa y una oficial naval que comienza a cuestionar lo que ocurre a su alrededor.",
+   "puntos": [
+    "Descubre de qué trata \"Trinity\", el thriller naval de Jed Mercurio, quién lo protagoniza y cuándo llega la serie a Netflix.",
+    "Un submarino nuclear , un carismático secretario de Defensa y una oficial naval que comienza a cuestionar lo que ocurre a su alrededor.",
+    "Así se presenta “Trinity” , la nueva apuesta de Netflix por el thriller político con trasfondo militar ."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/tendencias-mix/un-submarino-nuclear-y-una-conspiracion-que-podria-cambiarlo-todo-se-cruzan-en-trinity-la-nueva-serie-de-netflix-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "926735ca4b",
+   "sector": "mundo",
+   "titulo": "Los demócratas interrogarán a Jensen Huang sobre la información que le dio a Alice Huang",
+   "resumen": "El director ejecutivo de Nvidia comparecerá ante el comité de inteligencia de la Cámara de Representantes en medio de preocupaciones de que China haya obtenido acceso a los mejores chips estadounidenses. Los legisladores estadounidenses exigirán que el director ejecutivo de Nvidia, Jensen Huang, les diga lo que le dijo a Alice Huang durante su supuesta aventura en medio de preocupaciones de que China haya obtenido acceso a los mejores EE.",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "fecha": "2026-11-29T17:48:30Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=140&quality=85&auto=format&fit=max&s=e28de572efbc12a1713d82c9501be509",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "traducido": true,
+   "sintesis": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+   "puntos": [
+    "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips",
+    "US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.",
+    "Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chairman Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+  },
+  {
+   "id": "732538fc68",
+   "sector": "nino",
+   "titulo": "El Niño y construcción ilegal de embarcaciones amenazan pesca de calamar gigante",
+   "resumen": "El reciente Foro Nacional del Calamar Gigante organizado por La Sociedad Nacional de Pesca Artesanal del Perú (Sonapescal) señaló que el fenómeno El Niño y la construcción ilegal de embarcaciones representan una amenaza para la captura sostenible de calamar gigante en el Perú.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-el-nino-y-construccion-ilegal-embarcaciones-amenazan-pesca-calamar-gigante-1101900.aspx",
+   "fecha": "2026-11-29T17:48:08Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2019/12/17/000640670W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El reciente Foro Nacional del Calamar Gigante organizado por La Sociedad Nacional de Pesca Artesanal del Perú (Sonapescal) señaló que el fenómeno El Niño y la construcción ilegal de embarcaciones representan una amenaza para la captura sostenible de calamar gigante en el Perú.",
+   "puntos": [
+    "El reciente Foro Nacional del Calamar Gigante organizado por La Sociedad Nacional de Pesca Artesanal del Perú (Sonapescal) señaló que el fenómeno El Niño y la construcción ilegal de embarcaciones representan una amenaza para la captura sostenible de calamar gigante en el Perú."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-el-nino-y-construccion-ilegal-embarcaciones-amenazan-pesca-calamar-gigante-1101900.aspx"
+  },
+  {
+   "id": "38751139b8",
+   "sector": "coyuntura",
+   "titulo": "Flor Bertotti en Lima HOY: horarios, accesos, setlist y todo sobre su concierto en Costa 21",
+   "resumen": "La protagonista de Floricienta se presenta este domingo 29 de noviembre en Lima como parte de su gira Otra Vuelta. Conoce a qué hora abren las puertas, qué canciones podría interpretar, cómo llegar a Costa 21 y qué objetos están prohibidos.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/musica/conciertos/flor-bertotti-en-lima-hoy-horarios-accesos-setlist-y-todo-sobre-su-concierto-en-costa-21-noticia-1720401",
+   "fecha": "2026-11-29T17:48:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/471047_1934369.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La protagonista de Floricienta se presenta este domingo 29 de noviembre en Lima como parte de su gira Otra Vuelta. Conoce a qué hora abren las puertas, qué canciones podría interpretar, cómo llegar a Costa 21 y qué objetos están prohibidos.",
+   "puntos": [
+    "La protagonista de Floricienta se presenta este domingo 29 de noviembre en Lima como parte de su gira Otra Vuelta.",
+    "Conoce a qué hora abren las puertas, qué canciones podría interpretar, cómo llegar a Costa 21 y qué objetos están prohibidos.",
+    "Flor Bertotti llegará a Lima para reencontrarse con los seguidores que crecieron con las canciones de Floricienta ."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "La protagonista de Floricienta se presenta este domingo 29 de noviembre en Lima como parte de su gira Otra Vuelta."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/musica/conciertos/flor-bertotti-en-lima-hoy-horarios-accesos-setlist-y-todo-sobre-su-concierto-en-costa-21-noticia-1720401"
+  },
+  {
+   "id": "d360b36599",
+   "sector": "mundo",
+   "titulo": "Suizos avalan en referéndum flexibilizar las exportaciones de armas",
+   "resumen": "Las modificaciones a la legislación sobre la exportación de armas fueron aprobadas con 54,3 % de los votos en un referéndum, lo que se considera una prueba para la tradición de neutralidad de Suiza.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/suizos-avalan-en-referéndum-flexibilizar-las-exportaciones-de-armas/a-80092446?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T17:47:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80090252_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Las modificaciones a la legislación sobre la exportación de armas fueron aprobadas con 54,3 % de los votos en un referéndum, lo que se considera una prueba para la tradición de neutralidad de Suiza. Las modificaciones permiten a Suiza exportar material militar a 36 países socios designados, incluso durante un conflicto internacional, siempre que esas exportaciones no otorguen una ventaja militar.",
+   "puntos": [
+    "Las modificaciones a la legislación sobre la exportación de armas fueron aprobadas con 54,3 % de los votos en un referéndum, lo que se considera una prueba para la tradición de neutralidad de Suiza.",
+    "Las modificaciones permiten a Suiza exportar material militar a 36 países socios designados, incluso durante un conflicto internacional, siempre que esas exportaciones no otorguen una ventaja militar.",
+    "Entre esos países figuran naciones europeas, además de Argentina , Australia, Canadá, Japón, Nueva Zelanda y Estados Unidos ."
+   ],
+   "datos": [
+    {
+     "v": "54,3 %",
+     "t": "porcentaje",
+     "c": "…sobre la exportación de armas fueron aprobadas con 54,3 % de los votos en un referéndum, lo que se considera una…"
+    },
+    {
+     "v": "54,3%",
+     "t": "porcentaje",
+     "c": "…suizo Guy Parmelin anunció que el referéndum se saldó con 54,3% de votos a favor de flexibilizar las normas de…"
+    },
+    {
+     "v": "48%",
+     "t": "porcentaje",
+     "c": "…las normas de exportación, con una participación de 48%."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/suizos-avalan-en-refer%C3%A9ndum-flexibilizar-las-exportaciones-de-armas/a-80092446"
+  },
+  {
+   "id": "1d53bcc55c",
+   "sector": "deporte",
+   "titulo": "Universitario vs Sport Huancayo EN VIVO: ¿a qué hora juegan y dónde hoy ver la semifinal ida de la Liga1 2026?",
+   "resumen": "Se juega el primer partido entrte Sport Huancayo y Universitario, en las semifinales de la Liga1 Te Apuesto.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/descentralizado/universitario-vs-sport-huancayo-en-vivo-a-que-hora-juegan-y-donde-ver-canal-tv-semifinal-ida-liga1-2026-via-l1-max-partidos-de-hoy-noticia-1720104",
+   "fecha": "2026-11-29T17:45:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/28/223122_1933973.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Se juega el primer partido entrte Sport Huancayo y Universitario, en las semifinales de la Liga1 Te Apuesto. Este fin de semana, Sport Huancayo recibe a Universitario en lo que será la semifinal ida de la Liga1 Te Apuesto 2026 .",
+   "puntos": [
+    "Se juega el primer partido entrte Sport Huancayo y Universitario, en las semifinales de la Liga1 Te Apuesto.",
+    "Este fin de semana, Sport Huancayo recibe a Universitario en lo que será la semifinal ida de la Liga1 Te Apuesto 2026 .",
+    "La tienda de Sport Huancayo alcanzó esta etapa al ser el ganador del Torneo Clausura."
+   ],
+   "datos": [
+    {
+     "v": "4-1",
+     "t": "marcador",
+     "c": "Allí, el 'Rojo Matador' se impuso con un 4-1 a su favor.."
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "El partido está programado para el domingo 29 de noviembre en el Estadio IPD Huancayo."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/descentralizado/universitario-vs-sport-huancayo-en-vivo-a-que-hora-juegan-y-donde-ver-canal-tv-semifinal-ida-liga1-2026-via-l1-max-partidos-de-hoy-noticia-1720104"
+  },
+  {
+   "id": "9d028bee2b",
+   "sector": "politica",
+   "titulo": "Segunda vuelta regional: ONPE pone a prueba sistema de cómputo que usará en comicios",
+   "resumen": "La Oficina Nacional de Procesos Electorales (ONPE) realizó hoy un simulacro de los sistemas y procedimientos que se pondrán en marcha cuando el domingo 6 de diciembre acudan a las urnas doce millones de peruanos, en 15 regiones del país, para elegir a sus gobernadores y…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-onpe-pone-a-prueba-sistema-computo-usara-comicios-1101895.aspx",
+   "fecha": "2026-11-29T17:41:12Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335713W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La Oficina Nacional de Procesos Electorales (ONPE) realizó hoy un simulacro de los sistemas y procedimientos que se pondrán en marcha cuando el domingo 6 de diciembre acudan a las urnas doce millones de peruanos, en 15 regiones del país, para elegir a sus gobernadores y…",
+   "puntos": [
+    "La Oficina Nacional de Procesos Electorales (ONPE) realizó hoy un simulacro de los sistemas y procedimientos que se pondrán en marcha cuando el domingo 6 de diciembre acudan a las urnas doce millones de peruanos, en 15 regiones del país, para elegir a sus gobernadores y…"
+   ],
+   "datos": [
+    {
+     "v": "6 de diciembre",
+     "t": "fecha",
+     "c": "…procedimientos que se pondrán en marcha cuando el domingo 6 de diciembre acudan a las urnas doce millones de peruanos, en 15…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-onpe-pone-a-prueba-sistema-computo-usara-comicios-1101895.aspx"
+  },
+  {
+   "id": "0fd3a11d25",
+   "sector": "mundo",
+   "titulo": "Fiscalía israelí pedirá por primera vez la pena de muerte para un palestino",
+   "resumen": "El ministro de Seguridad Nacional celebró una \"etapa histórica\" y afirmó que \"todo terrorista que haga daño será ejecutado\".",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/fiscalía-israelí-pedirá-por-primera-vez-la-pena-de-muerte-para-un-palestino/a-80092034?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T17:39:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/76609501_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El ministro de Seguridad Nacional celebró una \"etapa histórica\" y afirmó que \"todo terrorista que haga daño será ejecutado\". A finales de marzo, el Parlamento israelí aprobó una ley que establece \"la pena de muerte para los terroristas\", diseñada para aplicarse exclusivamente a palestinos condenados por ataques mortales contra israelíes.",
+   "puntos": [
+    "El ministro de Seguridad Nacional celebró una \"etapa histórica\" y afirmó que \"todo terrorista que haga daño será ejecutado\".",
+    "A finales de marzo, el Parlamento israelí aprobó una ley que establece \"la pena de muerte para los terroristas\", diseñada para aplicarse exclusivamente a palestinos condenados por ataques mortales contra israelíes.",
+    "El texto establece que toda persona que \"cause intencionadamente la muerte de otra con el objetivo de perjudicar a un ciudadano o residente israelí y con la intención de poner fin a la existencia del Estado de Israel será condenada a muerte o a cadena perpetua\"."
+   ],
+   "datos": [
+    {
+     "v": "20 de septiembre",
+     "t": "fecha",
+     "c": "Netanel Choukroun murió el 20 de septiembre cerca del asentamiento de Nevé Tzouf, en el centro de…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/fiscal%C3%ADa-israel%C3%AD-pedir%C3%A1-por-primera-vez-la-pena-de-muerte-para-un-palestino/a-80092034"
+  },
+  {
+   "id": "a662e020a0",
+   "sector": "politica",
+   "titulo": "Policía acudió al campo de entrenamiento del Manchester United tras una protesta de hinchas",
+   "resumen": "Manchester United se encuentra en el penúltimo lugar de la Premier League con solo 8 puntos.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-policia-acudio-al-campo-de-entrenamiento-tras-una-protesta-de-hinchas-mauricio-pochettino-noticia-1720399",
+   "fecha": "2026-11-29T17:38:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/262026_1934377.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Manchester United se encuentra en el penúltimo lugar de la Premier League con solo 8 puntos. La Policía de Greater Manchester acudió al campo de entrenamiento del Manchester United luego de que un grupo de manifestantes se presentará a las instalaciones tras la última derrota por la Premier League .",
+   "puntos": [
+    "Manchester United se encuentra en el penúltimo lugar de la Premier League con solo 8 puntos.",
+    "La Policía de Greater Manchester acudió al campo de entrenamiento del Manchester United luego de que un grupo de manifestantes se presentará a las instalaciones tras la última derrota por la Premier League .",
+    "De acuerdo con la Policía de la ciudad, los agentes acudieron a la zona para \"prestar apoyo a la seguridad tras recibir informes de una pequeña protesta\"."
+   ],
+   "datos": [
+    {
+     "v": "8 puntos",
+     "t": "cantidad",
+     "c": "Manchester United se encuentra en el penúltimo lugar de la Premier League con solo 8 puntos.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/manchester-united-policia-acudio-al-campo-de-entrenamiento-tras-una-protesta-de-hinchas-mauricio-pochettino-noticia-1720399"
+  },
+  {
+   "id": "d466430609",
+   "sector": "deporte",
+   "titulo": "Barcelona goleó 5-1 al Deportivo de la Coruña y se aleja de Real Madrid [Video]",
+   "resumen": "El Barcelona sigue liderando con firmeza LaLiga tras ganar 5-1 en el campo del Deportivo de La Coruña, este domingo en la 14ª jornada del campeonato español con triplete de Raphinha.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-barcelona-goleo-51-al-deportivo-de-coruna-y-se-aleja-real-madrid-video-1101897.aspx",
+   "fecha": "2026-11-29T17:36:12Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335717W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El Barcelona sigue liderando con firmeza LaLiga tras ganar 5-1 en el campo del Deportivo de La Coruña, este domingo en la 14ª jornada del campeonato español con triplete de Raphinha.",
+   "puntos": [
+    "El Barcelona sigue liderando con firmeza LaLiga tras ganar 5-1 en el campo del Deportivo de La Coruña, este domingo en la 14ª jornada del campeonato español con triplete de Raphinha."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-barcelona-goleo-51-al-deportivo-de-coruna-y-se-aleja-real-madrid-video-1101897.aspx"
+  },
+  {
+   "id": "4dd8e7bc99",
+   "sector": "coyuntura",
+   "titulo": "Ministerio del Ambiente protegerá 6 millones de hectáreas de turberas amazónicas",
+   "resumen": "El Perú alberga más de 6,2 millones de hectáreas de turberas tropicales en su Amazonía, principalmente en Loreto, lo que lo convierte en el segundo país con mayor extensión de estos ecosistemas en Sudamérica, después de Brasil. Su conservación es fundamental para proteger las…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-ministerio-del-ambiente-protegera-6-millones-hectareas-turberas-amazonicas-1101896.aspx",
+   "fecha": "2026-11-29T17:29:32Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335714W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Perú alberga más de 6,2 millones de hectáreas de turberas tropicales en su Amazonía, principalmente en Loreto, lo que lo convierte en el segundo país con mayor extensión de estos ecosistemas en Sudamérica, después de Brasil. Su conservación es fundamental para proteger las…",
+   "puntos": [
+    "El Perú alberga más de 6,2 millones de hectáreas de turberas tropicales en su Amazonía, principalmente en Loreto, lo que lo convierte en el segundo país con mayor extensión de estos ecosistemas en Sudamérica, después de Brasil.",
+    "Su conservación es fundamental para proteger las…"
+   ],
+   "datos": [
+    {
+     "v": "6 millones de hectáreas",
+     "t": "escala",
+     "c": "Ministerio del Ambiente protegerá 6 millones de hectáreas de turberas amazónicas."
+    },
+    {
+     "v": "6,2 millones de hectáreas",
+     "t": "escala",
+     "c": "El Perú alberga más de 6,2 millones de hectáreas de turberas tropicales en su Amazonía, principalmente en…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-ministerio-del-ambiente-protegera-6-millones-hectareas-turberas-amazonicas-1101896.aspx"
+  },
+  {
+   "id": "5cc41801bd",
+   "sector": "politica",
+   "titulo": "SKY Sports HD transmitió el partido Barcelona vs. Deportivo La Coruña por LaLiga",
+   "resumen": "Sky Sports te llevó el partido FC Barcelona vs. Deportivo La Coruña hoy por la Jornada 14 de LaLiga EA Sports 2026-27.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/sports/sky-sports-hd-en-vivo-por-internet-donde-mirar-partido-fc-barcelona-vs-deportivo-la-coruna-en-directo-en-futbol-tv-y-sky-plus-online-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T17:29:05Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/DSPXOZHMCJFIZJLPODIEGHYZMQ.png?auth=c6b021d99d99104c35a340c81115f2e1c7ff800c4320514be0ba345577b7e41d&smart=true&width=2320&height=1320",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Sky Sports te llevó el partido FC Barcelona vs. Deportivo La Coruña hoy por la Jornada 14 de LaLiga EA Sports 2026-27.",
+   "puntos": [
+    "Sky Sports te llevó el partido FC Barcelona vs.",
+    "Deportivo La Coruña hoy por la Jornada 14 de LaLiga EA Sports 2026-27."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mix/sports/sky-sports-hd-en-vivo-por-internet-donde-mirar-partido-fc-barcelona-vs-deportivo-la-coruna-en-directo-en-futbol-tv-y-sky-plus-online-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "ccf678ff2f",
+   "sector": "mundo",
+   "titulo": "Los Beach Boys pierden a Mike Love, voz y coautor de sus grandes éxitos",
+   "resumen": "Mike Love, cofundador de los Beach Boys y voz de éxitos como 'California Girls', murió el sábado a los 85 años, informó su publicista, Katie Altman, sin precisar la causa. Coautor de 'Good Vibrations', ayudó a construir el sonido del verano californiano y deja un legado marcado…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/cultura/20261129-los-beach-boys-pierden-a-mike-love-voz-y-coautor-de-sus-grandes-%C3%A9xitos",
+   "fecha": "2026-11-29T17:28:57Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/f262aa68-ebbd-11f1-a904-77d069279b82/w:1024/p:16x9/AP26333170477476.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Mike Love, cofundador de los Beach Boys y voz de éxitos como 'California Girls', murió el sábado a los 85 años, informó su publicista, Katie Altman, sin precisar la causa. Coautor de 'Good Vibrations', ayudó a construir el sonido del verano californiano y deja un legado marcado tanto por sus aportes musicales como por sus disputas con su primo Brian Wilson, el cerebro creativo de la banda.",
+   "puntos": [
+    "Mike Love, cofundador de los Beach Boys y voz de éxitos como 'California Girls', murió el sábado a los 85 años, informó su publicista, Katie Altman, sin precisar la causa.",
+    "Coautor de 'Good Vibrations', ayudó a construir el sonido del verano californiano y deja un legado marcado tanto por sus aportes musicales como por sus disputas con su primo Brian Wilson, el cerebro creativo de la banda.",
+    "\"Para quienes creen que Brian camina sobre el agua, yo siempre seré el Anticristo\"."
+   ],
+   "datos": [
+    {
+     "v": "85 años",
+     "t": "cantidad",
+     "c": "…de éxitos como 'California Girls', murió el sábado a los 85 años, informó su publicista, Katie Altman, sin precisar la…"
+    },
+    {
+     "v": "82 años",
+     "t": "cantidad",
+     "c": "…y la salud mental de Wilson, su primo, quien murió a los 82 años en junio de 2025.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/cultura/20261129-los-beach-boys-pierden-a-mike-love-voz-y-coautor-de-sus-grandes-%C3%A9xitos"
+  },
+  {
+   "id": "2b0c533125",
+   "sector": "coyuntura",
+   "titulo": "DIRECTV y DGO - Barcelona ganó 5-1 a Deportivo La Coruña por LaLiga EA Sports",
+   "resumen": "DIRECTV y DGO transmitieron el partido Barcelona vs. Deportivo La Coruña que se realizó hoy por la jornada 14 de LaLiga en el Estadio ABANCA-RIAZOR.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/sports/directv-en-vivo-gratis-ver-partido-fc-barcelona-vs-deportivo-la-coruna-en-directo-hoy-por-futbol-tv-online-y-dgo-video-nnda-nnrt-noticia/",
+   "fecha": "2026-11-29T17:26:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/44ZUJDAC4JH3DNUOOBMT7FJ3BI.jpg?auth=917ad0700af43506b612bbbb6604e82b23c64be7d0c687a74f0431023de79b0f&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "DIRECTV y DGO transmitieron el partido Barcelona vs. Deportivo La Coruña que se realizó hoy por la jornada 14 de LaLiga en el Estadio ABANCA-RIAZOR.",
+   "puntos": [
+    "DIRECTV y DGO transmitieron el partido Barcelona vs.",
+    "Deportivo La Coruña que se realizó hoy por la jornada 14 de LaLiga en el Estadio ABANCA-RIAZOR."
+   ],
+   "datos": [
+    {
+     "v": "5-1",
+     "t": "marcador",
+     "c": "DIRECTV y DGO - Barcelona ganó 5-1 a Deportivo La Coruña por LaLiga EA Sports."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mix/sports/directv-en-vivo-gratis-ver-partido-fc-barcelona-vs-deportivo-la-coruna-en-directo-hoy-por-futbol-tv-online-y-dgo-video-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "ac65cb5f08",
+   "sector": "deporte",
+   "titulo": "Waldir Sáenz ninguneó a Hernán Barcos tras comparación con Eryc Castillo en Alianza Lima: “El otro no existe”",
+   "resumen": "El máximo goleador histórico del cuadro 'blanquiazul' elogió el presente de la 'Culebra' y lanzó frases que minimizaron al delantero argentino",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/waldir-saenz-ninguneo-a-hernan-barcos-tras-comparacion-con-eryc-castillo-en-alianza-lima-el-otro-no-existe/",
+   "fecha": "2026-11-29T17:26:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/QCJ47MTZ25AWFNJFSMIAE664YY.png?auth=5c725d833f9e6e29f62feaa30669bc9702e4688e3ac6c41aa8c820d747ce5e55&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El máximo goleador histórico del cuadro 'blanquiazul' elogió el presente de la 'Culebra' y lanzó frases que minimizaron al delantero argentino El exfutbolista ninguneó al 'Pirata' y elogió a la 'Culebra' por su aporte goleador en el cuadro 'blanquiazul'. (Video: Enfocados) 29 Nov, 2026 12:26 p. m.",
+   "puntos": [
+    "El máximo goleador histórico del cuadro 'blanquiazul' elogió el presente de la 'Culebra' y lanzó frases que minimizaron al delantero argentino",
+    "El exfutbolista ninguneó al 'Pirata' y elogió a la 'Culebra' por su aporte goleador en el cuadro 'blanquiazul'. (Video: Enfocados) 29 Nov, 2026 12:26 p. m.",
+    "EST Guardar Waldir Sáenz fue el último invitado de Enfocados , el programa conducido por Jefferson Farfán y Roberto Guizasola , y habló de diversos temas vinculados con Alianza Lima ."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/waldir-saenz-ninguneo-a-hernan-barcos-tras-comparacion-con-eryc-castillo-en-alianza-lima-el-otro-no-existe/"
+  },
+  {
+   "id": "b67ea0046c",
+   "sector": "economia",
+   "titulo": "¿Cómo entrenar tu cerebro para mantenerlo activo y evitar los olvidos a cualquier edad?",
+   "resumen": "El mantenimiento de la salud cognitiva y la prevención del deterioro mental representan un desafío crucial para personas de todas las edades. Según explicó el especialista José Cuenca Alfaro, neuropsicólogo del Instituto Nacional de Ciencias Neurológicas (INCN), ejercitar la…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-como-entrenar-tu-cerebro-para-mantenerlo-activo-y-evitar-los-olvidos-a-cualquier-edad-1101411.aspx",
+   "fecha": "2026-11-29T17:24:06Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2024/12/17/001127495W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El mantenimiento de la salud cognitiva y la prevención del deterioro mental representan un desafío crucial para personas de todas las edades. Según explicó el especialista José Cuenca Alfaro, neuropsicólogo del Instituto Nacional de Ciencias Neurológicas (INCN), ejercitar la…",
+   "puntos": [
+    "El mantenimiento de la salud cognitiva y la prevención del deterioro mental representan un desafío crucial para personas de todas las edades.",
+    "Según explicó el especialista José Cuenca Alfaro, neuropsicólogo del Instituto Nacional de Ciencias Neurológicas (INCN), ejercitar la…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-como-entrenar-tu-cerebro-para-mantenerlo-activo-y-evitar-los-olvidos-a-cualquier-edad-1101411.aspx"
+  },
+  {
+   "id": "ca61488c0a",
+   "sector": "economia",
+   "titulo": "El asesinato del exfuncionario del Banco de la Nación en Amazonas: esposa e hijastros estarían involucrados",
+   "resumen": "La pesquisa por el homicidio de Santiago Mundaca Asenjo apunta a un posible plan para apoderarse de un camión, joyas y dinero que pertenecían a la víctima",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/el-asesinato-del-exfuncionario-del-banco-de-la-nacion-en-amazonas-esposa-e-hijastros-estarian-involucrados/",
+   "fecha": "2026-11-29T17:23:10Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/LRMPWS7MUJHQPC5JFAB6GRGE2U.jpg?auth=99c99746d30d0ebb18b4951b2d3d45f2f005085b3fd594446f344dcf1779f6c2&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La pesquisa por el homicidio de Santiago Mundaca Asenjo apunta a un posible plan para apoderarse de un camión, joyas y dinero que pertenecían a la víctima Un cumpleaños se convierte en el preludio de un crimen.",
+   "puntos": [
+    "La pesquisa por el homicidio de Santiago Mundaca Asenjo apunta a un posible plan para apoderarse de un camión, joyas y dinero que pertenecían a la víctima",
+    "Un cumpleaños se convierte en el preludio de un crimen.",
+    "Este video explora el caso de Santiago Mundaca, su última celebración y las circunstancias que llevaron a la detención de las mujeres más cercanas a él tras su asesinato.| Video: Domingo Al Día 29 Nov, 2026 12:23 p. m."
+   ],
+   "datos": [
+    {
+     "v": "3 de agosto de 2024",
+     "t": "fecha",
+     "c": "…Andrés Mundaca Asenjo en su asesinato , ocurrido el 3 de agosto de 2024 dentro de su vivienda en la región Amazonas ."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/el-asesinato-del-exfuncionario-del-banco-de-la-nacion-en-amazonas-esposa-e-hijastros-estarian-involucrados/"
+  },
+  {
+   "id": "4a20cd2714",
+   "sector": "coyuntura",
+   "titulo": "Puno: exigen reactivar el Gasoducto Sur Peruano y rechaza adenda del gas por diez años",
+   "resumen": "El dirigente Lucio Callo Callata anunció una jornada de movilización para el 3 de diciembre en Puno contra la adenda del gas firmada por el Gobierno, porque considera que el acuerdo no garantiza el abastecimiento por tuberías ni la industrialización de la región. Callo sostuvo…",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/11/puno-exigen-reactivar-el-gasoducto-sur-peruano-y-rechaza-adenda-del-gas-por-diez-anos/",
+   "fecha": "2026-11-29T17:20:19Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/Lucio-Ccallo-Ccallata-ERPQ.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El dirigente Lucio Callo Callata anunció una jornada de movilización para el 3 de diciembre en Puno contra la adenda del gas firmada por el Gobierno, porque considera que el acuerdo no garantiza el abastecimiento por tuberías ni la industrialización de la región. Callo sostuvo que la población debe exigir la reactivación y culminación del […]",
+   "puntos": [
+    "El dirigente Lucio Callo Callata anunció una jornada de movilización para el 3 de diciembre en Puno contra la adenda del gas firmada por el Gobierno, porque considera que el acuerdo no garantiza el abastecimiento por tuberías ni la industrialización de la región.",
+    "Callo sostuvo que la población debe exigir la reactivación y culminación del […]",
+    "El dirigente cuestionó que la adenda tenga una vigencia de diez años y afirmó que el suministro beneficiaría solo a una parte de la población, por lo que pidió a las organizaciones sociales y autoridades de la macrorregión sur pronunciarse sobre sus alcances."
+   ],
+   "datos": [
+    {
+     "v": "30 %",
+     "t": "porcentaje",
+     "c": "…proyecto que, según indicó, registra un avance del 30 % y permanece paralizado desde 2017, mientras el nuevo…"
+    },
+    {
+     "v": "3 de diciembre",
+     "t": "fecha",
+     "c": "…Callo Callata anunció una jornada de movilización para el 3 de diciembre en Puno contra la adenda del gas firmada por el Gobierno…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/11/puno-exigen-reactivar-el-gasoducto-sur-peruano-y-rechaza-adenda-del-gas-por-diez-anos/"
+  },
+  {
+   "id": "fb29166602",
+   "sector": "economia",
+   "titulo": "Feriados 2027 en Perú: Lista de fechas festivas y no laborables para el próximo año",
+   "resumen": "Este 2027, Perú cuenta con 16 feriados nacionales que otorgan derecho a un descanso remunerado para trabajadores del sector público y privado; es decir, no se deben recuperar las horas no laboradas.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/feriados-2027-lista-de-fechas-festivas-y-no-laborables-para-este-ano-noticia/",
+   "fecha": "2026-11-29T17:20:13Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/KA5U6DRNFJEGDK2FV3ZKMHYL2I.jpg?auth=20e62810a752261776e10da4eb46e15104a4fea9b7cd20685f0e539612d96385&smart=true&width=981&height=570",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Este 2027, Perú cuenta con 16 feriados nacionales que otorgan derecho a un descanso remunerado para trabajadores del sector público y privado; es decir, no se deben recuperar las horas no laboradas. Tenga en cuenta que si la actividad lo requiere, el empleador debe acordar la asistencia del trabajador el día feriado; y tendrá dos opciones para compensarlo: se le da (otro día) un descanso sustitutorio o se le paga por el feriado trabajado.",
+   "puntos": [
+    "Este 2027, Perú cuenta con 16 feriados nacionales que otorgan derecho a un descanso remunerado para trabajadores del sector público y privado; es decir, no se deben recuperar las horas no laboradas.",
+    "Tenga en cuenta que si la actividad lo requiere, el empleador debe acordar la asistencia del trabajador el día feriado; y tendrá dos opciones para compensarlo: se le da (otro día) un descanso sustitutorio o se le paga por el feriado trabajado.",
+    "En Gestión, valoramos profundamente la labor periodística que realizamos para mantenerlos informados."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/peru/feriados-2027-lista-de-fechas-festivas-y-no-laborables-para-este-ano-noticia/"
+  },
+  {
+   "id": "9477d290db",
+   "sector": "coyuntura",
+   "titulo": "LaLiga EA Sports: Con triplete y gran actuación de Raphinha, Barcelona goleó 5-1 a Deportivo",
+   "resumen": "Deportivo vs Barcelona se enfrentaron por la España - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-barcelona-necesita-sumar-de-a-3-puntos-para-mantenerse-en-la-cima-noticia-1720240",
+   "fecha": "2026-11-29T17:20:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/1934376.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Deportivo vs Barcelona se enfrentaron por la España - Primera División. Aquí todos los detalles y resumen del encuentro.",
+   "puntos": [
+    "Deportivo vs Barcelona se enfrentaron por la España - Primera División.",
+    "Aquí todos los detalles y resumen del encuentro.",
+    "El equipo de Raphinha aplastó a Deportivo, al vencerlo con un triplete del delantero en el estadio Riazor."
+   ],
+   "datos": [
+    {
+     "v": "5-1",
+     "t": "marcador",
+     "c": "LaLiga EA Sports: Con triplete y gran actuación de Raphinha, Barcelona goleó 5-1 a Deportivo."
+    },
+    {
+     "v": "3-4",
+     "t": "marcador",
+     "c": "…Antonio Hidalgo, paró al once inicial con una formación 3-4-3 con Leo Román en el arco; Adrià Altimira, Miguel…"
+    },
+    {
+     "v": "4-3",
+     "t": "marcador",
+     "c": "…por Hans Flick salieron al campo de juego con un esquema 4-3-3 con Joan García bajo los tres palos; Eric García, Pau…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-barcelona-necesita-sumar-de-a-3-puntos-para-mantenerse-en-la-cima-noticia-1720240"
+  },
+  {
+   "id": "608cc79551",
+   "sector": "investigacion",
+   "titulo": "Empresa de seguridad de Trujillo operaba sin autorización y tenía 12 armas",
+   "resumen": "Un total de 28 armas de fuego fueron incautadas en La Libertad durante operativos de fiscalización de la Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec). El hecho más relevante se registró en Trujillo, donde…",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/11/empresa-de-seguridad-de-trujillo-operaba-sin-autorizacion-y-tenia-12-armas/",
+   "fecha": "2026-11-29T17:19:20Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/FOTO-VALE-SUCAMEC-LA-LIBERTAD.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Un total de 28 armas de fuego fueron incautadas en La Libertad durante operativos de fiscalización de la Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec). El hecho más relevante se registró en Trujillo, donde una empresa de seguridad privada operaba sin contar con una resolución vigente […]",
+   "puntos": [
+    "Un total de 28 armas de fuego fueron incautadas en La Libertad durante operativos de fiscalización de la Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec).",
+    "El hecho más relevante se registró en Trujillo, donde una empresa de seguridad privada operaba sin contar con una resolución vigente […]",
+    "La intervención se realizó en las instalaciones de Inversiones y Servicios JJ Security S."
+   ],
+   "datos": [
+    {
+     "v": "25 de noviembre",
+     "t": "fecha",
+     "c": "A estas incautaciones se sumaron otras 14 armas internadas el 25 de noviembre: dos escopetas, nueve pistolas y tres revólveres."
+    },
+    {
+     "v": "26 de noviembre",
+     "t": "fecha",
+     "c": "Asimismo, el 26 de noviembre, durante una visita vinculada al empadronamiento y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/11/empresa-de-seguridad-de-trujillo-operaba-sin-autorizacion-y-tenia-12-armas/"
+  },
+  {
+   "id": "e2d762a2fc",
+   "sector": "mundo",
+   "titulo": "Netanyahu, cerca de perder el poder, sirve a Eisenkot un \"gobierno de unidad\" con liderazgo rotativo",
+   "resumen": "La reunión entre el primer ministro Benjamin Netanyahu y el líder de Yashar encargado de formar Gobierno, Gadi Eisenkot, concluyó sin acuerdos ni perspectivas de un nuevo encuentro. El cónclave se produjo luego de que Netanyahu anunciara el 28 de noviembre su disposición \"como…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-netanyahu-cerca-de-perder-el-poder-sirve-a-eisenkot-un-gobierno-de-unidad-con-liderazgo-rotativo",
+   "fecha": "2026-11-29T17:18:30Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/d29cf3ec-ec07-11f1-9a0d-77d069279b82/w:1024/p:16x9/ES-20261129-070635-071012-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La reunión entre el primer ministro Benjamin Netanyahu y el líder de Yashar encargado de formar Gobierno, Gadi Eisenkot, concluyó sin acuerdos ni perspectivas de un nuevo encuentro. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "La reunión entre el primer ministro Benjamin Netanyahu y el líder de Yashar encargado de formar Gobierno, Gadi Eisenkot, concluyó sin acuerdos ni perspectivas de un nuevo encuentro.",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "datos": [
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "El cónclave se produjo luego de que Netanyahu anunciara el 28 de noviembre su disposición \"como líder\" a \"dejar todo de lado\" y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-netanyahu-cerca-de-perder-el-poder-sirve-a-eisenkot-un-gobierno-de-unidad-con-liderazgo-rotativo"
+  },
+  {
+   "id": "c84bf5197d",
+   "sector": "coyuntura",
+   "titulo": "FEN: Frente a las lluvias, cinco puntos de tu casa que debes revisar para prevenir accidentes",
+   "resumen": "Una filtración cerca de un tomacorriente, un desagüe obstruido o una cobertura mal asegurada pueden convertirse en un peligro frente a las lluvias. En Perú, un estudio actualizado del Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres – CENEPRED,…",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/11/fen-frente-a-las-lluvias-cinco-puntos-de-tu-casa-que-debes-revisar-para-prevenir-accidentes/",
+   "fecha": "2026-11-29T17:18:19Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/FOTO-PREVENCION-HOGAR-FENOMENO-EL-NINO.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Una filtración cerca de un tomacorriente, un desagüe obstruido o una cobertura mal asegurada pueden convertirse en un peligro frente a las lluvias. En Perú, un estudio actualizado del Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres – CENEPRED, identificó 209 distritos de 22 departamentos en riesgo muy alto por inundaciones ante […]",
+   "puntos": [
+    "Una filtración cerca de un tomacorriente, un desagüe obstruido o una cobertura mal asegurada pueden convertirse en un peligro frente a las lluvias.",
+    "En Perú, un estudio actualizado del Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres – CENEPRED, identificó 209 distritos de 22 departamentos en riesgo muy alto por inundaciones ante […]",
+    "Estos concentran más de 7,9 millones de personas y 2,315,202 viviendas expuestas, lo que evidencia el valor de tomar medidas de prevención."
+   ],
+   "datos": [
+    {
+     "v": "7,9 millones de personas",
+     "t": "escala",
+     "c": "Estos concentran más de 7,9 millones de personas y 2,315,202 viviendas expuestas, lo que evidencia el valor de tomar medidas de prevención.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/11/fen-frente-a-las-lluvias-cinco-puntos-de-tu-casa-que-debes-revisar-para-prevenir-accidentes/"
+  },
+  {
+   "id": "3c1cf9de23",
+   "sector": "coyuntura",
+   "titulo": "Piura: más de 1 millón de personas en riesgo por inundaciones, mientras lluvias no dan tregua",
+   "resumen": "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/piura-mas-de-1-millon-de-personas-en-riesgo-por-inundaciones-mientras-lluvias-no-dan-tregua-noticia/",
+   "fecha": "2026-11-29T17:17:51Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/QWZFAZWI5FGKBNQSIIQ2FSDH2M.jpeg?auth=64796a9b8ab6fa6250d261f8c1908b78e2f8896d683c946b4ad16976300b43d7&smart=true&width=1080&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/piura-mas-de-1-millon-de-personas-en-riesgo-por-inundaciones-mientras-lluvias-no-dan-tregua-noticia/",
+   "sintesis": "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones.",
+   "puntos": [
+    "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones."
+   ],
+   "datos": [
+    {
+     "v": "1 millón de personas",
+     "t": "escala",
+     "c": "Piura: más de 1 millón de personas en riesgo por inundaciones, mientras lluvias no dan tregua."
+    }
+   ],
+   "acceso": "restringido"
+  },
+  {
+   "id": "d004bfdb8b",
+   "sector": "coyuntura",
+   "titulo": "Goleada azulgrana y \"hat-trick\" de Raphinha: Barcelona venció 5-1 a Deportivo por LaLiga [VIDEO]",
+   "resumen": "Barcelona goleó 5-1 a Deportivo con un triplete de Raphinha y una gran actuación ofensiva en LaLiga.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-deportivo-la-coruna-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-14-laliga-2026-via-espn-disney-partidos-de-hoy-noticia-1720285",
+   "fecha": "2026-11-29T17:17:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/221922_1934375.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Barcelona goleó 5-1 a Deportivo con un triplete de Raphinha y una gran actuación ofensiva en LaLiga. Barcelona goleó 5-1 a Deportivo en una nueva jornada de LaLiga EA Sports y volvió a mostrar su contundencia ofensiva.",
+   "puntos": [
+    "Barcelona goleó 5-1 a Deportivo con un triplete de Raphinha y una gran actuación ofensiva en LaLiga.",
+    "Barcelona goleó 5-1 a Deportivo en una nueva jornada de LaLiga EA Sports y volvió a mostrar su contundencia ofensiva.",
+    "El conjunto azulgrana encontró rápidamente el camino del gol y terminó imponiéndose con autoridad ante un rival que no pudo sostener el ritmo del partido."
+   ],
+   "datos": [
+    {
+     "v": "5-1",
+     "t": "marcador",
+     "c": "Goleada azulgrana y \"hat-trick\" de Raphinha: Barcelona venció 5-1 a Deportivo por LaLiga [VIDEO]."
+    },
+    {
+     "v": "1-0",
+     "t": "marcador",
+     "c": "…Yamal apareció para adelantar al Barcelona y poner el 1-0 en favor del cuadro visitante, que comenzó a manejar el…"
+    },
+    {
+     "v": "1-1",
+     "t": "marcador",
+     "c": "Pierre-Emerick Aubameyang fue el encargado de marcar el 1-1, resultado con el que el conjunto local consiguió…"
+    },
+    {
+     "v": "2-1",
+     "t": "marcador",
+     "c": "Dani Olmo convirtió a los 20 minutos y colocó nuevamente en ventaja al equipo azulgrana, que se fue al entretiempo ganando 2-1.."
+    },
+    {
+     "v": "3-1",
+     "t": "marcador",
+     "c": "El brasileño marcó el 3-1 y dejó a Barcelona con una ventaja importante, mientras…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-deportivo-la-coruna-en-vivo-a-que-hora-y-donde-ver-en-directo-fecha-14-laliga-2026-via-espn-disney-partidos-de-hoy-noticia-1720285"
+  },
+  {
+   "id": "5bb5cab088",
+   "sector": "deporte",
+   "titulo": "ADA Cajabamba vs Viargoca EN VIVO vía Bicolor+: juegan en Villa El Salvador la gran final de la Copa Perú 2026",
+   "resumen": "ADA Cajabamba vs Viargoca EN VIVO: sigue la transmisión del partido por la gran fina de la Copa Perú 2026.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/copa-peru/ada-cajabamba-vs-viargoca-en-vivo-a-que-hora-juegan-y-donde-la-gran-final-de-la-copa-peru-2026-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1720275",
+   "fecha": "2026-11-29T17:15:02Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/28/424542_1934042.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "ADA Cajabamba vs Viargoca EN VIVO: sigue la transmisión del partido por la gran fina de la Copa Perú 2026. ADA Cajabamba vs Viargoca FC EN VIVO y EN DIRECTO: se enfrentan este domingo 29 de noviembre por la gran final de la Copa Perú 2026 .",
+   "puntos": [
+    "ADA Cajabamba vs Viargoca EN VIVO: sigue la transmisión del partido por la gran fina de la Copa Perú 2026.",
+    "ADA Cajabamba vs Viargoca FC EN VIVO y EN DIRECTO: se enfrentan este domingo 29 de noviembre por la gran final de la Copa Perú 2026 .",
+    "El encuentro se disputará en el Estadio Hugo Sotil de Villa El Salvador, desde las 2:00 p.m. hora peruana, y será transmitido EN DIRECTO por Bicolor+ Premium."
+   ],
+   "datos": [
+    {
+     "v": "8-7",
+     "t": "marcador",
+     "c": "ADA Cajabamba llega a la gran final luego de vencer 8-7 por penales a Unión Minas Pamputa (luego de quedar 1-1)."
+    },
+    {
+     "v": "1-1",
+     "t": "marcador",
+     "c": "ADA Cajabamba llega a la gran final luego de vencer 8-7 por penales a Unión Minas Pamputa (luego de quedar 1-1)."
+    },
+    {
+     "v": "2-1",
+     "t": "marcador",
+     "c": "En tanto, Viargoca FC lo hace tras derrotar 2-1 a Sociedad Tiro 28.."
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "ADA Cajabamba vs Viargoca FC EN VIVO y EN DIRECTO: se enfrentan este domingo 29 de noviembre por la gran final de la Copa Perú 2026 ."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/copa-peru/ada-cajabamba-vs-viargoca-en-vivo-a-que-hora-juegan-y-donde-la-gran-final-de-la-copa-peru-2026-link-bicolor-youtube-gratis-partidos-de-hoy-noticia-1720275"
+  },
+  {
+   "id": "7cf00ddcf1",
+   "sector": "politica",
+   "titulo": "Perú y Alemania reafirman su relación estratégica en V Mecanismo de Consultas Políticas",
+   "resumen": "El viceministro de Relaciones Exteriores, embajador Eric Anderson, y el secretario de Estado del Ministerio Federal de Relaciones Exteriores de Alemania, Géza Andreas von Geyr, presidieron el 27 de noviembre, en el Palacio de Torre Tagle, el V Mecanismo de Consultas Políticas,…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-peru-y-alemania-reafirman-su-relacion-estrategica-v-mecanismo-consultas-politicas-1101887.aspx",
+   "fecha": "2026-11-29T17:14:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335671W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El viceministro de Relaciones Exteriores, embajador Eric Anderson, y el secretario de Estado del Ministerio Federal de Relaciones Exteriores de Alemania, Géza Andreas von Geyr, presidieron el 27 de noviembre, en el Palacio de Torre Tagle, el V Mecanismo de Consultas Políticas,…",
+   "puntos": [
+    "El viceministro de Relaciones Exteriores, embajador Eric Anderson, y el secretario de Estado del Ministerio Federal de Relaciones Exteriores de Alemania, Géza Andreas von Geyr, presidieron el 27 de noviembre, en el Palacio de Torre Tagle, el V Mecanismo de Consultas Políticas,…"
+   ],
+   "datos": [
+    {
+     "v": "27 de noviembre",
+     "t": "fecha",
+     "c": "…de Alemania, Géza Andreas von Geyr, presidieron el 27 de noviembre, en el Palacio de Torre Tagle, el V Mecanismo de Consultas…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-peru-y-alemania-reafirman-su-relacion-estrategica-v-mecanismo-consultas-politicas-1101887.aspx"
   },
   {
    "id": "da73c3ba98",
    "sector": "mundo",
-   "titulo": "En directo: España vota en unas elecciones que ponen en juego la continuidad de Pedro Sánchez",
-   "resumen": "España abrió este domingo 29 de noviembre los colegios electorales para unas elecciones generales anticipadas en las que están convocados 38,6 millones de ciudadanos para renovar el Congreso y el Senado y definir el rumbo del próximo Gobierno. Los últimos sondeos sitúan al…",
+   "titulo": "🔴 En directo: la participación en las elecciones de España alcanza un récord del 67,7 % a las 18:00 hora local",
+   "resumen": "",
    "fuente": "France 24 Español",
    "url": "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez",
-   "fecha": "2026-11-29T11:50:41Z",
+   "fecha": "2026-11-29T17:13:29Z",
    "tipo": "internacional",
    "genero": "noticia",
    "imagen": "https://s.france24.com/media/display/3344276a-ebea-11f1-89a4-174dac1c1bf0/w:1024/p:16x9/2026-11-29T114209Z-451596209-RC2KXOAS07ZF-RTRMADP-3-SPAIN-ELECTION.jpg",
@@ -313,6 +3101,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez",
    "sintesis": "España abrió este domingo 29 de noviembre los colegios electorales para unas elecciones generales anticipadas en las que están convocados 38,6 millones de ciudadanos para renovar el Congreso y el Senado… Primera modificación: 29/11/2026 - 12:50 Última modificación: 29/11/2026 - 12:51",
    "puntos": [
     "España abrió este domingo 29 de noviembre los colegios electorales para unas elecciones generales anticipadas en las que están convocados 38,6 millones de ciudadanos para renovar el Congreso y el Senado…",
@@ -336,248 +3125,80 @@ window.NOTICIAS = {
      "c": "España abrió este domingo 29 de noviembre los colegios electorales para unas elecciones generales…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez"
+   "acceso": "abierto"
   },
   {
-   "id": "b4b31f0657",
+   "id": "4cea1b91b4",
    "sector": "politica",
-   "titulo": "🔴 ¿Quién va ganando las elecciones generales 29N en España EN DIRECTO hoy? Resultados en vivo entre Pedro Sánchez y Alberto Núñez Feijóo",
-   "resumen": "¿Quién va ganando las elecciones de España 2026? Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
+   "titulo": "¡Golazo del 'Cyborg'! Erling Haaland anotó en el partidazo entre Manchester City vs Arsenal [VIDEO]",
+   "resumen": "Erling Haaland rompió la igualdad después de una buena jugada colectiva de Manchester City en duelo por la Premier League.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/ver-gol-manchester-city-erling-haaland-anoto-en-el-partidazo-ante-arsenal-noticia-1720400",
+   "fecha": "2026-11-29T17:05:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/511251_1934374.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Erling Haaland rompió la igualdad después de una buena jugada colectiva de Manchester City en duelo por la Premier League. Manchester City se adelantó en el marcador en el enfrentamiento ante Arsenal, correspondiente a la fecha 12 de la Premier League.",
+   "puntos": [
+    "Erling Haaland rompió la igualdad después de una buena jugada colectiva de Manchester City en duelo por la Premier League.",
+    "Manchester City se adelantó en el marcador en el enfrentamiento ante Arsenal, correspondiente a la fecha 12 de la Premier League.",
+    "El cuadro dirigido por Enzo Maresca abrió el marcador a través de Erling Haaland."
+   ],
+   "datos": [
+    {
+     "v": "1-0",
+     "t": "marcador",
+     "c": "…eludió a un rival y habilitó a Haaland, que anotó el 1-0 tras un remate colocado que dejó sin reacción al arquero…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/ver-gol-manchester-city-erling-haaland-anoto-en-el-partidazo-ante-arsenal-noticia-1720400"
+  },
+  {
+   "id": "ebff6d0ced",
+   "sector": "nino",
+   "titulo": "Inundaciones, lluvias y ríos desbordados golpean Ecuador",
+   "resumen": "Defensa ribereña o reubicación ante El Niño: qué zonas se protegen y cuáles se desocupan Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua…",
    "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/quien-va-ganando-las-elecciones-generales-29n-en-espana-2026-en-vivo-hoy-resultados-en-directo-pedro-sanchez-vs-alberto-nunez-feijoo-como-van-nnda-nnrt-noticia/",
-   "fecha": "2026-11-29T11:49:03Z",
+   "url": "https://gestion.pe/mundo/internacional/inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-previo-a-elecciones-noticia/",
+   "fecha": "2026-11-29T17:01:49Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/XYBCMCOVARCFPA3WPL2QR2S57M.jpg?auth=d344cd68af3d063dfa5fd778aea135203e804f4aacc70b3155832c7c80c57296&smart=true&width=2400&height=1620",
+   "imagen": "https://gestion.pe/resizer/v2/S53O27H2I5FOVMRYQ4XNX2Q6V4.jpg?auth=5a4d0a68eb603d74ffd19fcfe18292309e85251e77bfd0fd081d1e957a23e1f5&smart=true&width=900&height=600",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "¿Quién va ganando las elecciones de España 2026? Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
+   "sintesis": "Defensa ribereña o reubicación ante El Niño: qué zonas se protegen y cuáles se desocupan Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua…",
    "puntos": [
-    "¿Quién va ganando las elecciones de España 2026?",
-    "Consulta los resultados del 29N, los votos y escaños de Sánchez, Feijóo y sus rivales.",
-    "Noé Yactayo 29/11/2026 06H49 Respuestas Noé Yactayo 29/11/2026 06H49 Los españoles acuden a las urnas este domingo 29 de noviembre de 2026 para elegir a sus representantes en el Congreso y el Senado."
+    "Defensa ribereña o reubicación ante El Niño: qué zonas se protegen y cuáles se desocupan Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua…"
    ],
-   "datos": [
-    {
-     "v": "29 de noviembre de 2026",
-     "t": "fecha",
-     "c": "…06H49 Los españoles acuden a las urnas este domingo 29 de noviembre de 2026 para elegir a sus representantes en el Congreso y el…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/quien-va-ganando-las-elecciones-generales-29n-en-espana-2026-en-vivo-hoy-resultados-en-directo-pedro-sanchez-vs-alberto-nunez-feijoo-como-van-nnda-nnrt-noticia/"
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mundo/internacional/inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-previo-a-elecciones-noticia/"
   },
   {
-   "id": "fbeb340ac7",
-   "sector": "coyuntura",
-   "titulo": "Diciembre tendrá tres feriados: conoce qué días son y si habrá fin de semana largo",
-   "resumen": "Diciembre llega con tres feriados nacionales que permitirán compartir en familia y organizar actividades antes de terminar el año. ¿Qué días caerán? ¿Habrá fin de semana largo? ¿Qué beneficios recibirán quienes deban trabajar durante esas fechas?",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-diciembre-tendra-tres-feriados-conoce-dias-son-y-si-habra-fin-semana-largo-1100353.aspx",
-   "fecha": "2026-11-29T11:45:21Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2025/05/06/001167072W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Diciembre llega con tres feriados nacionales que permitirán compartir en familia y organizar actividades antes de terminar el año. ¿Qué beneficios recibirán quienes deban trabajar durante esas fechas?",
-   "puntos": [
-    "Diciembre llega con tres feriados nacionales que permitirán compartir en familia y organizar actividades antes de terminar el año.",
-    "¿Qué beneficios recibirán quienes deban trabajar durante esas fechas?"
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-diciembre-tendra-tres-feriados-conoce-dias-son-y-si-habra-fin-semana-largo-1100353.aspx"
-  },
-  {
-   "id": "233c1c948e",
-   "sector": "politica",
-   "titulo": "Pedro Sánchez vota en Madrid y pide una gran participación “por el futuro” de España",
-   "resumen": "Pedro Sánchez, presidente del Gobierno español, llamó a los ciudadanos a acudir masivamente a las urnas y aseguró percibir una “movilización histórica” en unos comicios anticipados que definirán el rumbo político del país durante los próximos cuatro años",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/espana/pedro-sanchez-vota-en-madrid-y-pide-una-gran-participacion-por-el-futuro-de-espana-elecciones-generales-2026-noticia/",
-   "fecha": "2026-11-29T11:38:32Z",
+   "id": "9650ed28b5",
+   "sector": "nino",
+   "titulo": "Piura bajo el agua: fotos y videos impactantes de la situación en el norte del Perú tras las lluvias por El Niño",
+   "resumen": "Los damnificados improvisan muros con ladrillos y suben sus pertenencias a pisos superiores para salvar sus muebles, mientras intentan desaguar habitaciones anegadas completamente solas ante la ausencia de cuadrillas municipales",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/11/29/piura-bajo-el-agua-fotos-y-videos-impactantes-de-la-situacion-en-el-norte-del-peru-tras-las-lluvias-por-el-nino/",
+   "fecha": "2026-11-29T17:01:29Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/QMY3YD3KT5EX3E5LGZ4ZMRFUGU.jpg?auth=069ff7903ff7197a48084fa172f0b2d941629766ba64c27cc7194acfdc88b87f&smart=true&width=6000&height=4480",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Pedro Sánchez, presidente del Gobierno español, llamó a los ciudadanos a acudir masivamente a las urnas y aseguró percibir una “movilización histórica” en unos comicios anticipados que definirán el rumbo político del país durante los próximos cuatro años El presidente del Gobierno español y candidato a la reelección, el socialista Pedro Sánchez , votó este domingo en Madrid para las elecciones generales y volvió a pedir una gran participación “por el futuro” de España.",
-   "puntos": [
-    "Pedro Sánchez, presidente del Gobierno español, llamó a los ciudadanos a acudir masivamente a las urnas y aseguró percibir una “movilización histórica” en unos comicios anticipados que definirán el rumbo político del país durante los próximos cuatro años",
-    "El presidente del Gobierno español y candidato a la reelección, el socialista Pedro Sánchez , votó este domingo en Madrid para las elecciones generales y volvió a pedir una gran participación “por el futuro” de España.",
-    "En declaraciones a los medios, el jefe del Ejecutivo subrayó que “hoy es el día en el que España va a decidir qué futuro quiere para los próximos cuatro años”, y recordó que, en democracia, “hay muchos poderes”, pero el mayor es el del voto."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/espana/pedro-sanchez-vota-en-madrid-y-pide-una-gran-participacion-por-el-futuro-de-espana-elecciones-generales-2026-noticia/"
-  },
-  {
-   "id": "6a4cd427d0",
-   "sector": "economia",
-   "titulo": "Precios de los alimentos: el haba verde, la lechuga americana y la zanahoria registraron las mayores alzas de la semana",
-   "resumen": "En total, 121 de los cerca de 200 alimentos de la canasta básica subieron de precio en el último mes. Mira aquí el resumen mensual del Observatorio de precios de alimentos de El Comercio.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/ecdata/canasta-basica-alza-de-precio-de-alimentos-haba-verde-lechuga-americana-y-zanahoria-fueron-sufrieron-las-mayores-subidas-observatorio-keiko-fujimori-noticia/",
-   "fecha": "2026-11-29T11:29:38Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/VI4HJEGUWNBSNJO3UW4TLF2Y7U.jpg?auth=7d03429c7a5105858826161ad1e6966541b0480d900597416ddc0cfd032eb665&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "En total, 121 de los cerca de 200 alimentos de la canasta básica subieron de precio en el último mes. Mira aquí el resumen mensual del Observatorio de precios de alimentos de El Comercio.",
-   "puntos": [
-    "En total, 121 de los cerca de 200 alimentos de la canasta básica subieron de precio en el último mes.",
-    "Mira aquí el resumen mensual del Observatorio de precios de alimentos de El Comercio.",
-    "Observatorio de precios de alimentos: revisa cuánto cuesta la canasta básica hoy en Lima Fenómeno El Niño: ¿qué hay detrás del alza del cacao, el café y el azúcar y a quién afecta?"
-   ],
-   "datos": [
-    {
-     "v": "S/ 1,4",
-     "t": "monto",
-     "c": "…primero duplicó su valor: el kilo pasó de costar S/ 1,4 a S/ 2,9 en mercados mayoristas."
-    },
-    {
-     "v": "S/ 2,9",
-     "t": "monto",
-     "c": "…primero duplicó su valor: el kilo pasó de costar S/ 1,4 a S/ 2,9 en mercados mayoristas."
-    },
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "La lechuga americana aumentó en 80% y la zanahoria en 68%.."
-    },
-    {
-     "v": "68%",
-     "t": "porcentaje",
-     "c": "La lechuga americana aumentó en 80% y la zanahoria en 68%.."
-    },
-    {
-     "v": "30 de octubre",
-     "t": "fecha",
-     "c": "…de cerca de 200 alimentos sufrieron un incremento entre el 30 de octubre y el 28 de noviembre.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/ecdata/canasta-basica-alza-de-precio-de-alimentos-haba-verde-lechuga-americana-y-zanahoria-fueron-sufrieron-las-mayores-subidas-observatorio-keiko-fujimori-noticia/"
-  },
-  {
-   "id": "542d1ff99e",
-   "sector": "politica",
-   "titulo": "La vivienda y la inmigración: las preocupaciones que definirán el voto de los españoles",
-   "resumen": "El presidente socialista Pedro Sánchez se somete nuevamente a las urnas para intentar, otra vez, mantenerse en el poder en unas elecciones que favorecen a sus rivales conservadores",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/espana/la-vivienda-y-la-inmigracion-las-preocupaciones-que-definiran-el-voto-de-los-espanoles-noticia/",
-   "fecha": "2026-11-29T11:20:50Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/ZJ4QXACMUZFQVPT2GPAM3NUFDM.jpg?auth=debcd80a461193c8e154b0c2ce93e67db6e180b62a9259f2342d7bc6c5158e07&smart=true&width=1200&height=628",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El presidente socialista Pedro Sánchez se somete nuevamente a las urnas para intentar, otra vez, mantenerse en el poder en unas elecciones que favorecen a sus rivales conservadores El 23 de setiembre la desalojaron del departamento que alquilaba y en el que había vivido con sus padres desde que tenía 17 años.",
-   "puntos": [
-    "El presidente socialista Pedro Sánchez se somete nuevamente a las urnas para intentar, otra vez, mantenerse en el poder en unas elecciones que favorecen a sus rivales conservadores",
-    "El 23 de setiembre la desalojaron del departamento que alquilaba y en el que había vivido con sus padres desde que tenía 17 años.",
-    "Dos semanas después, murió en un hospital y se convirtió en símbolo de una de las preocupaciones más acuciantes de los españoles: el acceso a la vivienda."
-   ],
-   "datos": [
-    {
-     "v": "31,4%",
-     "t": "porcentaje",
-     "c": "…partido de centro-derecha, va primero en las encuestas (31,4% según el promedio de “El País”), pero no con demasiada…"
-    },
-    {
-     "v": "29,1%",
-     "t": "porcentaje",
-     "c": "…País”), pero no con demasiada ventaja respecto al PSOE (29,1%) ."
-    },
-    {
-     "v": "18%",
-     "t": "porcentaje",
-     "c": "Según los sondeos, VOX tiene un 18% de apoyo y ya se ha convertido en el tercer partido más importante de España.."
-    },
-    {
-     "v": "87 años",
-     "t": "cantidad",
-     "c": "Maricarmen Abascal tenía 87 años."
-    },
-    {
-     "v": "17 años",
-     "t": "cantidad",
-     "c": "El 23 de setiembre la desalojaron del departamento que alquilaba y en el que había vivido con sus padres desde que tenía 17 años."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/espana/la-vivienda-y-la-inmigracion-las-preocupaciones-que-definiran-el-voto-de-los-espanoles-noticia/"
-  },
-  {
-   "id": "ee25e8dca3",
-   "sector": "coyuntura",
-   "titulo": "¿Corea del Sur entrará en la guerra contra Irán? Los límites de su apoyo militar a Estados Unidos",
-   "resumen": "La presión de Donald Trump y la advertencia de Irán colocan a Corea del Sur ante un delicado equilibrio: ampliar su apoyo a la seguridad marítima en el Medio Oriente sin involucrarse en una guerra que no quiere combatir, coinciden los analistas consultados por El Comercio",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/oriente-medio/corea-del-sur-y-la-guerra-en-iran-por-que-trump-presiona-a-seul-para-que-se-sume-a-una-coalicion-naval-en-el-estrecho-de-ormuz-estados-unidos-noticia/",
-   "fecha": "2026-11-29T11:19:18Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/IYICKCDNNREJ7DU2AB7UETK274.jpg?auth=2b07b9ba8b62f8c8a8e2afa9304d49dc542b41c8d23600add733408f6729425d&smart=true&width=2464&height=1542",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La presión de Donald Trump y la advertencia de Irán colocan a Corea del Sur ante un delicado equilibrio: ampliar su apoyo a la seguridad marítima en el Medio Oriente sin involucrarse en una guerra que no quiere combatir, coinciden los analistas consultados por El Comercio Solo para suscriptores ¿Corea del Sur entrará en la guerra contra Irán?",
-   "puntos": [
-    "La presión de Donald Trump y la advertencia de Irán colocan a Corea del Sur ante un delicado equilibrio: ampliar su apoyo a la seguridad marítima en el Medio Oriente sin involucrarse en una guerra que no quiere combatir, coinciden los analistas consultados por El Comercio",
-    "Solo para suscriptores ¿Corea del Sur entrará en la guerra contra Irán?",
-    "La presión de Donald Trump para que sus aliados participen en la protección del estrecho de Ormuz tiene a Corea del Sur ante un delicado dilema: cómo responder a las exigencias de Estados Unidos sin involucrarse directamente en la guerra contra Irán ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/oriente-medio/corea-del-sur-y-la-guerra-en-iran-por-que-trump-presiona-a-seul-para-que-se-sume-a-una-coalicion-naval-en-el-estrecho-de-ormuz-estados-unidos-noticia/"
-  },
-  {
-   "id": "c42ad0f5bd",
-   "sector": "economia",
-   "titulo": "DP World crece a ritmo de 10% en Callao y ya trabaja con MTC para ampliar la concesión",
-   "resumen": "DP World Callao, operador del Muelle Sur del puerto del Callao, proyecta cerrar este 2026 con un movimiento de 2.2 millones de contenedores, anotando así un crecimiento de 10% frente al periodo anterior. Su avance está vinculado con una mayor demanda de los servicios, mientras…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/dp-world-callao-ya-trabaja-con-mtc-y-apn-para-ampliar-la-concesion-carga-en-muelle-sur-crece-a-ritmo-de-10-noticia/",
-   "fecha": "2026-11-29T11:18:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/67CEKXQ6UNAZTMO4XGSAS7ZL5U.png?auth=a28072492d767bdb2cc130d5dc777dd007e090bfe573012a743c9a70868f0219&smart=true&width=1200&height=800",
+   "imagen": "https://www.infobae.com/resizer/v2/TEXX5SWSGRHX5FX25DX4WHCU4Y.jpg?auth=527c21271b12524f94fd025bc0fe1ba8e9012343b353376b106237d817d9e12c&smart=true&width=1920&height=1080",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -586,41 +3207,973 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "DP World Callao, operador del Muelle Sur del puerto del Callao, proyecta cerrar este 2026 con un movimiento de 2.2 millones de contenedores, anotando así un crecimiento de 10% frente al periodo anterior. Su avance está vinculado con una mayor demanda de los servicios, mientras impulsa una propuesta mejorada que apuesta por la ampliación de la concesión por 30 años adicionales.",
+   "sintesis": "Los damnificados improvisan muros con ladrillos y suben sus pertenencias a pisos superiores para salvar sus muebles, mientras intentan desaguar habitaciones anegadas completamente solas ante la ausencia de cuadrillas municipales Un reporte televisivo de Latina Noticias informa sobre el récord de precipitaciones registrado por el Senamhi en el norte de Perú.",
    "puntos": [
-    "DP World Callao, operador del Muelle Sur del puerto del Callao, proyecta cerrar este 2026 con un movimiento de 2.2 millones de contenedores, anotando así un crecimiento de 10% frente al periodo anterior.",
-    "Su avance está vinculado con una mayor demanda de los servicios, mientras impulsa una propuesta mejorada que apuesta por la ampliación de la concesión por 30 años adicionales.",
-    "“Va a ser otro año récord en movimiento de carga para DP World."
+    "Los damnificados improvisan muros con ladrillos y suben sus pertenencias a pisos superiores para salvar sus muebles, mientras intentan desaguar habitaciones anegadas completamente solas ante la ausencia de cuadrillas municipales",
+    "Un reporte televisivo de Latina Noticias informa sobre el récord de precipitaciones registrado por el Senamhi en el norte de Perú.",
+    "Las imágenes muestran calles anegadas, viviendas afectadas y motocicletas sumergidas en el agua acumulada en Piura."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/11/29/piura-bajo-el-agua-fotos-y-videos-impactantes-de-la-situacion-en-el-norte-del-peru-tras-las-lluvias-por-el-nino/"
+  },
+  {
+   "id": "d7ef74f72a",
+   "sector": "mundo",
+   "titulo": "El misterio de La Moraleja sigue sin resolverse: en busca de los votos de izquierdas en el barrio más rico de España",
+   "resumen": "Las largas colas, la pugna entre el PP y Vox y los gestos de complicidad de una minoría de votantes del PSOE marcan la jornada electoral en el Liceo Europeo",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html",
+   "fecha": "2026-11-29T16:58:26Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QMLE5EUJT5CE7CSIGTDGEDJSRM.jpg?auth=86b0f81074dbb974e596af00f04b22d06dffcccfb5438aced44e077e5f290c2d",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Las largas colas, la pugna entre el PP y Vox y los gestos de complicidad de una minoría de votantes del PSOE marcan la jornada electoral en el Liceo Europeo",
+   "puntos": [
+    "Las largas colas, la pugna entre el PP y Vox y los gestos de complicidad de una minoría de votantes del PSOE marcan la jornada electoral en el Liceo Europeo"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "31bba99258",
+   "sector": "nino",
+   "titulo": "Continúa la distribución de ayuda para las familias damnificadas por las lluvias en Piura",
+   "resumen": "El Gobierno Regional de Piura, junto al Comité de Damas, llevó ayuda a las familias damnificadas por las intensas lluvias producto del Fenómeno El Niño.Entre las zonas vulnerables a las apoyan se encuentran a UPIS San Antonio y en Villa La Luna del Norte, Ejidos de Huan,…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-continua-distribucion-ayuda-para-las-familias-damnificadas-las-lluvias-piura-1101893.aspx",
+   "fecha": "2026-11-29T16:58:23Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335707W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Gobierno Regional de Piura, junto al Comité de Damas, llevó ayuda a las familias damnificadas por las intensas lluvias producto del Fenómeno El Niño.Entre las zonas vulnerables a las apoyan se encuentran a UPIS San Antonio y en Villa La Luna del Norte, Ejidos de Huan,…",
+   "puntos": [
+    "El Gobierno Regional de Piura, junto al Comité de Damas, llevó ayuda a las familias damnificadas por las intensas lluvias producto del Fenómeno El Niño.Entre las zonas vulnerables a las apoyan se encuentran a UPIS San Antonio y en Villa La Luna del Norte, Ejidos de Huan,…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-continua-distribucion-ayuda-para-las-familias-damnificadas-las-lluvias-piura-1101893.aspx"
+  },
+  {
+   "id": "b202141406",
+   "sector": "economia",
+   "titulo": "Perú será sede del XV Encuentro Empresarial Andino con enfoque en bienestar y salud",
+   "resumen": "La Secretaría General de la Comunidad Andina y la Comisión de Promoción del Perú para la Exportación y el Turismo (Promperú) presentaron la XV edición del Encuentro Empresarial Andino, la cual se realizará el 16 y 17 de junio de 2027 en la ciudad de Lima, con enfoque en los…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-peru-sera-sede-del-xv-encuentro-empresarial-andino-enfoque-bienestar-y-salud-1101894.aspx",
+   "fecha": "2026-11-29T16:58:02Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/29/001335687W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La Secretaría General de la Comunidad Andina y la Comisión de Promoción del Perú para la Exportación y el Turismo (Promperú) presentaron la XV edición del Encuentro Empresarial Andino, la cual se realizará el 16 y 17 de junio de 2027 en la ciudad de Lima, con enfoque en los…",
+   "puntos": [
+    "La Secretaría General de la Comunidad Andina y la Comisión de Promoción del Perú para la Exportación y el Turismo (Promperú) presentaron la XV edición del Encuentro Empresarial Andino, la cual se realizará el 16 y 17 de junio de 2027 en la ciudad de Lima, con enfoque en los…"
    ],
    "datos": [
     {
-     "v": "US$ 1,300 millones",
+     "v": "17 de junio de 2027",
+     "t": "fecha",
+     "c": "…Encuentro Empresarial Andino, la cual se realizará el 16 y 17 de junio de 2027 en la ciudad de Lima, con enfoque en los…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-peru-sera-sede-del-xv-encuentro-empresarial-andino-enfoque-bienestar-y-salud-1101894.aspx"
+  },
+  {
+   "id": "4e03f94c8e",
+   "sector": "deporte",
+   "titulo": "A qué hora juega Universitario vs Sport Huancayo HOY: partido por semifinal ida de la Liga 1 2026",
+   "resumen": "El primer encuentro de la serie tendrá lugar en el IPD de Huancayo, donde solo estará habilitada una tribuna para los hinchas del ‘rojo matador’. Ambos clubes buscarán sacar ventaja de cara al choque de vuelta. Revisa la programación y todos los detalles del duelo",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/11/29/a-que-hora-juega-universitario-vs-sport-huancayo-hoy-partido-semifinal-ida-liga-1-2026-horario/",
+   "fecha": "2026-11-29T16:58:01Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/IWBRK746OBCP3CXMDA4SZM5OQE.jpg?auth=5e7bb8f6a4290c74c9dbf1e50b17af87e00cf243aa26ce1c9bb9ea329c8e44e3&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/a-que-hora-juega-universitario-vs-sport-huancayo-hoy-partido-semifinal-ida-liga-1-2026-horario/",
+   "sintesis": "El estadio IPD de Huancayo, con solo una tribuna habilitada y aficionados locales, acogerá el duelo inicial de la llave entre capitalinos y huancaínos que definirá al finalista del torneo nacional Universitario visitará a Sport Huancayo por la semifinal ida de la Liga 1 2026.",
+   "puntos": [
+    "El estadio IPD de Huancayo, con solo una tribuna habilitada y aficionados locales, acogerá el duelo inicial de la llave entre capitalinos y huancaínos que definirá al finalista del torneo nacional",
+    "Universitario visitará a Sport Huancayo por la semifinal ida de la Liga 1 2026.",
+    "EST Guardar Hoy, domingo 29 de noviembre, Universitario y Sport Huancayo abrirán la primera semifinal nacional de la Liga 1 2026 en un encuentro que llega apenas una semana después de la goleada que consagró al cuadro huancaíno como ganador del Torneo Clausura."
+   ],
+   "datos": [
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "EST Guardar Hoy, domingo 29 de noviembre, Universitario y Sport Huancayo abrirán la primera…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "e33cc0b8d1",
+   "sector": "ia",
+   "titulo": "Apple desarrolla su propio agente de IA para competir con OpenAI y Anthropic",
+   "resumen": "",
+   "fuente": "Bitfinanzas",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUFpc3U1NERCOHlnRmo0WDRUMDAxRUg2MFZvU1dWdEVZdGgzVHVXYXpzaU1wWENCNTgxaXFnTG9uTGluQjFiQTc2QmxfVVRxNC1RcVlSQ0thaVVBLUNjZkdxVTBIQ3IxV3E2RXM1bTg2U3h0M0xZc2VXbmJMTGtDT2xpOA?oc=5",
+   "fecha": "2026-11-29T16:57:15Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media-bitfinanzas-com.s3.amazonaws.com/wp-content/uploads/2026/10/Apple-y-la-irrupcion-de-los-agentes-de-IA.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://bitfinanzas.com/tecnologia-software-inteligencia-aapl-meta-ant-googl/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "856356bb5b",
+   "sector": "politica",
+   "titulo": "Las deudas de Pandia: ingresos millonarios y obligaciones por más de S/ 10 millones de candidato regional Puno (VIDEO)",
+   "resumen": "Aunque Pandia declaró ingresos por 21 millones de soles durante 2025, sus deudas y antecedentes empresariales abren interrogantes sobre su situación financiera",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/11/las-deudas-de-pandia-ingresos-millonarios-y-obligaciones-por-mas-de-s-10-millones-de-candidato-regional-puno-video/",
+   "fecha": "2026-11-29T16:52:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/1795915083_hqdefault.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Eduardo Quispe Pandia se perfila como favorito en segunda vuelta regional de Puno, pero sus deudas bancarias, procesos judiciales Según información crediticia y judicial, sus obligaciones superarían los diez millones de soles, incluyendo deudas con BBVA y demandas por incumplimientos de pago.",
+   "puntos": [
+    "Eduardo Quispe Pandia se perfila como favorito en segunda vuelta regional de Puno, pero sus deudas bancarias, procesos judiciales",
+    "Según información crediticia y judicial, sus obligaciones superarían los diez millones de soles, incluyendo deudas con BBVA y demandas por incumplimientos de pago.",
+    "Su esposa y socia, Ana Nelly Cusilayme Sacachipana, también registra protestos millonarios, mientras empresas vinculadas a ambos presentan indicadores de problemas para cumplir sus obligaciones financieras."
+   ],
+   "datos": [
+    {
+     "v": "S/ 10 millones",
      "t": "monto",
-     "c": "…sujeta a un plan de inversiones que supera los US$ 1,300 millones."
+     "c": "Las deudas de Pandia: ingresos millonarios y obligaciones por más de S/ 10 millones de candidato regional Puno (VIDEO)."
     },
     {
-     "v": "10%",
-     "t": "porcentaje",
-     "c": "DP World crece a ritmo de 10% en Callao y ya trabaja con MTC para ampliar la concesión."
-    },
-    {
-     "v": "5%",
-     "t": "porcentaje",
-     "c": "De cara al 2027, la empresa estima que el crecimiento anual no sería menor al 5%, considerando el buen panorama del año pasado."
-    },
-    {
-     "v": "8%",
-     "t": "porcentaje",
-     "c": "…destacó que el año pasado el movimiento de carga creció 8% y este 2026 se mantiene en la misma tendencia con…"
-    },
-    {
-     "v": "2.2 millones de contenedores",
+     "v": "10 millones de candidato",
      "t": "escala",
-     "c": "…del Callao, proyecta cerrar este 2026 con un movimiento de 2.2 millones de contenedores, anotando así un crecimiento de 10% frente al periodo…"
+     "c": "Las deudas de Pandia: ingresos millonarios y obligaciones por más de S/ 10 millones de candidato regional Puno (VIDEO)."
+    },
+    {
+     "v": "21 millones de soles",
+     "t": "escala",
+     "c": "…regional Puno (VIDEO) Aunque Pandia declaró ingresos por 21 millones de soles durante 2025, sus deudas y antecedentes empresariales…"
     }
    ],
    "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/empresas/dp-world-callao-ya-trabaja-con-mtc-y-apn-para-ampliar-la-concesion-carga-en-muelle-sur-crece-a-ritmo-de-10-noticia/"
+   "url_medio": "https://elbuho.pe/2026/11/las-deudas-de-pandia-ingresos-millonarios-y-obligaciones-por-mas-de-s-10-millones-de-candidato-regional-puno-video/"
+  },
+  {
+   "id": "595dc8f9e2",
+   "sector": "economia",
+   "titulo": "Quién era el jorobado que trabajó en Notre-Dame: la investigación que inspira la película “Quasimodo, el alma de París”",
+   "resumen": "Netflix asegura que la película francesa “Quasimodo, el alma de París” parte de un diario del siglo XIX. Revisamos el hallazgo en archivos británicos que inspiró la producción y lo que se inventó para la pantalla.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/tendencias-mix/quien-era-el-jorobado-que-trabajo-en-notre-dame-la-investigacion-que-inspira-la-pelicula-quasimodo-el-alma-de-paris-nnda-nnlt-noticia/",
+   "fecha": "2026-11-29T16:34:23Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/JHIE6F2URVGL3DVBOQM4IYZHZA.jpg?auth=933ea45f6848631aaa5a6fe5796bcc02c04512ffa4718cbb680885b33e04b503&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Netflix asegura que la película francesa “Quasimodo, el alma de París” parte de un diario del siglo XIX. Revisamos el hallazgo en archivos británicos que inspiró la producción y lo que se inventó para la pantalla.",
+   "puntos": [
+    "Netflix asegura que la película francesa “Quasimodo, el alma de París” parte de un diario del siglo XIX.",
+    "Revisamos el hallazgo en archivos británicos que inspiró la producción y lo que se inventó para la pantalla.",
+    "Pocos personajes de la literatura han tenido tantas reencarnaciones como el jorobado de Notre-Dame ."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/tendencias-mix/quien-era-el-jorobado-que-trabajo-en-notre-dame-la-investigacion-que-inspira-la-pelicula-quasimodo-el-alma-de-paris-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "959764230f",
+   "sector": "politica",
+   "titulo": "Participación récord en España en unas elecciones cruciales para Pedro Sánchez",
+   "resumen": "En un país donde uno de cada cinco habitantes nació en el extranjero, Vox ha vinculado la migración a la inseguridad, la crisis de la vivienda y la presión sobre los servicios públicos. El partido aboga por un plan de “remigración”, para expulsar a los extranjeros en situación…",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mundo/espana/participacion-record-en-espana-en-unas-elecciones-cruciales-para-pedro-sanchez-noticia/",
+   "fecha": "2026-11-29T16:33:59Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/DZNPLU3CK5EL5EK6OMXSYF4YW4.jpg?auth=99f4cac78646e4a1ddf3633d06b2468b72f1ea41dc8052555284e9de71122d7f&smart=true&width=6000&height=4000",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En un país donde uno de cada cinco habitantes nació en el extranjero, Vox ha vinculado la migración a la inseguridad, la crisis de la vivienda y la presión sobre los servicios públicos. El partido aboga por un plan de “remigración”, para expulsar a los extranjeros en situación…",
+   "puntos": [
+    "En un país donde uno de cada cinco habitantes nació en el extranjero, Vox ha vinculado la migración a la inseguridad, la crisis de la vivienda y la presión sobre los servicios públicos.",
+    "El partido aboga por un plan de “remigración”, para expulsar a los extranjeros en situación…"
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mundo/espana/participacion-record-en-espana-en-unas-elecciones-cruciales-para-pedro-sanchez-noticia/"
+  },
+  {
+   "id": "1e879dc13b",
+   "sector": "nino",
+   "titulo": "¿El Niño “marchita” la floricultura? 3 golpes y datos desfasados que agravan el impacto",
+   "resumen": "El Fenómeno El Niño puede alterar la floricultura en Perú. Conoce cómo los cambios de temperatura afectan el cultivo y la producción de flores.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/el-nino-marchita-a-la-floricultura-en-peru-3-golpes-y-datos-desfasados-que-agravan-el-impacto-noticia/",
+   "fecha": "2026-11-29T16:26:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/7AMMZDQADBE7ZOKH5DWJYY5O6M.jpg?auth=b4bb2fb665b5fef8b12f98a8265dedd8e92b292461156cdfc1e61aa06f8301ec&smart=true&width=4096&height=2731",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Fenómeno El Niño puede alterar la floricultura en Perú. Conoce cómo los cambios de temperatura afectan el cultivo y la producción de flores.",
+   "puntos": [
+    "El Fenómeno El Niño puede alterar la floricultura en Perú.",
+    "Conoce cómo los cambios de temperatura afectan el cultivo y la producción de flores.",
+    "Que una flor llegue en sus mejores condiciones al mercado depende también de cómo se comporte el clima."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/el-nino-marchita-a-la-floricultura-en-peru-3-golpes-y-datos-desfasados-que-agravan-el-impacto-noticia/"
+  },
+  {
+   "id": "b4bff8a502",
+   "sector": "mundo",
+   "titulo": "Indios cubren déficit de mano de obra en Alemania, pero enfrentan riesgos",
+   "resumen": "El número de ciudadanos indios que trabajan en Alemania ha crecido en los últimos años. Sin embargo, para muchos el mercado laboral alemán sigue siendo un desafío y otros han sido víctimas de estafas.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/indios-cubren-déficit-de-mano-de-obra-en-alemania-pero-enfrentan-riesgos/a-80090700?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T16:19:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/66159919_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El número de ciudadanos indios que trabajan en Alemania ha crecido en los últimos años. Sin embargo, para muchos el mercado laboral alemán sigue siendo un desafío y otros han sido víctimas de estafas.",
+   "puntos": [
+    "El número de ciudadanos indios que trabajan en Alemania ha crecido en los últimos años.",
+    "Sin embargo, para muchos el mercado laboral alemán sigue siendo un desafío y otros han sido víctimas de estafas.",
+    "Este joven de 25 años originario de Haryana, en el norte de la India , decidió ponerse en contacto con la agencia para buscar oportunidades fuera de su país."
+   ],
+   "datos": [
+    {
+     "v": "25 años",
+     "t": "cantidad",
+     "c": "Este joven de 25 años originario de Haryana, en el norte de la India , decidió…"
+    },
+    {
+     "v": "140.000 personas",
+     "t": "cantidad",
+     "c": "…por siete en la última década, hasta superar las 140.000 personas, muchas de las cuales trabajan en empresas de tecnología y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/indios-cubren-d%C3%A9ficit-de-mano-de-obra-en-alemania-pero-enfrentan-riesgos/a-80090700"
+  },
+  {
+   "id": "573f884505",
+   "sector": "mundo",
+   "titulo": "Informe desde Madrid: así avanza la decisiva jornada electoral en España",
+   "resumen": "La jornada electoral en España avanza con normalidad con una cifra de participación que ya supera a la registrada en las generales de 2023. Los principales candidatos ya ejercieron su derecho al voto y han hecho llamados para que la ciudadanía vaya a las urnas. Nuestra…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20261129-informe-desde-madrid-as%C3%AD-avanza-la-decisiva-jornada-electoral-en-espa%C3%B1a",
+   "fecha": "2026-11-29T15:45:17Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/037abe32-ec07-11f1-aa69-81bc2b1dcd65/w:1024/p:16x9/ES-20261129-070156-070556-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La jornada electoral en España avanza con normalidad con una cifra de participación que ya supera a la registrada en las generales de 2023. Los principales candidatos ya ejercieron su derecho al voto…",
+   "puntos": [
+    "La jornada electoral en España avanza con normalidad con una cifra de participación que ya supera a la registrada en las generales de 2023.",
+    "Los principales candidatos ya ejercieron su derecho al voto…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20261129-informe-desde-madrid-as%C3%AD-avanza-la-decisiva-jornada-electoral-en-espa%C3%B1a"
+  },
+  {
+   "id": "2247ed87b0",
+   "sector": "mundo",
+   "titulo": "El antiguo carcelero de Lula publica sus confidencias en prisión y desata una polémica",
+   "resumen": "Un agente de la Policía Federal que estuvo a cargo de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones privadas, críticas a jueces y episodios de la vida íntima de Lula. La publicación ha abierto un…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261129-el-antiguo-carcelero-de-lula-publica-sus-confidencias-en-prisi%C3%B3n-y-desata-una-pol%C3%A9mica",
+   "fecha": "2026-11-29T15:36:06Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/bb622f6c-da05-11f1-b04c-1beafce15fea/w:1024/p:16x9/8d3b109529ca0afc50b8722da78f2c89fc86b5be.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Un agente de la Policía Federal que estuvo a cargo de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones privadas, críticas a… La publicación ha abierto un debate sobre los límites éticos de divulgar las confidencias de una persona bajo custodia.",
+   "puntos": [
+    "Un agente de la Policía Federal que estuvo a cargo de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones privadas, críticas a…",
+    "La publicación ha abierto un debate sobre los límites éticos de divulgar las confidencias de una persona bajo custodia.",
+    "Primera modificación: 29/11/2026 - 16:36 Última modificación: 29/11/2026 - 16:36"
+   ],
+   "datos": [
+    {
+     "v": "580 días",
+     "t": "cantidad",
+     "c": "…de la custodia del actual presidente de Brasil durante sus 580 días de reclusión en Curitiba recoge en un libro conversaciones…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261129-el-antiguo-carcelero-de-lula-publica-sus-confidencias-en-prisi%C3%B3n-y-desata-una-pol%C3%A9mica"
+  },
+  {
+   "id": "d693cc3d5b",
+   "sector": "deporte",
+   "titulo": "Sport Huancayo vs Universitario EN DIRECTO: sigue la transmisión de la semifinal de ida de la Liga 1 2026",
+   "resumen": "Sport Huancayo vs Universitario se enfrentarán este domingo en el Estadio IPD de Huancayo por las semifinales del torneo nacional.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/descentralizado/sport-huancayo-vs-universitario-en-directo-sigue-la-transmision-de-la-semifinal-de-ida-de-la-liga-1-2026-live-3736",
+   "fecha": "2026-11-29T15:28:25Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/11/29/evtno-u-hauncao_1934395.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Sport Huancayo vs Universitario se enfrentarán este domingo en el Estadio IPD de Huancayo por las semifinales del torneo nacional. Ahora Hace 6 minutos El probable once de Universitario sería con: Miguel Vargas; Caín Fara, Williams Riveros, Anderson Santamaría; Jorge Murrugarra, Jairo Concha, Héctor Fertoli, Andy Polo, Jorge Abdiel Gutiérrez; Edison Flores y Alex Valera.",
+   "puntos": [
+    "Sport Huancayo vs Universitario se enfrentarán este domingo en el Estadio IPD de Huancayo por las semifinales del torneo nacional.",
+    "Ahora Hace 6 minutos El probable once de Universitario sería con: Miguel Vargas; Caín Fara, Williams Riveros, Anderson Santamaría; Jorge Murrugarra, Jairo Concha, Héctor Fertoli, Andy Polo, Jorge Abdiel Gutiérrez; Edison Flores y Alex Valera.",
+    "El probable equipo de Sport Huancayo sería con : Ángel Zamudio; Jean Franco Falconí, Marcelo Gaona, Hugo Angeles, Yonatan Murillo; Javier Sanguinetti, Ricardo Salcedo, Diego Carabaño; Piero Magallanes, Nahuel Luján y Daniel Porozo."
+   ],
+   "datos": [
+    {
+     "v": "4-1",
+     "t": "marcador",
+     "c": "Allí, el 'Rojo Matador' se impuso con un 4-1 a su favor.."
+    },
+    {
+     "v": "29 de noviembre",
+     "t": "fecha",
+     "c": "El partido está programado para el domingo 29 de noviembre en el Estadio IPD Huancayo."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/descentralizado/sport-huancayo-vs-universitario-en-directo-sigue-la-transmision-de-la-semifinal-de-ida-de-la-liga-1-2026-live-3736"
+  },
+  {
+   "id": "96bc504afb",
+   "sector": "mundo",
+   "titulo": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
+   "resumen": "La mayoría absoluta está en 176. El PP parte de 137; el PSOE, de 121. Vox doblaría sus escaños llegando a 66. Frente Amplio aspira al 10%. Podemos y SALF necesitan un 3% en Madrid",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/diez-numeros-para-seguir-el-escrutinio-de-las-elecciones-de-este-29-n.html",
+   "fecha": "2026-11-29T15:14:08Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/RLYLCTVIBVFEVLW6HROVIL247Q.jpg?auth=54a47c34f49bc6a15a3ec387a012af28805f6678d88195f8f78968f90d31ccae",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Podemos y SALF necesitan un 3% en Madrid",
+   "puntos": [
+    "Podemos y SALF necesitan un 3% en Madrid"
+   ],
+   "datos": [
+    {
+     "v": "10%",
+     "t": "porcentaje",
+     "c": "Frente Amplio aspira al 10%."
+    },
+    {
+     "v": "3%",
+     "t": "porcentaje",
+     "c": "Podemos y SALF necesitan un 3% en Madrid"
+    }
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "dd0abb4217",
+   "sector": "investigacion",
+   "titulo": "Inteligencia limitada: DINI tuvo nueve jefes en cinco años y un presupuesto de S/100 millones",
+   "resumen": "",
+   "fuente": "OjoPúblico",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX01rZlZ0WldRWXNWMWdhckFBd3pCWnFlQUtKT1R6S0ZNWkV2S1ZIa2wxMHJxRTZzaWFlcnp6cnNTMFNOSGgwQmdtbUZ0ZTVuZkNzU21fbEduNVZmNTNZTmdXQVpFLU1CeVc1S3YxTFBIRzFXbURwRkd2LVJabGJtc2RFOGlpSFBPYUlnOWtiR2JtZDVCXy1n?oc=5",
+   "fecha": "2026-11-29T15:13:16Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/PROTESTA%20POR%20DETENCI%C3%93N%20DE%20BRENDA%20JAH%20Y%20PEDRO%20MO%20-%20FOTO%20DE%20FABRIZIO%20RAMOS%20OJOPUBLICO.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://ojo-publico.com/politica/dini-tuvo-nueve-jefes-cinco-anos-y-un-presupuesto-duplicado",
+   "datos": [
+    {
+     "v": "S/100 millones",
+     "t": "monto",
+     "c": "Inteligencia limitada: DINI tuvo nueve jefes en cinco años y un presupuesto de S/100 millones."
+    }
+   ],
+   "acceso": "restringido"
+  },
+  {
+   "id": "9e022f10ac",
+   "sector": "mundo",
+   "titulo": "Oído en colegios electorales: “Primero, votar. Segundo, misa. Tercero, El Corte Inglés”",
+   "resumen": "Crónica de una mañana en tres colegios electorales de Madrid",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/oido-en-colegios-electorales-primero-votar-segundo-misa-tercero-el-corte-ingles.html",
+   "fecha": "2026-11-29T15:06:16Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YETOBLOJMJAMBMOZGCXL5CA2CE.jpg?auth=6e779818f29b8ed7e78f4c83446e5c2cc81fd2b2f0f7ceee139e3b58fa5344b3",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Crónica de una mañana en tres colegios electorales de Madrid",
+   "puntos": [
+    "Crónica de una mañana en tres colegios electorales de Madrid"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "fb01c1126e",
+   "sector": "mundo",
+   "titulo": "Margaret Atwood se une a la lucha contra la construcción de una “torre de sushi para pájaros” en una isla canadiense",
+   "resumen": "Una enorme estructura en la isla Pelee, una escala vital para las aves migratorias, transmitiría datos del mercado de valores fracciones de segundo más rápido. La aclamada escritora y conservacionista Margaret Atwood se ha unido a miles de personas que se oponen a los planes de comunicaciones de 183 metros (600 pies)...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+   "fecha": "2026-11-29T15:00:12Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/1103_587_4206_3365/master/4206.jpg?width=140&quality=85&auto=format&fit=max&s=e54fd38a925b6f0a5b42412d3434f814",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+   "traducido": true,
+   "sintesis": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds.",
+   "puntos": [
+    "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster",
+    "The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds.",
+    "The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+  },
+  {
+   "id": "91fabe0878",
+   "sector": "mundo",
+   "titulo": "El brote de ébola en la República Democrática del Congo deja más de 6.000 muertos",
+   "resumen": "La epidemia ya es la segunda más mortífera de la historia. Hay 1.160 personas hospitalizadas o en aislamiento y 3.387 se han recuperado de la enfermedad.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/el-brote-de-ébola-en-la-república-democrática-del-congo-deja-más-de-6-000-muertos/a-80090780?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T14:51:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/79742779_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La epidemia ya es la segunda más mortífera de la historia. Hay 1.160 personas hospitalizadas o en aislamiento y 3.387 se han recuperado de la enfermedad.",
+   "puntos": [
+    "La epidemia ya es la segunda más mortífera de la historia.",
+    "Hay 1.160 personas hospitalizadas o en aislamiento y 3.387 se han recuperado de la enfermedad.",
+    "Según el último informe publicado por el Instituto Nacional de Salud Pública (INSP) de la RDC, con datos recabados hasta el 27 de noviembre, se han registrado un total de 12.254 infecciones confirmadas, incluidas 6.025 personas fallecidas."
+   ],
+   "datos": [
+    {
+     "v": "49,2 %",
+     "t": "porcentaje",
+     "c": "…a nivel global, cuenta con una tasa de letalidad del 49,2 %, y la tasa de seguimiento de contactos se sitúa en un 77,6…"
+    },
+    {
+     "v": "77,6 %",
+     "t": "porcentaje",
+     "c": "…%, y la tasa de seguimiento de contactos se sitúa en un 77,6 %.."
+    },
+    {
+     "v": "67,1 %",
+     "t": "porcentaje",
+     "c": "…siendo el epicentro de la epidemia, concentrando el 67,1 % de los casos confirmados totales y el 41 % de los nuevos…"
+    },
+    {
+     "v": "41 %",
+     "t": "porcentaje",
+     "c": "…el 67,1 % de los casos confirmados totales y el 41 % de los nuevos casos notificados\", afirmó el INSP, que…"
+    },
+    {
+     "v": "1.160 personas",
+     "t": "cantidad",
+     "c": "Hay 1.160 personas hospitalizadas o en aislamiento y 3.387 se han recuperado de la enfermedad.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/el-brote-de-%C3%A9bola-en-la-rep%C3%BAblica-democr%C3%A1tica-del-congo-deja-m%C3%A1s-de-6000-muertos/a-80090780"
+  },
+  {
+   "id": "e747ace286",
+   "sector": "mundo",
+   "titulo": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+   "resumen": "La jornada electoral ha dejado momentos virales como la broma del presidente de mesa a Feijóo o los olvidos del DNI de Mónica García y Ada Colau",
+   "fuente": "El País América",
+   "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+   "fecha": "2026-11-29T14:32:24Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TVSXHT5NE5A5TISSCDCCXEPGJQ.jpg?auth=9b01dd15d3a6b5417e0938320af319979af8b5f1f788b5825fc3ea942e173959",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La jornada electoral ha dejado momentos virales como la broma del presidente de mesa a Feijóo o los olvidos del DNI de Mónica García y Ada Colau",
+   "puntos": [
+    "La jornada electoral ha dejado momentos virales como la broma del presidente de mesa a Feijóo o los olvidos del DNI de Mónica García y Ada Colau"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "5f941a664b",
+   "sector": "mundo",
+   "titulo": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
+   "resumen": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T14:05:05Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/409a/live/a5ac9400-ebfd-11f1-9a9c-b783be4dd39d.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o",
+   "sintesis": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia. En un discurso pronunciado en un cuadrilátero de lucha libre en la isla de Tenerife en el marco de su campaña electoral de cara a las elecciones generales del domingo, el presidente del gobierno español, el socialista Pedro Sánchez, advirtió a los presentes sobre la proliferación de gobiernos de derecha.",
+   "puntos": [
+    "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
+    "En un discurso pronunciado en un cuadrilátero de lucha libre en la isla de Tenerife en el marco de su campaña electoral de cara a las elecciones generales del domingo, el presidente del gobierno español, el socialista Pedro Sánchez, advirtió a los presentes sobre la proliferación de gobiernos de derecha.",
+    "\"¿Qué bien le ha hecho el presidente (Donald) Trump a Estados Unidos y, por extensión, al mundo?"
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "edd9e03f99",
+   "sector": "economia",
+   "titulo": "Descentralización: energía cara e infraestructura deficiente frenan las inversiones en las regiones",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY1BsQjh1OGN4cUpNWi1YQWticzRyRDNaeHgwZzlKeVc0YXdwbGNYTlVCdUV1Rlh1UG9yOTAxV0s4LU1CeDJ6LWpfdC1NWVhENjhzZldlQXUxZ1ZoaWRoRlgyZVpic0N1SHg4VDhFdlZsbEtPZzNTcDk4RHVXOXFiejV6a0x6MHp1WjJTdC1OVzZ5Z3hWcUtidkxNZmhoLVpqdUgwbkpfdUlwS3FmWHRDUzJOU0dZNFo2U2xNRDd5Uy0yNHl0VHFGRkt5eHlwcnB1cWU2Wld6MDNRcjdsaXFwYjhOV2xFUmNXYlFB0gHwAUFVX3lxTE1NQ1p1STVVbUVfbG5DZnpzaG1WSmpNR1hUT0oyUjFrVXJDZWVOVElKRDVJcFFZTE5qZmw3WDR2cUtXX2VjaTVaaFExMlNPQ2RoTC1ZLWtlTDZaS2I1a2JQbV9PcFRQS2gyUkVINFZrSUt2MW9oOEphQkhub29nNnluZUh5NWVMS1dsUHZ3eDlKSHd5dVRWZXlwbHFNbFhzVzl4SkVTczhjVG5MRl9IanhJbFFGelQ4eW1OMFFxUVZUVXlWSC1DVlluNGJvQWs5LXZJbGg1OHNDaU9RdU8xU0huLXRwZlVpZHc5RUNNS2dkNA?oc=5",
+   "fecha": "2026-11-29T13:58:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "imagen_intentos": 1,
+   "url_medio": "https://larepublica.pe/economia/2026/11/29/descentralizacion-energia-cara-e-infraestructura-deficiente-frenan-las-inversiones-en-las-regiones-hnews-2142531",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "e506849f15",
+   "sector": "mundo",
+   "titulo": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+   "resumen": "La participación a las 18.00 ha superado el 68%. Mostramos cómo votó cada lugar en 2023 y en 2019 y cuánta gente ha votado hasta ahora",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+   "fecha": "2026-11-29T13:46:42Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/AIZSTXQLOFHADMFFAINJDMXDZY.png?auth=3785ffc755ebdcaad437f9f8a95204f791206b66dc64930f2de8ec86c0532803&width=1200",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La participación a las 18.00 ha superado el 68%. Mostramos cómo votó cada lugar en 2023 y en 2019 y cuánta gente ha votado hasta ahora",
+   "puntos": [
+    "La participación a las 18.00 ha superado el 68%.",
+    "Mostramos cómo votó cada lugar en 2023 y en 2019 y cuánta gente ha votado hasta ahora"
+   ],
+   "datos": [
+    {
+     "v": "68%",
+     "t": "porcentaje",
+     "c": "La participación a las 18.00 ha superado el 68%."
+    }
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "5f8b8dc867",
+   "sector": "mundo",
+   "titulo": "Concluye sin acuerdos la reunión entre Eisenkot y Netanyahu para formar un Gobierno de unidad nacional",
+   "resumen": "",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional",
+   "fecha": "2026-11-29T13:36:26Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/47cd10dc-ebf6-11f1-becd-f9cf020caef6/w:1280/p:16x9/AP26321816334773.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Un comunicado conjunto de los partidos de ambos líderes, Yashar y Likud, señaló que se trató de un encuentro \"profesional\", pero no reportó avances en las conversaciones ni anunció nuevos acercamientos.… La reunión se produjo luego de que el primer ministro Netanyahu expresara el día anterior su disposición a \"dejar todo de lado\" y permitir que Eisenkot tomara el control del Gobierno en un esquema rotatorio en el que él sería primer ministro alterno.",
+   "puntos": [
+    "Un comunicado conjunto de los partidos de ambos líderes, Yashar y Likud, señaló que se trató de un encuentro \"profesional\", pero no reportó avances en las conversaciones ni anunció nuevos acercamientos.…",
+    "La reunión se produjo luego de que el primer ministro Netanyahu expresara el día anterior su disposición a \"dejar todo de lado\" y permitir que Eisenkot tomara el control del Gobierno en un esquema rotatorio en el que él sería primer ministro alterno.",
+    "Primera modificación: 29/11/2026 - 14:27 Última modificación: 29/11/2026 - 15:10"
+   ],
+   "datos": [
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "El cónclave se produjo luego de que Netanyahu anunciara el 28 de noviembre su disposición \"como líder\" a \"dejar todo de lado\" y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/medio-oriente/20261129-concluye-sin-acuerdos-la-reuni%C3%B3n-entre-eisenkot-y-netanyahu-para-formar-un-gobierno-de-unidad-nacional"
+  },
+  {
+   "id": "146f7c7053",
+   "sector": "mundo",
+   "titulo": "Elecciones en España: la participación a las 18h, dos horas antes del cierre, sigue como la más alta registrada",
+   "resumen": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/elecciones-en-españa-la-participación-a-las-18h-dos-horas-antes-del-cierre-sigue-como-la-más-alta-registrada/live-80089302?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T13:36:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80091628_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
+   "puntos": [
+    "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno.",
+    "Las mesas de votación estarán abiertas hasta las 20:00 horas.",
+    "Y aunque ha subido en todas, son Madrid y Cataluña las que registran un mayor incremento en la participación con 17,83 y 19 puntos más, respectivamente, si bien las ciudades autónomas de Ceuta y Melilla les superan con 21,5 y 24,39 puntos más que en 2023."
+   ],
+   "datos": [
+    {
+     "v": "72,69%",
+     "t": "porcentaje",
+     "c": "La mayor participación se registraba en Madrid con el 72,69% del total de votantes y Cantabria, Castilla-La Mancha y La…"
+    },
+    {
+     "v": "68,02 %",
+     "t": "porcentaje",
+     "c": "…18h, casi 15 puntos más que 2023 La participación alcanzó 68,02 % cuando faltan dos horas para cerrar los centros de…"
+    },
+    {
+     "v": "63,45 %",
+     "t": "porcentaje",
+     "c": "…de unas elecciones generales a esta hora, por encima del 63,45 % de las celebradas en 1996 que ganó el entonces candidato…"
+    },
+    {
+     "v": "19 puntos",
+     "t": "cantidad",
+     "c": "…un mayor incremento en la participación con 17,83 y 19 puntos más, respectivamente, si bien las ciudades autónomas de…"
+    },
+    {
+     "v": "24,39 puntos",
+     "t": "cantidad",
+     "c": "…autónomas de Ceuta y Melilla les superan con 21,5 y 24,39 puntos más que en 2023."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/elecciones-en-espa%C3%B1a-la-participaci%C3%B3n-a-las-18h-dos-horas-antes-del-cierre-sigue-como-la-m%C3%A1s-alta-registrada/live-80089302"
+  },
+  {
+   "id": "a112f18079",
+   "sector": "mundo",
+   "titulo": "Ucrania ataca masivamente a Rusia con un millar de drones y alcanza una planta química",
+   "resumen": "Más de un millar de drones se dirigieron contra distintas zonas del país que comenzó la guerra. La mitad de ellos tenía como objetivo la región de Moscú.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/ucrania-ataca-masivamente-a-rusia-con-un-millar-de-drones-y-alcanza-una-planta-química/a-80090261?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-11-29T13:16:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/74535457_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Más de un millar de drones se dirigieron contra distintas zonas del país que comenzó la guerra. La mitad de ellos tenía como objetivo la región de Moscú.",
+   "puntos": [
+    "Más de un millar de drones se dirigieron contra distintas zonas del país que comenzó la guerra.",
+    "La mitad de ellos tenía como objetivo la región de Moscú.",
+    "Según el Ministerio de Defensa de Rusia, las defensas antiaéreas rusas derribaron este domingo 1.017 aparatos no tripulados sobre una veintena de regiones del país, incluida la república de Tartaristán, las fronterizas Kursk, Briansk y Bélgorod, y la de Ástrajan, bañada por el mar Caspio, además de la península ucraniana de Crimea , ocupada por Rusia desde el año 2015."
+   ],
+   "datos": [
+    {
+     "v": "13 millones de habitantes",
+     "t": "escala",
+     "c": "…aunque supuestamente fueron abatidos lejos de la urbe de 13 millones de habitantes."
+    },
+    {
+     "v": "800 kilómetros",
+     "t": "cantidad",
+     "c": "…la planta química de la ciudad de Toliatti, a unos 800 kilómetros al sureste de Moscú, que ya había sido dañada el pasado 24…"
+    },
+    {
+     "v": "24 de octubre",
+     "t": "fecha",
+     "c": "…al sureste de Moscú, que ya había sido dañada el pasado 24 de octubre, según el Estado Mayor ucraniano."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/ucrania-ataca-masivamente-a-rusia-con-un-millar-de-drones-y-alcanza-una-planta-qu%C3%ADmica/a-80090261"
+  },
+  {
+   "id": "99a2386de7",
+   "sector": "economia",
+   "titulo": "\"Cuchillo” desde Colombia delata a policía implicado en red de minería ilegal",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNi1YYlREUEZxemktcE5xZjdUZTRaRFZacjV0RDVWcUR4aEd3aFh6Y1g0M2ZrQlpVNjRxcWxpWVFLa1JHcVdBZVFPSkZkNHdXanEzNEJ6SGJMR3NxT3hCc2ZLek1zenFjWVVMWk8xWnBjeHJKWHFmTWxUQlNmeVFLazcyVmJHSE5kMjNDMngyTWRmTHNGZEx0QzNiS2poTy13MElWQlhXaDhKOGRaQUxJVVdxRk1KMGhfdE0tMW1lOG5uRGtZblU3UWR0QdIB0AFBVV95cUxORGVlNE8xSnFNeUU4THp0X0JBRU4wZXZlX1lJd1pqc2xjNmlMYXFBdGZEdnFlenVDU3FVMVYybjFBX21rTnRubGhTUy1LWU9ZV0Y1bjNlLXJ3YkR5SXp5RnVSc0x4MEdrMVEwd3BSemxxbHlzYW1HSEpPZEZ0U1o5UWZ4aEFGSS1hc1p2SXJVU0xHVU9EWldpZW04LXVIamFfSzcwZ3M0bDlJV1JUVktjdi1abGJuYWdWMVNzc293N3NkNU1WeDBrVmNfdXFXc1Fy?oc=5",
+   "fecha": "2026-11-29T12:27:52Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/11/29/6b0c18f1c95273748503224e.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://larepublica.pe/politica/2026/11/29/cuchillo-desde-colombia-delata-a-policia-implicado-en-red-de-mineria-ilegal-hnews-427336",
+   "sintesis": "Cuatro meses antes que el suboficial PNP en retiro Ronald Alonzo Casamayor fuera detenido en Pataz con abundante munición, Miguel Antonio Rodríguez lo mencionó en una declaración como parte de una red de la minería ilegal. Ronald Alonzo le dijo a sus captores que trabajaba en inteligencia para el número dos del Comando Unificado Pataz (CUPAZ), coronel EP José Avellaneda Díaz.",
+   "puntos": [
+    "Cuatro meses antes que el suboficial PNP en retiro Ronald Alonzo Casamayor fuera detenido en Pataz con abundante munición, Miguel Antonio Rodríguez lo mencionó en una declaración como parte de una red de la minería ilegal.",
+    "Ronald Alonzo le dijo a sus captores que trabajaba en inteligencia para el número dos del Comando Unificado Pataz (CUPAZ), coronel EP José Avellaneda Díaz.",
+    "Fragmentos del diálogo fueron difundidos en algunas plataformas, en la primera semana de noviembre."
+   ],
+   "datos": [
+    {
+     "v": "11 de noviembre",
+     "t": "fecha",
+     "c": "El 11 de noviembre, Ronald Alonzo fue detenido en Chagual, Pataz, con abundantes municiones."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "a1a29172ef",
+   "sector": "politica",
+   "titulo": "¿Podrá Augusto Arce asumir la alcaldía de Yanahuara? Apelación por caso “Flechita” sigue en trámite",
+   "resumen": "El alcalde electo sostiene que la sentencia en su contra aún no está firme y que el recurso de apelación ya fue admitido. Mientras tanto, la condena de primera instancia incluye una inhabilitación de cinco años para ejercer cargos públicos, situación que ha generado…",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/11/podra-augusto-arce-asumir-la-alcaldia-de-yanahuara-apelacion-por-caso-flechita-sigue-en-tramite/",
+   "fecha": "2026-11-29T12:12:09Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/FOTOS-NOTAS-51.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La situación legal del alcalde electo de Yanahuara, Augusto Arce Paredes, continúa generando interrogantes tras la condena emitida Noticias Destacados Arequipa Cultural La Red Opinión El Búho TV Boletines Comunidad × --> ¿Podrá Augusto Arce asumir la alcaldía de Yanahuara?",
+   "puntos": [
+    "La situación legal del alcalde electo de Yanahuara, Augusto Arce Paredes, continúa generando interrogantes tras la condena emitida",
+    "Noticias Destacados Arequipa Cultural La Red Opinión El Búho TV Boletines Comunidad × --> ¿Podrá Augusto Arce asumir la alcaldía de Yanahuara?",
+    "Apelación por caso “Flechita” sigue en trámite El alcalde electo sostiene que la sentencia en su contra aún no está firme y que el recurso de apelación ya fue admitido."
+   ],
+   "datos": [
+    {
+     "v": "5.212 votos",
+     "t": "cantidad",
+     "c": "Mientras tanto, recibió sus credenciales como autoridad electa luego de imponerse en los comicios distritales con 5.212 votos.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/11/podra-augusto-arce-asumir-la-alcaldia-de-yanahuara-apelacion-por-caso-flechita-sigue-en-tramite/"
+  },
+  {
+   "id": "bae1993ad5",
+   "sector": "mundo",
+   "titulo": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
+   "resumen": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T11:56:15Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/367c/live/00ed5c00-def7-11f1-a701-fddedf244c16.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz. Advertencia: este artículo contiene detalles de experiencias médicas traumáticas que algunos lectores pueden encontrar perturbadoras.",
+   "puntos": [
+    "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
+    "Advertencia: este artículo contiene detalles de experiencias médicas traumáticas que algunos lectores pueden encontrar perturbadoras.",
+    "Estamos en 2024 y estoy en el hospital, otra vez."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/cq78219yxeryo"
+  },
+  {
+   "id": "64e3b41969",
+   "sector": "mundo",
+   "titulo": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N",
+   "resumen": "Todos los candidatos a presidir el Gobierno han depositado ya su voto en las urnas. El primero ha sido Pedro Sánchez y el último, Santiago Abascal",
+   "fuente": "El País América",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+   "fecha": "2026-11-29T11:41:18Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/WOTLJHGKIFG2HMNEAWIZIJ7SEI.JPG?auth=dfa727c57f83ae578976a35e7e81ba14bb7902883d219e1c6170ae76bdaed4e9",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Todos los candidatos a presidir el Gobierno han depositado ya su voto en las urnas. El primero ha sido Pedro Sánchez y el último, Santiago Abascal",
+   "puntos": [
+    "Todos los candidatos a presidir el Gobierno han depositado ya su voto en las urnas.",
+    "El primero ha sido Pedro Sánchez y el último, Santiago Abascal"
+   ],
+   "acceso": "sin_verificar"
   },
   {
    "id": "837d6d41ae",
@@ -629,7 +4182,7 @@ window.NOTICIAS = {
    "resumen": "",
    "fuente": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeTFqNEZiTEpTeVkwSTlldW5Bb1J2UDUwM0doSU1WMWU4MzdIdDltNGF2QU1uSXNDUmw2Z2h1R1d2WEw0SUxRN3EzeDhHcFFnQWZvWTQ0eUFaSUNJWEM4cmo1VE8zT3dMZnJkbmpLNWRtc2IyTWk4S284SldGdnBvSVhucjhnSFNsY0RVWGtFVG4tWjNDRGJDbUphSFhhd29MSWpJdHktRm95d0trSjFTWThKRGNUZWM4QXpvX3pBWUtzZmZ3cFBUVXUzMFUwdjFiVWpfWWlibWtXUERveGFlag?oc=5",
-   "fecha": "2026-11-29T11:17:40Z",
+   "fecha": "2026-11-29T11:17:43Z",
    "tipo": "comercial",
    "genero": "noticia",
    "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/12/REINFO-1.jpg",
@@ -652,147 +4205,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "7d311fb00f",
-   "sector": "coyuntura",
-   "titulo": "Cartelera Cine en Lima y Perú hoy domingo 29 de noviembre",
-   "resumen": "La cartelera de películas de cines en Lima y Perú se renueva cada jueves. Revisa los títulos que se estrenan y mira los trailers.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/cine/cartelera/cartelera-cine-en-lima-y-peru-hoy-domingo-29-de-noviembre-noticia-1720363",
-   "fecha": "2026-11-29T11:12:48Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2025/05/19/375437_1745841.jpg?width=860&quality=80",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La cartelera de películas de cines en Lima y Perú se renueva cada jueves. Revisa los títulos que se estrenan y mira los trailers.",
-   "puntos": [
-    "La cartelera de películas de cines en Lima y Perú se renueva cada jueves.",
-    "Revisa los títulos que se estrenan y mira los trailers.",
-    "29 de Noviembre del 2026 COQUITO: LA PELÍCULA A 1h 25min COMEDIA Director: Eduardo Guillot Reparto: Luis José Ocampo,Elisa Costa Sinopsis En los años 50, Everardo, un joven maestro recién graduado, llega a Punta de Bombón, Arequipa, para fundar una escuela en un país marcado por el analfabetismo."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "Cartelera Cine en Lima y Perú hoy domingo 29 de noviembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/cine/cartelera/cartelera-cine-en-lima-y-peru-hoy-domingo-29-de-noviembre-noticia-1720363"
-  },
-  {
-   "id": "58eccb39c1",
-   "sector": "coyuntura",
-   "titulo": "Reactiva Perú dejó deudas al Estado: más de S/ 3,512 millones están en riesgo de no recuperarse",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcUs5ZERZdS1hZ2IxSUZCYWs1Q2VnRUxNNlEzZGdISFNCek1ZOHVPeE1jTmtqUlRqY0xiczRNVExRanhfaE9RdGRTb1hHZWlqNGdVQnNNV3FIcFNndll4RW1GaWNUa3c4RTFuN0xiaU1MelpGVGVuOFAtTHVfNW5tUm9YZ3RacnB4SjhoTUt1NWJ5RmZMU1NTc2dfa2FxeUFSTk1SMjlJVEdIUG5HTzdBUUpzdE5vOUNrNFRIN0VNR1Z1alVyeUNCcGZrcFBmMDRTb1VFWlBfY1FUS0FGdm85RQ?oc=5",
-   "fecha": "2026-11-29T11:12:45Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/11/Reactiva-Peru-666.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/en-portada/reactiva-peru-dejo-deudas-al-estado-mas-de-s-3512-millones-estan-en-riesgo-de-no-recuperarse-noticia/1335770/",
-   "sintesis": "Reactiva Perú enfrenta nuevos cuestionamientos por la recuperación de los recursos públicos destinados a cubrir los créditos que las empresas beneficiarias dejaron de pagar. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "Reactiva Perú enfrenta nuevos cuestionamientos por la recuperación de los recursos públicos destinados a cubrir los créditos que las empresas beneficiarias dejaron de pagar.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "datos": [
-    {
-     "v": "S/ 3,512 millones",
-     "t": "monto",
-     "c": "Reactiva Perú dejó deudas al Estado: más de S/ 3,512 millones están en riesgo de no recuperarse."
-    },
-    {
-     "v": "S/ 6,031 millones",
-     "t": "monto",
-     "c": "…General de la República (CGR) advirtió que, de los S/ 6,031 millones que el Estado transfirió a las entidades del sistema…"
-    },
-    {
-     "v": "S/ 400 millones",
-     "t": "monto",
-     "c": "…de préstamos impagos, solo se recuperaron poco más de S/ 400 millones.."
-    },
-    {
-     "v": "S/ 2,115 millones",
-     "t": "monto",
-     "c": "…en riesgo de no ser recuperados, mientras que otros S/ 2,115 millones permanecen en proceso de recuperación."
-    },
-    {
-     "v": "6.7 %",
-     "t": "porcentaje",
-     "c": "El resultado representa una tasa de recuperación de apenas el 6.7 % del monto honrado por el Estado."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "96d1cb68a6",
-   "sector": "politica",
-   "titulo": "Tras primer mall en Rímac, Besco alcanza los más de US$ 100 millones en portafolio",
-   "resumen": "Javier Salazar, presidente ejecutivo de Besco, en el marco de CADE Ejecutivos 2026, señaló que la compañía prevé cerrar el 2026 con resultados similares a los registrados el año pasado, considerando un periodo en el que la inmobiliaria ha mantenido un buen ritmo comercial",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/besco-alcanza-los-mas-de-us-200-mlls-en-portafolio-los-proyectos-y-el-strip-center-del-rimac-noticia/",
-   "fecha": "2026-11-29T11:05:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/D6GR7QLWZJA3DK4JRXUQRKVTJ4.png?auth=27fc12a360f19b050f8a6ab8dae542e164859a8572b350ff36563ad83937e94c&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Javier Salazar, presidente ejecutivo de Besco, en el marco de CADE Ejecutivos 2026, señaló que la compañía prevé cerrar el 2026 con resultados similares a los registrados el año pasado, considerando un periodo en el que la inmobiliaria ha mantenido un buen ritmo comercial Con cerca de 30 años en el mercado, la inmobiliaria Besco continúa en la labor de fortalecer su portafolio a través de diversos proyectos en Lima y también en provincias.",
-   "puntos": [
-    "Javier Salazar, presidente ejecutivo de Besco, en el marco de CADE Ejecutivos 2026, señaló que la compañía prevé cerrar el 2026 con resultados similares a los registrados el año pasado, considerando un periodo en el que la inmobiliaria ha mantenido un buen ritmo comercial",
-    "Con cerca de 30 años en el mercado, la inmobiliaria Besco continúa en la labor de fortalecer su portafolio a través de diversos proyectos en Lima y también en provincias.",
-    "Además, la compañía recientemente también apostó por su primer proyecto de uso mixto, específicamente, de la construcción de un strip center en su iniciativa de vivienda Lomas del Rímac."
-   ],
-   "datos": [
-    {
-     "v": "US$ 100 millones",
-     "t": "monto",
-     "c": "Tras primer mall en Rímac, Besco alcanza los más de US$ 100 millones en portafolio."
-    },
-    {
-     "v": "US$ 120 millones",
-     "t": "monto",
-     "c": "En específico, la firma estima ventas anuales por alrededor de US$ 120 millones.."
-    },
-    {
-     "v": "30 años",
-     "t": "cantidad",
-     "c": "Con cerca de 30 años en el mercado, la inmobiliaria Besco continúa en la labor…"
-    },
-    {
-     "v": "65 hectáreas",
-     "t": "cantidad",
-     "c": "Salazar indicó que en Piura la firma prepara un proyecto de 65 hectáreas, el cual considera 2,500 unidades entre lotes y viviendas…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/empresas/besco-alcanza-los-mas-de-us-200-mlls-en-portafolio-los-proyectos-y-el-strip-center-del-rimac-noticia/"
-  },
-  {
    "id": "c60ebe9358",
    "sector": "mundo",
    "titulo": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
@@ -811,6 +4223,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo",
    "sintesis": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y sigue fascinando a los historiadores.",
    "puntos": [
     "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos.",
@@ -824,416 +4237,7 @@ window.NOTICIAS = {
      "c": "Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo"
-  },
-  {
-   "id": "2231eb78ed",
-   "sector": "economia",
-   "titulo": "Ola de calor en Perú: Senamhi prevé que la temperatura llegará a 37 °C en la costa norte",
-   "resumen": "La temperatura diurna alcanzará valores de hasta 37 °C en la costa norte del país entre el domingo 29 de noviembre y el miércoles 2 de diciembre, periodo en el que continuará el incremento del calor en la costa y la sierra, advirtió el Servicio Nacional de Meteorología e…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-ola-calor-peru-senamhi-preve-que-temperatura-llegara-a-37-%C2%B0c-la-costa-norte-1101804.aspx",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2023/03/07/000939031W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La temperatura diurna alcanzará valores de hasta 37 °C en la costa norte del país entre el domingo 29 de noviembre y el miércoles 2 de diciembre, periodo en el que continuará el incremento del calor en la costa y la sierra, advirtió el Servicio Nacional de Meteorología e…",
-   "puntos": [
-    "La temperatura diurna alcanzará valores de hasta 37 °C en la costa norte del país entre el domingo 29 de noviembre y el miércoles 2 de diciembre, periodo en el que continuará el incremento del calor en la costa y la sierra, advirtió el Servicio Nacional de Meteorología e…"
-   ],
-   "datos": [
-    {
-     "v": "37 °C",
-     "t": "temperatura",
-     "c": "Ola de calor en Perú: Senamhi prevé que la temperatura llegará a 37 °C en la costa norte."
-    },
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "…de hasta 37 °C en la costa norte del país entre el domingo 29 de noviembre y el miércoles 2 de diciembre, periodo en el que…"
-    },
-    {
-     "v": "2 de diciembre",
-     "t": "fecha",
-     "c": "…del país entre el domingo 29 de noviembre y el miércoles 2 de diciembre, periodo en el que continuará el incremento del calor en…"
-    }
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-ola-calor-peru-senamhi-preve-que-temperatura-llegara-a-37-°c-la-costa-norte-1101804.aspx"
-  },
-  {
-   "id": "c342ad3c3f",
-   "sector": "coyuntura",
-   "titulo": "Las tres iniciativas de El Comercio para mejorar el transporte que fueron entregadas a las autoridades",
-   "resumen": "Las propuestas, expuestas durante un evento organizado por la asociación A Movernos en alianza con este Diario, contemplan un sistema de papeletas ciudadanas, estándares de semaforización y sanciones penales para conductores sin licencia.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/transporte/las-tres-iniciativas-de-el-comercio-para-mejorar-el-transporte-que-fueron-entregadas-a-las-autoridades-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/2MKJV3UIBNEUTB7UPOLORWHXJY.jpg?auth=ab22e2b5a45baa69c99b0a13b52dca661f67692f48206e0427d43e6c4ca47b67&smart=true&width=1600&height=1067",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las propuestas, expuestas durante un evento organizado por la asociación A Movernos en alianza con este Diario, contemplan un sistema de papeletas ciudadanas, estándares de semaforización y sanciones penales para conductores sin licencia. En el marco del encuentro “La Lima que queremos al 2030”, organizado por El Comercio y la asociación A Movernos, el periodista Juan Pablo León presentó tres iniciativas destinadas a enfrentar los principales problemas del transporte en el país.",
-   "puntos": [
-    "Las propuestas, expuestas durante un evento organizado por la asociación A Movernos en alianza con este Diario, contemplan un sistema de papeletas ciudadanas, estándares de semaforización y sanciones penales para conductores sin licencia.",
-    "En el marco del encuentro “La Lima que queremos al 2030”, organizado por El Comercio y la asociación A Movernos, el periodista Juan Pablo León presentó tres iniciativas destinadas a enfrentar los principales problemas del transporte en el país.",
-    "Las propuestas fueron entregadas a Pedro Olivares, representante del despacho del diputado Luis Quispe Candia, quien anunció que la Cámara de Diputados convocará a una mesa de trabajo para mediados de diciembre con el objetivo de concretarlas."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/transporte/las-tres-iniciativas-de-el-comercio-para-mejorar-el-transporte-que-fueron-entregadas-a-las-autoridades-noticia/"
-  },
-  {
-   "id": "d524a01630",
-   "sector": "coyuntura",
-   "titulo": "Lotería Nacional de Panamá hoy: sigue sorteo dominical del 29 de noviembre de 2026",
-   "resumen": "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo dominical de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-sorteo-dominical-hoy-domingo-29-de-noviembre-de-2026-y-resultados-numeros-ganadores-chances-premios-lnbpma-pa-lbposting-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/TEE3FLFAYBBOJDV43UAEAFVNJ4.jpg?auth=acaafa2080d324e1712ef7d4188096ba33d46a8ade6470544981af038e968f1a&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-sorteo-dominical-hoy-domingo-29-de-noviembre-de-2026-y-resultados-numeros-ganadores-chances-premios-lnbpma-pa-lbposting-noticia/",
-   "sintesis": "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo dominical de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores. • Lotería Nacional de Panamá: resultados del miércoles 25 de noviembre.",
-   "puntos": [
-    "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo dominical de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores.",
-    "• Lotería Nacional de Panamá: resultados del miércoles 25 de noviembre.",
-    "• Lotería Nacional de Panamá: revisa el sorteo del domingo 22 de noviembre"
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre de 2026",
-     "t": "fecha",
-     "c": "Lotería Nacional de Panamá hoy: sigue sorteo dominical del 29 de noviembre de 2026."
-    },
-    {
-     "v": "25 de noviembre",
-     "t": "fecha",
-     "c": "…• Lotería Nacional de Panamá: resultados del miércoles 25 de noviembre.. • Lotería Nacional de Panamá: revisa el sorteo del…"
-    },
-    {
-     "v": "22 de noviembre",
-     "t": "fecha",
-     "c": "…• Lotería Nacional de Panamá: revisa el sorteo del domingo 22 de noviembre."
-    }
-   ],
    "acceso": "abierto"
-  },
-  {
-   "id": "48039f9f1c",
-   "sector": "coyuntura",
-   "titulo": "Temblor en México: magnitud de los últimos sismos del domingo 29 de noviembre",
-   "resumen": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/26IA6UYQLJFSZPNEHK5C55KD3Y.png?auth=5591e093cd883fe172d7c2826d2bc02f3245db01568143a0c9dd44c01fd2bd83&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN). Temblor en México hoy: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
-    "Temblor en México hoy: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2026-11-28 22:37:36 | ¿De qué magnitud y en dónde fue el último temblor en México ?"
-   ],
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "…a 4 grados en la escala de Richter, lo que equivale a un 60% de todos los movimientos telúricos que se registran en el…"
-    },
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "Temblor en México: magnitud de los últimos sismos del domingo 29 de noviembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia/"
-  },
-  {
-   "id": "4730a92b7f",
-   "sector": "politica",
-   "titulo": "Oscar Reto, presidente de la Cámara de Diputados: “El Reinfo es un problema muy complejo, pero tengo que ser imparcial”",
-   "resumen": "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/politica/oscar-reto-presidente-de-la-camara-de-diputados-el-reinfo-es-un-problema-muy-complejo-pero-tengo-que-ser-imparcial-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/NXBMMA5435BVTARN732UQH2UKU.jpg?auth=c2826081cbe70c21ab8ebcc9cd6f325d680a12743b304fa3662b08f86f39de36&smart=true&width=1280&height=853",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para operar debe ser o no eliminado. En entrevista con El Comercio , Reto también sostuvo que otorgar facultades para legislar al gobierno de Keiko Fujimori “creó un punto de desencuentro entre senadores y diputados, eso no se ha resuelto”.",
-   "puntos": [
-    "A pesar de las críticas por su “tibieza” frente al Reinfo, el presidente de la Cámara de Diputados del Congreso, Oscar Reto (Buen Gobierno) mantuvo su postura y afirmó que tiene que ser “imparcial”, al ser consultado sobre si este mecanismo utilizado por la minería ilegal para operar debe ser o no eliminado.",
-    "En entrevista con El Comercio , Reto también sostuvo que otorgar facultades para legislar al gobierno de Keiko Fujimori “creó un punto de desencuentro entre senadores y diputados, eso no se ha resuelto”.",
-    "— En cuatro meses, el Congreso solo tiene una ley publicada en El Peruano: la delegación de facultades al gobierno."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/oscar-reto-presidente-de-la-camara-de-diputados-el-reinfo-es-un-problema-muy-complejo-pero-tengo-que-ser-imparcial-noticia/"
-  },
-  {
-   "id": "dd3d646bc7",
-   "sector": "coyuntura",
-   "titulo": "Espá, ¿lo salvan las lluvias?, una crónica de Fernando Vivas sobre el canciller",
-   "resumen": "El canciller Carlos Espá está en la mira de la oposición y tampoco le simpatiza a Renovación Popular. Al entorno naranja tampoco le hace gracia; pero respetan la decisión de Keiko.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/politica/gobierno/espa-lo-salvan-las-lluvias-una-cronica-de-fernando-vivas-sobre-el-canciller-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/RXJKICISGVFS3ABLZ7NYRSCGGI.jpg?auth=4b21da765a01f406b9734ccb283b41980ec693b685580c0851a54bfb3f6a6a52&smart=true&width=2756&height=2167",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El canciller Carlos Espá está en la mira de la oposición y tampoco le simpatiza a Renovación Popular. Al entorno naranja tampoco le hace gracia; pero respetan la decisión de Keiko.",
-   "puntos": [
-    "El canciller Carlos Espá está en la mira de la oposición y tampoco le simpatiza a Renovación Popular.",
-    "Al entorno naranja tampoco le hace gracia; pero respetan la decisión de Keiko.",
-    "“Keiko lo quiere, le gusta viajar con él”, me dice una fuente del Ejecutivo como para zanjar la discusión sobre Carlos Espá."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/gobierno/espa-lo-salvan-las-lluvias-una-cronica-de-fernando-vivas-sobre-el-canciller-noticia/"
-  },
-  {
-   "id": "2c5772ef8d",
-   "sector": "politica",
-   "titulo": "Elecciones en el Poder Judicial: ¿Quiénes disputan la presidencia de este poder del Estado y cuáles son los escenarios?",
-   "resumen": "Los jueces supremos Carlos Arias Lazarte, Ulises Yaya Zumaeta y Ramiro Bustamante Zegarra se postulan para la presidencia del Poder Judicial, cuyas elecciones se realizarán este 3 de diciembre.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/politica/elecciones-en-el-poder-judicial-quienes-son-los-jueces-que-disputan-la-presidencia-de-este-poder-del-estado-y-cuales-son-los-escenarios-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/TTUI4YESHRHX7HUFGCLHGJT3DM.png?auth=8e576e4bc8d01fe659de376084b42931a7440104570e386ff0702dae013f236b&smart=true&width=1200&height=647",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Los jueces supremos Carlos Arias Lazarte, Ulises Yaya Zumaeta y Ramiro Bustamante Zegarra se postulan para la presidencia del Poder Judicial, cuyas elecciones se realizarán este 3 de diciembre. Existe posibilidad de que el sucesor de Janet Tello se defina en segunda vuelta.",
-   "puntos": [
-    "Los jueces supremos Carlos Arias Lazarte, Ulises Yaya Zumaeta y Ramiro Bustamante Zegarra se postulan para la presidencia del Poder Judicial, cuyas elecciones se realizarán este 3 de diciembre.",
-    "Existe posibilidad de que el sucesor de Janet Tello se defina en segunda vuelta.",
-    "Fiscalía pide confirmar condena a Martín Vizcarra: “Lo que dijeron los testigos, lo confirman los documentos” Ricardo Belmont: Cruce de acusaciones de traición y deslealtad remece bancada de Obras Escuchar Leer resumen Seguir en Guardar 00:00 00:00 Resumen"
-   ],
-   "datos": [
-    {
-     "v": "11 votos",
-     "t": "cantidad",
-     "c": "Para ser electo presidente del PJ, en primera vuelta, se necesitan 11 votos de los 19 jueces supremos que participarán de la elección."
-    },
-    {
-     "v": "3 de diciembre",
-     "t": "fecha",
-     "c": "…del Poder Judicial, cuyas elecciones se realizarán este 3 de diciembre.."
-    },
-    {
-     "v": "30 de noviembre",
-     "t": "fecha",
-     "c": "…de gobierno que deberán exponer ante sus pares, este 30 de noviembre, antes del cónclave oficial para su elección que será el…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/elecciones-en-el-poder-judicial-quienes-son-los-jueces-que-disputan-la-presidencia-de-este-poder-del-estado-y-cuales-son-los-escenarios-noticia/"
-  },
-  {
-   "id": "a58fce2b63",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Colombia: magnitud de los últimos sismos del domingo 29 de noviembre",
-   "resumen": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-sgc-servicio-geologico-colombiano-choco-lbposting-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/LJ5XROHKBNBLPENNTPZLR55MUQ.png?auth=f613e198910821f6424721a31cb0b3943d2913e2b2170d93263ff3f7ebaf126d&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC). Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-    "Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2026-11-28 22:40:21 | ¿De qué magnitud y en dónde fue el último temblor?"
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "Temblor en Colombia: magnitud de los últimos sismos del domingo 29 de noviembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-sgc-servicio-geologico-colombiano-choco-lbposting-noticia/"
-  },
-  {
-   "id": "b3f521b6a9",
-   "sector": "politica",
-   "titulo": "Miguel Torres: “Es normal que entre cámaras existan fricciones”",
-   "resumen": "El presidente del Senado y del Congreso, Miguel Torres (Fuerza Popular), afirmó que está abierto a una “mejora” en los reglamentos de las dos cámaras parlamentarias y consideró que los diputados están en su derecho de llevar las controversias con los senadores al Tribunal…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/politica/miguel-torres-es-normal-que-entre-camaras-existan-fricciones-congreso-diputados-senadores-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/ZKKNHKR3XFFDTDY4TWLU2DHNF4.jpg?auth=af73213f2827e35bce3c7efc43770813cc10956692a97c735d18ca39a9ac422e&smart=true&width=2205&height=2379",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El presidente del Senado y del Congreso, Miguel Torres (Fuerza Popular), afirmó que está abierto a una “mejora” en los reglamentos de las dos cámaras parlamentarias y consideró que los diputados están en su derecho de llevar las controversias con los senadores al Tribunal…",
-   "puntos": [
-    "El presidente del Senado y del Congreso, Miguel Torres (Fuerza Popular), afirmó que está abierto a una “mejora” en los reglamentos de las dos cámaras parlamentarias y consideró que los diputados están en su derecho de llevar las controversias con los senadores al Tribunal…"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/politica/miguel-torres-es-normal-que-entre-camaras-existan-fricciones-congreso-diputados-senadores-noticia/"
-  },
-  {
-   "id": "69a929d50c",
-   "sector": "coyuntura",
-   "titulo": "El Niño: 18 récords de temperatura, lluvias casi 98 veces su valor normal en Tumbes y un mar hasta 70 centímetros más elevado",
-   "resumen": "Las alteraciones climáticas ya tienen efectos diferenciados en el territorio nacional. Mientras en la costa norte se registran precipitaciones extraordinarias, en sectores de la sierra sur y la Amazonía persiste el déficit de lluvias.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/peru/el-nino-18-records-de-temperatura-lluvias-casi-98-veces-su-valor-normal-en-tumbes-y-un-mar-hasta-70-centimetros-mas-elevado-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/3HAMN4NQAZDVBLDFX322KLTB3M.jpg?auth=6ceb9be859014d247e27ef2801866e7882fb141e12a72948afa5e48c3e597ea0&smart=true&width=1214&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las alteraciones climáticas ya tienen efectos diferenciados en el territorio nacional. Mientras en la costa norte se registran precipitaciones extraordinarias, en sectores de la sierra sur y la Amazonía persiste el déficit de lluvias.",
-   "puntos": [
-    "Las alteraciones climáticas ya tienen efectos diferenciados en el territorio nacional.",
-    "Mientras en la costa norte se registran precipitaciones extraordinarias, en sectores de la sierra sur y la Amazonía persiste el déficit de lluvias."
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/peru/el-nino-18-records-de-temperatura-lluvias-casi-98-veces-su-valor-normal-en-tumbes-y-un-mar-hasta-70-centimetros-mas-elevado-noticia/"
-  },
-  {
-   "id": "0941eefb52",
-   "sector": "politica",
-   "titulo": "Canal DGO y DirecTV online: dónde transmiten, Barcelona vs. La Coruña por la jornada 14 de LaLiga",
-   "resumen": "DGO y DirecTV EN VIVO: transmite el partido de Barcelona vs Deportivo La Coruña por la jornada 14 de LaLiga EA Sports desde el estadio Municipal de Riazor.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-mundial/directv-dgo-en-vivo-online-ver-barcelona-vs-la-coruna-hoy-gratis-por-laliga-via-futbol-libre-tv-video-noticia/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/JKSVOQ4JZNHHTNHTGNRI45UBLU.jpg?auth=ae888d3d4f9a30d57e835bcf10eb73b1366a0ea7a2d3bf18ce7d2d6a7eb8df5f&smart=true&width=1500&height=900",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-mundial/directv-dgo-en-vivo-online-ver-barcelona-vs-la-coruna-hoy-gratis-por-laliga-via-futbol-libre-tv-video-noticia/",
-   "sintesis": "DGO y DirecTV EN VIVO: transmite el partido de Barcelona vs Deportivo La Coruña por la jornada 14 de LaLiga EA Sports desde el estadio Municipal de Riazor. DirecTV Sports (DSports) transmite el partido de FC Barcelona por televisión paga en países de Sudamérica como Perú, Argentina, Chile, Colombia y otros.",
-   "puntos": [
-    "DGO y DirecTV EN VIVO: transmite el partido de Barcelona vs Deportivo La Coruña por la jornada 14 de LaLiga EA Sports desde el estadio Municipal de Riazor.",
-    "DirecTV Sports (DSports) transmite el partido de FC Barcelona por televisión paga en países de Sudamérica como Perú, Argentina, Chile, Colombia y otros.",
-    "Otra alternativa para ver DirecTV, es la de DGO, mediante su app disponible para iOS y Android, o también desde su sitio web por internet."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "4e03f94c8e",
-   "sector": "deporte",
-   "titulo": "A qué hora juega Universitario vs Sport Huancayo HOY: partido por semifinal ida de la Liga 1 2026",
-   "resumen": "El estadio IPD de Huancayo, con solo una tribuna habilitada y aficionados locales, acogerá el duelo inicial de la llave entre capitalinos y huancaínos que definirá al finalista del torneo nacional",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/11/29/a-que-hora-juega-universitario-vs-sport-huancayo-hoy-partido-semifinal-ida-liga-1-2026-horario/",
-   "fecha": "2026-11-29T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/IWBRK746OBCP3CXMDA4SZM5OQE.jpg?auth=5e7bb8f6a4290c74c9dbf1e50b17af87e00cf243aa26ce1c9bb9ea329c8e44e3&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El estadio IPD de Huancayo, con solo una tribuna habilitada y aficionados locales, acogerá el duelo inicial de la llave entre capitalinos y huancaínos que definirá al finalista del torneo nacional Universitario visitará a Sport Huancayo por la semifinal ida de la Liga 1 2026.",
-   "puntos": [
-    "El estadio IPD de Huancayo, con solo una tribuna habilitada y aficionados locales, acogerá el duelo inicial de la llave entre capitalinos y huancaínos que definirá al finalista del torneo nacional",
-    "Universitario visitará a Sport Huancayo por la semifinal ida de la Liga 1 2026.",
-    "EST Guardar Hoy, domingo 29 de noviembre, Universitario y Sport Huancayo abrirán la primera semifinal nacional de la Liga 1 2026 en un encuentro que llega apenas una semana después de la goleada que consagró al cuadro huancaíno como ganador del Torneo Clausura."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "EST Guardar Hoy, domingo 29 de noviembre, Universitario y Sport Huancayo abrirán la primera…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/a-que-hora-juega-universitario-vs-sport-huancayo-hoy-partido-semifinal-ida-liga-1-2026-horario/"
   },
   {
    "id": "7f2f40a1eb",
@@ -1256,14 +4260,14 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "How Tony Gilroy Wrote “Behemoth!”",
    "traducido": true,
+   "url_medio": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth",
    "sintesis": "Victoria Uren interviews Tony Gilroy: The creative force behind “Andor” and “Michael Clayton” discusses the intricacies of screenwriting and the making of “Behemoth!,” his long-awaited return to the big screen. By Victoria Uren November 29, 2026 Photograph by Tom Jamieson / NYT / Redux Save this story Save this story Save this story Save this story A screenplay, however beautifully it is crafted, isn’t meant to be admired on its own.",
    "puntos": [
     "Victoria Uren interviews Tony Gilroy: The creative force behind “Andor” and “Michael Clayton” discusses the intricacies of screenwriting and the making of “Behemoth!,” his long-awaited return to the big screen.",
     "By Victoria Uren November 29, 2026 Photograph by Tom Jamieson / NYT / Redux Save this story Save this story Save this story Save this story A screenplay, however beautifully it is crafted, isn’t meant to be admired on its own.",
     "Its job is to serve a film that doesn’t yet exist."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
+   "acceso": "abierto"
   },
   {
    "id": "d2812d0587",
@@ -1284,6 +4288,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/irak-condena-a-cadena-perpetua-a-7-franceses-por-pertenecer-a-estado-isl%C3%A1mico/a-80089912",
    "sintesis": "Se trata de uno de los juicios abiertos contra un total de 47 ciudadanos de Francia transferidos desde centros de detención de Siria por haber pertenecido al grupo terrorista. \"Tras varias sesiones, el Tribunal Penal de Karj (en Bagdad) dictó sentencias de cadena perpetua contra siete acusados, y de quince años de prisión contra otros dos, todos portadores de la nacionalidad francesa, por el delito de pertenencia a grupos terroristas del EI\", según la nota.",
    "puntos": [
     "Se trata de uno de los juicios abiertos contra un total de 47 ciudadanos de Francia transferidos desde centros de detención de Siria por haber pertenecido al grupo terrorista.",
@@ -1297,63 +4302,7 @@ window.NOTICIAS = {
      "c": "…mientras que otros tres habían recibido penas de 15 años de prisión."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/irak-condena-a-cadena-perpetua-a-7-franceses-por-pertenecer-a-estado-isl%C3%A1mico/a-80089912"
-  },
-  {
-   "id": "24c2f0fb16",
-   "sector": "economia",
-   "titulo": "La empresaria peruana que busca que más mujeres pierdan el miedo a invertir en Latinoamérica",
-   "resumen": "Mujeres inversionistas ángeles: cómo encuentran startups y qué barreras enfrentan para invertir ¿Qué me hubiera gustado saber del dinero y las deudas hace 10 años? Con esa pregunta, Truelany Guerra empezó un proyecto que hoy impacta cada año a 100,000 mujeres profesionales en…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/g-de-gestion/reportaje/mujeres-dinero-inversiones-truelany-guerra-la-expansion-de-the-money-tribe-y-educacion-financiera-en-latam-noticia/",
-   "fecha": "2026-11-29T10:57:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/JLIZ6AMLGBFKTPB3WXIGO5BITU.jpg?auth=ef5bb4bf3dccac323e7d6c5702e73ee8c467cf5525eca4db414f5348e2832be7&smart=true&width=5313&height=3542",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Truelany Guerra fundó The Money Tribe en 2020, una plataforma que facturará US$ 500,000 este 2026. Hacia el 2030 apunta a alcanzar US$5 millones.",
-   "puntos": [
-    "Truelany Guerra fundó The Money Tribe en 2020, una plataforma que facturará US$ 500,000 este 2026.",
-    "Hacia el 2030 apunta a alcanzar US$5 millones.",
-    "¿Cuál es su plan para que las mujeres hablemos más de dinero?"
-   ],
-   "datos": [
-    {
-     "v": "US$ 500,000",
-     "t": "monto",
-     "c": "Truelany Guerra fundó The Money Tribe en 2020, una plataforma que facturará US$ 500,000 este 2026."
-    },
-    {
-     "v": "US$5 millones",
-     "t": "monto",
-     "c": "Hacia el 2030 apunta a alcanzar US$5 millones."
-    },
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "…educativos a mujeres profesionales —que representa el 80% de sus ingresos— con servicios para empresas, a través de…"
-    },
-    {
-     "v": "70%",
-     "t": "porcentaje",
-     "c": "Actualmente, Perú y Panamá concentran el 70% de la facturación."
-    },
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "¿Qué me hubiera gustado saber del dinero y las deudas hace 10 años?"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/g-de-gestion/reportaje/mujeres-dinero-inversiones-truelany-guerra-la-expansion-de-the-money-tribe-y-educacion-financiera-en-latam-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "0be2a07085",
@@ -1382,573 +4331,6 @@ window.NOTICIAS = {
    "url_medio": "https://gestion.pe/economia/empresas/tumi-robotics-espera-triplicar-sus-ingresos-y-apunta-a-nuevos-mercados-mineros-noticia/"
   },
   {
-   "id": "d90a6fc1a8",
-   "sector": "politica",
-   "titulo": "Argentina reforma su Banco Central: ¿Por qué el BCRP está más blindado?",
-   "resumen": "Este último jueves el Parlamento de Argentina dio luz verde a una ley de reforma del Banco Central, impulsada por el Gobierno de Javier Milei.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/tu-dinero/la-argentina-de-javier-milei-reforma-su-banco-central-a-semejanza-de-peru-que-blindaje-adicional-tiene-el-bcrp-noticia/",
-   "fecha": "2026-11-29T10:35:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/6QR7PETHKZALPP557DIHTIDS44.jpg?auth=1151e53468fe0f317686eaae1efc6dcd40249f743dcabb6420418154e014015b&smart=true&width=1800&height=1200",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Este último jueves el Parlamento de Argentina dio luz verde a una ley de reforma del Banco Central, impulsada por el Gobierno de Javier Milei. La norma modifica la Carta Orgánica del Banco Central de la República Argentina (BCRA), una ley de 1992 que estableció los principios de esa entidad.",
-   "puntos": [
-    "Este último jueves el Parlamento de Argentina dio luz verde a una ley de reforma del Banco Central, impulsada por el Gobierno de Javier Milei.",
-    "La norma modifica la Carta Orgánica del Banco Central de la República Argentina (BCRA), una ley de 1992 que estableció los principios de esa entidad.",
-    "La norma original establecía que el BCRA tenía como “misión primaria y fundamental” el “preservar el valor de la moneda”."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/tu-dinero/la-argentina-de-javier-milei-reforma-su-banco-central-a-semejanza-de-peru-que-blindaje-adicional-tiene-el-bcrp-noticia/"
-  },
-  {
-   "id": "bbe2e3e06f",
-   "sector": "mundo",
-   "titulo": "38 millones de votantes están llamados a decidir el futuro de España",
-   "resumen": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-29T10:35:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80089441_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/38-millones-de-votantes-est%C3%A1n-llamados-a-decidir-el-futuro-de-espa%C3%B1a/live-80089302",
-   "sintesis": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
-   "puntos": [
-    "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno.",
-    "Las mesas de votación estarán abiertas hasta las 20:00 horas.",
-    "En declaraciones a los medios congregados Sánchez subrayó que \"hoy es el día en el que España va a decidir qué futuro quiere para los próximos cuatro años\", y recordó que en democracia \"hay muchos poderes\" pero el mayor es el del voto."
-   ],
-   "datos": [
-    {
-     "v": "38 millones de votantes",
-     "t": "escala",
-     "c": "38 millones de votantes están llamados a decidir el futuro de España."
-    },
-    {
-     "v": "50 años",
-     "t": "cantidad",
-     "c": "Serán las decimoséptimas elecciones generales en los más de 50 años del actual período democrático en España y las primeras…"
-    },
-    {
-     "v": "18 años",
-     "t": "cantidad",
-     "c": "…y las primeras para 1.615.034 jóvenes que cumplieron los 18 años desde los anteriores comicios, celebrados el 23 de julio…"
-    },
-    {
-     "v": "183.099 personas",
-     "t": "cantidad",
-     "c": "En ellas habrá 183.099 personas que fueron elegidas por sorteo en los ayuntamientos como…"
-    },
-    {
-     "v": "25.500 personas",
-     "t": "cantidad",
-     "c": "…25.000 españoles votaron en Argentina Noticias DW Más de 25.500 personas votaron en Argentina para las elecciones españolas de este…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "1028c98112",
-   "sector": "coyuntura",
-   "titulo": "Clima en Lima: conoce el pronóstico y prepárate antes de salir",
-   "resumen": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/clima-en-lima-conoce-el-pronostico-y-preparate-antes-de-salir/",
-   "fecha": "2026-11-29T10:32:52Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/7PLQGRPQWNF7BAYKTNCU7OVVNA.png?auth=d7cf677602eaf5eabd755e5a37faf4e1545b869e2f94e7a13d5c57233f7352db&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-   "puntos": [
-    "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-    "Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-    "EST Guardar ¿Abrigo y paraguas o ropa ligera y gorra?"
-   ],
-   "datos": [
-    {
-     "v": "20%",
-     "t": "porcentaje",
-     "c": "…un máximo de 29.2 grados, la previsión de lluvia será del 20%, con una nubosidad del 41%, mientras que las ráfagas de…"
-    },
-    {
-     "v": "41%",
-     "t": "porcentaje",
-     "c": "…la previsión de lluvia será del 20%, con una nubosidad del 41%, mientras que las ráfagas de viento llegarán a los 18.5…"
-    },
-    {
-     "v": "25%",
-     "t": "porcentaje",
-     "c": "…mientras que la probabilidad de precipitación será de 25%, con una nubosidad del 96%, mientras que las ráfagas de…"
-    },
-    {
-     "v": "96%",
-     "t": "porcentaje",
-     "c": "…de precipitación será de 25%, con una nubosidad del 96%, mientras que las ráfagas de viento serán de 18.5…"
-    },
-    {
-     "v": "18.5 kilómetros",
-     "t": "cantidad",
-     "c": "…del 41%, mientras que las ráfagas de viento llegarán a los 18.5 kilómetros por hora.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/clima-en-lima-conoce-el-pronostico-y-preparate-antes-de-salir/"
-  },
-  {
-   "id": "0a1e3e8600",
-   "sector": "economia",
-   "titulo": "Previsión meteorológica del clima en Piura para este domingo 29 de noviembre",
-   "resumen": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/prevision-meteorologica-del-clima-en-piura-para-este-domingo-29-de-noviembre/",
-   "fecha": "2026-11-29T10:32:32Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/MFJUPVMZBFC6LIGYAAO3HPYCLA.png?auth=1cb5adf4f1e2da43c70d77d1d422949be0f111c0ff25b726277d9bb17aa69d36&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva Antes de salir de casa, revisa el pronóstico del clima (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-   "puntos": [
-    "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-    "Antes de salir de casa, revisa el pronóstico del clima (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-    "EST Guardar Que el estado del tiempo no te tome por sorpresa, esta es la predicción para las próximas horas de este domingo 29 de noviembre en Piura, Perú ."
-   ],
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "La probabilidad de lluvia para este 29 de noviembre en Piura es de 60% durante el día y del 85% a lo largo de la noche.."
-    },
-    {
-     "v": "85%",
-     "t": "porcentaje",
-     "c": "La probabilidad de lluvia para este 29 de noviembre en Piura es de 60% durante el día y del 85% a lo largo de la noche.."
-    },
-    {
-     "v": "96%",
-     "t": "porcentaje",
-     "c": "En tanto, la nubosidad será del 96% en el transcurso del día y del 97% en el curso de la noche.."
-    },
-    {
-     "v": "97%",
-     "t": "porcentaje",
-     "c": "En tanto, la nubosidad será del 96% en el transcurso del día y del 97% en el curso de la noche.."
-    },
-    {
-     "v": "14.8 kilómetros",
-     "t": "cantidad",
-     "c": "Mientras que las ráfagas de viento alcanzarán los 14.8 kilómetros por hora en el día y los 11.1 kilómetros por hora por la noche"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/prevision-meteorologica-del-clima-en-piura-para-este-domingo-29-de-noviembre/"
-  },
-  {
-   "id": "a929eb101c",
-   "sector": "coyuntura",
-   "titulo": "Predicción del clima: estas son las temperaturas en Huancayo",
-   "resumen": "El clima en Perú resulta alterado por las condiciones geográficas: sus costas, montañas y selva",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/prediccion-del-clima-estas-son-las-temperaturas-en-huancayo/",
-   "fecha": "2026-11-29T10:32:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/RR6JBACYTFG27DPN4TGWOYDI4U.png?auth=c44437a76bb3f4f2342b8ea70bb96912d4d60d59f531668bb59663be58817d9b&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El clima en Perú resulta alterado por las condiciones geográficas: sus costas, montañas y selva Antes de salir de casa, revisa el pronóstico del clima (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-   "puntos": [
-    "El clima en Perú resulta alterado por las condiciones geográficas: sus costas, montañas y selva",
-    "Antes de salir de casa, revisa el pronóstico del clima (Wikimedia Commons) 29 Nov, 2026 05:32 a. m.",
-    "EST Guardar Las predicciones meteorológicas, basadas, en la observación y modelos matemáticos , ayudan a prevenir el estado de la atmósfera en un momento y ubicación determinados a partir de diversas relaciones como la temperatura, la humedad, la presión, las precipitaciones o el viento ."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "A continuación el estado del clima de las próximas horas en Huancayo para este domingo 29 de noviembre:."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/prediccion-del-clima-estas-son-las-temperaturas-en-huancayo/"
-  },
-  {
-   "id": "73e5bca4b3",
-   "sector": "coyuntura",
-   "titulo": "Pronóstico del clima en Iquitos este 29 de noviembre: temperatura, lluvias y viento",
-   "resumen": "La diversidad climatológica en Perú es tal que se tienen identificados 38 estados del tiempo a lo largo del país",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/pronostico-del-clima-en-iquitos-este-29-de-noviembre-temperatura-lluvias-y-viento/",
-   "fecha": "2026-11-29T10:31:56Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/Z6YALBRE3ZD6ZH6IT23ESPFS2M.png?auth=e7a2eedde81a86fad92acddb1fe9127543080cb892034740662189b93c6932ea&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La diversidad climatológica en Perú es tal que se tienen identificados 38 estados del tiempo a lo largo del país Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-   "puntos": [
-    "La diversidad climatológica en Perú es tal que se tienen identificados 38 estados del tiempo a lo largo del país",
-    "Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-    "EST Guardar ¿Abrigo y paraguas o ropa ligera y gorra?"
-   ],
-   "datos": [
-    {
-     "v": "56%",
-     "t": "porcentaje",
-     "c": "La probabilidad de lluvia para este 29 de noviembre en Iquitos es de 56% durante el día y del 91% a lo largo de la noche.."
-    },
-    {
-     "v": "91%",
-     "t": "porcentaje",
-     "c": "La probabilidad de lluvia para este 29 de noviembre en Iquitos es de 56% durante el día y del 91% a lo largo de la noche.."
-    },
-    {
-     "v": "77%",
-     "t": "porcentaje",
-     "c": "En tanto, la nubosidad será del 77% en el transcurso del día y del 99% en el curso de la noche.."
-    },
-    {
-     "v": "99%",
-     "t": "porcentaje",
-     "c": "En tanto, la nubosidad será del 77% en el transcurso del día y del 99% en el curso de la noche.."
-    },
-    {
-     "v": "5.6 kilómetros",
-     "t": "cantidad",
-     "c": "Mientras que las ráfagas de viento alcanzarán los 5.6 kilómetros por hora en el día y los 14.8 kilómetros por hora por la noche"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/pronostico-del-clima-en-iquitos-este-29-de-noviembre-temperatura-lluvias-y-viento/"
-  },
-  {
-   "id": "aafda177d3",
-   "sector": "coyuntura",
-   "titulo": "Predicción del clima en Cuzco para antes de salir de casa este 29 de noviembre",
-   "resumen": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/prediccion-del-clima-en-cuzco-para-antes-de-salir-de-casa-este-29-de-noviembre/",
-   "fecha": "2026-11-29T10:31:38Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/HAAHHJKOI5GHPMNQJNIU4B5BRA.png?auth=d03f3cb3cd0e4a04f611e7d6282f1caf781c6f9ea68210ee660a001965da1022&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva Probabilidad de lluvia para este día (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-   "puntos": [
-    "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-    "Probabilidad de lluvia para este día (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-    "EST Guardar A consecuencia del cambio climático, las alteraciones en el estado del tiempo son más constantes lo que provoca que, en un solo día, puedan registrarse altas temperaturas, lluvias constantes, así como fuertes heladas; lo mejor es tomar precauciones y revisar el pronóstico del clima para este 29 de noviembre en Cuzco ."
-   ],
-   "datos": [
-    {
-     "v": "56%",
-     "t": "porcentaje",
-     "c": "…probabilidad de precipitaciones para dicha ciudad será del 56%, con una nubosidad del 87%, durante el día; y del 71%, con…"
-    },
-    {
-     "v": "87%",
-     "t": "porcentaje",
-     "c": "…para dicha ciudad será del 56%, con una nubosidad del 87%, durante el día; y del 71%, con una nubosidad del 98%, a…"
-    },
-    {
-     "v": "71%",
-     "t": "porcentaje",
-     "c": "…del 56%, con una nubosidad del 87%, durante el día; y del 71%, con una nubosidad del 98%, a lo largo de la noche.."
-    },
-    {
-     "v": "98%",
-     "t": "porcentaje",
-     "c": "…del 87%, durante el día; y del 71%, con una nubosidad del 98%, a lo largo de la noche.."
-    },
-    {
-     "v": "7.4 kilómetros",
-     "t": "cantidad",
-     "c": "En tanto, las ráfagas de viento alcanzarán a los 7.4 kilómetros por hora en el día y los 5.6 kilómetros por hora por la noche.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/prediccion-del-clima-en-cuzco-para-antes-de-salir-de-casa-este-29-de-noviembre/"
-  },
-  {
-   "id": "79a6e65e3c",
-   "sector": "coyuntura",
-   "titulo": "Las últimas previsiones para Arequipa: temperatura, lluvias y viento",
-   "resumen": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/las-ultimas-previsiones-para-arequipa-temperatura-lluvias-y-viento/",
-   "fecha": "2026-11-29T10:31:19Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/RAELWB7LQFC6BJOABLYRIYO2YE.png?auth=fff31b493caf8ee7118c7808b3e0a6c477d66c764772b73e91fdb1b79a6f6aeb&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-   "puntos": [
-    "El estado del tiempo en Perú se ve alterado por las condiciones geográficas: sus costas, montañas y selva",
-    "Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 29 Nov, 2026 05:31 a. m.",
-    "EST Guardar Las predicciones meteorológicas, basadas, en la observación y modelos matemáticos , ayudan a prevenir el estado de la atmósfera en un momento y ubicación determinados a partir de diversas relaciones como la temperatura, la humedad, la presión, las precipitaciones o el viento ."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "A continuación el estado del clima de las próximas horas en Arequipa para este domingo 29 de noviembre:."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/las-ultimas-previsiones-para-arequipa-temperatura-lluvias-y-viento/"
-  },
-  {
-   "id": "3c1cf9de23",
-   "sector": "coyuntura",
-   "titulo": "Piura: más de 1 millón de personas en riesgo por inundaciones, mientras lluvias no dan tregua",
-   "resumen": "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/piura-mas-de-1-millon-de-personas-en-riesgo-por-inundaciones-mientras-lluvias-no-dan-tregua-noticia/",
-   "fecha": "2026-11-29T10:12:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/QWZFAZWI5FGKBNQSIIQ2FSDH2M.jpeg?auth=64796a9b8ab6fa6250d261f8c1908b78e2f8896d683c946b4ad16976300b43d7&smart=true&width=1080&height=810",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones.",
-   "puntos": [
-    "La situación en Piura es alarmante, si se considera que la inundación en la región del norte no responde al desborde de un río sino a fuertes precipitaciones."
-   ],
-   "datos": [
-    {
-     "v": "1 millón de personas",
-     "t": "escala",
-     "c": "Piura: más de 1 millón de personas en riesgo por inundaciones, mientras lluvias no dan tregua."
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/piura-mas-de-1-millon-de-personas-en-riesgo-por-inundaciones-mientras-lluvias-no-dan-tregua-noticia/"
-  },
-  {
-   "id": "2205e8b654",
-   "sector": "economia",
-   "titulo": "Cooperativas buscan ganar espacio en el mercado financiero: ¿qué frena su crecimiento?",
-   "resumen": "Las coopac tienen una mayor presencia entre segmentos de menores ingresos y poblaciones que tradicionalmente registran un menor acceso a los servicios financieros.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/cooperativas-buscan-ganar-espacio-en-el-mercado-financiero-que-frena-su-crecimiento-noticia/",
-   "fecha": "2026-11-29T10:10:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/3BL2SP3IUBFMNMTUDAKNUFDYF4.jpg?auth=73076163366fb45a5e568c60c80acf1bf1966180619c83ada391542188a10221&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Las coopac tienen una mayor presencia entre segmentos de menores ingresos y poblaciones que tradicionalmente registran un menor acceso a los servicios financieros. Las cooperativas de ahorro y crédito (Coopac) cumplen un papel importante en la inclusión financiera del país, al atender a segmentos de la población que tienen menor acceso al sistema financiero tradicional.",
-   "puntos": [
-    "Las coopac tienen una mayor presencia entre segmentos de menores ingresos y poblaciones que tradicionalmente registran un menor acceso a los servicios financieros.",
-    "Las cooperativas de ahorro y crédito (Coopac) cumplen un papel importante en la inclusión financiera del país, al atender a segmentos de la población que tienen menor acceso al sistema financiero tradicional.",
-    "Sin embargo, pese a su alcance entre estos usuarios, su participación en el mercado financiero nacional sigue siendo reducida sus activos representan alrededor del 2% del total del sistema financiero."
-   ],
-   "datos": [
-    {
-     "v": "2%",
-     "t": "porcentaje",
-     "c": "…siendo reducida sus activos representan alrededor del 2% del total del sistema financiero.."
-    },
-    {
-     "v": "46%",
-     "t": "porcentaje",
-     "c": "Es decir, alrededor del 46% de sus deudores no tenía créditos en otras instituciones del sistema financiero.."
-    },
-    {
-     "v": "69%",
-     "t": "porcentaje",
-     "c": "Ellas representan el 69% del total de deudores de las cooperativas, mientras que…"
-    },
-    {
-     "v": "1.25 millones de deudores",
-     "t": "escala",
-     "c": "…(SBS), a setiembre de 2026 las Coopac atendían a cerca de 1.25 millones de deudores, de los cuales aproximadamente 570,000 accedían a…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/empresas/cooperativas-buscan-ganar-espacio-en-el-mercado-financiero-que-frena-su-crecimiento-noticia/"
-  },
-  {
-   "id": "fa18eb6f36",
-   "sector": "economia",
-   "titulo": "Contratos por campaña navideña: ¿cuánto destina una empresa para tener más personal?",
-   "resumen": "La campaña navideña representa una oportunidad para que los negocios incrementen sus ventas, pero también implica mayores gastos para reforzar sus operaciones ante el aumento de la demanda. Uno de ellos es la contratación de personal adicional, una decisión que no solo supone…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/contratos-por-campana-navidena-cuanto-debe-presupuestar-una-empresa-para-esta-temporada-noticia/",
-   "fecha": "2026-11-29T10:02:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/XBFZLF3YCRHYVKEUJ3WS5T3EJM.jpg?auth=64b60679dab16d62c687b044446eef8450adc21f3b14f0f6fbd46f63181bc19b&smart=true&width=1262&height=768",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La campaña navideña representa una oportunidad para que los negocios incrementen sus ventas, pero también implica mayores gastos para reforzar sus operaciones ante el aumento de la demanda. Uno de ellos es la contratación de personal adicional, una decisión que no solo supone asumir el pago de remuneraciones, sino también otros costos laborales asociados a la incorporación de trabajadores.",
-   "puntos": [
-    "La campaña navideña representa una oportunidad para que los negocios incrementen sus ventas, pero también implica mayores gastos para reforzar sus operaciones ante el aumento de la demanda.",
-    "Uno de ellos es la contratación de personal adicional, una decisión que no solo supone asumir el pago de remuneraciones, sino también otros costos laborales asociados a la incorporación de trabajadores.",
-    "Entre estos desembolsos se encuentran los beneficios sociales, los seguros, los aportes laborales y los gastos de capacitación, conceptos que las empresas deben considerar al calcular cuánto les costará ampliar temporalmente sus equipos durante esta temporada."
-   ],
-   "datos": [
-    {
-     "v": "S/ 1,230",
-     "t": "monto",
-     "c": "…general y con una remuneración mínima vital (RMV) de S/ 1,230, tendría que destinar alrededor de S/ 126,977 para cubrir…"
-    },
-    {
-     "v": "S/ 126,977",
-     "t": "monto",
-     "c": "…vital (RMV) de S/ 1,230, tendría que destinar alrededor de S/ 126,977 para cubrir los costos laborales y otros gastos asociados…"
-    },
-    {
-     "v": "S/ 106,934",
-     "t": "monto",
-     "c": "Del monto total, S/ 106,934 corresponden al costo laboral de los 30 trabajadores."
-    },
-    {
-     "v": "S/ 73,800",
-     "t": "monto",
-     "c": "El cálculo parte de S/ 73,800 en remuneraciones durante los dos meses e incluye los…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/empresas/contratos-por-campana-navidena-cuanto-debe-presupuestar-una-empresa-para-esta-temporada-noticia/"
-  },
-  {
-   "id": "9de3be2eb0",
-   "sector": "economia",
-   "titulo": "PwC: Perú está en mira de inversionistas internacionales y regiones ofrecen oportunidades",
-   "resumen": "El Perú se mantiene como una plaza atractiva para los capitales extranjeros y locales, con oportunidades de inversión en distintos sectores productivos y un creciente interés por desarrollar negocios tanto en Lima como en las regiones, sostuvo Gino Menchola, country senior…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-pwc-peru-esta-mira-inversionistas-internacionales-y-regiones-ofrecen-oportunidades-1101819.aspx",
-   "fecha": "2026-11-29T10:00:00Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335546W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Perú se mantiene como una plaza atractiva para los capitales extranjeros y locales, con oportunidades de inversión en distintos sectores productivos y un creciente interés por desarrollar negocios tanto en Lima como en las regiones, sostuvo Gino Menchola, country senior…",
-   "puntos": [
-    "El Perú se mantiene como una plaza atractiva para los capitales extranjeros y locales, con oportunidades de inversión en distintos sectores productivos y un creciente interés por desarrollar negocios tanto en Lima como en las regiones, sostuvo Gino Menchola, country senior…"
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-pwc-peru-esta-mira-inversionistas-internacionales-y-regiones-ofrecen-oportunidades-1101819.aspx"
-  },
-  {
-   "id": "368ed35cc6",
-   "sector": "economia",
-   "titulo": "Cabify alista salida de Lima con su negocio corporativo: el sur, su ‘primera parada’ en 2027",
-   "resumen": "Cabify cerrará el 2026 con un crecimiento de 40% en su negocio corporativo y apunta a sumar unas mil empresas al año. Para el 2027 alista su salida de Lima con una ciudad del sur en la mira. ¿Qué planes tiene para Cabify Logistics y Cabify Ads?",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/cabify-peru-crece-40-en-corporativo-y-alista-llegada-a-una-ciudad-del-sur-noticia/",
-   "fecha": "2026-11-29T10:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/TRMCJRCCENBS5EXT7GKAPV627E.jpg?auth=c5931dce47374d13736418f0a41f3aadc0da661569099f25f809b6965bfd028f&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Cabify cerrará el 2026 con un crecimiento de 40% en su negocio corporativo y apunta a sumar unas mil empresas al año. Para el 2027 alista su salida de Lima con una ciudad del sur en la mira.",
-   "puntos": [
-    "Cabify cerrará el 2026 con un crecimiento de 40% en su negocio corporativo y apunta a sumar unas mil empresas al año.",
-    "Para el 2027 alista su salida de Lima con una ciudad del sur en la mira.",
-    "¿Qué planes tiene para Cabify Logistics y Cabify Ads?"
-   ],
-   "datos": [
-    {
-     "v": "40%",
-     "t": "porcentaje",
-     "c": "Cabify cerrará el 2026 con un crecimiento de 40% en su negocio corporativo y apunta a sumar unas mil empresas al año."
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/empresas/cabify-peru-crece-40-en-corporativo-y-alista-llegada-a-una-ciudad-del-sur-noticia/"
-  },
-  {
    "id": "6762de2ee4",
    "sector": "mundo",
    "titulo": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
@@ -1967,6 +4349,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o",
    "sintesis": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual. En la década de 1940, en Maine, Estados Unidos, un grupo de científicos construyó la Escuela para Perros, una enorme instalación destinada a criar un \"superperro\".",
    "puntos": [
     "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual.",
@@ -1980,8 +4363,7 @@ window.NOTICIAS = {
      "c": "El proyecto se desarrolló durante 13 años en una finca de Maine en una gran instalación construida…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o"
+   "acceso": "abierto"
   },
   {
    "id": "277ef796b4",
@@ -2002,6 +4384,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/muere-a-los-85-a%C3%B1os-mike-love-cofundador-de-the-beach-boys/a-80089775",
    "sintesis": "El músico fue coautor de numerosos éxitos del influyente grupo, y se mantenía activo pese a su edad. Su última presentación fue a comienzos de octubre.",
    "puntos": [
     "El músico fue coautor de numerosos éxitos del influyente grupo, y se mantenía activo pese a su edad.",
@@ -2030,235 +4413,7 @@ window.NOTICIAS = {
      "c": "…presentó en diversos shows, el último de ellos el pasado 10 de octubre en Nashville.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/muere-a-los-85-a%C3%B1os-mike-love-cofundador-de-the-beach-boys/a-80089775"
-  },
-  {
-   "id": "ae8c3b30ec",
-   "sector": "economia",
-   "titulo": "Gobierno alista un nuevo crédito suplementario: lo que incorporará según el MEF",
-   "resumen": "En entrevista con Gestión, el ministro de Economía y Finanzas, Elmer Cuba, se refirió al reciente ajuste de las proyecciones para el 2026. Aquí los detalles.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/",
-   "fecha": "2026-11-29T09:58:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/5GQM4B7Z4ZGD7ENY3US3VVL7WY.jpg?auth=f648809a4bfca9f71577140b2dc8ac0e981d2eee8dd94ef3fdbc6dfb26464cfc&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/",
-   "sintesis": "En entrevista con Gestión, el ministro de Economía y Finanzas, Elmer Cuba, se refirió al reciente ajuste de las proyecciones para el 2026.",
-   "puntos": [
-    "En entrevista con Gestión, el ministro de Economía y Finanzas, Elmer Cuba, se refirió al reciente ajuste de las proyecciones para el 2026."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "dd0abb4217",
-   "sector": "investigacion",
-   "titulo": "Inteligencia limitada: DINI tuvo nueve jefes en cinco años y un presupuesto de S/100 millones",
-   "resumen": "",
-   "fuente": "OjoPúblico",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX01rZlZ0WldRWXNWMWdhckFBd3pCWnFlQUtKT1R6S0ZNWkV2S1ZIa2wxMHJxRTZzaWFlcnp6cnNTMFNOSGgwQmdtbUZ0ZTVuZkNzU21fbEduNVZmNTNZTmdXQVpFLU1CeVc1S3YxTFBIRzFXbURwRkd2LVJabGJtc2RFOGlpSFBPYUlnOWtiR2JtZDVCXy1n?oc=5",
-   "fecha": "2026-11-29T09:13:15Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/PROTESTA%20POR%20DETENCI%C3%93N%20DE%20BRENDA%20JAH%20Y%20PEDRO%20MO%20-%20FOTO%20DE%20FABRIZIO%20RAMOS%20OJOPUBLICO.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://ojo-publico.com/politica/dini-tuvo-nueve-jefes-cinco-anos-y-un-presupuesto-duplicado",
-   "datos": [
-    {
-     "v": "S/100 millones",
-     "t": "monto",
-     "c": "Inteligencia limitada: DINI tuvo nueve jefes en cinco años y un presupuesto de S/100 millones."
-    }
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "44c64fe320",
-   "sector": "coyuntura",
-   "titulo": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido",
-   "resumen": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "fecha": "2026-11-29T09:12:45Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/UO7ISESGGFE7JJWKN2XXVYXLTY.jpeg?auth=e82b64e1e25b2e197d27f079638e34512470095e0faf50a74c1771d53837fa73&smart=true&width=1535&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
-   "sintesis": "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las intensas lluvias e inundaciones en Piura.",
-   "puntos": [
-    "Las lluvias e inundaciones en Piura dejaron una víctima mortal: una adulta mayor falleció tras una emergencia médica que no pudo ser atendida a tiempo por las dificultades de acceso en una zona anegada",
-    "La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las intensas lluvias e inundaciones en Piura.",
-    "Tras llegar a la región la noche del viernes, la mandataria recorrió la urbanización Chical, donde revisó las labores de auxilio y recibió los pedidos de ayuda de los vecinos afectados."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "La presidenta Keiko Fujimori continuó este sábado 28 de noviembre con la supervisión de la respuesta estatal ante las…"
-    }
-   ],
    "acceso": "abierto"
-  },
-  {
-   "id": "3eb1a62ded",
-   "sector": "investigacion",
-   "titulo": "América Latina avanza en la regulación de los ultraprocesados entre presiones de la industria",
-   "resumen": "",
-   "fuente": "OjoPúblico",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkRiTGNMeEhUSnpmUGdmLXotdVNydjBuekljU1BkMTgwRk9XWDZDRVNibjB2Z3M1d0ljbHoyV2cxaG5TNG1wZEhzSlVYZUd2bDk2UXRyX05iQjVua2E2dGNmSER3SWFpcHFNOXF5QktSa1pEUWZsTEZ3MHY4OVNzZHNwUTdaa1ZISzJWbHJsS3c5b1BRdkc4?oc=5",
-   "fecha": "2026-11-29T09:10:13Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/ultraprocesados_alimentos_Claudia%20Calderon_OjoPublico.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://ojo-publico.com/6599/industrias-presionan-para-retroceder-regulacion-ultraprocesados",
-   "acceso": "restringido"
-  },
-  {
-   "id": "8f56f31321",
-   "sector": "investigacion",
-   "titulo": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas",
-   "resumen": "",
-   "fuente": "OjoPúblico",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPem5fYlM2cXptLXRTbUlYb0UyeVBLRzFZOWRZUGxMYk1Ud1RSc2RmX3g5dTFmbkhFM3N6cG5DaWxIVWQxZEJ6YW4tVFphY2p2VW5ZSGhwQ1BaNi1PQnk1elVTbGR2aWpXZjhoWmNDOGNjVFlDRUxyaXJ5WnJuRlhKN1ROMXA3Um5WVzFqeTdSdlI?oc=5",
-   "fecha": "2026-11-29T09:09:53Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/agua_%20sedapal_lima_fidel%20carrillo_ojopublico.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://ojo-publico.com/6590/empresas-agua-no-gastan-s83-millones-para-proteger-cuencas",
-   "datos": [
-    {
-     "v": "S/83 millones",
-     "t": "monto",
-     "c": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas."
-    },
-    {
-     "v": "83 millones de fondo",
-     "t": "escala",
-     "c": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas."
-    }
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "9b5a1175ce",
-   "sector": "investigacion",
-   "titulo": "Kamat+a: El dulce del corazón de las mujeres kukama y las heridas de la violencia sexual",
-   "resumen": "",
-   "fuente": "OjoPúblico",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjBYbTN2dUE1Z0dlZFlVcFE2VkV0ckV0cTlNRXVnWklLeTJsWjFWUEVHUndRc09ud1BGM1NIR1NnWHJ3R2FNN3JSY3BwWHF5QlFpQ1lRUGIxSnZ1SFRibUNIaExJX1R4UXdSZ1g1VTBxNS03OUhzWEFaajhCMXdmaGJBM21maWhrekE?oc=5",
-   "fecha": "2026-11-29T09:09:53Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/marcha%20mujeres%20kukama_Simon%20Paredes_Radio%20Ucamara.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://ojo-publico.com/6598/las-heridas-la-violencia-sexual-contra-mujeres-kukama",
-   "acceso": "restringido"
-  },
-  {
-   "id": "945ae5314f",
-   "sector": "coyuntura",
-   "titulo": "SENAMHI: Pronóstico del clima hoy domingo 29 de noviembre 2026",
-   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-29-de-noviembre-2026-noticia-1720362",
-   "fecha": "2026-11-29T09:00:45Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2025/12/03/143814_1818093.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. ¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
-   "puntos": [
-    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
-    "¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
-    "El clima en el Perú es altamente diverso debido a su geografía, que incluye costa, sierra y selva, además de la influencia de la Cordillera de los Andes y la corriente de Humboldt."
-   ],
-   "datos": [
-    {
-     "v": "87%",
-     "t": "porcentaje",
-     "c": "28°/25° Humedad 87% Índice UV 0 / Bajo Viento 16 km/h Arequipa Actualizado 6:00 am hora Perú 17° Muy nublado Día 24° • Noche 18°."
-    },
-    {
-     "v": "53%",
-     "t": "porcentaje",
-     "c": "25°/15° Humedad 53% Índice UV 0 / Bajo Viento 5 km/h Trujillo Actualizado 6:00 am hora Perú 26° Nublado Día 28° • Noche 27°"
-    },
-    {
-     "v": "16 km",
-     "t": "cantidad",
-     "c": "28°/25° Humedad 87% Índice UV 0 / Bajo Viento 16 km/h Arequipa Actualizado 6:00 am hora Perú 17° Muy nublado Día 24° • Noche 18°."
-    },
-    {
-     "v": "5 km",
-     "t": "cantidad",
-     "c": "25°/15° Humedad 53% Índice UV 0 / Bajo Viento 5 km/h Trujillo Actualizado 6:00 am hora Perú 26° Nublado Día 28° • Noche 27°"
-    },
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "SENAMHI: Pronóstico del clima hoy domingo 29 de noviembre 2026."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-29-de-noviembre-2026-noticia-1720362"
   },
   {
    "id": "57c3392bf2",
@@ -2318,8 +4473,8 @@ window.NOTICIAS = {
   {
    "id": "e7ad7b74a8",
    "sector": "mundo",
-   "titulo": "¡Abandonad toda esperanza, vosotros los que entráis al aeropuerto! - The New York Times",
-   "resumen": "¡Abandonad toda esperanza, vosotros los que entráis al aeropuerto! The New York Times",
+   "titulo": "Ir al aeropuerto se ha convertido en un calvario - The New York Times",
+   "resumen": "Ir al aeropuerto se ha convertido en un calvario The New York Times",
    "fuente": "The New York Times en Español",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWVrLU1haHdlZHpBUUhobVl3MWc5MlNmN0g3dFBQUXQta3JtdVI1dDU0U2MtVVVBUkZITEYtNEpmLVdCYkc2N2VwMzI4M0dnQ0R3emNZLW1lYi1Ub3AtdmtwME5xN0hRN2RUTVdSQmt0OENqTTgtcl9XTnRjaDlxejlURXZKWkZWVnN6Z2pIS2I?oc=5",
    "fecha": "2026-11-29T08:30:07Z",
@@ -2334,8 +4489,12 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/11/29/espanol/opinion/aeropuerto-retrasos-infierno.html",
+   "imagen_intentos": 2,
+   "sintesis": "Ir al aeropuerto se ha convertido en un calvario The New York Times",
+   "puntos": [
+    "Ir al aeropuerto se ha convertido en un calvario The New York Times"
+   ],
    "acceso": "sin_verificar"
   },
   {
@@ -2379,76 +4538,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "7364f5af77",
-   "sector": "coyuntura",
-   "titulo": "Calendario de pagos SNAP en Florida para diciembre de 2026: consulta tu fecha de depósito según tu número de caso",
-   "resumen": "Los pagos de SNAP en Florida llegan entre el 1 y el 28 de diciembre, según los dígitos 8 y 9 de tu número de caso.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/usa/calendario-de-pagos-snap-en-florida-para-diciembre-de-2026-consulta-tu-fecha-de-deposito-segun-tu-numero-de-caso-nnda-nnlt-noticia/",
-   "fecha": "2026-11-29T07:05:21Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/LO4FXJ6XCBFZNO5TAG6E4N3YOA.jpg?auth=c2a2dd1499c32c9cf211ca3410a61b1d3b573b2e4efc87c7d8b76766bdfe3581&smart=true&width=1740&height=989",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/usa/calendario-de-pagos-snap-en-florida-para-diciembre-de-2026-consulta-tu-fecha-de-deposito-segun-tu-numero-de-caso-nnda-nnlt-noticia/",
-   "sintesis": "Los pagos de SNAP en Florida llegan entre el 1 y el 28 de diciembre, según los dígitos 8 y 9 de tu número de caso. Millones de personas en Estados Unidos reciben cada mes apoyo del Programa de Asistencia Nutricional Suplementaria (SNAP, por sus siglas en inglés) , un beneficio que ayuda a las familias de bajos ingresos a complementar su presupuesto para alimentos.",
-   "puntos": [
-    "Los pagos de SNAP en Florida llegan entre el 1 y el 28 de diciembre, según los dígitos 8 y 9 de tu número de caso.",
-    "Millones de personas en Estados Unidos reciben cada mes apoyo del Programa de Asistencia Nutricional Suplementaria (SNAP, por sus siglas en inglés) , un beneficio que ayuda a las familias de bajos ingresos a complementar su presupuesto para alimentos.",
-    "Como este dinero es clave para muchos al momento de hacer sus compras, es normal que estén pendientes de las fechas de depósito."
-   ],
-   "datos": [
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "Los pagos de SNAP en Florida llegan entre el 1 y el 28 de diciembre, según los dígitos 8 y 9 de tu número de caso.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "69d123ee4c",
-   "sector": "economia",
-   "titulo": "Viajar con residencia permanente en EE.UU.: documentos clave y derechos si CBP te hace más preguntas",
-   "resumen": "Si eres residente permanente y viajas por aeropuertos de EE.UU., conocer tus derechos puede ahorrarte contratiempos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/usa/viajar-con-residencia-permanente-en-eeuu-documentos-clave-y-derechos-si-cbp-te-hace-mas-preguntas-nnda-nnlt-noticia/",
-   "fecha": "2026-11-29T06:06:41Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/7X4XEOXHSVAENGYES5XOUWRT6U.jpg?auth=e27e6b06a90162b15b04956d6948f6b164e3b4a91f31b2f1752520a247253042&smart=true&width=1740&height=990",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/usa/viajar-con-residencia-permanente-en-eeuu-documentos-clave-y-derechos-si-cbp-te-hace-mas-preguntas-nnda-nnlt-noticia/",
-   "sintesis": "Si eres residente permanente y viajas por aeropuertos de EE.UU., conocer tus derechos puede ahorrarte contratiempos. Si tienes residencia permanente y vas a pasar por un aeropuerto en Estados Unidos, lleva siempre contigo tu green card .",
-   "puntos": [
-    "Si eres residente permanente y viajas por aeropuertos de EE.UU., conocer tus derechos puede ahorrarte contratiempos.",
-    "Si tienes residencia permanente y vas a pasar por un aeropuerto en Estados Unidos, lleva siempre contigo tu green card .",
-    "La Administración de Seguridad en el Transporte (TSA) la admite como identificación para mayores de 18 años."
-   ],
-   "datos": [
-    {
-     "v": "18 años",
-     "t": "cantidad",
-     "c": "La Administración de Seguridad en el Transporte (TSA) la admite como identificación para mayores de 18 años."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "941e1bdb6f",
    "sector": "mundo",
    "titulo": "Más de 40 muertos dejan bombardeos lanzados por el Gobierno militar en cinco regiones de Birmania",
@@ -2477,151 +4566,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "e4d971ab4a",
-   "sector": "coyuntura",
-   "titulo": "Resultados de la Kábala: todos los números ganadores del sábado 28 de noviembre de 2026",
-   "resumen": "La Kábala celebra tres sorteos a la semana, cada martes, jueves y sábado, después de las 20:30 horas. Revise si se rompió el pozo millonario",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/resultados-de-la-kabala-todos-los-numeros-ganadores-del-sabado-28-de-noviembre-de-2026/",
-   "fecha": "2026-11-29T05:46:24Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/3GDAIF66HRGZ5OMMHWCTHET4M4.png?auth=11758beae35421f9845fee7d366cc0f60555acc906bb20240a61e557ff545ff5&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/resultados-de-la-kabala-todos-los-numeros-ganadores-del-sabado-28-de-noviembre-de-2026/",
-   "sintesis": "La Kábala celebra tres sorteos a la semana, cada martes, jueves y sábado, después de las 20:30 horas. Revise si se rompió el pozo millonario </p> Por Infobae Noticias",
-   "puntos": [
-    "La Kábala celebra tres sorteos a la semana, cada martes, jueves y sábado, después de las 20:30 horas.",
-    "Revise si se rompió el pozo millonario </p> Por Infobae Noticias",
-    "Kábala realiza tres sorteos a la semana, los martes, jueves y sábados. (Infobae/Jovani Pérez) 29 Nov, 2026 12:46 a. m."
-   ],
-   "datos": [
-    {
-     "v": "30 días",
-     "t": "cantidad",
-     "c": "…calendario estipulado para reclamar los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón…"
-    },
-    {
-     "v": "5.000 soles",
-     "t": "cantidad",
-     "c": "…los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón de soles."
-    },
-    {
-     "v": "90 días",
-     "t": "cantidad",
-     "c": "90 días si el premio es mayor al millón de soles."
-    },
-    {
-     "v": "180 días",
-     "t": "cantidad",
-     "c": "180 días si el premio es menor a los 5.000 soles."
-    },
-    {
-     "v": "28 de noviembre de 2026",
-     "t": "fecha",
-     "c": "Resultados de la Kábala: todos los números ganadores del sábado 28 de noviembre de 2026."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "aa0a63f852",
-   "sector": "coyuntura",
-   "titulo": "Resultados del Gana Diario de este sábado 28 de noviembre: todos los números ganadores del último sorteo",
-   "resumen": "Como cada sábado, La Tinka divulga los números ganadores del Gana Diario. Estos son los resultados del sorteo 4779",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/resultados-del-gana-diario-de-este-sabado-28-de-noviembre-todos-los-numeros-ganadores-del-ultimo-sorteo/",
-   "fecha": "2026-11-29T05:46:06Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/NXBHX5RW6JB7TLMKRX4ISRHIDU.jpg?auth=3daf0ba4a72853b0f321d074af21cd18a1323e5ba988137f9235131da4d5bd12&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/resultados-del-gana-diario-de-este-sabado-28-de-noviembre-todos-los-numeros-ganadores-del-ultimo-sorteo/",
-   "sintesis": "Como cada sábado, La Tinka divulga los números ganadores del Gana Diario. Estos son los resultados del sorteo 4779",
-   "puntos": [
-    "Como cada sábado, La Tinka divulga los números ganadores del Gana Diario.",
-    "Estos son los resultados del sorteo 4779",
-    "El premio mayor de gana diario es de 100.000 soles. (Infobae/Jovani Pérez) 29 Nov, 2026 12:46 a. m."
-   ],
-   "datos": [
-    {
-     "v": "S/5,000",
-     "t": "monto",
-     "c": "Formas de pago para premios mayores a S/5,000: pago por cheque o transferencia bancaria (deberás…"
-    },
-    {
-     "v": "10%",
-     "t": "porcentaje",
-     "c": "Retención fiscal: se aplica una retención automática del 10% sobre el monto del premio al momento del pago."
-    },
-    {
-     "v": "100.000 soles",
-     "t": "cantidad",
-     "c": "El premio mayor de gana diario es de 100.000 soles. (Infobae/Jovani Pérez) 29 Nov, 2026 12:46 a. m."
-    },
-    {
-     "v": "30 días",
-     "t": "cantidad",
-     "c": "…estipulado para reclamar los premios de Gana Diario: 30 días si el premio es mayor a los 5.000 soles y menor al millón…"
-    },
-    {
-     "v": "5.000 soles",
-     "t": "cantidad",
-     "c": "…de Gana Diario: 30 días si el premio es mayor a los 5.000 soles y menor al millón de soles ."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "7b2cd5ad7e",
-   "sector": "coyuntura",
-   "titulo": "Emergencia en Piura: ¿Por qué el sistema de drenaje de Piura no pudo contener las lluvias extremas?",
-   "resumen": "La caída de 143 milímetros en 24 horas dejó calles anegadas, viviendas afectadas y equipos de emergencia desplegados ante el aviso rojo vigente en el norte peruano",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/28/emergencia-en-piura-por-que-el-sistema-de-drenaje-de-piura-no-pudo-contener-las-lluvias-extremas/",
-   "fecha": "2026-11-29T05:23:13Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/BYOKQJ5RUFHKXFTBHXTGNHJI4A.jpg?auth=aabb7f7dd30b87114369d821331658edcef24e0f840e4b9165b53b68cb79f4b0&smart=true&width=1600&height=900",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/28/emergencia-en-piura-por-que-el-sistema-de-drenaje-de-piura-no-pudo-contener-las-lluvias-extremas/",
-   "sintesis": "La caída de 143 milímetros en 24 horas dejó calles anegadas, viviendas afectadas y equipos de emergencia desplegados ante el aviso rojo vigente en el norte peruano Reporte informativo sobre las lluvias registradas en el departamento de Piura.",
-   "puntos": [
-    "La caída de 143 milímetros en 24 horas dejó calles anegadas, viviendas afectadas y equipos de emergencia desplegados ante el aviso rojo vigente en el norte peruano",
-    "Reporte informativo sobre las lluvias registradas en el departamento de Piura.",
-    "A partir de datos difundidos por el Senamhi, se da a conocer un récord de precipitación diaria en la estación Miraflores."
-   ],
-   "datos": [
-    {
-     "v": "30 de noviembre",
-     "t": "fecha",
-     "c": "El aviso meteorológico de nivel rojo continúa vigente hasta el lunes 30 de noviembre para Piura y…."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "602fb7bbcb",
    "sector": "ia",
    "titulo": "Pagos y compras con agentes de IA podrían acelerarse en Perú desde el 2028",
@@ -2645,218 +4589,118 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "61f0833c28",
-   "sector": "coyuntura",
-   "titulo": "Liga MX: CF Monterrey venció 2-0 a Club América y se clasificó a Semifinales",
-   "resumen": "Club América vs CF Monterrey se enfrentaron por la México - Liga MX. Aquí todos los detalles y resumen del encuentro.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/ligas-internacionales/liga-mx-club-america-y-cf-monterrey-se-miden-por-la-llave-3-noticia-1720192",
-   "fecha": "2026-11-29T05:20:05Z",
-   "tipo": "comercial",
+   "id": "8f56f31321",
+   "sector": "investigacion",
+   "titulo": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas",
+   "resumen": "",
+   "fuente": "OjoPúblico",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPem5fYlM2cXptLXRTbUlYb0UyeVBLRzFZOWRZUGxMYk1Ud1RSc2RmX3g5dTFmbkhFM3N6cG5DaWxIVWQxZEJ6YW4tVFphY2p2VW5ZSGhwQ1BaNi1PQnk1elVTbGR2aWpXZjhoWmNDOGNjVFlDRUxyaXJ5WnJuRlhKN1ROMXA3Um5WVzFqeTdSdlI?oc=5",
+   "fecha": "2026-11-29T05:00:00Z",
+   "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/29/1934281.jpg?imgdimension=look",
+   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/agua_%20sedapal_lima_fidel%20carrillo_ojopublico.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
    },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/liga-mx-club-america-y-cf-monterrey-se-miden-por-la-llave-3-noticia-1720192",
-   "sintesis": "Club América vs CF Monterrey se enfrentaron por la México - Liga MX. Aquí todos los detalles y resumen del encuentro.",
-   "puntos": [
-    "Club América vs CF Monterrey se enfrentaron por la México - Liga MX.",
-    "Aquí todos los detalles y resumen del encuentro.",
-    "En la llave 3 del Apertura, los Rayados vencieron por dos goles a las Águilas en el estadio Banorte."
-   ],
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://ojo-publico.com/6590/empresas-agua-no-gastan-s83-millones-para-proteger-cuencas",
    "datos": [
     {
-     "v": "2-0",
-     "t": "marcador",
-     "c": "Liga MX: CF Monterrey venció 2-0 a Club América y se clasificó a Semifinales."
+     "v": "S/83 millones",
+     "t": "monto",
+     "c": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas."
     },
     {
-     "v": "4-5",
-     "t": "marcador",
-     "c": "…Guillermo Almada, paró al once inicial con una formación 4-5-1 con Rodolfo Cota en el arco; Israel Reyes, Santiago…"
-    },
-    {
-     "v": "4-3",
-     "t": "marcador",
-     "c": "…Matías Almeyda salieron al campo de juego con un esquema 4-3-3 con Luis Cárdenas bajo los tres palos; Orbelí­n Pineda…"
+     "v": "83 millones de fondo",
+     "t": "escala",
+     "c": "Empresas de agua no gastan S/83 millones de fondo pagado por usuarios para proteger cuencas."
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "4f4a661359",
-   "sector": "coyuntura",
-   "titulo": "Pimentel, Lambayeque, registra un sismo de magnitud 4.5",
-   "resumen": "Perú se encuentra en la placa tectónica sudamericana que colisiona frontalmente con la placa de Nazca",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/pimentel-lambayeque-registra-un-sismo-de-magnitud-45/",
-   "fecha": "2026-11-29T05:16:38Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/MBOENAIJT5DNZPIDSTJVWSFX2A.jpg?auth=66a7c95ff46f754ca6fa09e1247ff532096e02b6c23598d28d88bad311078e0f&smart=true&width=1600&height=900",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/pimentel-lambayeque-registra-un-sismo-de-magnitud-45/",
-   "sintesis": "Perú se encuentra en la placa tectónica sudamericana que colisiona frontalmente con la placa de Nazca Perú es uno de los países de Latinoamérica en donde se registran sismos constantemente. (EFE) 29 Nov, 2026 12:16 a. m.",
-   "puntos": [
-    "Perú se encuentra en la placa tectónica sudamericana que colisiona frontalmente con la placa de Nazca",
-    "Perú es uno de los países de Latinoamérica en donde se registran sismos constantemente. (EFE) 29 Nov, 2026 12:16 a. m.",
-    "EST Guardar Un sismo de magnitud 4.5 se registró este sábado 28 de noviembre en la ciudad de Pimentel , en la provincia de Chiclayo del departamento de Lambayeque, informó el Centro Sismológico Nacional (Censis) del Instituto Geofísico de Perú (IGP)."
-   ],
-   "datos": [
-    {
-     "v": "75%",
-     "t": "porcentaje",
-     "c": "…Cinturón de Fuego del Pacífico , región que concentra el 75% de los volcanes que existen en el mundo y donde suceden…"
-    },
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "…que existen en el mundo y donde suceden aproximadamente el 80% de los movimientos telúricos más fuertes del mundo."
-    },
-    {
-     "v": "128 kilómetros",
-     "t": "cantidad",
-     "c": "…telúrico comenzó a las 07:45 (hora local) y se originó a 128 kilómetros al Oeste de Chiclayo con una profundidad de 24 kilómetros…"
-    },
-    {
-     "v": "24 kilómetros",
-     "t": "cantidad",
-     "c": "…128 kilómetros al Oeste de Chiclayo con una profundidad de 24 kilómetros y latitud y longitud de -7.28, -81.01 grados."
-    },
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "…Guardar Un sismo de magnitud 4.5 se registró este sábado 28 de noviembre en la ciudad de Pimentel , en la provincia de Chiclayo del…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "f1819f3e7c",
-   "sector": "economia",
-   "titulo": "Diferencial de tasas entre Fed y BCRP se acortaría en un contexto de El Niño “doble”",
-   "resumen": "Reserva Federal subiría su tasa en diciembre y el diferencial con el Banco Central se reduciría a un margen no visto en últimos FEN. Con la inflación fuera del rango meta, margen de maniobra del banco se reduce.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/el-nino-y-tasas-de-interes-diferencial-de-tasas-entre-fed-y-bcrp-se-acortaria-en-un-contexto-de-fenomeno-doble-noticia/",
-   "fecha": "2026-11-29T04:59:17Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/MITU6RNVNJGBPPHMGGGX3UUMFA.jpg?auth=0102509e015392a70a1c6e500ba5c98760e8a1dca4696e1b2e5c7ed415c7ce4f&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/el-nino-y-tasas-de-interes-diferencial-de-tasas-entre-fed-y-bcrp-se-acortaria-en-un-contexto-de-fenomeno-doble-noticia/",
-   "sintesis": "Reserva Federal subiría su tasa en diciembre y el diferencial con el Banco Central se reduciría a un margen no visto en últimos FEN. Con la inflación fuera del rango meta, margen de maniobra del banco se reduce.",
-   "puntos": [
-    "Reserva Federal subiría su tasa en diciembre y el diferencial con el Banco Central se reduciría a un margen no visto en últimos FEN.",
-    "Con la inflación fuera del rango meta, margen de maniobra del banco se reduce."
    ],
    "acceso": "restringido"
   },
   {
-   "id": "76ba418951",
-   "sector": "mundo",
-   "titulo": "España marca el inicio de un superciclo electoral en Europa",
-   "resumen": "La altura de la ola ultra se medirá en el continente en los próximos meses tras las derrotas de Trump en Estados Unidos y Bolsonaro en Brasil",
-   "fuente": "El País América",
-   "url": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
-   "fecha": "2026-11-29T04:40:00Z",
-   "tipo": "internacional",
+   "id": "3eb1a62ded",
+   "sector": "investigacion",
+   "titulo": "América Latina avanza en la regulación de los ultraprocesados entre presiones de la industria",
+   "resumen": "",
+   "fuente": "OjoPúblico",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkRiTGNMeEhUSnpmUGdmLXotdVNydjBuekljU1BkMTgwRk9XWDZDRVNibjB2Z3M1d0ljbHoyV2cxaG5TNG1wZEhzSlVYZUd2bDk2UXRyX05iQjVua2E2dGNmSER3SWFpcHFNOXF5QktSa1pEUWZsTEZ3MHY4OVNzZHNwUTdaa1ZISzJWbHJsS3c5b1BRdkc4?oc=5",
+   "fecha": "2026-11-29T05:00:00Z",
+   "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/F653UUHO5FL37EQBVAQHS7GU5A.jpg?auth=b68786cccbe559a1345b32ef4fd33ff60d47967d6b841fe15664a0860f54a26c",
+   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/ultraprocesados_alimentos_Claudia%20Calderon_OjoPublico.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
    },
    "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La altura de la ola ultra se medirá en el continente en los próximos meses tras las derrotas de Trump en Estados Unidos y Bolsonaro en Brasil",
-   "puntos": [
-    "La altura de la ola ultra se medirá en el continente en los próximos meses tras las derrotas de Trump en Estados Unidos y Bolsonaro en Brasil"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html"
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://ojo-publico.com/6599/industrias-presionan-para-retroceder-regulacion-ultraprocesados",
+   "acceso": "restringido"
   },
   {
-   "id": "01caba8b8a",
-   "sector": "politica",
-   "titulo": "China advierte que la \"reunificación\" con Taiwán es \"inevitable\"",
-   "resumen": "Las declaraciones de autoridades de China llegan un día después de las elecciones locales de Taiwán, conocidas como 'nueve en uno', en las que cerca de veinte millones de ciudadanos estaban llamados a las urnas para elegir cargos públicos de todos los niveles de la…",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-noticia-1720358",
-   "fecha": "2026-11-29T04:31:52Z",
-   "tipo": "comercial",
+   "id": "9b5a1175ce",
+   "sector": "investigacion",
+   "titulo": "Kamat+a: El dulce del corazón de las mujeres kukama y las heridas de la violencia sexual",
+   "resumen": "",
+   "fuente": "OjoPúblico",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjBYbTN2dUE1Z0dlZFlVcFE2VkV0ckV0cTlNRXVnWklLeTJsWjFWUEVHUndRc09ud1BGM1NIR1NnWHJ3R2FNN3JSY3BwWHF5QlFpQ1lRUGIxSnZ1SFRibUNIaExJX1R4UXdSZ1g1VTBxNS03OUhzWEFaajhCMXdmaGJBM21maWhrekE?oc=5",
+   "fecha": "2026-11-29T05:00:00Z",
+   "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/132913_1934275.jpg?imgdimension=look",
+   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/marcha%20mujeres%20kukama_Simon%20Paredes_Radio%20Ucamara.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
    },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/mundo/actualidad/china-advierte-que-la-reunificacion-con-taiwan-es-inevitable-noticia-1720358",
-   "sintesis": "Las declaraciones de autoridades de China llegan un día después de las elecciones locales de Taiwán, conocidas como 'nueve en uno', en las que cerca de veinte millones de ciudadanos estaban llamados a las urnas para elegir cargos públicos de todos los niveles de la administración local. El Gobierno chino advirtió de que la \"reunificación\" con Taiwán es una tendencia histórica \"inevitable\", al valorar unas elecciones locales en las que el gobernante Partido Democrático Progresista (PDP) ganó diez de las veintidós alcaldías en disputa, el doble que en 2022.",
-   "puntos": [
-    "Las declaraciones de autoridades de China llegan un día después de las elecciones locales de Taiwán, conocidas como 'nueve en uno', en las que cerca de veinte millones de ciudadanos estaban llamados a las urnas para elegir cargos públicos de todos los niveles de la administración local.",
-    "El Gobierno chino advirtió de que la \"reunificación\" con Taiwán es una tendencia histórica \"inevitable\", al valorar unas elecciones locales en las que el gobernante Partido Democrático Progresista (PDP) ganó diez de las veintidós alcaldías en disputa, el doble que en 2022."
-   ],
-   "acceso": "abierto"
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://ojo-publico.com/6598/las-heridas-la-violencia-sexual-contra-mujeres-kukama",
+   "acceso": "restringido"
   },
   {
-   "id": "0c22b607a8",
+   "id": "2ddfcbe54a",
    "sector": "mundo",
-   "titulo": "España dirime las elecciones más trascendentales en décadas",
-   "resumen": "La campaña, seguida con un interés inusitado, apunta a una gran movilización ciudadana tras un enconado choque ideológico entre los dos bloques",
+   "titulo": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
+   "resumen": "El recuento sigue patrones habituales. En 2023 y 2019, conforme avanzaba el conteo de votos, bajaba la izquierda y subía la derecha",
    "fuente": "El País América",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
    "fecha": "2026-11-29T04:30:01Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OMH4Q7LLLNC3PA3OKZVDPX7XRY.jpg?auth=de6fc36519fb6db57089250281f42d941e11396934bf10bab4e39fc80e4e79d6",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/DCWH2I3X5FFRBO424KC4PNT5ZM.png?auth=43bdb44ee188cf952ceb1ca4afa8419f2ef2541c53585028e8c0a63439cd7e23&width=1200",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
     "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "motivo": "seccion_internacional_fuente"
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "La campaña, seguida con un interés inusitado, apunta a una gran movilización ciudadana tras un enconado choque ideológico entre los dos bloques",
+   "sintesis": "En 2023 y 2019, conforme avanzaba el conteo de votos, bajaba la izquierda y subía la derecha",
    "puntos": [
-    "La campaña, seguida con un interés inusitado, apunta a una gran movilización ciudadana tras un enconado choque ideológico entre los dos bloques"
+    "En 2023 y 2019, conforme avanzaba el conteo de votos, bajaba la izquierda y subía la derecha"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html"
+   "acceso": "sin_verificar"
   },
   {
-   "id": "95435d1352",
+   "id": "046c2e269b",
    "sector": "mundo",
    "titulo": "Lo que está en juego",
    "resumen": "Los ciudadanos acuden hoy a las urnas en unas elecciones generales que marcarán el rumbo en España y en Europa",
    "fuente": "El País América",
-   "url": "https://elpais.com/opinion/2026-11-29/un-voto-etico.html",
+   "url": "https://elpais.com/opinion/2026-11-29/lo-que-esta-en-juego.html",
    "fecha": "2026-11-29T04:30:01Z",
    "tipo": "internacional",
    "genero": "opinion",
@@ -2869,41 +4713,11 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Los ciudadanos acuden hoy a las urnas en unas elecciones generales que marcarán el rumbo en España y en Europa Toda elección es un momento de la verdad; los ciudadanos, ante la urna, tienen la ocasión de corregir o ratificar el rumbo de un país, o darle un viraje.",
+   "sintesis": "Los ciudadanos acuden hoy a las urnas en unas elecciones generales que marcarán el rumbo en España y en Europa",
    "puntos": [
-    "Los ciudadanos acuden hoy a las urnas en unas elecciones generales que marcarán el rumbo en España y en Europa",
-    "Toda elección es un momento de la verdad; los ciudadanos, ante la urna, tienen la ocasión de corregir o ratificar el rumbo de un país, o darle un viraje.",
-    "Las elecciones generales en España se celebran hoy después de ocho años de Gobiernos de izquierdas y con la posibilidad de que, por primera vez desde el final de la dictadura, un partido de extrema derecha llegue al poder central, en coalición con la derecha tradicional."
+    "Los ciudadanos acuden hoy a las urnas en unas elecciones generales que marcarán el rumbo en España y en Europa"
    ],
-   "datos": [
-    {
-     "v": "87 años",
-     "t": "cantidad",
-     "c": "…si el pasado 23 de septiembre una desconocida mujer de 87 años no hubiese sido desahuciada del piso en el que vivía desde…"
-    },
-    {
-     "v": "17 años",
-     "t": "cantidad",
-     "c": "…sido desahuciada del piso en el que vivía desde los 17 años."
-    },
-    {
-     "v": "50 años",
-     "t": "cantidad",
-     "c": "…a recordar que la España actual se ha construido durante 50 años sobre consensos que primaban el bien común, alcanzados…"
-    },
-    {
-     "v": "23 de septiembre",
-     "t": "fecha",
-     "c": "Las elecciones no se habrían adelantado si el pasado 23 de septiembre una desconocida mujer de 87 años no hubiese sido…"
-    },
-    {
-     "v": "28 de octubre",
-     "t": "fecha",
-     "c": "…la campaña, marcada también por el accidente de tren del 28 de octubre en Urda, en el que murieron 69…."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/opinion/2026-11-29/un-voto-etico.html"
+   "acceso": "sin_verificar"
   },
   {
    "id": "a6af83ab33",
@@ -2924,91 +4738,12 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-vision-exterior-cuatro-corresponsales-de-medios-internacionales-analizan-el-clima-electoral-del-29-n.html",
    "sintesis": "La alemana Kristina Böker, el italiano Filippo Ricci, el francés Henry de Laguérie y la argentina Marina Artusa explican las diferencias con sus países tras varios años residiendo en España",
    "puntos": [
     "La alemana Kristina Böker, el italiano Filippo Ricci, el francés Henry de Laguérie y la argentina Marina Artusa explican las diferencias con sus países tras varios años residiendo en España"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-vision-exterior-cuatro-corresponsales-de-medios-internacionales-analizan-el-clima-electoral-del-29-n.html"
-  },
-  {
-   "id": "936e629a4b",
-   "sector": "mundo",
-   "titulo": "Huesca, una disputa voto a voto en la ciudad que más se parece a España",
-   "resumen": "La urbe aragonesa es una España en miniatura, la localidad que más se asemeja al conjunto del país. Y además vota casi como España. Sus calles son un termómetro político en la recta final de la campaña",
-   "fuente": "El País América",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/huesca-una-disputa-voto-a-voto-en-la-ciudad-que-mas-se-parece-a-espana.html",
-   "fecha": "2026-11-29T04:30:01Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GX77MQXW6JEXPAU5RXRIQOT5CU.jpg?auth=aceda8ba15d94703f149fc21c10d0724681f32e6f0a537290848e050ec444763&width=1200",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La urbe aragonesa es una España en miniatura, la localidad que más se asemeja al conjunto del país. Sus calles son un termómetro político en la recta final de la campaña",
-   "puntos": [
-    "La urbe aragonesa es una España en miniatura, la localidad que más se asemeja al conjunto del país.",
-    "Sus calles son un termómetro político en la recta final de la campaña"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/huesca-una-disputa-voto-a-voto-en-la-ciudad-que-mas-se-parece-a-espana.html"
-  },
-  {
-   "id": "06a0ea4c5d",
-   "sector": "mundo",
-   "titulo": "Mañana empieza hoy",
-   "resumen": "La función social de los centros educativos es aquella que ignoran a conciencia quienes prometen recortes de impuestos para vaciar el bienestar que es la necesaria garantía de convivencia",
-   "fuente": "El País América",
-   "url": "https://elpais.com/opinion/2026-11-29/manana-empieza-hoy.html",
-   "fecha": "2026-11-29T04:30:01Z",
-   "tipo": "internacional",
-   "genero": "opinion",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5BMWKV5JXBGLLFTOIUP4PC5CQI.jpg?auth=9ca563255800c2eca965603921ff62d63489e67ab1b681bc110a9c66f6700289",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La función social de los centros educativos es aquella que ignoran a conciencia quienes prometen recortes de impuestos para vaciar el bienestar que es la necesaria garantía de convivencia",
-   "puntos": [
-    "La función social de los centros educativos es aquella que ignoran a conciencia quienes prometen recortes de impuestos para vaciar el bienestar que es la necesaria garantía de convivencia"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/opinion/2026-11-29/manana-empieza-hoy.html"
-  },
-  {
-   "id": "a33973d8ad",
-   "sector": "mundo",
-   "titulo": "Liturgia cívica",
-   "resumen": "Lo que más debería importarnos no es que gane este o aquel, sino la erosión institucional, que no se subviertan las reglas",
-   "fuente": "El País América",
-   "url": "https://elpais.com/opinion/2026-11-29/liturgia-civica.html",
-   "fecha": "2026-11-29T04:30:01Z",
-   "tipo": "internacional",
-   "genero": "opinion",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7KNZZI4Q3RAXXIFEHZW2AG5UQE.jpg?auth=552094c993d19b733834989fed0529806ef718dba77f131f6e6874896ce3b16b",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Lo que más debería importarnos no es que gane este o aquel, sino la erosión institucional, que no se subviertan las reglas",
-   "puntos": [
-    "Lo que más debería importarnos no es que gane este o aquel, sino la erosión institucional, que no se subviertan las reglas"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/opinion/2026-11-29/liturgia-civica.html"
+   "acceso": "restringido"
   },
   {
    "id": "66477fbf27",
@@ -3029,6 +4764,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
    "sintesis": "Una negociadora, una líder opositora y una presidenta sin votos marcan el rumbo de un país tutelado por Estados Unidos El futuro de Venezuela, un país donde los hombres siguen copando casi todos los resortes de poder, está hoy en las manos de tres mujeres: Delcy Rodríguez, María Corina Machado y Dinorah Figuera.",
    "puntos": [
     "Una negociadora, una líder opositora y una presidenta sin votos marcan el rumbo de un país tutelado por Estados Unidos",
@@ -3052,8 +4788,7 @@ window.NOTICIAS = {
      "c": "Una familia de cinco miembros necesita 744 dólares mensuales para alimentarse, mientras que la renta mínima es de unos 240 dólares al mes."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html"
+   "acceso": "abierto"
   },
   {
    "id": "2563c4d965",
@@ -3074,152 +4809,12 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html",
    "sintesis": "En el mapa puede explorar el voto en 16 elecciones, municipio a municipio: repasamos además datos históricos de participación y reparto escaños en todas las provincias",
    "puntos": [
     "En el mapa puede explorar el voto en 16 elecciones, municipio a municipio: repasamos además datos históricos de participación y reparto escaños en todas las provincias"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-ha-votado-espana-en-todas-las-elecciones-generales-desde-1977-en-mapas-y-graficos.html"
-  },
-  {
-   "id": "f6552a0cc8",
-   "sector": "mundo",
-   "titulo": "La tormenta que viene",
-   "resumen": "A Soledad Gallego-Díaz no le habría gustado nada la campaña que hemos vivido y previsiblemente tampoco el resultado que se augura",
-   "fuente": "El País América",
-   "url": "https://elpais.com/ideas/2026-11-29/la-tormenta-que-viene.html",
-   "fecha": "2026-11-29T04:30:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/USNJIDMGXJHUBIX6UJWQIYFYIY.JPG?auth=6769b5871bb8a5a493b97bf54770bc69777fc228494e0cf65313879277c94635",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "A Soledad Gallego-Díaz no le habría gustado nada la campaña que hemos vivido y previsiblemente tampoco el resultado que se augura",
-   "puntos": [
-    "A Soledad Gallego-Díaz no le habría gustado nada la campaña que hemos vivido y previsiblemente tampoco el resultado que se augura"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/ideas/2026-11-29/la-tormenta-que-viene.html"
-  },
-  {
-   "id": "0873be677b",
-   "sector": "mundo",
-   "titulo": "La prioridad nacional se impone en el relato",
-   "resumen": "Los inmigrantes y sus derechos han quedado en segundo plano en una campaña que ha comprado el marco de la extrema derecha",
-   "fuente": "El País América",
-   "url": "https://elpais.com/ideas/2026-11-29/la-prioridad-nacional-se-impone-en-el-relato.html",
-   "fecha": "2026-11-29T04:30:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/NSCMHULKUVEG7PHKCHRLMFI6XA.jpg?auth=b0329a23450aa8c1bd9665e4415b7407ccb2c06f541c1afa09f40d56d78d0d93",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Los inmigrantes y sus derechos han quedado en segundo plano en una campaña que ha comprado el marco de la extrema derecha",
-   "puntos": [
-    "Los inmigrantes y sus derechos han quedado en segundo plano en una campaña que ha comprado el marco de la extrema derecha"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/ideas/2026-11-29/la-prioridad-nacional-se-impone-en-el-relato.html"
-  },
-  {
-   "id": "5f941a664b",
-   "sector": "mundo",
-   "titulo": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
-   "resumen": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-29T04:04:20Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8cda/live/86305ac0-e811-11f1-ab42-55d8d8278025.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o",
-   "sintesis": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia. En un discurso pronunciado en un cuadrilátero de lucha libre en la isla de Tenerife en el marco de su campaña electoral de cara a las elecciones generales del domingo, el presidente del gobierno español, el socialista Pedro Sánchez, advirtió a los presentes sobre la proliferación de gobiernos de derecha.",
-   "puntos": [
-    "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
-    "En un discurso pronunciado en un cuadrilátero de lucha libre en la isla de Tenerife en el marco de su campaña electoral de cara a las elecciones generales del domingo, el presidente del gobierno español, el socialista Pedro Sánchez, advirtió a los presentes sobre la proliferación de gobiernos de derecha.",
-    "\"¿Qué bien le ha hecho el presidente (Donald) Trump a Estados Unidos y, por extensión, al mundo?"
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "f4e1f5bf29",
-   "sector": "economia",
-   "titulo": "Yango toma ‘otra ruta’ en el Perú: los negocios que alista más allá del taxi para 2027",
-   "resumen": "Yango quiere dejar de ser vista solo como una app de taxis. Su country manager adelanta qué negocios evalúa traer al Perú en 2027 y su apuesta por el segmento corporativo.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/yango-alista-flota-corporativa-y-prepara-llegada-de-nuevos-negocios-a-peru-en-2027-noticia/",
-   "fecha": "2026-11-29T04:04:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/PAAOSVIG2NBPRHHGNREHZFWZ7A.jpg?auth=886f5b7fbab70eb9eef8197cc8ffff01624cda27f61b4c6e1bb4febd0a4dfcc0&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/yango-alista-flota-corporativa-y-prepara-llegada-de-nuevos-negocios-a-peru-en-2027-noticia/",
-   "sintesis": "Yango quiere dejar de ser vista solo como una app de taxis. Su country manager adelanta qué negocios evalúa traer al Perú en 2027 y su apuesta por el segmento corporativo.",
-   "puntos": [
-    "Yango quiere dejar de ser vista solo como una app de taxis.",
-    "Su country manager adelanta qué negocios evalúa traer al Perú en 2027 y su apuesta por el segmento corporativo."
-   ],
    "acceso": "restringido"
-  },
-  {
-   "id": "f21f6330cf",
-   "sector": "economia",
-   "titulo": "Comando Unificado golpea logística de minería ilegal por más de S/ 5.6 millones",
-   "resumen": "Un golpe valorizado en más de S/ 5.6 millones contra la logística de la minería ilegal asestó la Policía Nacional del Perú (PNP) mediante dos megaoperativos ejecutados en los departamentos de Cajamarca y Madre de Dios, como parte de las acciones del Comando Unificado para…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-comando-unificado-golpea-logistica-mineria-ilegal-mas-s-56-millones-1101853.aspx",
-   "fecha": "2026-11-29T04:02:01Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335609W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-comando-unificado-golpea-logistica-mineria-ilegal-mas-s-56-millones-1101853.aspx",
-   "sintesis": "Un golpe valorizado en más de S/ 5.6 millones contra la logística de la minería ilegal asestó la Policía Nacional del Perú (PNP) mediante dos megaoperativos ejecutados en los departamentos de Cajamarca y Madre de Dios, como parte de las acciones del Comando Unificado para…",
-   "puntos": [
-    "Un golpe valorizado en más de S/ 5.6 millones contra la logística de la minería ilegal asestó la Policía Nacional del Perú (PNP) mediante dos megaoperativos ejecutados en los departamentos de Cajamarca y Madre de Dios, como parte de las acciones del Comando Unificado para…"
-   ],
-   "datos": [
-    {
-     "v": "S/ 5.6 millones",
-     "t": "monto",
-     "c": "Comando Unificado golpea logística de minería ilegal por más de S/ 5.6 millones."
-    }
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "7c231f34f5",
@@ -3242,52 +4837,51 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
    "traducido": true,
+   "url_medio": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
    "sintesis": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting trial in a detention cell in the Netherlands after being dramatically arrested in Manila last year and flown to The Hague on a chartered jet.",
    "puntos": [
     "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands",
     "The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting trial in a detention cell in the Netherlands after being dramatically arrested in Manila last year and flown to The Hague on a chartered jet.",
     "Monday will see the start of what is expected to be a lengthy trial, with four-hour sittings per day."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+   "acceso": "abierto"
   },
   {
-   "id": "a4cbdf7367",
-   "sector": "nino",
-   "titulo": "¿Manejas vehículos dónde El Niño está presente? Sigue estas recomendaciones de la Sutran",
-   "resumen": "La Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran) recomendó a los conductores de vehículos evitar los pasos a desnivel (bypass) inundados por precipitaciones intensas derivadas del incremento de lluvias ocasionado por el fenómeno El Niño",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-manejas-vehiculos-donde-nino-esta-presente-sigue-estas-recomendaciones-de-sutran-1101734.aspx",
+   "id": "8325aa8f5f",
+   "sector": "mundo",
+   "titulo": "México hace equilibrios para luchar con EE UU contra el narco y alejar a la vez el fantasma del intervencionismo",
+   "resumen": "La presión de Trump y el poder creciente de algunas mafias en el país favorecieron el viraje del Gobierno de Sheinbaum, que trata de despejar el fantasma de la intervención de EE UU",
+   "fuente": "El País América",
+   "url": "https://elpais.com/mexico/2026-11-29/mexico-hace-equilibrios-para-luchar-con-ee-uu-contra-el-narco-y-alejar-a-la-vez-el-fantasma-del-intervencionismo.html",
    "fecha": "2026-11-29T04:00:00Z",
-   "tipo": "estatal",
+   "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/26/001335102W.webp",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6A6XYPBQWRBHDAOXHS3OSM74ZE.jpg?auth=003cc6ff979a83edaa97ea33b8d92e0be09da2c7fc7fc668fae8b3c3ed5f32d6",
    "geografia": {
     "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
    },
-   "ambito": "peru",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-manejas-vehiculos-donde-nino-esta-presente-sigue-estas-recomendaciones-de-sutran-1101734.aspx",
-   "sintesis": "La Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran) recomendó a los conductores de vehículos evitar los pasos a desnivel (bypass) inundados por precipitaciones intensas derivadas del incremento de lluvias ocasionado por el fenómeno El Niño",
+   "sintesis": "La presión de Trump y el poder creciente de algunas mafias en el país favorecieron el viraje del Gobierno de Sheinbaum, que trata de despejar el fantasma de la intervención de EE UU",
    "puntos": [
-    "La Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías (Sutran) recomendó a los conductores de vehículos evitar los pasos a desnivel (bypass) inundados por precipitaciones intensas derivadas del incremento de lluvias ocasionado por el fenómeno El Niño"
+    "La presión de Trump y el poder creciente de algunas mafias en el país favorecieron el viraje del Gobierno de Sheinbaum, que trata de despejar el fantasma de la intervención de EE UU"
    ],
    "acceso": "sin_verificar"
   },
   {
-   "id": "1ac4c692a5",
-   "sector": "politica",
-   "titulo": "Más de 400 personas fueron rescatadas y evacuadas tras lluvias en Piura, señaló Comando FEN",
-   "resumen": "El grupo de trabajo que lidera el ministro de Desarrollo Agrario y Riego, Marco Vinelli, informó sobre la respuesta del Gobierno tras las inundaciones registradas en Piura.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/mas-de-400-personas-fueron-rescatadas-y-evacuadas-tras-lluvias-en-piura-senalo-comando-fen-noticia-1720357",
-   "fecha": "2026-11-29T03:57:03Z",
+   "id": "84cfa2fa7a",
+   "sector": "ia",
+   "titulo": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago?",
+   "resumen": "",
+   "fuente": "Perú Retail",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
+   "fecha": "2026-11-29T03:46:25Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/520952_1934271.jpg?imgdimension=look",
+   "imagen": "https://peruretail.sfo3.cdn.digitaloceanspaces.com/wp-content/uploads/fa322056-e849-448a-b06a-6de1d3cb7b89.jpg",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -3296,18 +4890,23 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://rpp.pe/peru/actualidad/mas-de-400-personas-fueron-rescatadas-y-evacuadas-tras-lluvias-en-piura-senalo-comando-fen-noticia-1720357",
-   "sintesis": "El grupo de trabajo que lidera el ministro de Desarrollo Agrario y Riego, Marco Vinelli, informó sobre la respuesta del Gobierno tras las inundaciones registradas en Piura. Las intensas lluvias que inundaron varios sectores de la ciudad de Piura han causado gran afectación a la ciudadanía, por lo que el Gobierno ha reforzado las acciones de respuesta multisectorial en esta zona del país y desde el Comando FEN que crearon para atender esta situación dieron cuenta sobre los avances.",
+   "url_medio": "https://www.peru-retail.com/ranking-mundial-de-inteligencia-artificial-2026-por-que-peru-figura-entre-los-ultimos-lugares/",
+   "sintesis": "Perú enfrenta desafíos en adopción de inteligencia artificial,infraestructura tecnológica y competitividad frente a otras economías. Perú continúa rezagado en el desarrollo y adopción de inteligencia artificial (IA).",
    "puntos": [
-    "El grupo de trabajo que lidera el ministro de Desarrollo Agrario y Riego, Marco Vinelli, informó sobre la respuesta del Gobierno tras las inundaciones registradas en Piura.",
-    "Las intensas lluvias que inundaron varios sectores de la ciudad de Piura han causado gran afectación a la ciudadanía, por lo que el Gobierno ha reforzado las acciones de respuesta multisectorial en esta zona del país y desde el Comando FEN que crearon para atender esta situación dieron cuenta sobre los avances.",
-    "Mediante un comunicado, este grupo de trabajo liderado por el ministro de Desarrollo Agrario y Riego, Marco Vinelli , dio cuenta que tras la inundación registrada en diversos puntos de la ciudad efectivos del Ejército y la Policía de Salvataje rescataron y evacuaron a más de 400 personas con el uso de botes y kayaks ."
+    "Perú enfrenta desafíos en adopción de inteligencia artificial,infraestructura tecnológica y competitividad frente a otras economías.",
+    "Perú continúa rezagado en el desarrollo y adopción de inteligencia artificial (IA).",
+    "El país se ubicó en el puesto 65 de 70 economías evaluadas en el Ranking Mundial Digital y de IA 2026, elaborado por el Institute for Management Development (IMD) en colaboración con Centrum PUCP, con una puntuación de 56.3 sobre 100."
    ],
    "datos": [
     {
-     "v": "400 personas",
+     "v": "56.7%",
+     "t": "porcentaje",
+     "c": "Asimismo, el 56.7% de los ejecutivos peruanos encuestados identifica la…"
+    },
+    {
+     "v": "39.1 puntos",
      "t": "cantidad",
-     "c": "Más de 400 personas fueron rescatadas y evacuadas tras lluvias en Piura, señaló Comando FEN."
+     "c": "En Latinoamérica, Perú solo supera a Venezuela, que ocupa el puesto 70 con 39.1 puntos."
     }
    ],
    "acceso": "abierto"
@@ -3341,32 +4940,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "25081349be",
-   "sector": "politica",
-   "titulo": "Ministro Arnillas afirma que gestión de los SARE reforzará respuesta ante fenómeno El Niño",
-   "resumen": "El ministro de Vivienda, Mauricio Arnillas, saludó la próxima emisión de un decreto de urgencia para que el Gobierno asuma la gestión de los sistemas alternativos de recolección y evacuación de aguas de lluvia (SARE), anunciado por la presidenta Keiko Fujimori, y destacó que la…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-ministro-arnillas-afirma-gestion-los-sare-reforzara-respuesta-ante-fenomeno-nino-1101851.aspx",
-   "fecha": "2026-11-29T03:21:16Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335594W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-ministro-arnillas-afirma-gestion-los-sare-reforzara-respuesta-ante-fenomeno-nino-1101851.aspx",
-   "sintesis": "El ministro de Vivienda, Mauricio Arnillas, saludó la próxima emisión de un decreto de urgencia para que el Gobierno asuma la gestión de los sistemas alternativos de recolección y evacuación de aguas de lluvia (SARE), anunciado por la presidenta Keiko Fujimori, y destacó que la…",
-   "puntos": [
-    "El ministro de Vivienda, Mauricio Arnillas, saludó la próxima emisión de un decreto de urgencia para que el Gobierno asuma la gestión de los sistemas alternativos de recolección y evacuación de aguas de lluvia (SARE), anunciado por la presidenta Keiko Fujimori, y destacó que la…"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "82c457c06e",
    "sector": "deporte",
    "titulo": "Partidos de HOY, domingo 29 de noviembre: horarios y canales de TV para ver EN VIVO Liga 1 y LaLiga",
@@ -3398,112 +4971,6 @@ window.NOTICIAS = {
    ],
    "acceso": "sin_verificar",
    "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-domingo-29-de-noviembre-horarios-y-canales-de-tv-para-ver-en-vivo-liga-1-y-laliga-noticia-1720354"
-  },
-  {
-   "id": "ef54a17cf1",
-   "sector": "investigacion",
-   "titulo": "Cobraban hasta S/45 por combi y amenazaban de muerte a los choferes: cae banda de extorsionadores en Villa María del Triunfo",
-   "resumen": "La organización criminal operaba en el paradero La P y tenía funciones distribuidas entre sus integrantes. Durante el operativo, la Policía incautó dos cartuchos de dinamita, seis celulares y dinero en efectivo",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/cobraban-hasta-s45-por-combi-y-amenazaban-de-muerte-a-los-choferes-cae-banda-de-extorsionadores-en-villa-maria-del-triunfo/",
-   "fecha": "2026-11-29T02:58:38Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/2JRM55S2PNA6VCXRWHB6GDS7WE.png?auth=d4dd2d40b73fffccb8c394a82b7cc38ec45545a02bf06bb35027ab08593d8d5c&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/cobraban-hasta-s45-por-combi-y-amenazaban-de-muerte-a-los-choferes-cae-banda-de-extorsionadores-en-villa-maria-del-triunfo/",
-   "sintesis": "La organización criminal operaba en el paradero La P y tenía funciones distribuidas entre sus integrantes. Durante el operativo, la Policía incautó dos cartuchos de dinamita, seis celulares y dinero en efectivo",
-   "puntos": [
-    "La organización criminal operaba en el paradero La P y tenía funciones distribuidas entre sus integrantes.",
-    "Durante el operativo, la Policía incautó dos cartuchos de dinamita, seis celulares y dinero en efectivo",
-    "La Policía Nacional del Perú intervino a cinco presuntos integrantes de la banda Los Malditos Nueva Generación en el distrito de Villa María del Triunfo."
-   ],
-   "datos": [
-    {
-     "v": "S/45",
-     "t": "monto",
-     "c": "Cobraban hasta S/45 por combi y amenazaban de muerte a los choferes: cae banda de extorsionadores en Villa María del Triunfo."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "03fbf7c2da",
-   "sector": "politica",
-   "titulo": "Ivana Yturbe celebra el regreso de Beto Da Silva a la selección peruana después de siete años: “Tus logros son los míos”",
-   "resumen": "La modelo compartió su reacción en redes sociales luego de conocer que el delantero de Deportivo Garcilaso integra la nómina de Perú para enfrentar a Panamá",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/ivana-yturbe-celebra-el-regreso-de-beto-da-silva-a-la-seleccion-peruana-despues-de-siete-anos/",
-   "fecha": "2026-11-29T02:56:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/7QVA52RJZ5AEDGYH56MCOEJPUM.jpg?auth=24cda7624d60d3068eebc069d37050274b31a91cdf4101646052964bb6a2f81e&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/ivana-yturbe-celebra-el-regreso-de-beto-da-silva-a-la-seleccion-peruana-despues-de-siete-anos/",
-   "sintesis": "La modelo compartió su reacción en redes sociales luego de conocer que el delantero de Deportivo Garcilaso integra la nómina de Perú para enfrentar a Panamá La modelo Ivana Yturbe y el futbolista Beto Da Silva aparecen abrazados y tomados de la mano en dos composiciones fotográficas al aire libre.",
-   "puntos": [
-    "La modelo compartió su reacción en redes sociales luego de conocer que el delantero de Deportivo Garcilaso integra la nómina de Perú para enfrentar a Panamá",
-    "La modelo Ivana Yturbe y el futbolista Beto Da Silva aparecen abrazados y tomados de la mano en dos composiciones fotográficas al aire libre.",
-    "EST Guardar Ivana Yturbe celebró el regreso de Beto Da Silva a la selección peruana después de siete años fuera de las convocatorias."
-   ],
-   "datos": [
-    {
-     "v": "29 años",
-     "t": "cantidad",
-     "c": "…conocer el viernes 27 de noviembre incluyó al atacante, de 29 años, entre las novedades para el último compromiso…"
-    },
-    {
-     "v": "9 de diciembre",
-     "t": "fecha",
-     "c": "…técnico Mano Menezes para el amistoso frente a Panamá del 9 de diciembre.."
-    },
-    {
-     "v": "27 de noviembre",
-     "t": "fecha",
-     "c": "…años sin convocatorias La lista dada a conocer el viernes 27 de noviembre incluyó al atacante, de 29 años, entre las novedades para…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "4006748cf9",
-   "sector": "nino",
-   "titulo": "Indeci instala puesto de comando móvil para mitigar impacto de lluvias en Piura",
-   "resumen": "El jefe del Instituto Nacional de Defensa Civil (Indeci), Luis Enrique Vásquez, informó que se ha instalado un puesto de comando móvil para articular la entrega de ayuda humanitaria y mitigar el impacto de las lluvias en la región Piura.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-indeci-instala-puesto-comando-movil-para-mitigar-impacto-lluvias-piura-1101847.aspx",
-   "fecha": "2026-11-29T02:52:10Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335589W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-indeci-instala-puesto-comando-movil-para-mitigar-impacto-lluvias-piura-1101847.aspx",
-   "sintesis": "El jefe del Instituto Nacional de Defensa Civil (Indeci), Luis Enrique Vásquez, informó que se ha instalado un puesto de comando móvil para articular la entrega de ayuda humanitaria y mitigar el impacto de las lluvias en la región Piura.",
-   "puntos": [
-    "El jefe del Instituto Nacional de Defensa Civil (Indeci), Luis Enrique Vásquez, informó que se ha instalado un puesto de comando móvil para articular la entrega de ayuda humanitaria y mitigar el impacto de las lluvias en la región Piura."
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "b30f1817ef",
@@ -3624,86 +5091,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "b440239e6b",
-   "sector": "nino",
-   "titulo": "Lluvias en el norte del Perú seguirán bajo vigilancia por descargas eléctricas y ráfagas de viento",
-   "resumen": "El Senamhi reportó precipitaciones en Tumbes y Piura durante la tarde del 28 de noviembre y prevé nuevos eventos en la costa norte y la sierra",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/lluvias-en-el-norte-del-peru-seguiran-bajo-vigilancia-por-descargas-electricas-y-rafagas-de-viento/",
-   "fecha": "2026-11-29T02:34:06Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/24DIVR2Q3BGZ3FHKMIKGNNY5ZU.jpg?auth=5f4ca8549223c115d4be41aeffb51f30f6bd4a0a083cc0481b56cd891ec44551&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/lluvias-en-el-norte-del-peru-seguiran-bajo-vigilancia-por-descargas-electricas-y-rafagas-de-viento/",
-   "sintesis": "El Senamhi reportó precipitaciones en Tumbes y Piura durante la tarde del 28 de noviembre y prevé nuevos eventos en la costa norte y la sierra Un joven traslada a una mujer sobre su espalda para cruzar una calle anegada por las lluvias registradas en Piura. (Walac Noticias) 28 Nov, 2026 09:34 p. m.",
-   "puntos": [
-    "El Senamhi reportó precipitaciones en Tumbes y Piura durante la tarde del 28 de noviembre y prevé nuevos eventos en la costa norte y la sierra",
-    "Un joven traslada a una mujer sobre su espalda para cruzar una calle anegada por las lluvias registradas en Piura. (Walac Noticias) 28 Nov, 2026 09:34 p. m.",
-    "EST Guardar El Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) informó que las lluvias en el norte del país continuarán bajo vigilancia durante la tarde del sábado 28 de noviembre de 2026."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "…precipitaciones en Tumbes y Piura durante la tarde del 28 de noviembre y prevé nuevos eventos en la costa norte y la sierra."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "2e82e043ce",
-   "sector": "nino",
-   "titulo": "Gobierno aprueba S/ 1.128 millones para enfrentar el fenómeno El Niño 2026-2027: ¿en qué se utilizarán los recursos?",
-   "resumen": "El presupuesto contempla subsidios habitacionales para familias afectadas por desastres, bonificaciones para policías y militares, atención sanitaria y compra de maquinaria pesada, además de intervenciones preventivas en gobiernos locales e infraestructura pública",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/11/29/gobierno-aprueba-s-1128-millones-para-enfrentar-el-fenomeno-el-nino-2026-2027-en-que-se-utilizaran-los-recursos/",
-   "fecha": "2026-11-29T02:25:38Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/VNWBHU76UNGV7AEKI4G3NRIWLE.jpg?auth=aaa5a95eee9744221fdefe19de7b5bf0cc6d768dc127f498617539ad5e026a50&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/11/29/gobierno-aprueba-s-1128-millones-para-enfrentar-el-fenomeno-el-nino-2026-2027-en-que-se-utilizaran-los-recursos/",
-   "sintesis": "El presupuesto contempla subsidios habitacionales para familias afectadas por desastres, bonificaciones para policías y militares, atención sanitaria y compra de maquinaria pesada, además de intervenciones preventivas en gobiernos locales e infraestructura pública Los recursos serán distribuidos entre siete entidades públicas, entre ellas los ministerios del Interior, Defensa y Vivienda .",
-   "puntos": [
-    "El presupuesto contempla subsidios habitacionales para familias afectadas por desastres, bonificaciones para policías y militares, atención sanitaria y compra de maquinaria pesada, además de intervenciones preventivas en gobiernos locales e infraestructura pública",
-    "Los recursos serán distribuidos entre siete entidades públicas, entre ellas los ministerios del Interior, Defensa y Vivienda .",
-    "También recibirán financiamiento el Ministerio Público, el Registro Nacional de Identificación y Estado Civil (Reniec), la Autoridad Nacional de Infraestructura (ANIN) y el Fondo Nacional de Desarrollo Pesquero (Fondepes)."
-   ],
-   "datos": [
-    {
-     "v": "S/ 1.128 millones",
-     "t": "monto",
-     "c": "Gobierno aprueba S/ 1.128 millones para enfrentar el fenómeno El Niño 2026-2027: ¿en qué se utilizarán los recursos?."
-    },
-    {
-     "v": "S/ 24,6 millones",
-     "t": "monto",
-     "c": "…N.º 272-2026-EF , que dispone un crédito suplementario de S/ 24,6 millones para diversos gobiernos locales."
-    },
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "El financiamiento fue aprobado mediante el Decreto Supremo N.º 268-2026-EF , publicado el 28 de noviembre."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "18910eb466",
    "sector": "deporte",
    "titulo": "El Alavés asalta el Bernabéu y frena al Real Madrid",
@@ -3742,32 +5129,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "d9a84206ed",
-   "sector": "politica",
-   "titulo": "Ministerio de Salud supervisa respuesta sanitaria en Piura ante lluvias e inundaciones",
-   "resumen": "Como parte de las acciones que despliega el Gobierno frente a los efectos del fenómeno El Niño, el ministro de Salud, Luis Dyer, junto a la presidenta de la República, Keiko Fujimori, y a otros ministros de Estado, realizaron un recorrido por diversas zonas de Piura afectadas…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-ministerio-salud-supervisa-respuesta-sanitaria-piura-ante-lluvias-e-inundaciones-1101850.aspx",
-   "fecha": "2026-11-29T02:18:20Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335592W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-ministerio-salud-supervisa-respuesta-sanitaria-piura-ante-lluvias-e-inundaciones-1101850.aspx",
-   "sintesis": "Como parte de las acciones que despliega el Gobierno frente a los efectos del fenómeno El Niño, el ministro de Salud, Luis Dyer, junto a la presidenta de la República, Keiko Fujimori, y a otros ministros de Estado, realizaron un recorrido por diversas zonas de Piura afectadas…",
-   "puntos": [
-    "Como parte de las acciones que despliega el Gobierno frente a los efectos del fenómeno El Niño, el ministro de Salud, Luis Dyer, junto a la presidenta de la República, Keiko Fujimori, y a otros ministros de Estado, realizaron un recorrido por diversas zonas de Piura afectadas…"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "7b23926952",
@@ -4010,34 +5371,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "6771608c7c",
-   "sector": "nino",
-   "titulo": "Defensa ribereña o reubicación ante El Niño: qué zonas se protegen y cuáles se desocupan",
-   "resumen": "Las lluvias relacionadas al fenómeno El Niño pueden poner en riesgo mucho más que una vivienda, también pueden interrumpir el trabajo, las clases, el transporte y el acceso a servicios básicos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/defensa-riberena-o-reubicacion-ante-el-nino-que-zonas-se-protegen-y-cuales-se-desocupan-noticia/",
-   "fecha": "2026-11-29T01:50:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/Y2EYQJ7GZJBRJJTPVEWLDZALJU.jpg?auth=c2e8846fc142926b328d793f1e272cccc6fa0812eae52dd670c2b394df16b461&smart=true&width=1200&height=675",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/peru/defensa-riberena-o-reubicacion-ante-el-nino-que-zonas-se-protegen-y-cuales-se-desocupan-noticia/",
-   "sintesis": "Las lluvias relacionadas al fenómeno El Niño pueden poner en riesgo mucho más que una vivienda, también pueden interrumpir el trabajo, las clases, el transporte y el acceso a servicios básicos. Diques o defensa junto al río puede ser una alternativa.",
-   "puntos": [
-    "Las lluvias relacionadas al fenómeno El Niño pueden poner en riesgo mucho más que una vivienda, también pueden interrumpir el trabajo, las clases, el transporte y el acceso a servicios básicos.",
-    "Diques o defensa junto al río puede ser una alternativa.",
-    "Sin embargo, estos refuerzos no garantizan que el agua ingrese a las viviendas ."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "e84df18ea0",
    "sector": "deporte",
    "titulo": "¡Festejo del campeón! Palmeiras alzó la copa de la Libertadores tras vencer a Estudiantes [FOTOS]",
@@ -4160,62 +5493,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "c13b6049b0",
-   "sector": "mundo",
-   "titulo": "Nueva jornada de protestas en Albania contra el Gobierno, con ataques a edificios públicos",
-   "resumen": "En medio de otra jornada de protestas contra el Gobierno de Albania, se produjeron ataques contra edificios públicos y los disturbios marcaron las manifestaciones. Las movilizaciones fueron convocadas por grupos de estudiantes y partidos de la oposición.",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261129-nueva-jornada-de-protestas-en-albania-contra-el-gobierno-con-ataques-a-edificios-p%C3%BAblicos",
-   "fecha": "2026-11-29T01:21:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/6c55fe44-eb8f-11f1-baff-f9cf020caef6/w:1024/p:16x9/ES-20261128-180532-180723-CS-01.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261129-nueva-jornada-de-protestas-en-albania-contra-el-gobierno-con-ataques-a-edificios-p%C3%BAblicos",
-   "sintesis": "En medio de otra jornada de protestas contra el Gobierno de Albania, se produjeron ataques contra edificios públicos y los disturbios marcaron las manifestaciones. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "En medio de otra jornada de protestas contra el Gobierno de Albania, se produjeron ataques contra edificios públicos y los disturbios marcaron las manifestaciones.",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "70567b8258",
-   "sector": "mundo",
-   "titulo": "Tribunal del Mar rechaza suspender el proyecto petrolero Sea Lion y Milei insiste en Malvinas",
-   "resumen": "En una audiencia extraordinaria celebrada en Hamburgo, el Tribunal Internacional del Derecho del Mar (TIDM) rechazó la solicitud de Argentina de suspender Sea Lion, un proyecto petrolero angloisraelí en aguas cercanas a las islas Malvinas, bajo control británico desde 1833.",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261129-tribunal-del-mar-rechaza-suspender-el-proyecto-petrolero-sea-lion-y-milei-insiste-en-malvinas",
-   "fecha": "2026-11-29T01:20:14Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/aec4cc58-eb83-11f1-b80b-77d069279b82/w:1024/p:16x9/ES-20261128-180145-180332-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261129-tribunal-del-mar-rechaza-suspender-el-proyecto-petrolero-sea-lion-y-milei-insiste-en-malvinas",
-   "sintesis": "En una audiencia extraordinaria celebrada en Hamburgo, el Tribunal Internacional del Derecho del Mar (TIDM) rechazó la solicitud de Argentina de suspender Sea Lion, un proyecto petrolero angloisraelí… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "En una audiencia extraordinaria celebrada en Hamburgo, el Tribunal Internacional del Derecho del Mar (TIDM) rechazó la solicitud de Argentina de suspender Sea Lion, un proyecto petrolero angloisraelí…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "5b50601742",
    "sector": "deporte",
    "titulo": "Fabián Bustos se aferra a la jerarquía en la previa de semifinal de Liga 1 2026 ante Sport Huancayo: “Universitario siempre debe buscar el triunfo”",
@@ -4242,32 +5519,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/fabian-bustos-se-aferra-a-la-jerarquia-en-la-previa-de-semifinal-de-liga-1-2026-ante-sport-huancayo-universitario-siempre-debe-buscar-el-triunfo/"
-  },
-  {
-   "id": "f6441ec5a7",
-   "sector": "politica",
-   "titulo": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
-   "resumen": "Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua ha alcanzado hasta un metro y medio de altura y al menos 29 recintos electorales han…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx",
-   "fecha": "2026-11-29T00:53:31Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335586W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx",
-   "sintesis": "Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua ha alcanzado hasta un metro y medio de altura y al menos 29 recintos electorales han…",
-   "puntos": [
-    "Las fuertes lluvias, inundaciones y el desbordamiento de ríos asociados al fenómeno de El Niño azotan Ecuador a un día de las elecciones locales, con calles encharcadas en las que el agua ha alcanzado hasta un metro y medio de altura y al menos 29 recintos electorales han…"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "94f497bb1c",
@@ -4303,34 +5554,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://rpp.pe/rotafono/servicios-publicos/lima-piden-cama-uci-para-mujer-con-hemorragia-cerebral-en-el-hospital-guillermo-almenara-de-essalud-noticia-1720343"
-  },
-  {
-   "id": "ac8c9ff7b9",
-   "sector": "deporte",
-   "titulo": "Mano Menezes reveló que Jairo Vélez fue el jugador que más lo sorprendió en la selección peruana: “Tiene definición casi como un delantero”",
-   "resumen": "El técnico brasileño resaltó las cualidades del jugador de Alianza Lima, uno de los máximos goleadores de su ciclo al frente de la ‘bicolor’",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/11/29/mano-menezes-revelo-que-jairo-velez-fue-el-jugador-que-mas-lo-sorprendio-en-la-seleccion-peruana-tiene-definicion-casi-como-un-delantero/",
-   "fecha": "2026-11-29T00:32:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/M3GMAW2JUBHLBKZOSRDRXAJXSQ.jpg?auth=6a787aaec1fb2fd721767ec90cf3a845694c4cd479cfce01cd8dac4a0ffcde38&smart=true&width=1201&height=629",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/29/mano-menezes-revelo-que-jairo-velez-fue-el-jugador-que-mas-lo-sorprendio-en-la-seleccion-peruana-tiene-definicion-casi-como-un-delantero/",
-   "sintesis": "El técnico brasileño resaltó las cualidades del jugador de Alianza Lima, uno de los máximos goleadores de su ciclo al frente de la ‘bicolor’ EST Guardar Mano Menezes fue el nuevo invitado del podcast Enfocados , conducido por Jefferson Farfán .",
-   "puntos": [
-    "El técnico brasileño resaltó las cualidades del jugador de Alianza Lima, uno de los máximos goleadores de su ciclo al frente de la ‘bicolor’",
-    "EST Guardar Mano Menezes fue el nuevo invitado del podcast Enfocados , conducido por Jefferson Farfán .",
-    "En el avance difundido en redes sociales, el técnico brasileño abordó distintos temas, entre ellos el jugador que más lo sorprendió desde que asumió la dirección de la selección peruana ."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "8264b51a95",
@@ -4369,255 +5592,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "e59910ee42",
-   "sector": "deporte",
-   "titulo": "¿En qué canales pasan Sport Huancayo vs. Universitario y a qué hora juegan por semifinal ida de la Liga 1?",
-   "resumen": "Revisa qué canales TV transmiten el partido de Sport Huancayo vs. Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/donde-ver-sport-huancayo-vs-universitario-en-vivo-gratis-hoy-a-que-hora-juegan-y-en-que-canales-tv-transmiten-online-semifinal-ida-de-liga-1-noticia/",
-   "fecha": "2026-11-29T00:19:13Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/V36OTJWQSJF77BPPY4XXRIFRTI.jpg?auth=31c38bb4cba4003a9a49ebe372b13d88047f31ff1e30c0636fa6d482aa05a66c&smart=true&width=1600&height=900",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/donde-ver-sport-huancayo-vs-universitario-en-vivo-gratis-hoy-a-que-hora-juegan-y-en-que-canales-tv-transmiten-online-semifinal-ida-de-liga-1-noticia/",
-   "sintesis": "Revisa qué canales TV transmiten el partido de Sport Huancayo vs. Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
-   "puntos": [
-    "Revisa qué canales TV transmiten el partido de Sport Huancayo vs.",
-    "Universitario por la semifinal ida de la Liga 1 desde el estadio Centenario.",
-    "El partido se jugará este domingo 29 de noviembre del 2026 a partir de las 3:00 PM (hora peruana)."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "El partido se jugará este domingo 29 de noviembre del 2026 a partir de las 3:00 PM (hora peruana)."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b6436eb59c",
-   "sector": "deporte",
-   "titulo": "Sporting Cristal confirmó la renovación de Roberto Mosquera para la temporada 2027",
-   "resumen": "Sporting Cristal anunció la continuidad de Roberto Mosquera, quien consiguió la Copa de la Liga 2026 y tendrá el desafío de pelear por el título de la Liga 1 y competir en la Copa Sudamericana.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-confirmo-la-renovacion-de-roberto-mosquera-para-la-temporada-2026-noticia/",
-   "fecha": "2026-11-29T00:18:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/675OXOBPDFDHBFYRXEAUUITNWM.jpg?auth=4a322644d742c41050aa9faea619c14001c99556ed61f24238dbf8b6828ac9d2&smart=true&width=1500&height=1000",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Sporting Cristal anunció la continuidad de Roberto Mosquera, quien consiguió la Copa de la Liga 2026 y tendrá el desafío de pelear por el título de la Liga 1 y competir en la Copa Sudamericana. Sporting Cristal empieza a planificar la temporada 2027 y tomó una de sus primeras decisiones importantes.",
-   "puntos": [
-    "Sporting Cristal anunció la continuidad de Roberto Mosquera, quien consiguió la Copa de la Liga 2026 y tendrá el desafío de pelear por el título de la Liga 1 y competir en la Copa Sudamericana.",
-    "Sporting Cristal empieza a planificar la temporada 2027 y tomó una de sus primeras decisiones importantes.",
-    "Este sábado 28 de noviembre, el cuadro celeste confirmó la renovación de Roberto Mosquera como entrenador del primer equipo, por lo que continuará al frente del proyecto deportivo durante el próximo año."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "Este sábado 28 de noviembre, el cuadro celeste confirmó la renovación de Roberto…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-confirmo-la-renovacion-de-roberto-mosquera-para-la-temporada-2026-noticia/"
-  },
-  {
-   "id": "6fcec2b9f7",
-   "sector": "deporte",
-   "titulo": "Leila Pereira cumplió su promesa y sorprendió con baile junto a los jugadores de Palmeiras tras ganar la Copa Libertadores 2026",
-   "resumen": "Leila Pereira celebró el tetracampeonato continental bailando funk con el plantel en el estadio Centenario de Montevideo.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-mundial/leila-pereira-cumplio-su-promesa-y-sorprendio-con-baile-junto-a-los-jugadores-de-palmeiras-tras-ganar-la-copa-libertadores-2026-noticia/",
-   "fecha": "2026-11-29T00:17:46Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/VAN5X37JDFBQDF2XMYZPSHAA5Y.jpg?auth=75b2a9117d0e103212bcacb0ceea925e2f3f3fead7cbe457ae1ca19a61f4dc30&smart=true&width=1492&height=763",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Leila Pereira celebró el tetracampeonato continental bailando funk con el plantel en el estadio Centenario de Montevideo. Palmeiras vive una jornada histórica tras conquistar la Copa Libertadores 2026.",
-   "puntos": [
-    "Leila Pereira celebró el tetracampeonato continental bailando funk con el plantel en el estadio Centenario de Montevideo.",
-    "Palmeiras vive una jornada histórica tras conquistar la Copa Libertadores 2026.",
-    "Sin embargo, uno de los momentos más llamativos de la celebración no tuvo como protagonistas a los futbolistas, sino a su presidenta, Leila Pereira, quien cumplió una particular promesa y se animó a bailar funk junto a los jugadores del equipo brasileño en el estadio Centenario de Montevideo."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-mundial/leila-pereira-cumplio-su-promesa-y-sorprendio-con-baile-junto-a-los-jugadores-de-palmeiras-tras-ganar-la-copa-libertadores-2026-noticia/"
-  },
-  {
-   "id": "984bf336f1",
-   "sector": "deporte",
-   "titulo": "Fernando Muslera anunció su retiro del fútbol tras la derrota de Estudiantes en la final de la Copa Libertadores",
-   "resumen": "El arquero uruguayo afirmó que es una decisión que ya manifestó a la directiva de Estudiantes y que fue este mismo sábado que se despidió de cada uno de sus compañeros tras la derrota ante Palmeiras.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/copa-libertadores/palmeiras-fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-noticia-1720328",
-   "fecha": "2026-11-29T00:16:16Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/370337_1934203.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/futbol/copa-libertadores/palmeiras-fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-noticia-1720328",
-   "sintesis": "El arquero uruguayo afirmó que es una decisión que ya manifestó a la directiva de Estudiantes y que fue este mismo sábado que se despidió de cada uno de sus compañeros tras la derrota ante Palmeiras. El arquero uruguayo Fernando Muslera anunció este sábado su retiro del fútbol, tras la final de la Copa Libertadores en la que el brasileño Palmeiras derrotó al argentino Estudiantes de La Plata.",
-   "puntos": [
-    "El arquero uruguayo afirmó que es una decisión que ya manifestó a la directiva de Estudiantes y que fue este mismo sábado que se despidió de cada uno de sus compañeros tras la derrota ante Palmeiras.",
-    "El arquero uruguayo Fernando Muslera anunció este sábado su retiro del fútbol, tras la final de la Copa Libertadores en la que el brasileño Palmeiras derrotó al argentino Estudiantes de La Plata.",
-    "\"Me voy feliz de haber competido hasta el último día\", dijo Muslera en declaraciones consignadas por el canal ESPN al cierre del partido."
-   ],
-   "datos": [
-    {
-     "v": "40 años",
-     "t": "cantidad",
-     "c": "Si bien el arquero de 40 años dijo sentir \"mucha amargura\" por el resultado, manifestó…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "9ecbd1d02d",
-   "sector": "deporte",
-   "titulo": "Alianza Lima 3-0 Perú Sub 19: resumen del triunfo ‘blanquiazul’ por fecha 7 de la Liga Peruana de Vóley 2026-27",
-   "resumen": "Las ‘blanquiazules’ cumplieron con la lógica y se llevaron la victoria en sets corridos frente al seleccionado juvenil. En la manga final, el conjunto nacional se acercó en el marcador",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/11/28/alianza-lima-vs-peru-sub-19-en-vivo-hoy-punto-a-punto-partido-fecha-7-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-   "fecha": "2026-11-29T00:12:24Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/AXRVNT42BNDPLLPL4Y54JQLC5E.jpg?auth=42c50cec00c6614bcc238387fd6ef7b0514f9c9f2ad2434e1dbaf7ce3559e3c6&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/11/28/alianza-lima-vs-peru-sub-19-en-vivo-hoy-punto-a-punto-partido-fecha-7-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-   "sintesis": "Las ‘blanquiazules’ recibirán al combinado nacional juvenil e su penúltimo duelo de cara al Mundial de Clubes. Sigue las incidencias del crucial duelo Por Grace Nole Alcántara",
-   "puntos": [
-    "Las ‘blanquiazules’ recibirán al combinado nacional juvenil e su penúltimo duelo de cara al Mundial de Clubes.",
-    "Sigue las incidencias del crucial duelo Por Grace Nole Alcántara",
-    "Alianza Lima se enfrentará a Perú Sub 19 por la fecha 7 de la Liga Peruana de vóley 2026/2027 ."
-   ],
-   "datos": [
-    {
-     "v": "3-0",
-     "t": "marcador",
-     "c": "La reciente celebración de Alianza Lima fue con Atlético Atenea por 3-0 con parciales de 25-22, 25-18 y 25-20.."
-    },
-    {
-     "v": "25-22",
-     "t": "marcador",
-     "c": "La reciente celebración de Alianza Lima fue con Atlético Atenea por 3-0 con parciales de 25-22, 25-18 y 25-20.."
-    },
-    {
-     "v": "25-18",
-     "t": "marcador",
-     "c": "La reciente celebración de Alianza Lima fue con Atlético Atenea por 3-0 con parciales de 25-22, 25-18 y 25-20.."
-    },
-    {
-     "v": "25-20",
-     "t": "marcador",
-     "c": "La reciente celebración de Alianza Lima fue con Atlético Atenea por 3-0 con parciales de 25-22, 25-18 y 25-20.."
-    },
-    {
-     "v": "8 de diciembre",
-     "t": "fecha",
-     "c": "…al Mundial de Clubes de vóley , que iniciará el martes 8 de diciembre en Sao Paulo.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "faf141190f",
-   "sector": "politica",
-   "titulo": "Canciller Carlos Espá resalta que Perú y Bolivia avancen hacia una mayor integración",
-   "resumen": "Nuestro país y Bolivia fortalecieron su integración para generar más oportunidades en beneficio de los ciudadanos de ambos países, señaló hoy el ministro de Relaciones Exteriores, Carlos Espá.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-canciller-carlos-espa-resalta-peru-y-bolivia-avancen-hacia-una-mayor-integracion-1101843.aspx",
-   "fecha": "2026-11-29T00:07:59Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/26/001335099W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-canciller-carlos-espa-resalta-peru-y-bolivia-avancen-hacia-una-mayor-integracion-1101843.aspx",
-   "sintesis": "Nuestro país y Bolivia fortalecieron su integración para generar más oportunidades en beneficio de los ciudadanos de ambos países, señaló hoy el ministro de Relaciones Exteriores, Carlos Espá.",
-   "puntos": [
-    "Nuestro país y Bolivia fortalecieron su integración para generar más oportunidades en beneficio de los ciudadanos de ambos países, señaló hoy el ministro de Relaciones Exteriores, Carlos Espá."
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "cfcfa94476",
-   "sector": "deporte",
-   "titulo": "\"Tus logros son los míos\": Ivana Yturbe celebró la convocatoria de Beto Da Silva a la Bicolor",
-   "resumen": "El futbolista del Deportivo Garcilaso volverá a vestir la camiseta de la Selección Peruana después de siete años.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/famosos/farandula/ivana-yturbe-celebro-la-convocatoria-de-beto-da-silva-a-la-seleccion-peruana-noticia-1720334",
-   "fecha": "2026-11-29T00:01:06Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/202120_1934198.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/famosos/farandula/ivana-yturbe-celebro-la-convocatoria-de-beto-da-silva-a-la-seleccion-peruana-noticia-1720334",
-   "sintesis": "El futbolista del Deportivo Garcilaso volverá a vestir la camiseta de la Selección Peruana después de siete años. Ivana Yturbe celebró al enterarse que su esposo, el futbolista Beto Da Silva , fue convocado a la Selección Peruana para el próximo amistoso frente a Panamá .",
-   "puntos": [
-    "El futbolista del Deportivo Garcilaso volverá a vestir la camiseta de la Selección Peruana después de siete años.",
-    "Ivana Yturbe celebró al enterarse que su esposo, el futbolista Beto Da Silva , fue convocado a la Selección Peruana para el próximo amistoso frente a Panamá .",
-    "A través de Instagram, la modelo e influencer le dedicó unas palabras al delantero de Deportivo Garcilaso."
-   ],
-   "datos": [
-    {
-     "v": "29 años",
-     "t": "cantidad",
-     "c": "El delantero, de 29 años, fue incluido por Mano Menezes entre los 24 futbolistas elegidos para disputar el amistoso contra Panamá ."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "40505a8f70",
    "sector": "tecnologia",
    "titulo": "Yango:optimización de tiempo y seguridad son preferencias de usuarios de apps de movilidad",
@@ -4636,67 +5610,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-yangooptimizacion-tiempo-y-seguridad-son-preferencias-usuarios-apps-movilidad-1101828.aspx",
+   "url_medio": "https://andina.pe/agencia/noticia-yango-usuarios-prefieren-apps-movilidad-optimizacion-tiempo-y-seguridad-1101828.aspx",
    "sintesis": "La seguridad y la optimización del tiempo son dos de los principales factores que influyen en el consumo de aplicaciones de movilidad en el Perú o taxi por aplicativo, en un contexto en el que el tráfico vehicular afecta los desplazamientos cotidianos y la productividad de las…",
    "puntos": [
     "La seguridad y la optimización del tiempo son dos de los principales factores que influyen en el consumo de aplicaciones de movilidad en el Perú o taxi por aplicativo, en un contexto en el que el tráfico vehicular afecta los desplazamientos cotidianos y la productividad de las…"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "91c04f8bee",
-   "sector": "mundo",
-   "titulo": "¿Se mantiene Pedro Sánchez?: España vota en unas elecciones detonadas por la crisis de vivienda",
-   "resumen": "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores. El presidente del Gobierno, Pedro Sánchez, busca la reelección frente a Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) y Ada Colau (Frente Amplio), en unos comicios en…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/europa/20261128-se-mantiene-pedro-s%C3%A1nchez-espa%C3%B1a-vota-en-unas-elecciones-detonadas-por-la-crisis-de-vivienda",
-   "fecha": "2026-11-28T23:56:40Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/c9244000-e233-11f1-a403-29048b396e03/w:1024/p:16x9/2026-11-16T134300Z-2058300537-RC2MMOAXWODK-RTRMADP-3-SPAIN-ELECTION-POLLS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/europa/20261128-se-mantiene-pedro-s%C3%A1nchez-espa%C3%B1a-vota-en-unas-elecciones-detonadas-por-la-crisis-de-vivienda",
-   "sintesis": "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores. El presidente del Gobierno, Pedro Sánchez, busca la reelección frente a Alberto Núñez Feijóo…",
-   "puntos": [
-    "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores.",
-    "El presidente del Gobierno, Pedro Sánchez, busca la reelección frente a Alberto Núñez Feijóo…",
-    "Del total de electores habilitados, 1,6 millones podrán votar por primera vez en unas elecciones generales."
-   ],
-   "datos": [
-    {
-     "v": "30,3%",
-     "t": "porcentaje",
-     "c": "…primera fuerza , con una estimación de voto de entre el 30,3% y el 31,9%."
-    },
-    {
-     "v": "31,9%",
-     "t": "porcentaje",
-     "c": "…fuerza , con una estimación de voto de entre el 30,3% y el 31,9%."
-    },
-    {
-     "v": "38,6 millones de españoles",
-     "t": "escala",
-     "c": "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores."
-    },
-    {
-     "v": "1,6 millones",
-     "t": "escala",
-     "c": "Del total de electores habilitados, 1,6 millones podrán votar por primera vez en unas elecciones generales.."
-    },
-    {
-     "v": "350 diputados",
-     "t": "cantidad",
-     "c": "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "9f3cdad363",
@@ -4732,139 +5651,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://rpp.pe/mundo/latinoamerica/paraguay-fuga-de-prision-un-hombre-buscado-en-brasil-por-trafico-de-drogas-noticia-1720338"
-  },
-  {
-   "id": "1805841678",
-   "sector": "mundo",
-   "titulo": "Así se vive en España el día de reflexión antes de las elecciones generales",
-   "resumen": "Los principales candidatos a la presidencia del Gobierno de España disfrutan de un sábado de descanso antes de las elecciones generales del 29 de noviembre. Pedro Sánchez, del Partido Socialista Obrero Español (PSOE), hace deporte, y Alberto Núñez Feijóo, del Partido Popular…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-as%C3%AD-se-vive-en-espa%C3%B1a-el-d%C3%ADa-de-reflexi%C3%B3n-antes-de-las-elecciones-generales",
-   "fecha": "2026-11-28T23:16:28Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/8db1deea-eb81-11f1-8062-1991d4929b54/w:1024/p:16x9/AP26329789316031.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-as%C3%AD-se-vive-en-espa%C3%B1a-el-d%C3%ADa-de-reflexi%C3%B3n-antes-de-las-elecciones-generales",
-   "sintesis": "Los principales candidatos a la presidencia del Gobierno de España disfrutan de un sábado de descanso antes de las elecciones generales del 29 de noviembre. Pedro Sánchez, del Partido Socialista Obrero…",
-   "puntos": [
-    "Los principales candidatos a la presidencia del Gobierno de España disfrutan de un sábado de descanso antes de las elecciones generales del 29 de noviembre.",
-    "Pedro Sánchez, del Partido Socialista Obrero…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "…sábado de descanso antes de las elecciones generales del 29 de noviembre."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "9326a868ce",
-   "sector": "mundo",
-   "titulo": "Tribunal del Mar rechaza frenar el proyecto Sea Lion en Malvinas: ¿un vacío jurídico?",
-   "resumen": "El presidente de Argentina, Javier Milei, se pronunció luego de que el Tribunal Internacional del Derecho del Mar (TIDM) desestimara la solicitud de su Gobierno para suspender las perforaciones petroleras en las Islas Malvinas. El mandatario reafirmó que Argentina “continuará…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-tribunal-del-mar-rechaza-frenar-el-proyecto-sea-lion-en-malvinas-un-vac%C3%ADo-jur%C3%ADdico",
-   "fecha": "2026-11-28T23:14:37Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/e5c00cc4-eb7c-11f1-957a-1991d4929b54/w:1024/p:16x9/ES-20261128-130224-130953-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-tribunal-del-mar-rechaza-frenar-el-proyecto-sea-lion-en-malvinas-un-vac%C3%ADo-jur%C3%ADdico",
-   "sintesis": "El presidente de Argentina, Javier Milei, se pronunció luego de que el Tribunal Internacional del Derecho del Mar (TIDM) desestimara la solicitud de su Gobierno para suspender las perforaciones petroleras… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "El presidente de Argentina, Javier Milei, se pronunció luego de que el Tribunal Internacional del Derecho del Mar (TIDM) desestimara la solicitud de su Gobierno para suspender las perforaciones petroleras…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d51342c08f",
-   "sector": "mundo",
-   "titulo": "Milei reafirma la defensa de derechos argentinos sobre Malvinas tras fallo del Tribunal del Mar",
-   "resumen": "El presidente argentino, Javier Milei, aseguró este 28 de noviembre que su país seguirá defendiendo sus derechos en el marco del derecho internacional, después de que el Tribunal Internacional del Derecho del Mar (TIDM) rechazara la solicitud de Buenos Aires de suspender de…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-milei-reafirma-la-defensa-de-derechos-argentinos-sobre-malvinas-tras-fallo-del-tribunal-del-mar",
-   "fecha": "2026-11-28T23:14:14Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/786a50e8-eb7d-11f1-aa4e-1991d4929b54/w:1024/p:16x9/ES-20261128-150153-150304-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-milei-reafirma-la-defensa-de-derechos-argentinos-sobre-malvinas-tras-fallo-del-tribunal-del-mar",
-   "sintesis": "El presidente argentino, Javier Milei, aseguró este 28 de noviembre que su país seguirá defendiendo sus derechos en el marco del derecho internacional, después de que el Tribunal Internacional del Derecho… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "El presidente argentino, Javier Milei, aseguró este 28 de noviembre que su país seguirá defendiendo sus derechos en el marco del derecho internacional, después de que el Tribunal Internacional del Derecho…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "El presidente argentino, Javier Milei, aseguró este 28 de noviembre que su país seguirá defendiendo sus derechos en el marco…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "c31cc98008",
-   "sector": "mundo",
-   "titulo": "Informe desde Barcelona: España vive una jornada de silencio electoral en vísperas de los comicios",
-   "resumen": "De cara a las elecciones generales en España del próximo 29 de noviembre, la crisis de la vivienda ha sido uno de los temas fundamentales que marcaron la convocatoria anticipada a las urnas por parte del presidente del Gobierno, Pedro Sánchez. Ahora, en el día de reflexión, una…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-informe-desde-barcelona-espa%C3%B1a-vive-una-jornada-de-silencio-electoral-en-v%C3%ADsperas-de-los-comicios",
-   "fecha": "2026-11-28T23:13:46Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/a1736c92-eb7b-11f1-9b37-1991d4929b54/w:1024/p:16x9/ES-20261128-123659-124142-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-informe-desde-barcelona-espa%C3%B1a-vive-una-jornada-de-silencio-electoral-en-v%C3%ADsperas-de-los-comicios",
-   "sintesis": "De cara a las elecciones generales en España del próximo 29 de noviembre, la crisis de la vivienda ha sido uno de los temas fundamentales que marcaron la convocatoria anticipada a las urnas por parte… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "De cara a las elecciones generales en España del próximo 29 de noviembre, la crisis de la vivienda ha sido uno de los temas fundamentales que marcaron la convocatoria anticipada a las urnas por parte…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "De cara a las elecciones generales en España del próximo 29 de noviembre, la crisis de la vivienda ha sido uno de los temas…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "97cc26cec1",
@@ -4989,103 +5775,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "05a29a4091",
-   "sector": "deporte",
-   "titulo": "Mi Telefe transmitió el partido Estudiantes 0-1 Palmeiras por la final de la Copa Libertadores 2026",
-   "resumen": "La Copa Libertadores 2026 tiene nuevo campeón: Palmeiras. El conjunto brasileño superó 1-0 a Estudiantes en Montevideo, con Ramón Sosa como protagonista, y volvió a levantar el máximo trofeo de clubes de Sudamérica.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/sports/mi-telefe-en-vivo-por-internet-donde-ver-partido-estudiantes-vs-palmeiras-gratis-en-tv-abierta-y-pluto-online-futbol-hd-nnda-nnrt-noticia/",
-   "fecha": "2026-11-28T22:12:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/WPB5MVQJAFDFPAVPOIKWDBSLEI.jpg?auth=53dcfd866fdfda9e16c303a119061116f5f2097195be66d0ca1b24d2f72a86a3&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/sports/mi-telefe-en-vivo-por-internet-donde-ver-partido-estudiantes-vs-palmeiras-gratis-en-tv-abierta-y-pluto-online-futbol-hd-nnda-nnrt-noticia/",
-   "sintesis": "Transmisión oficial vía Telefe EN VIVO GRATIS ONLINE para ver el partido de Estudiantes de La Plata vs. Palmeiras hoy por la final de la Copa Libertadores 2026 en el Estadio Centenario de Montevideo, Uruguay.",
-   "puntos": [
-    "Transmisión oficial vía Telefe EN VIVO GRATIS ONLINE para ver el partido de Estudiantes de La Plata vs.",
-    "Palmeiras hoy por la final de la Copa Libertadores 2026 en el Estadio Centenario de Montevideo, Uruguay.",
-    "El Pincha, dirigido por Alexander Medina , llega a la definición después de eliminar a Flamengo en el Maracaná, en una serie que terminó con Fernando Muslera como figura de la tanda de penales."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "…buscará conquistar su quinta Copa Libertadores este sábado 28 de noviembre, cuando se enfrente a Palmeiras en la final del torneo…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "9fde1ebf0b",
-   "sector": "deporte",
-   "titulo": "ESPN transmitió el partido Palmeiras 1-0 Estudiantes por la final de la Copa Libertadores 2026",
-   "resumen": "Palmeiras derrotó a Estudiantes de La Plata en la final de la Copa Libertadores 2026 y se quedó con el título sudamericano. Ramón Sosa apareció en el segundo tiempo para marcar el único gol de una definición que terminó 1-0.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/sports/espn-en-vivo-por-internet-como-ver-partido-palmeiras-vs-estudiantes-en-directo-en-futbol-tv-y-disney-plus-online-nnda-nnrt-noticia/",
-   "fecha": "2026-11-28T22:10:36Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/K7RPMKSQWVH23LAG6QYA5G7TIU.jpg?auth=da02941d9c9d4f129a5fcf863ad41f95f38cb196b7680b0fc7254c7ad0ee6c0c&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/sports/espn-en-vivo-por-internet-como-ver-partido-palmeiras-vs-estudiantes-en-directo-en-futbol-tv-y-disney-plus-online-nnda-nnrt-noticia/",
-   "sintesis": "Sigue la transmisión ESPN y Disney Plus EN VIVO ONLINE para ver el partido Palmeiras vs. Estudiantes de La Plata hoy por la final de la Copa Libertadores 2026.",
-   "puntos": [
-    "Sigue la transmisión ESPN y Disney Plus EN VIVO ONLINE para ver el partido Palmeiras vs.",
-    "Estudiantes de La Plata hoy por la final de la Copa Libertadores 2026."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "d2bf8ae359",
-   "sector": "deporte",
-   "titulo": "Palmeiras es el campeón de la Copa Libertadores",
-   "resumen": "",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/deportes/20261128-palmeiras-supera-a-estudiantes-y-se-queda-con-la-copa-libertadores",
-   "fecha": "2026-11-28T22:08:06Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/74f63c02-eb77-11f1-b184-77d069279b82/w:1024/p:16x9/2026-11-28T215304Z-749246031-UP1EMBS1OSEKO-RTRMADP-3-SOCCER-LIBERTADORES-PAL-ESU.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/deportes/20261128-palmeiras-supera-a-estudiantes-y-se-queda-con-la-copa-libertadores",
-   "sintesis": "El partido por el título de la edición 67 de la Copa Libertadores entre el Palmeiras brasileño y el Estudiantes de La Plata argentino se jugó este sábado en el estadio Centenario de Montevideo. El árbitro venezolano Jesús Valenzuela fue elegido para dirigir el partido decisivo del torneo, que hoy entregará al campeón un cheque de 25 millones de dólares.",
-   "puntos": [
-    "El partido por el título de la edición 67 de la Copa Libertadores entre el Palmeiras brasileño y el Estudiantes de La Plata argentino se jugó este sábado en el estadio Centenario de Montevideo.",
-    "El árbitro venezolano Jesús Valenzuela fue elegido para dirigir el partido decisivo del torneo, que hoy entregará al campeón un cheque de 25 millones de dólares.",
-    "Con una temperatura cercana a los 30 grados centígrados en la capital uruguaya, Valenzuela dio inicio a la final de la Copa Libertadores con cerca de 60.000 hinchas en las gradas del histórico escenario montevideano."
-   ],
-   "datos": [
-    {
-     "v": "25 millones de dólares",
-     "t": "escala",
-     "c": "…del torneo, que hoy entregará al campeón un cheque de 25 millones de dólares.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "051aea357c",
    "sector": "nino",
    "titulo": "Arequipa: SENAMHI advierte lluvias intensas y posible activación de torrenteras durante el verano",
@@ -5160,81 +5849,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "a6de39a9ed",
-   "sector": "politica",
-   "titulo": "Ayacucho: Más de 3,900 denuncias por violencia y 14 casos de feminicidio (VIDEO)",
-   "resumen": "La vicegobernadora electa promete exigir seguimiento institucional para transformar compromisos en acciones verificables y mejorar la protección de mujeres en todo el territorio regional ayacuchano.",
-   "fuente": "El Búho",
-   "url": "https://elbuho.pe/2026/11/ayacucho-mas-de-3900-denuncias-por-violencia-y-14-casos-de-feminicidio-video-2/",
-   "fecha": "2026-11-28T22:01:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/1795830723_maxresdefault.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/11/ayacucho-mas-de-3900-denuncias-por-violencia-y-14-casos-de-feminicidio-video-2/",
-   "sintesis": "En Ayacucho, la violencia contra las mujeres suma miles de denuncias y casos atendidos, mientras persisten dificultades Los registros incluyen 3,909 investigaciones y denuncias por violencia, 14 por feminicidio, 4,170 atenciones CEM y 1,742 denuncias policiales hasta agosto de 2026 en la región.",
-   "puntos": [
-    "En Ayacucho, la violencia contra las mujeres suma miles de denuncias y casos atendidos, mientras persisten dificultades",
-    "Los registros incluyen 3,909 investigaciones y denuncias por violencia, 14 por feminicidio, 4,170 atenciones CEM y 1,742 denuncias policiales hasta agosto de 2026 en la región.",
-    "La DIRESA reportó 958 casos de violencia física, 923 psicológica y 74 sexual; especialistas reclaman más personal, coordinación y atención fuera de capitales provinciales."
-   ],
-   "datos": [
-    {
-     "v": "14 casos",
-     "t": "cantidad",
-     "c": "Ayacucho: Más de 3,900 denuncias por violencia y 14 casos de feminicidio (VIDEO)."
-    },
-    {
-     "v": "958 casos",
-     "t": "cantidad",
-     "c": "La DIRESA reportó 958 casos de violencia física, 923 psicológica y 74 sexual…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "17a3d978b2",
-   "sector": "deporte",
-   "titulo": "¡Sumó su cuarta estrella! Palmeiras venció a Estudiantes y se coronó campeón de la Copa Libertadores",
-   "resumen": "Palmeiras venció 1-0 a Estudiantes en el Centenario y se coronó campeón de la Copa Libertadores 2026.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/copa-libertadores/palmeiras-vs-estudiantes-en-vivo-en-directo-via-espn-que-canal-transmite-online-gratis-final-copa-libertadores-2026-partidos-de-hoy-noticia-1720129",
-   "fecha": "2026-11-28T22:00:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/421142_1934197.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/futbol/copa-libertadores/palmeiras-vs-estudiantes-en-vivo-en-directo-via-espn-que-canal-transmite-online-gratis-final-copa-libertadores-2026-partidos-de-hoy-noticia-1720129",
-   "sintesis": "Palmeiras venció 1-0 a Estudiantes en el Centenario y se coronó campeón de la Copa Libertadores 2026. Con un gol del paraguayo Ramón Sosa a los 52 minutos, Palmeiras derrotó 1-0 a Estudiantes y conquistó su cuarta Copa Libertadores.",
-   "puntos": [
-    "Palmeiras venció 1-0 a Estudiantes en el Centenario y se coronó campeón de la Copa Libertadores 2026.",
-    "Con un gol del paraguayo Ramón Sosa a los 52 minutos, Palmeiras derrotó 1-0 a Estudiantes y conquistó su cuarta Copa Libertadores.",
-    "El Verdolaga dominó los primeros minutos, aunque sin profundidad."
-   ],
-   "datos": [
-    {
-     "v": "1-0",
-     "t": "marcador",
-     "c": "Palmeiras venció 1-0 a Estudiantes en el Centenario y se coronó campeón de la Copa Libertadores 2026.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "18b55aa025",
    "sector": "tecnologia",
    "titulo": "Cómo saber dónde tengo que ir a votar el 29-N: la opción sin certificado digital ni clave",
@@ -5260,69 +5874,6 @@ window.NOTICIAS = {
    ],
    "acceso": "restringido",
    "url_medio": "https://elcomercio.pe/mag/respuestas/es/como-saber-donde-tengo-que-ir-a-votar-el-29-n-la-opcion-sin-certificado-digital-ni-clave-nnda-nnrt-noticia/"
-  },
-  {
-   "id": "ad20014128",
-   "sector": "mundo",
-   "titulo": "100.ª edición del tradicional desfile por el Día de Acción de Gracias en EE. UU.",
-   "resumen": "La 100.ª edición del desfile de Macy’s por el Día de Acción de Gracias hizo historia con un aplazamiento sin precedentes debido a las condiciones meteorológicas adversas. Reprogramada para este 28 de noviembre, la emblemática celebración volvió a llenar las calles con sus…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-100-%C2%AA-edici%C3%B3n-del-tradicional-desfile-por-el-d%C3%ADa-de-acci%C3%B3n-de-gracias-en-ee-uu",
-   "fecha": "2026-11-28T21:54:40Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/b2643254-eb74-11f1-a120-174dac1c1bf0/w:1024/p:16x9/ACCIO%CC%81N-DE-GRACIAS.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-100-%C2%AA-edici%C3%B3n-del-tradicional-desfile-por-el-d%C3%ADa-de-acci%C3%B3n-de-gracias-en-ee-uu",
-   "sintesis": "La 100.ª edición del desfile de Macy’s por el Día de Acción de Gracias hizo historia con un aplazamiento sin precedentes debido a las condiciones meteorológicas adversas. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "La 100.ª edición del desfile de Macy’s por el Día de Acción de Gracias hizo historia con un aplazamiento sin precedentes debido a las condiciones meteorológicas adversas.",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "Reprogramada para este 28 de noviembre, la emblemática celebración volvió a llenar las calles con…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "bcb8eed281",
-   "sector": "economia",
-   "titulo": "Jorge Chávez: detienen a dos ciudadanos chinos que pretendían llevarse 677 animales silvestres vivos ocultos en maletas",
-   "resumen": "Los ejemplares incautados estaban valorizados en aproximadamente 100 mil dólares. Los dos ciudadanos chinos fueron detenidos y afrontan una investigación por presunto tráfico ilegal de fauna silvestre.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322",
-   "fecha": "2026-11-28T21:54:20Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/28/534453_1934159.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/peru/actualidad/jorge-chavez-detienen-a-dos-ciudadanos-chinos-que-pretendian-llevarse-677-animales-silvestres-vivos-ocultos-en-maletas-noticia-1720322",
-   "sintesis": "Los ejemplares incautados estaban valorizados en aproximadamente 100 mil dólares. Los dos ciudadanos chinos fueron detenidos y afrontan una investigación por presunto tráfico ilegal de fauna silvestre.",
-   "puntos": [
-    "Los ejemplares incautados estaban valorizados en aproximadamente 100 mil dólares.",
-    "Los dos ciudadanos chinos fueron detenidos y afrontan una investigación por presunto tráfico ilegal de fauna silvestre.",
-    "Agentes del Servicio Nacional Forestal y de Fauna Silvestre ( Serfor ) y de Aduanas hallaron 677 ejemplares de fauna silvestre ocultos en dos maletas de dos jóvenes de nacionalidad china que pretendían viajar a su país, a través del Aeropuerto Internacional Jorge Chávez, en el Callao ."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "0ae0846c14",
@@ -5361,69 +5912,6 @@ window.NOTICIAS = {
      "t": "porcentaje",
      "c": "Según estimó Cuya, la brecha de médicos en la región alcanza entre el 40 % y el 50 %."
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "1299eb3442",
-   "sector": "mundo",
-   "titulo": "Hallan 14 migrantes muertos en una embarcación cerca de las Islas Canarias",
-   "resumen": "Al menos 14 migrantes fueron hallados sin vida en una embarcación localizada cerca de la isla de El Hierro, en Canarias. Según informaron las autoridades españolas, otras 84 personas fueron rescatadas, mientras que varios supervivientes necesitaron atención médica urgente tras…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-hallan-14-migrantes-muertos-en-una-embarcaci%C3%B3n-cerca-de-las-islas-canarias",
-   "fecha": "2026-11-28T21:49:59Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/51d619c4-eb75-11f1-9fba-81bc2b1dcd65/w:1024/p:16x9/CANARIAS-1.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-hallan-14-migrantes-muertos-en-una-embarcaci%C3%B3n-cerca-de-las-islas-canarias",
-   "sintesis": "Al menos 14 migrantes fueron hallados sin vida en una embarcación localizada cerca de la isla de El Hierro, en Canarias. Según informaron las autoridades españolas, otras 84 personas fueron rescatadas,…",
-   "puntos": [
-    "Al menos 14 migrantes fueron hallados sin vida en una embarcación localizada cerca de la isla de El Hierro, en Canarias.",
-    "Según informaron las autoridades españolas, otras 84 personas fueron rescatadas,…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "datos": [
-    {
-     "v": "84 personas",
-     "t": "cantidad",
-     "c": "Según informaron las autoridades españolas, otras 84 personas fueron rescatadas,…."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "392741afc5",
-   "sector": "mundo",
-   "titulo": "Inmigración, eje de campaña en España: ¿qué piensan las personas migrantes de cara a las elecciones?",
-   "resumen": "La inmigración es uno de los ejes principales de la campaña electoral en España, con modelos enfrentados. El Gobierno de Pedro Sánchez ha defendido medidas como la reciente regularización extraordinaria de migrantes, pero ha sido cuestionado por la gestión de la llegada masiva…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261128-inmigraci%C3%B3n-eje-de-campa%C3%B1a-en-espa%C3%B1a-qu%C3%A9-piensan-las-personas-migrantes-de-cara-a-las-elecciones",
-   "fecha": "2026-11-28T21:49:17Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/5fe62386-eb72-11f1-8287-77d069279b82/w:1024/p:16x9/WhatsApp-Image-2026-11-28-at-16-21-32.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261128-inmigraci%C3%B3n-eje-de-campa%C3%B1a-en-espa%C3%B1a-qu%C3%A9-piensan-las-personas-migrantes-de-cara-a-las-elecciones",
-   "sintesis": "La inmigración es uno de los ejes principales de la campaña electoral en España, con modelos enfrentados. El Gobierno de Pedro Sánchez ha defendido medidas como la reciente regularización extraordinaria…",
-   "puntos": [
-    "La inmigración es uno de los ejes principales de la campaña electoral en España, con modelos enfrentados.",
-    "El Gobierno de Pedro Sánchez ha defendido medidas como la reciente regularización extraordinaria…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
    ],
    "acceso": "abierto"
   },
@@ -5576,87 +6064,6 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2026/11/28/mtc-amplia-a-30-dias-el-plazo-de-vigencia-de-la-placa-rotativa-para-vehiculos-nuevos/"
   },
   {
-   "id": "e2403c82df",
-   "sector": "politica",
-   "titulo": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQlJmbHRMQXJBMEJCRDJaX2E4aG9CMmljdGd1d1lBQUs1WWJfUFdzX1FMLTc4VzRDTjN4bWZ5LUktMTdOV1NvZFJzY3M4b3Zzd3JMbUVaamVsWHpqbkI1cEZvRjdiRmVrdE1YQThKa1Vna0JTTW50dGF2NTl5UVFNSEVoZGFyTTBwalltV1RUSk11a0x1WjEteDhyUFVxMGh4WndkUkNNekx4RWh5Q2lsR0l2bDV0eDROSkh0SlZ6ZXRQYWVVNzd6aFBYUHFiMHBfOC1fempNVVR4VFFiNTdzWFNfWHVyckdXWGNiZ3QxMUxlSm9TQWpmQ094d2t3QU3SAYQCQVVfeXFMUFIyaUg4UTRSVWtJdEFxYlZUeWtHa1FFZldwenhSbGFpZWNMTGZkZGpWb1hYMURmc256S081WXdtRlJPX3d6Nk5NdFZValNYakxEWWQxOEh1bEM3dTBJYS13Tll5ZTh2TXJHTVc2Sm1qNnhaNllfeGJMcDBwT0xGWHdoWjRNeU9rMUZlc2hTZXg2N1lIZXB3QWxmdUtmTzBTNkFWZlhoWWowMmx2SlZYYmZNalJGT1JuWTVoN3BwQUJfdU9VcHBzdXBTS2c0TVB4TzR6ZXlkTDdEZ3k2dlpRSW9mZHRJdV9scXJBLTlPbzJDR25YcUdRZFp1em52cldKTTNxbm4?oc=5",
-   "fecha": "2026-11-28T21:04:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/11/28/6b0acf7aadcc21c162087e3f.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/politica/2026/11/28/ministro-de-salud-ofrece-teleconsulta-las-24-horas-en-piura-pese-a-que-region-tiene-cortes-de-luz-por-las-lluvias-hnews-1153089",
-   "sintesis": "El ministro de Salud anunció que todos los establecimientos tendrán atención remota permanente, pero varias zonas han tenido cortes intermitentes de luz y la teleconsulta necesita energía e internet. Dyer no precisó cómo funcionará el servicio en los locales y los hogares sin suministro.",
-   "puntos": [
-    "El ministro de Salud anunció que todos los establecimientos tendrán atención remota permanente, pero varias zonas han tenido cortes intermitentes de luz y la teleconsulta necesita energía e internet.",
-    "Dyer no precisó cómo funcionará el servicio en los locales y los hogares sin suministro.",
-    "Debido a las fuertes lluvias en Piura, algunas zonas han tenido cortes de luz de manera intermitente."
-   ],
-   "datos": [
-    {
-     "v": "10%",
-     "t": "porcentaje",
-     "c": "Puedes ver Ricardo Belmont pide a sus congresistas y trabajadores el 10% de su remuneración mensual."
-    },
-    {
-     "v": "2 hospitales",
-     "t": "cantidad",
-     "c": "\"Estamos poniendo a disposición 2 hospitales de Lima, el hospital Casimiro Ulloa y el Santa Rosa, donde…"
-    },
-    {
-     "v": "1 de diciembre",
-     "t": "fecha",
-     "c": "…Salud de la Cámara de Diputados lo convocó para el martes 1 de diciembre.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ab6ba6b74a",
-   "sector": "mundo",
-   "titulo": "Netanyahu le propone a Eisenkot que sea el primero en gobernar en una rotación del cargo de primer ministro",
-   "resumen": "El primer ministro en funciones de Israel, Benjamin Netanyahu, se ofreció este sábado 28 de noviembre a dar un paso al costado en favor del líder opositor Gadi Eisenkot. Propuso que su rival asuma primero si ambos acuerdan alternarse en el cargo. El líder del Likud sostuvo que…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/medio-oriente/20261128-netanyahu-le-propone-a-eisenkot-que-sea-el-primero-en-gobernar-en-una-rotaci%C3%B3n-del-cargo-de-primer-ministro",
-   "fecha": "2026-11-28T20:43:04Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/c3264e3e-dd4f-11f1-a6a1-3f371022a770/w:1024/p:16x9/AP26314586138425.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/medio-oriente/20261128-netanyahu-le-propone-a-eisenkot-que-sea-el-primero-en-gobernar-en-una-rotaci%C3%B3n-del-cargo-de-primer-ministro",
-   "sintesis": "El primer ministro en funciones de Israel, Benjamin Netanyahu, se ofreció este sábado 28 de noviembre a dar un paso al costado en favor del líder opositor Gadi Eisenkot. Propuso que su rival asuma primero si ambos acuerdan alternarse en el cargo.",
-   "puntos": [
-    "El primer ministro en funciones de Israel, Benjamin Netanyahu, se ofreció este sábado 28 de noviembre a dar un paso al costado en favor del líder opositor Gadi Eisenkot.",
-    "Propuso que su rival asuma primero si ambos acuerdan alternarse en el cargo.",
-    "El líder del Likud sostuvo que las amenazas a la existencia misma del país justifican dejar de lado la costumbre de que el partido más votado encabece el gobierno."
-   ],
-   "datos": [
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "…de Israel, Benjamin Netanyahu, se ofreció este sábado 28 de noviembre a dar un paso al costado en favor del líder opositor Gadi…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "9b5043e771",
    "sector": "economia",
    "titulo": "Fuerte oleaje asociado a El Niño daña hospedajes y viviendas en zona turística de Perú",
@@ -5737,47 +6144,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "7727444f8b",
-   "sector": "politica",
-   "titulo": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX0pnVnA3TndwQ0FUcFRjZXRxMS1HQ3gza0JWSjBObl9sd1I2VFpUVWpwUE54RmdvOHJRU2NEUHNCSnowajJ2N19wSkJ3ZHd1b1RHU3FPODNYNHU4X1BERHQ0bDhnVVlaT3QzVlEyOVN3S19tRVRfVklZSUxmWXEtYmZSQWlkZFNSLWdVNEdVN1h3V2ZSV3JuWWIxaTdTUDVfLTF5WVd2OUxOaERYXy1Wak9qMWdwb0hTdDVRcGpEc0FLUUlrUFJEZUUzTy1PRGdzWksydzB2dEhVaWhpZC1XQjhzWTFIa1FwZzJidFBNbHJ2MC0zSlNzMG4xRkFJN2vSAYQCQVVfeXFMUGt1Y2pSVE40dl9WbldTeW9aeExUeU9uaHpCblRza1lMNUZld2pHc1A0bExrNXRkYjA4MG5VRkp5Sl9lX083TXA0N1NFaU53Znk4UWJWWkVUdFRoWE5XLXF6TWh3MlQwT3pqdF9oczM4c2RpZDVQeU9SVGZMdVVWNVp4aTZqZEtXY1g5S0ZCcEdKeDNiUjhUcEs3bnJsWkx1aXlFWlhnaWVLYWVXVTJuLURmWHo3V2w4ZjhXdmUxckFSdnNkWHNBRmNiSWRvcnYtdk56N1k4SEFaQUJGTFVocDZkWHBXeklmd1JXdG9qczZnMlZ6TUhfX21XVHRrckR3YzRXOTM?oc=5",
-   "fecha": "2026-11-28T20:03:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/11/28/6b0b32f81e5e26eb840c2af7.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/politica/2026/11/28/alcalde-electo-jorge-munoz-pide-a-keiko-fujimori-reunirse-por-el-fenomeno-del-nino-no-puede-esperar-al-1-de-enero-hnews-2041844",
-   "sintesis": "El Enfen prevé que el fenómeno de El Niño costero tendrá una magnitud extraordinaria hasta febrero de 2027, con lluvias intensas en la costa central. Muñoz precisó que primero buscará a la alcaldesa electa de Lima Metropolitana.",
-   "puntos": [
-    "El Enfen prevé que el fenómeno de El Niño costero tendrá una magnitud extraordinaria hasta febrero de 2027, con lluvias intensas en la costa central.",
-    "Muñoz precisó que primero buscará a la alcaldesa electa de Lima Metropolitana.",
-    "\"Me comunicaré con la alcaldesa electa de Lima Metropolitana para proponerle que convoque a los demás alcaldes electos de Lima a una reunión de trabajo."
-   ],
-   "datos": [
-    {
-     "v": "10%",
-     "t": "porcentaje",
-     "c": "Puedes ver Ricardo Belmont pide a sus congresistas y trabajadores el 10% de su remuneración mensual."
-    },
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Alcalde electo Jorge Muñoz pide a Keiko Fujimori reunirse por el Fenómeno del Niño: \"No puede esperar al 1 de enero\"."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "e90837ee53",
    "sector": "mundo",
    "titulo": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
@@ -5806,12 +6172,12 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "c6c2ae6d13",
+   "id": "b8b0288c4a",
    "sector": "nino",
    "titulo": "Kuélap es declarado en emergencia por riesgo de lluvias asociadas al fenómeno El Niño",
    "resumen": "",
    "fuente": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1kwbnVxZjlDRWpLZ3E1UDVrMVRvX0FRMndfV1ktMlBvNmJTZHpNVy1IeGVaTmdvY3RncHhCbVFwd1l2cmdoOFlsMWVESnVSQTljY1dZcWFDVklYVWFvNnRkUGU4VGRCQzdjYVFpWWdxQ1BtTHpkWVVQVVF2cDZqckZ6WWRDUFctYjlXV0w4cVlhUmNqZmtWNEk1bHRMWmNyM19WbG5OZDRBbUlyZHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNnhXd3ZCU3VJbnI2RkpESE1JMk1JbWluS0xCazIySHMwaUtUVnE1MmNONnpuZ1VFT2hXd2FwVkEtR3BEbjhOVjNXaThUbGlRcWh5Wkw0UzJSYjV3Rlo2eDg5dW81OVpNMnRnaFVoM2F1R3F3OF8xOFd6bmRKSzhIY1VhTE5YSE1XUEVoZFctT0xiS19lRm5OTmtuQ3FXVnU5Mm5zMXhWNmY3OHhHWWQtOVludw?oc=5",
    "fecha": "2026-11-28T19:28:04Z",
    "tipo": "comercial",
    "genero": "noticia",
@@ -5824,49 +6190,9 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://peru21.pe/peru/kuelap-es-declarado-en-emergencia-por-riesgo-de-lluvias-asociadas-al-fenomeno-el-nino/",
-   "imagen_intentos": 6,
+   "imagen_intentos": 1,
+   "url_medio": "https://peru21.pe/peru/kuelap-es-declarado-en-emergencia-por-riesgo-de-lluvias-asociadas-al-fenomeno-el-nino/?amp",
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "f5f560f3ab",
-   "sector": "nino",
-   "titulo": "El Niño y cómo desafía a los Estados latinoamericanos",
-   "resumen": "El Niño, un fenómeno climático natural y recurrente, implica un calentamiento de las aguas del Pacífico frente a Sudamérica que altera el régimen de lluvias a escala global",
-   "fuente": "El Búho",
-   "url": "https://elbuho.pe/2026/11/el-nino-y-como-desafia-a-los-estados-latinoamericanos/",
-   "fecha": "2026-11-28T19:26:27Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elbuho.pe/wp-content/uploads/2026/11/519-E.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/11/el-nino-y-como-desafia-a-los-estados-latinoamericanos/",
-   "sintesis": "La magnitud de los daños dependerá de la capacidad de cada Estado. América Latina se prepara para uno de los episodios de El Niño más intensos en décadas.",
-   "puntos": [
-    "La magnitud de los daños dependerá de la capacidad de cada Estado.",
-    "América Latina se prepara para uno de los episodios de El Niño más intensos en décadas.",
-    "Se espera que alcance su pico entre octubre de 2026 y la primavera boreal de 2027, con efectos diferentes para el norte o sur del continente."
-   ],
-   "datos": [
-    {
-     "v": "63%",
-     "t": "porcentaje",
-     "c": "La probabilidad de un evento muy fuerte o de intensidad histórica oscila entre el 63% y el 75% según la actualización consultada."
-    },
-    {
-     "v": "75%",
-     "t": "porcentaje",
-     "c": "La probabilidad de un evento muy fuerte o de intensidad histórica oscila entre el 63% y el 75% según la actualización consultada."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "e789aa2de0",
@@ -5926,69 +6252,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "03073c933a",
-   "sector": "mundo",
-   "titulo": "Manifestantes atacan edificios del gobierno en nuevas protestas en Albania",
-   "resumen": "La manifestación exige el establecimiento de un gobierno de transición y un proceso de inspección de toda la clase política para acabar con la corrupción.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-28T18:28:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80085796_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223",
-   "sintesis": "La manifestación exige el establecimiento de un gobierno de transición y un proceso de inspección de toda la clase política para acabar con la corrupción. El país balcánico lleva meses de protestas, a menudo convertidas en batallas campales entre policía y manifestantes que exigen la dimisión del primer ministro, el socialista Edi Rama .",
-   "puntos": [
-    "La manifestación exige el establecimiento de un gobierno de transición y un proceso de inspección de toda la clase política para acabar con la corrupción.",
-    "El país balcánico lleva meses de protestas, a menudo convertidas en batallas campales entre policía y manifestantes que exigen la dimisión del primer ministro, el socialista Edi Rama .",
-    "La manifestación del sábado, que congregó a miles de personas en el centro de Tirana, desembocó en el lanzamiento de piedras, granadas de humo, fuegos de artificio y cócteles molotov contra edificios gubernamentales."
-   ],
-   "datos": [
-    {
-     "v": "17 heridos",
-     "t": "cantidad",
-     "c": "El Ministerio de Salud reportó 17 heridos, entre ellos policías y periodistas.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "04c6f141dc",
-   "sector": "mundo",
-   "titulo": "Más de 1.100 migrantes llegan a costas de Grecia en dos días",
-   "resumen": "Grecia es uno de los cinco países europeos que defiende crear centros de retorno de migrantes fuera de la Unión Europea, concretamente en Ruanda.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/más-de-1-100-migrantes-llegan-a-costas-de-grecia-en-dos-días/a-80086943?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-28T17:48:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/73239765_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/m%C3%A1s-de-1100-migrantes-llegan-a-costas-de-grecia-en-dos-d%C3%ADas/a-80086943",
-   "sintesis": "Grecia es uno de los cinco países europeos que defiende crear centros de retorno de migrantes fuera de la Unión Europea, concretamente en Ruanda. El aumento de las llegadas de migrantes a Grecia se produce a pesar de la postura de línea dura adoptada por el gobierno en materia migratoria.",
-   "puntos": [
-    "Grecia es uno de los cinco países europeos que defiende crear centros de retorno de migrantes fuera de la Unión Europea, concretamente en Ruanda.",
-    "El aumento de las llegadas de migrantes a Grecia se produce a pesar de la postura de línea dura adoptada por el gobierno en materia migratoria.",
-    "El país se encuentra entre los cinco Estados miembro de la Unión Europea que pretenden establecer en Ruanda un \"centro de retorno\", al que podrían ser enviados a partir del próximo año los solicitantes de asilo cuyas peticiones hayan sido rechazadas."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "d31af9de75",
    "sector": "mundo",
    "titulo": "BUNDESLIGA: escuche el partido VfB Stuttgart vs. Eintracht Frankfurt",
@@ -6016,31 +6279,28 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "71861d7554",
-   "sector": "mundo",
-   "titulo": "Centenarios con ganas de votar: cómo afronta el 29-N una generación que esperó décadas para poder ir a las urnas",
-   "resumen": "Cuatro votantes con un siglo de vida explican cómo ven la política. Lamentan la mala educación en las campañas y les duele la gente que “pasa” de los comicios",
-   "fuente": "El País América",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/centenarios-con-ganas-de-votar-como-afronta-el-29-n-una-generacion-que-espero-decadas-para-poder-ir-a-las-urnas.html",
-   "fecha": "2026-11-28T16:36:20Z",
-   "tipo": "internacional",
+   "id": "91bfb06d27",
+   "sector": "economia",
+   "titulo": "Imitadores de CA7RIEL y Paco Amoroso de 'Yo soy' cumplen su sueño y cantan junto a los artistas argentinos en su concierto en Perú",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRzBkU1ZzUVdXWFpvZXhiT09PNlNqNHlBRDdvc3p6T0prT3RYSUZlOUhnMkdiN0Y0T3d3b01EdXI2TFhpbXpCTFhuQ3pqVEN1aENzeWdsUVBBWDE3czdlLXFGRzctOTZMWGV0cm1OWFBJM2FMeVE0bE5KX0pCVE93ZkhyZnVVSjZzUkZkVThWMDl4UEc3SGZyM0pUMHZNNlNxdVVrUkl6bHdKd0NfeFhZbjNSNTl2Y3hiUXNMUGtGMm9aSVRJaFpiNkp1U2poeml3UlNzZmpzVXFhSlhvbVFlRnZhdjVnVTQzSHdOaU56cTV2WF9YRnhvN1A3cVlGbXFzRHFWRmpHdzVpbWVvTHk5atIBlgJBVV95cUxOUFJlRUpXTkRxYTU0SkdSaE9iYjJpbk9SWXVabElwa002ZWtqdXEzenVueWJza2tUcUpDSzlFRWZGOW4zZWt0QWRZVEJaclhPUzRMOFp1RENkTE9DNUs5RWd6Z0U4OFJOclc3cTNrVUhsUF9ydVVwZEdpbDZVQnlDbm9DLTN1dmpzTFBiTFJPS0lmcmw3RXVhTzFFcjZnLV9mYkFGOXdKWnh2bUpoMFg1LVlTd0pCLW1SeHpCcXVqYjQxdkRkZ2RIOE9wUHROQWZ1dTU3S004a1BaTENzOVQxVjk4dW9lTWhfTzg3ODBUM25iSU0zT1U0MEtWd2dXX3VqbktuRDN6QjdCMURicHQ2RFhxUlFKUQ?oc=5",
+   "fecha": "2026-11-28T17:11:59Z",
+   "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UBRGRJXYLNCM7IGKBKYFDO7N5I.JPG?auth=bb80c856616fa24a438e71e13c65cd8a822fa3f909c1b8aa7bd5c7f55a6dabaa",
+   "imagen": null,
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
    },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-28/centenarios-con-ganas-de-votar-como-afronta-el-29-n-una-generacion-que-espero-decadas-para-poder-ir-a-las-urnas.html",
-   "sintesis": "Cuatro votantes con un siglo de vida explican cómo ven la política. Lamentan la mala educación en las campañas y les duele la gente que “pasa” de los comicios",
-   "puntos": [
-    "Cuatro votantes con un siglo de vida explican cómo ven la política.",
-    "Lamentan la mala educación en las campañas y les duele la gente que “pasa” de los comicios"
-   ],
-   "acceso": "restringido"
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "imagen_intentos": 1,
+   "url_medio": "https://larepublica.pe/espectaculos/2026/11/28/imitadores-de-ca7riel-y-paco-amoroso-de-yo-soy-cumplen-su-sueno-y-cantan-junto-a-los-artistas-argentinos-en-su-concierto-en-peru-1421952",
+   "acceso": "sin_verificar"
   },
   {
    "id": "e56402a9ed",
@@ -6106,6 +6366,51 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "69a56335df",
+   "sector": "nino",
+   "titulo": "Kuélap entra en emergencia por fenómeno El Niño",
+   "resumen": "",
+   "fuente": "Sqala TV",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVhIRHNyYzFBWlBLSW1ia2VJMnRXcXViMHhVaTA5R1pReUtoQi1PbVd4dGRncHhLUXBkaFdtNEZneU5kZ2FoRFlXQW1Ld0RmbVotbUZacUQtMGFnTkh6YU9FRFlPUWt3Ym1wM3FITFJ5X1NIR09JZ3VHd3lTbmhrYw?oc=5",
+   "fecha": "2026-11-28T16:03:33Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://media.sqala.tv/sqala-digital/editorial/504cfa97-7394-447b-9843-ea72732b8089.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://sqala.tv/actualidad/kuelap-entra-en-emergencia-por-fenomeno-el-nino",
+   "sintesis": "El Ministerio de Cultura declara en emergencia Kuélap ante El Niño. Instalarán apuntalamientos metálicos en sector Fortaleza en 90 días.",
+   "puntos": [
+    "El Ministerio de Cultura declara en emergencia Kuélap ante El Niño.",
+    "Instalarán apuntalamientos metálicos en sector Fortaleza en 90 días.",
+    "La medida, vigente por 90 días, prioriza la instalación de apuntalamientos metálicos en tres puntos críticos del sector Fortaleza."
+   ],
+   "datos": [
+    {
+     "v": "90 días",
+     "t": "cantidad",
+     "c": "Instalarán apuntalamientos metálicos en sector Fortaleza en 90 días.."
+    },
+    {
+     "v": "60 días",
+     "t": "cantidad",
+     "c": "…000049-2026-VMPCIC— permitió intervenciones técnicas de 60 días para estabilizar sectores en riesgo y evitar nuevos…"
+    },
+    {
+     "v": "28 de noviembre de 2026",
+     "t": "fecha",
+     "c": "…Viceministerial N.° 000326-2026-VMPCIC/MC, publicada el 28 de noviembre de 2026."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "285f558d4d",
    "sector": "mundo",
    "titulo": "La represión de Trump destruye las esperanzas de Estados Unidos para los guatemaltecos desplazados por la crisis climática",
@@ -6132,41 +6437,6 @@ window.NOTICIAS = {
     "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options",
     "Sign in Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis Don Clementino, 65, planted maize a month late due to the lack of rain.",
     "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala , are bone dry."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b831143477",
-   "sector": "mundo",
-   "titulo": "Veteranos militares israelíes de alto rango acompañan a palestinos en la cosecha de aceitunas para evitar abusos",
-   "resumen": "El general en la reserva Eyal Ben Reuven ha formado un grupo de antiguos combatientes que ayuda a proteger a los campesinos árabes de posibles abusos por parte del Ejército israelí.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/veteranos-militares-israelíes-de-alto-rango-acompañan-a-palestinos-en-la-cosecha-de-aceitunas-para-evitar-abusos/a-80085667?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-28T14:16:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80084860_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/veteranos-militares-israel%C3%ADes-de-alto-rango-acompa%C3%B1an-a-palestinos-en-la-cosecha-de-aceitunas-para-evitar-abusos/a-80085667",
-   "sintesis": "El general en la reserva Eyal Ben Reuven ha formado un grupo de antiguos combatientes que ayuda a proteger a los campesinos árabes de posibles abusos por parte del Ejército israelí. Para él, como para los antiguos oficiales del ejército de Israel que lo acompañan, está en juego la integridad moral de la institución a la que pertenecieron, y a la que consideran pasiva, e incluso cómplice, ante el deterioro de la situación.",
-   "puntos": [
-    "El general en la reserva Eyal Ben Reuven ha formado un grupo de antiguos combatientes que ayuda a proteger a los campesinos árabes de posibles abusos por parte del Ejército israelí.",
-    "Para él, como para los antiguos oficiales del ejército de Israel que lo acompañan, está en juego la integridad moral de la institución a la que pertenecieron, y a la que consideran pasiva, e incluso cómplice, ante el deterioro de la situación.",
-    "Y, lamentablemente, he llegado al punto de presenciar una evolución (...) de la violencia que jamás habría imaginado\", declaró a la AFP Ben Reuven, de mirada penetrante y con gran parte de su carrera militar desarrollada en las fuerzas blindadas."
-   ],
-   "datos": [
-    {
-     "v": "81 años",
-     "t": "cantidad",
-     "c": "Amram Mitzna, exgeneral de 81 años, atribuye la inacción del ejército a que los jóvenes…"
-    }
    ],
    "acceso": "abierto"
   },
@@ -6201,56 +6471,6 @@ window.NOTICIAS = {
      "v": "16 años",
      "t": "cantidad",
      "c": "…cometida por compañeros de clase contra un estudiante de 16 años del Liceo Naval Almirante Guise, en setiembre de este año…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b738f77da5",
-   "sector": "mundo",
-   "titulo": "El Kuomintang retiene las alcaldías de Taipéi y Nuevo Taipéi en las elecciones municipales de Taiwán",
-   "resumen": "Aunque las últimas encuestas mostraban un avance del partido en el poder a nivel nacional, el candidato progresista admitió su derrota frente al actual alcande, Chiang Wan-an.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-28T13:48:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80085446_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/el-kuomintang-retiene-las-alcald%C3%ADas-de-taip%C3%A9i-y-nuevo-taip%C3%A9i-en-las-elecciones-municipales-de-taiw%C3%A1n/a-80085629",
-   "sintesis": "Aunque las últimas encuestas mostraban un avance del partido en el poder a nivel nacional, el candidato progresista admitió su derrota frente al actual alcande, Chiang Wan-an. Con la mayoría de los votos escrutados, el alcalde de la capital, Chiang Wan-an (KMT), proclamó su victoria tras obtener el 53,75 % de los apoyos, por delante del candidato del PDP, Puma Shen, legislador sancionado por Pekín, que logró el 45,66 %, según el último recuento de la agencia de noticias CNA.",
-   "puntos": [
-    "Aunque las últimas encuestas mostraban un avance del partido en el poder a nivel nacional, el candidato progresista admitió su derrota frente al actual alcande, Chiang Wan-an.",
-    "Con la mayoría de los votos escrutados, el alcalde de la capital, Chiang Wan-an (KMT), proclamó su victoria tras obtener el 53,75 % de los apoyos, por delante del candidato del PDP, Puma Shen, legislador sancionado por Pekín, que logró el 45,66 %, según el último recuento de la agencia de noticias CNA.",
-    "Las últimas encuestas mostraban que Shen recortó distancias con Chiang, o que incluso llegó a aventajarlo levemente."
-   ],
-   "datos": [
-    {
-     "v": "53,75 %",
-     "t": "porcentaje",
-     "c": "…Chiang Wan-an (KMT), proclamó su victoria tras obtener el 53,75 % de los apoyos, por delante del candidato del PDP, Puma…"
-    },
-    {
-     "v": "45,66 %",
-     "t": "porcentaje",
-     "c": "…Puma Shen, legislador sancionado por Pekín, que logró el 45,66 %, según el último recuento de la agencia de noticias CNA."
-    },
-    {
-     "v": "51,09 %",
-     "t": "porcentaje",
-     "c": "…aspirante del KMT, Lee Shu-chuan, se impuso también con el 51,09 % de los votos a la candidata del PDP, Su Chiao-hui, que se…"
-    },
-    {
-     "v": "48,37 %",
-     "t": "porcentaje",
-     "c": "…a la candidata del PDP, Su Chiao-hui, que se quedó en el 48,37 %.."
     }
    ],
    "acceso": "abierto"
@@ -6473,53 +6693,13 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ebab51345e",
-   "sector": "mundo",
-   "titulo": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
-   "resumen": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que mantienen sus planes…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542221",
-   "fecha": "2026-11-28T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/30-06-23%20C24%20FALKLANDS.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/11/1542221",
-   "sintesis": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que mantienen sus planes para comenzar a extraer petróleo a principios de 2028.",
-   "puntos": [
-    "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago.",
-    "Las empresas implicadas aseguran que mantienen sus planes para comenzar a extraer petróleo a principios de 2028.",
-    "El Tribunal Internacional del Derecho del Mar rechazó este sábado la petición de Argentina de paralizar el proyecto petrolero Sea Lion, al norte de las islas Malvinas, al considerar que la disputa sobre la explotación de los recursos está ligada a la cuestión de la soberanía."
-   ],
-   "datos": [
-    {
-     "v": "18 votos",
-     "t": "cantidad",
-     "c": "Por 18 votos contra tres, determinó que una controversia que “requiere…"
-    },
-    {
-     "v": "220 kilómetros",
-     "t": "cantidad",
-     "c": "…a menos de 200 millas náuticas de las islas, a unos 220 kilómetros al norte, según informaciones de prensa."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "34ac6b263d",
    "sector": "economia",
    "titulo": "Dólar, cotización HOY en Perú: ¿cuál es el tipo de cambio este sábado 28 de noviembre de 2026?",
    "resumen": "",
    "fuente": "Expreso",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxON1h5NmprQUtwaUdWR2tEZHY0VU9vNHBpSURYTHlzZjdTUC1uV3lPYXZ5SWcwcE5NaVJqVXJKOXA4cVlWMV9GNVRPX2YxYlF3blhLVHhpZE55b1RKckVZNmpwejd6aHdZOUZsQmlUWVRVUVB3QTJXSUpnWC1vdHo5WlMxQ1NiU2FIdFBWTmZjQXdkcmZNRXA1Qms0cFB4YWVJVVFXYWJKNEhoRGNGSVg4cDJ3bk1ubDlQeGVZVUwtYk85MmJqWnV6VTFLeUxLWXd4RDh4bzZhT3dHTHlCeElWRTNuSHkyM3M3TWlFWFRHTDNhT3hyTFN3c3RHN3lwalhNUWI1c2NvYlllWTNTbGxwMFdxLUttekxERjNqWm5JT0xYMk5aYm85V0NMVDQ?oc=5",
-   "fecha": "2026-11-28T11:37:47Z",
+   "fecha": "2026-11-28T11:40:11Z",
    "tipo": "comercial",
    "genero": "noticia",
    "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/08/Precio-del-dolar-en-Peru.jpg",
@@ -7060,13 +7240,13 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://bullyingsinfronteras.blogspot.com/2026/11/escuelas-de-los-angeles-bloquean.html",
-   "acceso": "abierto",
    "sintesis": "ONG Internacional Bullying Sin Fronteras La decisión reabre el debate sobre el uso de inteligencia artificial en la educación, el aprendizaje de los estudiantes y el poder de las grandes tecnológicas sobre las herramientas escolares.",
    "puntos": [
     "ONG Internacional Bullying Sin Fronteras",
     "La decisión reabre el debate sobre el uso de inteligencia artificial en la educación, el aprendizaje de los estudiantes y el poder de las grandes tecnológicas sobre las herramientas escolares.",
     "Las autoridades educativas de Los Ángeles desactivaron las respuestas generadas por inteligencia artificial de Google en las búsquedas realizadas desde dispositivos escolares, en una medida que profundiza el conflicto entre los distritos educativos estadounidenses y la empresa tecnológica."
-   ]
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "45b0c839b2",
@@ -7253,36 +7433,6 @@ window.NOTICIAS = {
      "t": "fecha",
      "c": "…Presidencial y VII Gabinete Binacional previsto para el 3 de diciembre en Barranquilla."
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "0310bd7d5f",
-   "sector": "mundo",
-   "titulo": "“Abusiva e insultante para los canadienses”: campaña para derrocar al embajador de Estados Unidos presentada ante el parlamento",
-   "resumen": "Cientos de miles de canadienses piden que Pete Hoekstra sea declarado “persona non grata” Una petición firmada por casi 290.000 canadienses que piden al gobierno de Mark Carney que destituya a Pete Hoekstra como embajador de Estados Unidos en Canadá se presentó formalmente ante la Cámara de los Comunes el…",
-   "fuente": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-   "fecha": "2026-11-27T21:24:10Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://i.guim.co.uk/img/media/fdc570eb861d6cc0d756cc291a726de34670d964/418_0_4164_3332/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=f9e753676a68320c2d147c2a5561d6a1",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-   "traducido": true,
-   "url_medio": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-   "sintesis": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’ A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to the House of Commons on Thursday, a sign of the strained relations between the neighboring countries.",
-   "puntos": [
-    "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’",
-    "A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to the House of Commons on Thursday, a sign of the strained relations between the neighboring countries.",
-    "Elizabeth May, a Canadian Green party member, originally opened the petition for signatures in July 2026 after a woman from Calgary sponsored it."
    ],
    "acceso": "abierto"
   },
@@ -7613,41 +7763,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "896d7ae046",
-   "sector": "mundo",
-   "titulo": "El grupo francés Justice revela cómo creó la banda sonora de Grand Theft Auto VI",
-   "resumen": "“Flower in a Hurricane” se ha convertido en un éxito mundial. Sus creadores explican por qué la canción conecta tan bien con el universo de Grand Theft Auto.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/el-grupo-francés-justice-revela-cómo-creó-la-banda-sonora-de-grand-theft-auto-vi/a-80080339?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-11-27T16:27:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/79986547_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/el-grupo-franc%C3%A9s-justice-revela-c%C3%B3mo-cre%C3%B3-la-banda-sonora-de-grand-theft-auto-vi/a-80080339",
-   "sintesis": "“Flower in a Hurricane” se ha convertido en un éxito mundial. Sus creadores explican por qué la canción conecta tan bien con el universo de Grand Theft Auto.",
-   "puntos": [
-    "“Flower in a Hurricane” se ha convertido en un éxito mundial.",
-    "Sus creadores explican por qué la canción conecta tan bien con el universo de Grand Theft Auto.",
-    "Los músicos, que se dieron a conocer a nivel internacional en los años 2000 con \"D.A.N.C.E.\" o \"Genesis\", compusieron la banda sonora de la nueva entrega de la saga de crímenes y gánsteres, \"GTA VI\", que está arrasando con todos los récords."
-   ],
-   "datos": [
-    {
-     "v": "90 millones de escuchas",
-     "t": "escala",
-     "c": "…Gizzard & the Lizard Wizard, está a punto de alcanzar los 90 millones de escuchas en Spotify.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "713f2ab762",
    "sector": "mundo",
    "titulo": "Los estafadores que engañaron a miles de migrantes detenidos en EE.UU. con servicios de fianzas fraudulentos",
@@ -7739,51 +7854,6 @@ window.NOTICIAS = {
     "No obstante, la saga de Nvidia es también parte de una historia más global sobre cómo el futuro estratégico de EE.UU. está cada vez más vinculado a los gigantes tecnológicos que impulsan la revolución de la IA, y cómo Washington tiene dificultades para marcar las reglas del juego.",
     "Que los objetivos estratégicos se mezclen con los intereses privados no es nada nuevo.",
     "Los comerciantes y los empresarios han sido a menudo la vanguardia de la presencia de Estados Unidos en el extranjero."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "27e2a5d935",
-   "sector": "mundo",
-   "titulo": "Cómo el asesinato de una mujer hizo que la violencia machista entrara en el debate electoral en España",
-   "resumen": "El asesinato de Verónica, de 32 años, en Murcia, situó la violencia machista en el centro del debate electoral, en el que también se abordaron la crisis de la vivienda y la inmigración.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cxdd13p8nr3eo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-27T14:56:54Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8a25/live/e4fb2c70-ea77-11f1-a828-d384c0290f6b.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cxdd13p8nr3eo",
-   "sintesis": "El asesinato de Verónica, de 32 años, en Murcia, situó la violencia machista en el centro del debate electoral, en el que también se abordaron la crisis de la vivienda y la inmigración. El asesinato de Verónica, una mujer de 32 años en Murcia, el pasado 25 de noviembre, llevó la violencia machista al centro del debate electoral en España, a pocos días de las elecciones, del próximo domingo.",
-   "puntos": [
-    "El asesinato de Verónica, de 32 años, en Murcia, situó la violencia machista en el centro del debate electoral, en el que también se abordaron la crisis de la vivienda y la inmigración.",
-    "El asesinato de Verónica, una mujer de 32 años en Murcia, el pasado 25 de noviembre, llevó la violencia machista al centro del debate electoral en España, a pocos días de las elecciones, del próximo domingo.",
-    "Su muerte, ocurrida el Día Internacional de la Eliminación de la Violencia contra las Mujeres, abrió un enfrentamiento entre los candidatos sobre cómo combatirla."
-   ],
-   "datos": [
-    {
-     "v": "32 años",
-     "t": "cantidad",
-     "c": "El asesinato de Verónica, de 32 años, en Murcia, situó la violencia machista en el centro del…"
-    },
-    {
-     "v": "15 años",
-     "t": "cantidad",
-     "c": "Se cree que Verónica fue asesinada a puñaladas por su pareja en la vivienda en la que vivía con sus dos hijas, de 10 y 15 años.."
-    },
-    {
-     "v": "25 de noviembre",
-     "t": "fecha",
-     "c": "…de Verónica, una mujer de 32 años en Murcia, el pasado 25 de noviembre, llevó la violencia machista al centro del debate…"
-    }
    ],
    "acceso": "abierto"
   },
@@ -7894,52 +7964,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ccd5f8a658",
-   "sector": "nino",
-   "titulo": "Fenómeno El Niño restaría hasta 1,7% al crecimiento económico en 2027",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZG5selAtZlpIT19JUGlxWGM2Vlk0RVc0cldqZV91ckNCWHJWZTF2VnM1ejdDaDRfWGZFQU8xeFVYQnJxOUtvRUQxQ2RCdFRweE5TV05VS3pHSjNWbEtsTUt2SElpZ3RsZzdORzVDbG9xZHpiNU9IYi1YaFgwTTZCWWZKRExaOUdwVHVxN3pSNTc1VnNsTjBKbDRKS3FEQXpJME0zUG44SmpmbjZ2Yml5RDBOMmZHejJqdmVDaTNGVk7SAcYBQVVfeXFMUDhBM010SHhKajFKNkI0Y3lLOGFCS0liaWM1VkpSSEZ5ZW00WUJDaHRFRmo3SkR3U2w5SkI3cTJrRW4yNHlWcTRMZjdMbEV3b3ZmeWF6M3BNU0VFUF9HYjMxb0Q5eXN5blhNWVRxaWc5NnJMZG1UN0RfRkhsM1FfQzdQMmt1LXBpbDdsSW44bGNlWFR1cHMtcF9QVk5vS2dxZ2pkdHJLcXMtZzRCd29Gd2lmNExybGwzcmFDQTV2eVZzUTAwZ2xB?oc=5",
-   "fecha": "2026-11-27T13:45:30Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/11/27/6b0987ca439e1cb7a2007eb7.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/economia/2026/11/27/fenomeno-el-nino-restaria-hasta-17-al-crecimiento-economico-en-2027-hnews-296487",
-   "sintesis": "Informe de BBVA Research proyecta una expansión de 2,9% para este año y el próximo, pero advirtió que los efectos climáticos podrían reducir el avance de la economía peruana. También pidió acelerar la prevención y mantener bajo control la inflación.",
-   "puntos": [
-    "Informe de BBVA Research proyecta una expansión de 2,9% para este año y el próximo, pero advirtió que los efectos climáticos podrían reducir el avance de la economía peruana.",
-    "También pidió acelerar la prevención y mantener bajo control la inflación.",
-    "Puedes ver Minería ilegal ya igualaría la producción de oro formal en el Perú, advierte la SNMPE"
-   ],
-   "datos": [
-    {
-     "v": "1,7%",
-     "t": "porcentaje",
-     "c": "Fenómeno El Niño restaría hasta 1,7% al crecimiento económico en 2027."
-    },
-    {
-     "v": "2,9%",
-     "t": "porcentaje",
-     "c": "Informe de BBVA Research proyecta una expansión de 2,9% para este año y el próximo, pero advirtió que los efectos…"
-    },
-    {
-     "v": "50 años",
-     "t": "cantidad",
-     "c": "Ríos secos que hace más de 50 años no ha pasado agua, se van a activar en Lima."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "9692ac2df4",
    "sector": "ia",
    "titulo": "Singapur está \"en comunicación\" con sus empresas tras la restricción de EEUU a los chips",
@@ -7990,6 +8014,61 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "6030a48423",
+   "sector": "nino",
+   "titulo": "Perú enfrenta doble riesgo climático por lluvias intensas y posible escasez de agua",
+   "resumen": "",
+   "fuente": "Diario Ahora",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFJkR0kzQTl5anlodFVLZFNUYVNlQlQzMjh1MzFIUGYxZGxmWXVtX1l3WDBKZmg2LUdvY0VTekxCdzB5cGh5MGhONG1rS1ZQYmVZWkM3YlJoQjhEWEQtMGJfQjhhTElhNTRCdGJ0ZV95ODlYd0llRGppTDhHRlVYOGZRX05Hc244Z013elYtZjZvTFpjd29oNVo3eFQ3VTNSZ1BDd2JUdjNEcVRiZWZz?oc=5",
+   "fecha": "2026-11-27T13:19:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://ahora.com.pe/api/uploads/images/2026/09/86b42ef4d39b.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://ahora.com.pe/nacional/peru-enfrenta-doble-riesgo-climatico-por-lluvias-intensas-y-posible-escasez-de-a",
+   "sintesis": "ENFEN advierte que El Niño Costero alcanzaría magnitud extraordinaria, mientras algunas zonas andinas y amazónicas recibirían menos precipitaciones. Lluvias inundan Piura y dejan a unas 50 personas atrapadas en centro comercial",
+   "puntos": [
+    "ENFEN advierte que El Niño Costero alcanzaría magnitud extraordinaria, mientras algunas zonas andinas y amazónicas recibirían menos precipitaciones.",
+    "Lluvias inundan Piura y dejan a unas 50 personas atrapadas en centro comercial",
+    "Las intensas lluvias registradas la tarde y noche del jueves 26 de noviembre de 2026 inundaron calles de Piura y dificul"
+   ],
+   "datos": [
+    {
+     "v": "6.5 °C",
+     "t": "temperatura",
+     "c": "…Nacional El Niño muy fuerte: Pacífico superó hasta 6.5 °C lo normal en octubre El Niño se consolida como 'muy…"
+    },
+    {
+     "v": "50 personas",
+     "t": "cantidad",
+     "c": "Lluvias inundan Piura y dejan a unas 50 personas atrapadas en centro comercial."
+    },
+    {
+     "v": "26 de noviembre de 2026",
+     "t": "fecha",
+     "c": "Las intensas lluvias registradas la tarde y noche del jueves 26 de noviembre de 2026 inundaron calles de Piura y dificul."
+    },
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "Sedapal programó y ejecutó la interrupción del servicio de agua potable para el sábado 28 de noviembre en el sector 382."
+    },
+    {
+     "v": "27 de noviembre",
+     "t": "fecha",
+     "c": "Un helicóptero de la FAP sufrió un siniestro este viernes 27 de noviembre en el VRAEM mientras extraía una patrulla mili"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "864595cd60",
    "sector": "ia",
    "titulo": "Advirtió durante años sobre los peligros de la inteligencia artificial, apostó por Anthropic y ahora tiene una fortuna de US$ 17.000 millones",
@@ -8017,141 +8096,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "a989da32a6",
-   "sector": "mundo",
-   "titulo": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
-   "resumen": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese. Un experto pide a…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542220",
-   "fecha": "2026-11-27T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WFP-Honduras-drought-02.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/11/1542220",
-   "sintesis": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia.",
-   "puntos": [
-    "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño.",
-    "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia.",
-    "Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese."
-   ],
-   "datos": [
-    {
-     "v": "75%",
-     "t": "porcentaje",
-     "c": "En algunas zonas, las pérdidas agrícolas han superado el 75%.."
-    },
-    {
-     "v": "3,2 millones de personas",
-     "t": "escala",
-     "c": "En Guatemala, 3,2 millones de personas podrían afrontar niveles de crisis o peores de inseguridad alimentaria entre octubre y febrero."
-    },
-    {
-     "v": "40 años",
-     "t": "cantidad",
-     "c": "La primera temporada de cosecha de este año ha sido la más seca de los últimos 40 años."
-    },
-    {
-     "v": "183.000 personas",
-     "t": "cantidad",
-     "c": "En cuatro regiones de la cuenca del río Lempa, otras 183.000 personas ya se encuentran en esa situación.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "26bd819a6d",
-   "sector": "mundo",
-   "titulo": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
-   "resumen": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y mayo de 2027, según…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542219",
-   "fecha": "2026-11-27T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/11/1542219",
-   "sintesis": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y mayo de 2027, según advierten la FAO y el PMA.",
-   "puntos": [
-    "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo.",
-    "En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y mayo de 2027, según advierten la FAO y el PMA.",
-    "En su último informe de alerta temprana , que abarca el periodo de diciembre de 2026 a mayo de 2027, la Organización de las Naciones Unidas para la Alimentación y la Agricultura ( FAO ) y el Programa Mundial de Alimentos ( PMA ) identifican 16 focos de crisis alimentaria en el mundo, tres más que en su informe anterior, publicado en junio."
-   ],
-   "datos": [
-    {
-     "v": "2,6 millones",
-     "t": "escala",
-     "c": "…de 2027, hasta tres millones de personas en Zimbabwe, 2,6 millones en Malawi y 1,8 millones en Mozambique podrían sufrir…"
-    },
-    {
-     "v": "1,8 millones",
-     "t": "escala",
-     "c": "…millones de personas en Zimbabwe, 2,6 millones en Malawi y 1,8 millones en Mozambique podrían sufrir niveles elevados de…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "25f05e6f76",
-   "sector": "mundo",
-   "titulo": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
-   "resumen": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década de cautiverio y…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542218",
-   "fecha": "2026-11-27T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/27-11-2026-UNHCR-Sudan-GBV.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/11/1542218",
-   "sintesis": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década de cautiverio y violaciones a manos de la milicia Boko Haram.",
-   "puntos": [
-    "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género.",
-    "Entre ellas está Mariam, que sobrevivió a una década de cautiverio y violaciones a manos de la milicia Boko Haram.",
-    "“Vienen y se llevan a las niñas”, contó Mariam a la responsable de Protección de ACNUR , Gillian Wosornu, cuando esta la visitó en Nigeria."
-   ],
-   "datos": [
-    {
-     "v": "5,6 millones de personas",
-     "t": "escala",
-     "c": "En total, 5,6 millones de personas desplazadas por la fuerza y apátridas se han quedado sin…"
-    },
-    {
-     "v": "16 Días",
-     "t": "cantidad",
-     "c": "Esta situación coincide con la campaña de los 16 Días de Activismo contra la Violencia de Género, que concluye el 10 de diciembre."
-    },
-    {
-     "v": "10 de diciembre",
-     "t": "fecha",
-     "c": "Esta situación coincide con la campaña de los 16 Días de Activismo contra la Violencia de Género, que concluye el 10 de diciembre."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "08f15d2d76",
@@ -8578,8 +8522,8 @@ window.NOTICIAS = {
   {
    "id": "793c0ba74c",
    "sector": "mundo",
-   "titulo": "Dolor de espalda crónico: un problema creciente y sin solución fácil - The New York Times",
-   "resumen": "Dolor de espalda crónico: un problema creciente y sin solución fácil The New York Times",
+   "titulo": "Por qué tantos tenemos dolor de espalda crónico - The New York Times",
+   "resumen": "Por qué tantos tenemos dolor de espalda crónico The New York Times",
    "fuente": "The New York Times en Español",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FRnBlX3lCV0FIOGdRRHducFNSVkxuYjMyUlc5cEhLNUZjT3laUWxFWlZ3b1ZmcUxnZ0ZNRldzTjllYzRIZkQ2VjZ4dnRDXzd4UFBSWGRPLU16aGtLaHROME9GcUEyVUs5aFNhM243MjdJNWV6OTh3ZkdETWY?oc=5",
    "fecha": "2026-11-27T10:03:56Z",
@@ -8596,29 +8540,10 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/11/27/espanol/dolor-espalda-cronico.html",
    "imagen_intentos": 6,
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "1f91480382",
-   "sector": "salud",
-   "titulo": "Metástasis",
-   "resumen": "",
-   "fuente": "Hildebrandt en sus trece",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WUWh1Q1pJa0liS3FYbzlpVTJteHBEOFpfR0dKcl9BQW1KZk5WaWhmUTJNbmtSQW5yRF82ZFN2NmMxMXdLcW13TmhDMW1GV1haU3lEVGsxcVJiRnJtcGVKYU9pY0ZKSGdSYUZ1TG1n?oc=5",
-   "fecha": "2026-11-27T07:16:35Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://www.hildebrandtensustrece.com/storage/archivo/lzFAGB2pW1Y4v70alfQhDziX3D13O6Rumtc2r62b.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3157",
+   "sintesis": "Por qué tantos tenemos dolor de espalda crónico The New York Times",
+   "puntos": [
+    "Por qué tantos tenemos dolor de espalda crónico The New York Times"
+   ],
    "acceso": "sin_verificar"
   },
   {
@@ -8677,76 +8602,6 @@ window.NOTICIAS = {
     "Abraza el envejecimiento The New York Times"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "8c33d65d77",
-   "sector": "mundo",
-   "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
-   "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-27T04:53:27Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/30cc/live/e28d0810-ea76-11f1-a828-d384c0290f6b.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o",
-   "sintesis": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa. España llega a las elecciones generales del 29 de noviembre con una economía que crece a más del doble del ritmo de la eurozona y más trabajadores que nunca antes.",
-   "puntos": [
-    "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa.",
-    "España llega a las elecciones generales del 29 de noviembre con una economía que crece a más del doble del ritmo de la eurozona y más trabajadores que nunca antes.",
-    "Muchas familias, sin embargo, apenas notan la mejoría: los salarios siguen muy por debajo de la media europea, mientras el costo de la vida no ha dejado de aumentar."
-   ],
-   "datos": [
-    {
-     "v": "29 de noviembre",
-     "t": "fecha",
-     "c": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "8faa77508c",
-   "sector": "mundo",
-   "titulo": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
-   "resumen": "El modelo de EL PAÍS dice que hay 40 escaños en el aire. Consulta a qué partido le sirve más tu voto",
-   "fuente": "El País América",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
-   "fecha": "2026-11-27T04:30:01Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
-   "imagen_intentos": 6,
-   "sintesis": "El modelo de EL PAÍS dice que hay 40 escaños en el aire. Consulta a qué partido le sirve más tu voto",
-   "puntos": [
-    "El modelo de EL PAÍS dice que hay 40 escaños en el aire.",
-    "Consulta a qué partido le sirve más tu voto"
-   ],
-   "datos": [
-    {
-     "v": "40 escaños",
-     "t": "cantidad",
-     "c": "El modelo de EL PAÍS dice que hay 40 escaños en el aire."
-    }
-   ],
-   "acceso": "restringido"
   },
   {
    "id": "714cb6743b",
@@ -8971,61 +8826,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "3f761b9cff",
-   "sector": "nino",
-   "titulo": "Senamhi da alerta roja: Sensación térmica roza 37 °C en Lima",
-   "resumen": "",
-   "fuente": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY05mOUNjZFRxSzhFRHVoRzFqelpvTWsyVlBRR2RHNUdaX3Z0c2Z0bjVpSG1XamdJSGJRZWhPUk82NnpQcElaSGZULS03MnBTem9SLUJhd2FqVjFzVWRSSHF5LTkzWG5vc3MteTBBY2FXczFZT0Nua0o1NUJRaFJBeXdDY3dSRFR3am10XzdhQWNkcktEdVFZ?oc=5",
-   "fecha": "2026-11-26T20:42:40Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://cde.canaln.pe/actualidad-senamhi-da-alerta-roja-sensacion-termica-roza-37-c-lima-n496504-696x418-1079191.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://canaln.pe/actualidad/senamhi-da-alerta-roja-sensacion-termica-roza-37-c-lima-n496504",
-   "sintesis": "Senamhi reporta 32 °C en La Molina y 31,5 °C en Carabayllo; El Niño va hasta 2027 según ENFEN Sensación térmica roza 37 °C en Lima; Senamhi da alerta roja.",
-   "puntos": [
-    "Senamhi reporta 32 °C en La Molina y 31,5 °C en Carabayllo; El Niño va hasta 2027 según ENFEN",
-    "Sensación térmica roza 37 °C en Lima; Senamhi da alerta roja.",
-    "Video: Canal N RS Por Rodrigo Saldarriaga Valverde » El Servicio Nacional de Meteorología e Hidrología del Perú ( Senamhi ) informó este jueves 26 de noviembre que, hacia el mediodía, los distritos de Lima alejados del mar registran una sensación térmica cercana a los 37 °C ."
-   ],
-   "datos": [
-    {
-     "v": "37 °C",
-     "t": "temperatura",
-     "c": "Senamhi da alerta roja: Sensación térmica roza 37 °C en Lima."
-    },
-    {
-     "v": "32 °C",
-     "t": "temperatura",
-     "c": "Senamhi reporta 32 °C en La Molina y 31,5 °C en Carabayllo; El Niño va hasta 2027 según ENFEN."
-    },
-    {
-     "v": "31,5 °C",
-     "t": "temperatura",
-     "c": "Senamhi reporta 32 °C en La Molina y 31,5 °C en Carabayllo; El Niño va hasta 2027 según ENFEN."
-    },
-    {
-     "v": "25 °C",
-     "t": "temperatura",
-     "c": "…temperaturas diurnas en la costa central oscilarán entre 25 °C y 32 °C , acompañadas de mayor radiación solar durante las…"
-    },
-    {
-     "v": "33 °C",
-     "t": "temperatura",
-     "c": "…calor incluso cuando el termómetro marca cifras menores a 33 °C ."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "35ac4aff06",
    "sector": "ia",
    "titulo": "NVIDIA vendería chips de inteligencia artificial a empresas de California controladas por firmas chinas, según investigación",
@@ -9214,6 +9014,81 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "f75457db22",
+   "sector": "economia",
+   "titulo": "El Quiosco Mulero: piden salida de Tomás Gálvez y cierran un carril de la Costa Verde por oleajes",
+   "resumen": "Ruth Luque solicita que la JNJ actúe tras la reunión del fiscal de la Nación con representantes de Gold Fields. En Lima, restringen un carril de la Costa Verde entre las bajadas San Martín y Armendáriz. La jornada también inc",
+   "fuente": "La Mula",
+   "url": "https://redaccion.lamula.pe/2026/11/26/tomas-galvez-gold-fields-costa-verde-oleajes-x/redaccionmulera/",
+   "fecha": "2026-11-26T15:14:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://lamula.pe/media/uploads/t/85eee0a5ed4061d5cc9a98424bcc44ae.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Ruth Luque solicita que la JNJ actúe tras la reunión del fiscal de la Nación con representantes de Gold Fields. En Lima, restringen un carril de la Costa Verde entre las bajadas San Martín y Armendáriz.",
+   "puntos": [
+    "Ruth Luque solicita que la JNJ actúe tras la reunión del fiscal de la Nación con representantes de Gold Fields.",
+    "En Lima, restringen un carril de la Costa Verde entre las bajadas San Martín y Armendáriz.",
+    "La jornada también incluye las intervenciones de Julio Velarde y Verónika Mendoza en CADE, los cuestionamientos a la ley MAPE y la advertencia del Minsa sobre el dengue."
+   ],
+   "datos": [
+    {
+     "v": "26 de noviembre",
+     "t": "fecha",
+     "c": "Es jueves 26 de noviembre y El Quiosco Mulero llega con diez temas para acompañar tu jornada."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://redaccion.lamula.pe/2026/11/26/tomas-galvez-gold-fields-costa-verde-oleajes-x/redaccionmulera/"
+  },
+  {
+   "id": "93a6df69a3",
+   "sector": "ia",
+   "titulo": "La IA ya decide qué marcas llegan al carrito: Iván Marchant estuvo en la UPC y nos compartió su experiencia de cómo el “anaquel invisible” redefine la compra",
+   "resumen": "",
+   "fuente": "Noticias UPC",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnF2OXRGNzJLa2hyT0NGcEo2ZlBfYWstNGFVTnkyZ1UtSk5PS2FBYlZNR09ZQnFlLWhhS0pJSWktLUtJR0VqRzJIN3ZPN0hnMHNFM2RSdmR5TzNLTXA5UVJ1al9WaHVGaVQtOXZiejFlcFplWkNoNnptcDVIWUVSZ3JhR0hxaXV5d0pvbFVEVHp5M1BHVTU1YS1fR1BGVFdsbU01SGVMQjk0THVWV1Nha3RSQTRDSm8?oc=5",
+   "fecha": "2026-11-26T14:33:26Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://noticias.upc.edu.pe/wp-content/uploads/2026/11/IV-Mision-Academica-de-Integracion-10.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://noticias.upc.edu.pe/2026/11/26/conferencia-del-algoritmo-al-deseo-inteligencia-artificial-decisiones-compra/",
+   "sintesis": "Iván Marchant, Strategic Partner de TrendValue IA, participó en la conferencia «Del algoritmo al deseo», organizada por IAB Perú y Administración y Marketing de la UPC. En la conferencia “DEL ALGORITMO AL DESEO: Cómo la IA está redefiniendo las decisiones de compra”, organizada por IAB Perú y la Carrera de Administración y Marketing de la UPC, el especialista chileno advirtió que las marcas no solo compiten por ser vistas, sino por ser recomendadas por los modelos de inteligencia artificial.",
+   "puntos": [
+    "Iván Marchant, Strategic Partner de TrendValue IA, participó en la conferencia «Del algoritmo al deseo», organizada por IAB Perú y Administración y Marketing de la UPC.",
+    "En la conferencia “DEL ALGORITMO AL DESEO: Cómo la IA está redefiniendo las decisiones de compra”, organizada por IAB Perú y la Carrera de Administración y Marketing de la UPC, el especialista chileno advirtió que las marcas no solo compiten por ser vistas, sino por ser recomendadas por los modelos de inteligencia artificial.",
+    "La batalla por el consumidor se ha trasladado del anaquel físico y del buscador a un nuevo espacio que el marketing todavía no mide del todo: la respuesta de una inteligencia artificial."
+   ],
+   "datos": [
+    {
+     "v": "20 de noviembre de 2026",
+     "t": "fecha",
+     "c": "Lima, 20 de noviembre de 2026."
+    },
+    {
+     "v": "18 de noviembre",
+     "t": "fecha",
+     "c": "…la decisión de compra” , realizada el miércoles 18 de noviembre en el Auditorio del Campus San Isidro de la Universidad…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "e8c3bb9f22",
    "sector": "nino",
    "titulo": "La Niña que espera a El Niño: el campo argentino se prepara ante las lluvias e inundaciones",
@@ -9261,8 +9136,8 @@ window.NOTICIAS = {
   {
    "id": "dcd9056868",
    "sector": "mundo",
-   "titulo": "Las elecciones en España y el último baluarte de progresismo en Europa - The New York Times",
-   "resumen": "Las elecciones en España y el último baluarte de progresismo en Europa The New York Times",
+   "titulo": "El baluarte español del progresismo podría desmoronarse - The New York Times",
+   "resumen": "El baluarte español del progresismo podría desmoronarse The New York Times",
    "fuente": "The New York Times en Español",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnRnR2Yzd1VKSFQ2SDlhZHUyNlprUW12bWpTaUVKM3ZQM2pPa0NtVHRtRGhyRGc2LVN0RlRMUy01cXg4Rm00bUZtWV9kblVXSWYwYnd2MjZWM1NDdkw3TkcxZ2VkOGxNZ0xtTnI5UFJILTdxbGtiZUFXRVVPcVNOR2dxTV9XaHpidWs3R0g4Zk5VVmY0Wm9z?oc=5",
    "fecha": "2026-11-26T13:56:04Z",
@@ -9279,6 +9154,10 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/11/26/espanol/opinion/elecciones-espana-29-n-quien-gana.html",
    "imagen_intentos": 6,
+   "sintesis": "El baluarte español del progresismo podría desmoronarse The New York Times",
+   "puntos": [
+    "El baluarte español del progresismo podría desmoronarse The New York Times"
+   ],
    "acceso": "sin_verificar"
   },
   {
@@ -9390,6 +9269,36 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "5164d19f2c",
+   "sector": "mundo",
+   "titulo": "“Ya no soy funcionaria de los Emiratos Árabes Unidos”: Lana Nusseibeh, aspirante a la ONU, intenta deshacerse del récord de Sudán",
+   "resumen": "El candidato de Estados Unidos y Rusia a secretario general está en una ofensiva de seducción. ¿Podrá superar la resistencia de Londres a su oferta? Lana Nusseibeh está en Gran Bretaña esta semana, intentando presentarse como una posible futura secretaria general de la ONU y desviar el foco de su pasado como…",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
+   "fecha": "2026-11-26T12:37:42Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/5dab08ae82f0cdc38be48420021d99592e503797/0_0_3822_3059/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=a19115f842ffc6bbcb990cff25c5d26d",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
+   "traducido": true,
+   "sintesis": "The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid?",
+   "puntos": [
+    "The US and Russia’s candidate for secretary general is on a charm offensive.",
+    "Can she overcome London’s resistance to her bid?",
+    "L ana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Sudan’s four-year civil war."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general"
+  },
+  {
    "id": "991fb6cb7a",
    "sector": "ia",
    "titulo": "Nvidia vendió chips de inteligencia artificial a dos empresas de California controladas por firmas chinas",
@@ -9446,6 +9355,94 @@ window.NOTICIAS = {
    "url_medio": "https://mx.advfn.com/noticias-de-mercado/article/10500/nvidia-habria-suspendido-los-envios-de-servidores-de-inteligencia-artificial-a-cuatro-paises-del-sudeste-asiatico",
    "imagen_intentos": 6,
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "58219a2d58",
+   "sector": "mundo",
+   "titulo": "Las muchas caras del running",
+   "resumen": "Angustiado: Hay un desfile que provoca múltiples cierres de calles y el desvío acaba de agregar dos millas a su circuito.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/humor/shouts-murmurs/the-many-faces-of-running",
+   "fecha": "2026-11-26T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b00a403a5089095dc2743f7/master/pass/Shouts-Running-Face.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "The Many Faces of Running",
+   "traducido": true,
+   "sintesis": "Viktoria Shulevich jokingly describes the various expressions runners have, and what they’re actually thinking. Search Search Open Navigation Menu Menu Shouts & Murmurs The Many Faces of Running By Viktoria Shulevich November 26, 2026 Save this story Save this story Save this story Save this story Neutral: You are a natural runner with a light, easy gait.",
+   "puntos": [
+    "Viktoria Shulevich jokingly describes the various expressions runners have, and what they’re actually thinking.",
+    "Search Search Open Navigation Menu Menu Shouts & Murmurs The Many Faces of Running By Viktoria Shulevich November 26, 2026 Save this story Save this story Save this story Save this story Neutral: You are a natural runner with a light, easy gait.",
+    "You run marathons regularly, and everyone is currently giving you a dirty look."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.newyorker.com/humor/shouts-murmurs/the-many-faces-of-running"
+  },
+  {
+   "id": "9383cf66c8",
+   "sector": "mundo",
+   "titulo": "El precio de una vida iraní",
+   "resumen": "Un nuevo documental explora el dinero ensangrentado y la persistencia del patriarcado.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/news/the-lede/the-price-of-an-iranian-life",
+   "fecha": "2026-11-26T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b070e30fe24c63ecbb23285/master/pass/Margalit-An-Eye-for-an-Eye.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "The Price of an Iranian Life",
+   "traducido": true,
+   "sintesis": "Ruth Margalit on a new documentary, “An Eye for an Eye,” about an Iranian woman facing the death penalty, and on the high rates of capital punishment in Iran. Search Search Open Navigation Menu Menu The Lede The Price of an Iranian Life A new documentary explores blood money and the persistence of patriarchy.",
+   "puntos": [
+    "Ruth Margalit on a new documentary, “An Eye for an Eye,” about an Iranian woman facing the death penalty, and on the high rates of capital punishment in Iran.",
+    "Search Search Open Navigation Menu Menu The Lede The Price of an Iranian Life A new documentary explores blood money and the persistence of patriarchy.",
+    "By Ruth Margalit November 26, 2026 Tahereh in “An Eye for an Eye.” Photograph courtesy of Jolt Films Save this story Save this story Save this story Save this story On an overcast day in 2022, an Iranian woman sat across from a grieving family in a modest living room in Zanjan, a city north of Tehran."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.newyorker.com/news/the-lede/the-price-of-an-iranian-life"
+  },
+  {
+   "id": "b275068291",
+   "sector": "ia",
+   "titulo": "¿Una IA soberana? ¿Para qué?",
+   "resumen": "",
+   "fuente": "El Comercio Perú",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVW5MMC1yUk9GOGlGVHpHUl9UdWhlVDVrLXJSd1FBYS1uZmNZZXZsTk8zTkFlWEV1TVFScHZCQ18xZEVwREI2am41MjlPaUNOdzlnUm9fTjZKOFdDV1k5ZWpzVnlJNnhYSVE3aFNfUzZYR25YOURRTzNodmNiaWxVeGhieEsybGxHRWpnTUZKNjVxeTk5S0l0TnNwQkNIQ0xqQ2tPNnlIeEZkN0ZzYTF3azg1QmNDd9IBygFBVV95cUxQZXJsTHYyamc1WGdCWmYxZlFmb1pRaUJDWXVpdkdqZU1iNWtOYS01MjhpbmI5YXJmZUhyMHE1NjQ2VHlrMTlRbGhzNXRsZUhNOWFLbFBzVGlEMWQ1elB2M2t1VXVMQksyTXZHXzhzUzd2NklZX24zSDJabGxxWVFkNHNTb0pMbDBPYk1lbi16d3Z4c1dXNGhMSk8zMEJ4aFJfSko3bmNpbjFOR2lhbmJXWm5QQlRBcnN2aDlhMV9oMkQ0QnkxN0l0cHpR?oc=5",
+   "fecha": "2026-11-26T10:30:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/VCLBAFGWVVBBBAZT4XFBGALBQY.jpg?auth=79939a9341f7a6c26061dc0dae8b4761d6a97b15bb88e70c50d0ad87ad02a9d3&width=980&height=528&quality=75&smart=true",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/opinion/columnistas/una-inteligencia-artificial-soberana-para-que-por-maite-vizcarra-noticia/",
+   "sintesis": "Mientras en el Perú todavía hay trámites públicos que requieren llevar un papel de una ventanilla a otra, sin digitalización alguna, se escuchan algunas voces que promueven una aspiración bastante más sofisticada: alcanzar la soberanía sobre la inteligencia artificial (IA). En ámbitos tecnológicos locales ha empezado a circular recientemente un debate en torno a la conveniencia de que países como el Perú elaboren sus propios modelos fundacionales de IA.",
+   "puntos": [
+    "Mientras en el Perú todavía hay trámites públicos que requieren llevar un papel de una ventanilla a otra, sin digitalización alguna, se escuchan algunas voces que promueven una aspiración bastante más sofisticada: alcanzar la soberanía sobre la inteligencia artificial (IA).",
+    "En ámbitos tecnológicos locales ha empezado a circular recientemente un debate en torno a la conveniencia de que países como el Perú elaboren sus propios modelos fundacionales de IA.",
+    "Es decir, que desarrollen grandes modelos de lenguaje sobre los que se construyen aplicaciones como ChatGPT."
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "ac502cb466",
@@ -9562,41 +9559,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "256708b4b7",
-   "sector": "nino",
-   "titulo": "El Niño Costero golpea Piura: lluvias inundan distritos y dejan en evidencia obras paralizadas y baja ejecución presupuestal",
-   "resumen": "",
-   "fuente": "Willax",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBndHFBZFhLLXZGQ2ItUm1sNW53WHI3Zzl3RkZCVjBPclBRSm5jLU4zNXZ4QXBxT012WVBWdWNuLTBIaFpaTnFqVTdTVUgyYWdLQURMbWpzY2ZUODFBV25kZmczZFplTE9zMS13cGZGekpFQ19QME5jajFaZ1hsUQ?oc=5",
-   "fecha": "2026-11-26T01:19:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://repositorio-willax-prd.storage.googleapis.com/wp-content/uploads/2026/11/25200501/lluvias-inundan-calles-viviendas-piura.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://willax.pe/actualidad/lluvias-inundan-piura-obras-agua-paralizadas",
-   "sintesis": "Las lluvias en Piura inundan viviendas y calles en tres distritos, mientras 27 obras de agua siguen paralizadas. El impacto de las precipitaciones afecta actualmente a jurisdicciones como Piura , Tambogrande , Chulucanas y Paita , donde el agua ingresó a los inmuebles y obligó a decenas de familias a contabilizar pérdidas materiales .",
-   "puntos": [
-    "Las lluvias en Piura inundan viviendas y calles en tres distritos, mientras 27 obras de agua siguen paralizadas.",
-    "El impacto de las precipitaciones afecta actualmente a jurisdicciones como Piura , Tambogrande , Chulucanas y Paita , donde el agua ingresó a los inmuebles y obligó a decenas de familias a contabilizar pérdidas materiales .",
-    "El domingo 22 de noviembre, el distrito de Tambogrande soportó una precipitación acumulada de 134 milímetros ."
-   ],
-   "datos": [
-    {
-     "v": "22 de noviembre",
-     "t": "fecha",
-     "c": "El domingo 22 de noviembre, el distrito de Tambogrande soportó una precipitación acumulada de 134 milímetros ."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "329c3c03c2",
    "sector": "tecnologia",
    "titulo": "Reniec y el Banco Interamericano firman convenio por US$ 100 millones para modernización de identificación",
@@ -9630,51 +9592,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://rpp.pe/peru/actualidad/reniec-y-el-banco-interamericano-firman-convenio-por-us-100-millones-para-modernizacion-de-identificacion-noticia-1719844"
-  },
-  {
-   "id": "8f3282a2fa",
-   "sector": "investigacion",
-   "titulo": "Tomás Gálvez y la minera Gold Fields: ¿infringió la Constitución y la Ley de la Carrera Fiscal?",
-   "resumen": "Un video difundido por pobladores de Cajamarca muestra a un trabajador de Gold Fields atribuyendo al fiscal de la Nación la autorización de trabajos en un terreno familiar. Gálvez también reconoció haber recibido a representa",
-   "fuente": "La Mula",
-   "url": "https://redaccion.lamula.pe/2026/11/25/tomas-galvez-y-la-minera-gold-fields-infringio-la-constitucion-y-la-ley-de-la-carrera-fiscal/jorgepaucar/",
-   "fecha": "2026-11-25T23:02:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://lamula.pe/media/uploads/t/dec1b2fdfe2506cbca8a3baa9b9c08ef.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://redaccion.lamula.pe/2026/11/25/tomas-galvez-y-la-minera-gold-fields-infringio-la-constitucion-y-la-ley-de-la-carrera-fiscal/jorgepaucar/",
-   "sintesis": "Un video difundido por pobladores de Cajamarca muestra a un trabajador de Gold Fields atribuyendo al fiscal de la Nación la autorización de trabajos en un terreno familiar. Gálvez también reconoció haber recibido a representantes de una minera en la Fiscalía para tratar el alquiler del predio.",
-   "puntos": [
-    "Un video difundido por pobladores de Cajamarca muestra a un trabajador de Gold Fields atribuyendo al fiscal de la Nación la autorización de trabajos en un terreno familiar.",
-    "Gálvez también reconoció haber recibido a representantes de una minera en la Fiscalía para tratar el alquiler del predio.",
-    "En Después De Todo, la senadora Mirtha Vásquez y la periodista Karla Ramírez cuestionaron las implicancias legales de estos hechos y el posible conflicto de intereses."
-   ],
-   "datos": [
-    {
-     "v": "25 de noviembre",
-     "t": "fecha",
-     "c": "Este miércoles 25 de noviembre, pobladores del caserío de Tumbacucho, en la provincia…"
-    },
-    {
-     "v": "15 de octubre",
-     "t": "fecha",
-     "c": "La grabación, realizada el pasado 15 de octubre y difundida por La República, se conoce dos días después…"
-    },
-    {
-     "v": "24 de noviembre",
-     "t": "fecha",
-     "c": "En las ediciones del 20 y 24 de noviembre del programa Después De Todo (DDT) , de LaMulaStream, la…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "de658193cc",
@@ -9810,46 +9727,6 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2026/11/24/cancelan-concierto-de-the-jacksons-en-lima-previsto-para-el-15-de-diciembre-como-sera-la-devolucion-de-entradas/"
   },
   {
-   "id": "84cfa2fa7a",
-   "sector": "ia",
-   "titulo": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago?",
-   "resumen": "",
-   "fuente": "Perú Retail",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
-   "fecha": "2026-11-25T14:59:12Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://peruretail.sfo3.cdn.digitaloceanspaces.com/wp-content/uploads/fa322056-e849-448a-b06a-6de1d3cb7b89.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.peru-retail.com/ranking-mundial-de-inteligencia-artificial-2026-por-que-peru-figura-entre-los-ultimos-lugares/",
-   "sintesis": "Perú enfrenta desafíos en adopción de inteligencia artificial,infraestructura tecnológica y competitividad frente a otras economías. Perú continúa rezagado en el desarrollo y adopción de inteligencia artificial (IA).",
-   "puntos": [
-    "Perú enfrenta desafíos en adopción de inteligencia artificial,infraestructura tecnológica y competitividad frente a otras economías.",
-    "Perú continúa rezagado en el desarrollo y adopción de inteligencia artificial (IA).",
-    "El país se ubicó en el puesto 65 de 70 economías evaluadas en el Ranking Mundial Digital y de IA 2026, elaborado por el Institute for Management Development (IMD) en colaboración con Centrum PUCP, con una puntuación de 56.3 sobre 100."
-   ],
-   "datos": [
-    {
-     "v": "56.7%",
-     "t": "porcentaje",
-     "c": "Asimismo, el 56.7% de los ejecutivos peruanos encuestados identifica la…"
-    },
-    {
-     "v": "39.1 puntos",
-     "t": "cantidad",
-     "c": "En Latinoamérica, Perú solo supera a Venezuela, que ocupa el puesto 70 con 39.1 puntos."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "5ec0672c81",
    "sector": "ia",
    "titulo": "Nvidia es fundamental para la economía. Un colapso en el ámbito de la IA podría desencadenar consecuencias inesperadas",
@@ -9922,34 +9799,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "d7b5749efc",
-   "sector": "ia",
-   "titulo": "Inteligencia artificial: cómo una disputa entre matemáticos aviva el temor de que la IA pueda socavar la ciencia",
-   "resumen": "",
-   "fuente": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12enJ1WW1kVjNXeDl2c3gycjRDZksxZ3IwNC01clRzRXJUU0x5Z0h1aDZuYjR1NUR0R0lGMzVFeEpCQ3FmcTVkaHFDNW1uUThLYzNhQTk5WXJfLWtF0gFiQVVfeXFMTWhkOF9qYktDNEZxZ0RzVzI0V0RXUWlOdkt6cHlxeDBaazR1YTRJWU5YLUFRbVBNNi02WnZpb1MtbktwVHdLVENQRm5iVlRyRFFqN2J4VHh3X2tqdVVvSlRIeEE?oc=5",
-   "fecha": "2026-11-25T11:34:14Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/dad9/live/d4e781e0-e8e6-11f1-8808-1d4222955d7e.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cje36d6456vwo",
-   "sintesis": "La IA ha realizado algunos descubrimientos científicos asombrosos. Pero ahora, se están planteando dudas sobre su precisión.",
-   "puntos": [
-    "La IA ha realizado algunos descubrimientos científicos asombrosos.",
-    "Pero ahora, se están planteando dudas sobre su precisión.",
-    "En una antigua fábrica de relojes en el centro de Londres, una hilera de congeladores blancos zumba sin cesar."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "5fbf078927",
    "sector": "ia",
    "titulo": "Regulación de la IA: el choque entre Europa, EEUU y China",
@@ -9985,47 +9834,6 @@ window.NOTICIAS = {
      "v": "35 millones de euros",
      "t": "escala",
      "c": "…de la IA te enfrentas a multas que pueden alcanzar los 35 millones de euros o el 7% de tu facturación global."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d46ed1c610",
-   "sector": "investigacion",
-   "titulo": "Exposición Yuyanapaq: Gobierno suspende muestra fotográfica de los años de violencia interna",
-   "resumen": "",
-   "fuente": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVFkUXpta3pRM1pXNnA2MHUyNjMtSHJSSUphWW1YcGctT01CZzMxa3ZxX1RjZ1VKYlZqaGMybThxbV9NZjFjU2V3ZnBwWEpaWkRPTElmZ1NmN05lUXcxcklESFdXT0FnaG5Ub05nWU5KRGF1ZTZidEtKaE1pX2lxZWRMbFI4YnVCazlrODhSdzVKUk0wcWh3LXFNby1GUFcyT2JxbXFBY2NwZHhDNkNLQkdaWHJYdXM?oc=5",
-   "fecha": "2026-11-25T05:07:43Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://convoca.pe/sites/default/files/2026-11/Yuyanapaq1.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://convoca.pe/agenda-propia/exposicion-yuyanapaq-gobierno-suspende-muestra-fotografica-de-los-anos-de-violencia",
-   "sintesis": "Sin ningún aviso, el Ministerio de Cultura suspendió la exposición de fotos sobre el conflicto armado interno de 1980 a 2000 que desde el 2006 podía visitarse de forma gratuita en el Museo de la Nación. Personal de dicha institución retiró las imágenes sin informar a la Defensoría del Pueblo, entidad que la tiene a su cuidado.",
-   "puntos": [
-    "Sin ningún aviso, el Ministerio de Cultura suspendió la exposición de fotos sobre el conflicto armado interno de 1980 a 2000 que desde el 2006 podía visitarse de forma gratuita en el Museo de la Nación.",
-    "Personal de dicha institución retiró las imágenes sin informar a la Defensoría del Pueblo, entidad que la tiene a su cuidado.",
-    "Durante 20 años, de forma ininterrumpida, la muestra Yuyanapaq para recordar, se ha exhibido en el sexto piso del Museo de la Nación ."
-   ],
-   "datos": [
-    {
-     "v": "20 años",
-     "t": "cantidad",
-     "c": "Durante 20 años, de forma ininterrumpida, la muestra Yuyanapaq para recordar, se ha exhibido en el sexto piso del Museo de la Nación ."
-    },
-    {
-     "v": "24 de noviembre",
-     "t": "fecha",
-     "c": "Sin embargo, hoy, martes 24 de noviembre, fue suspendida sin previo aviso.."
     }
    ],
    "acceso": "abierto"
@@ -10124,33 +9932,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "9dd9a4f495",
-   "sector": "tecnologia",
-   "titulo": "Puno: crean aplicativo \"Hampy Yachay\" que une IA con conocimientos sobre plantas curativas",
-   "resumen": "La tecnología también puede convertirse en una aliada para preservar y difundir la medicina tradicional. Una muestra de ello es Hampy Yachay, una aplicación móvil desarrollada por estudiantes de quinto de secundaria de la institución educativa José Antonio Encinas de Puno, que…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-puno-crean-aplicativo-hampy-yachay-une-ia-conocimientos-sobre-plantas-curativas-1101294.aspx",
-   "fecha": "2026-11-24T23:53:37Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/24/001334387W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-puno-crean-aplicativo-hampy-yachay-une-ia-conocimientos-sobre-plantas-curativas-1101294.aspx",
-   "sintesis": "La tecnología también puede convertirse en una aliada para preservar y difundir la medicina tradicional. Una muestra de ello es Hampy Yachay, una aplicación móvil desarrollada por estudiantes de quinto de secundaria de la institución educativa José Antonio Encinas de Puno, que…",
-   "puntos": [
-    "La tecnología también puede convertirse en una aliada para preservar y difundir la medicina tradicional.",
-    "Una muestra de ello es Hampy Yachay, una aplicación móvil desarrollada por estudiantes de quinto de secundaria de la institución educativa José Antonio Encinas de Puno, que…"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "f015dcf19c",
    "sector": "ia",
    "titulo": "Grow Analytics: “Queremos ser el principal referente de inteligencia artificial en el Perú”",
@@ -10171,6 +9952,51 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://elcomercio.pe/economia/peru/grow-analytics-queremos-ser-el-principal-referente-de-inteligencia-artificial-en-el-peru-creatividad-empresarial-upc-noticia/",
    "acceso": "restringido"
+  },
+  {
+   "id": "c33359d878",
+   "sector": "nino",
+   "titulo": "Giving Machines en Lima por el Fenómeno El Niño, dónde estarán las máquinas y qué productos se pueden donar",
+   "resumen": "",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTG45X2tpd0J5b2M3emNoMWdzdnpsaVlOSVc2OGFoa2t6MGtzdFBEWVdpV0FEOXF3UHhJcG5rQmtLbzU4OERHdzEtZjEyUk1mWnFaUnpnMVd0MktqUEhuMWp0SDU2cW5QYWdJMmRLQXotOHdBSjlqRlhPMFAzdWJZUTFiTzJ2WURBWTRfR01fNklEbnRmYndIZkdSaDU0S0xzSXA3NlNIeG5OM3gxNTVsMUNDZnJOOVFuNmNYWlNkdi16WjVId0dBbTBMbWtjTHkwSU5KMmFLQ21TYVZheWJMUtIB-wFBVV95cUxQSEo1NVNpMEVyaFNpdml6dk9JamdJTXJzX2JCQUNyRF9abE1qblJhZHFXbDI0TkFaZ3JjTWFkbmJERXctYlZ1dnUzU2dsWEMzSUhfUmlkTE9fVTlyUW9QaEZSVmtaRTBFSWZKMm1pbkdQRWdoN0t5RGxkVEhRS2dmZDdSbTZScTduZF93aEJDNFpKNFJNRFBDLXB3RDNHeGNnaHFPalZDbVBJZ2x3WThOMzBya2JjUVlHdFlKRE4xQ3JpbjEzQmtyWHU0TlRBNUhudFdjbkNwSFBJM1E0Y1VPRS1Femw1NlVPYkNET2NZblNsVDlYbmxyLTE3aw?oc=5",
+   "fecha": "2026-11-24T23:26:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/PFU277BLTBHNXE4HKPPNSA3L3U.png?auth=b658a56947a4b3ad7b7468c0866ab6befe4ef910756eb6c57230b39ccf41c61b&smart=true&width=1024&height=512&quality=85",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/11/24/giving-machines-en-lima-por-el-fenomeno-el-nino-donde-estaran-las-maquinas-y-que-productos-se-pueden-donar/",
+   "sintesis": "El ENFEN proyecta precipitaciones superiores a lo habitual en la costa norte y central entre noviembre y enero, un escenario que motivó el cambio en las opciones de ayuda disponibles La campaña Ilumina el Mundo instala máquinas de donación en Lima para apoyar a las poblaciones afectadas por las inundaciones del fenómeno El Niño. (Infobae Perú/ADRA) 24 Nov, 2026 06:26 p. m.",
+   "puntos": [
+    "El ENFEN proyecta precipitaciones superiores a lo habitual en la costa norte y central entre noviembre y enero, un escenario que motivó el cambio en las opciones de ayuda disponibles",
+    "La campaña Ilumina el Mundo instala máquinas de donación en Lima para apoyar a las poblaciones afectadas por las inundaciones del fenómeno El Niño. (Infobae Perú/ADRA) 24 Nov, 2026 06:26 p. m.",
+    "EST Guardar Las Giving Machines , las máquinas de donación de la campaña “Ilumina el Mundo”, vuelven a Lima por segundo año consecutivo con una novedad: la incorporación de artículos de protección ante lluvias frente al riesgo del fenómeno El Niño."
+   ],
+   "datos": [
+    {
+     "v": "19 de noviembre",
+     "t": "fecha",
+     "c": "La inauguración oficial se realizó el 19 de noviembre, a las 6:00 p. m., en el Parque Salazar , frente a la…"
+    },
+    {
+     "v": "17 de noviembre",
+     "t": "fecha",
+     "c": "El lanzamiento mundial de la iniciativa se llevó a cabo el 17 de noviembre mediante una transmisión en vivo desde varias ciudades…"
+    },
+    {
+     "v": "18 de noviembre",
+     "t": "fecha",
+     "c": "Su recorrido inició el 18 de noviembre, a las 10:00 a. m., en Mega Plaza de Lima Norte.."
+    }
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "10e354fb50",
@@ -10216,6 +10042,56 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://www.univision.com/noticias/un-investigador-de-anthropic-lanzo-una-nueva-advertencia-sobre-la-inteligencia-artificial-debemos-preocuparnos-video",
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "37ee645b1f",
+   "sector": "investigacion",
+   "titulo": "Condorcanqui: mujeres awajún y wampis denuncian más de 1.400 casos de violencia sexual y abandono estatal",
+   "resumen": "Por: Silvia Bardales Q. En el marco del 25 de noviembre, Día internacional de la...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/condorcanqui-mujeres-awajun-y-wampis-denuncian-mas-de-1-400-casos-de-violencia-sexual-y-abandono-estatal/",
+   "fecha": "2026-11-24T21:02:10Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/11/foto-portada-awajun-1024x576.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En el marco del 25 de noviembre, Día internacional de la... Denuncian falta de presupuesto para la justicia, ausencia de atención intercultural y desprotección de las víctimas.",
+   "puntos": [
+    "En el marco del 25 de noviembre, Día internacional de la...",
+    "Denuncian falta de presupuesto para la justicia, ausencia de atención intercultural y desprotección de las víctimas.",
+    "La violencia sexual contra niñas, niños y adolescentes indígenas en Condorcanqui, región Amazonas, continúa sin una respuesta estatal que garantice protección, justicia y atención integral."
+   ],
+   "datos": [
+    {
+     "v": "1.400 casos",
+     "t": "cantidad",
+     "c": "Condorcanqui: mujeres awajún y wampis denuncian más de 1.400 casos de violencia sexual y abandono estatal."
+    },
+    {
+     "v": "11 casos",
+     "t": "cantidad",
+     "c": "En dos días hemos tenido 11 casos de violencia sexual », denunció Rosemary Pioc, presidenta…"
+    },
+    {
+     "v": "25 de noviembre",
+     "t": "fecha",
+     "c": "En el marco del 25 de noviembre, Día internacional de la...."
+    },
+    {
+     "v": "20 de noviembre",
+     "t": "fecha",
+     "c": "Durante una conferencia de prensa realizada el viernes 20 de noviembre, la directora de la Comuawuy denunció que las víctimas…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/condorcanqui-mujeres-awajun-y-wampis-denuncian-mas-de-1-400-casos-de-violencia-sexual-y-abandono-estatal/"
   },
   {
    "id": "5d0bfabed4",
@@ -10295,34 +10171,6 @@ window.NOTICIAS = {
      "t": "escala",
      "c": "…siete tomógrafos de última generación valorizados en 27,2 millones de soles ."
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ab124e4095",
-   "sector": "ia",
-   "titulo": "Seamos brutos naturales: Alonso Cueto escribe sobre la Inteligencia Artificial",
-   "resumen": "",
-   "fuente": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2VIZklVbm9uWWJqSFlNZkVaa3FfaGdxcl9DdzB3TERtTjdrdzk4clNuRXdsY0kyaVZFUlNBdzN2bGRxcTljZnB4UFB5OGVBaGJZU1VTa01PSzhseVVnWDJ6SEpjV1IyNFh5SzRVZHlSX2N1NS1RajR4MlYwTy14Sm9xbFBDd2lYRmNnZHM0d0pvZmpaVkZSZ2VtY0JjQ21CRjhBRnFUdFNrN0RxeUdUcTJ5XzBnd9IBygFBVV95cUxQeFJScnNCRWVmX3Z0aktWaEh4Wlh6ZDZabXNXWlVFV0JvU1BPbU1qd0xKUzFPRkxwbjRnMFhUbjl0SHoyUWdRT1JyVkhrMnVUeVFsZlhrVGlvWl9uSDVHYWlkbm1kNDloV0Y0ZV9SVFVOSUpkWDhFRmZTc19zM3pYQmwtLWdCc1JURFBjN25mamxHNU96N200Yl9zT01DbkxWdzlLRE9vejdKa0Q0MTEwNEZOVl9nRmRqcVcwX29fX1E5Nmg2WGNkaW1R?oc=5",
-   "fecha": "2026-11-23T23:48:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/BMZET72KSBAUVI5L3K6KMNEHOI.JPG?auth=51155249c105cf23726aa84ad2f663a98710918b1fd971aae2ed16577ad332cf&width=980&height=528&quality=75&smart=true",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/eldominical/columna/seamos-brutos-naturales-por-alonso-cueto-inteligencia-artificial-noticia/",
-   "sintesis": "“Es posible que la inteligencia artificial se las arregle para ser insólita, pero siempre dentro de los cauces conocidos”, escribe Alonso Cueto en su columna semanal. Hoy por hoy al menos, la inteligencia artificial no puede escribir una buena novela.",
-   "puntos": [
-    "“Es posible que la inteligencia artificial se las arregle para ser insólita, pero siempre dentro de los cauces conocidos”, escribe Alonso Cueto en su columna semanal.",
-    "Hoy por hoy al menos, la inteligencia artificial no puede escribir una buena novela.",
-    "La razón es que un escritor verdadero no puede ser inteligente ni, menos, artificial."
    ],
    "acceso": "abierto"
   },
@@ -10513,91 +10361,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ce91065562",
-   "sector": "ia",
-   "titulo": "Radiografía sobre el avance de la IA en las empresas de Perú 2026: un ranking revelador",
-   "resumen": "",
-   "fuente": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjVQVGdiYVZIZkJ5VmZROHlQc3NmaXl4bkJfeXhuc0VnZXpyWHhGZ2N2UmJ3TjlDZ2pzMjhfZFdJNXNKMEZicDItTlhBZ29nM01hU3FJZW42SDk2c3BQNVAzcmxGU3U5a3FKWEZEWUhMQUF3d3dXTUJEWllSNkIxRmhJV2QxdEx5Vjk0QWwtNGRnQnFYWkE1cEFack9TSGlIci1hMWEtZzB4VkJDZXpCTDNyVEFsd3BrTTA1ZlJPdVc4SmpQSGdZ?oc=5",
-   "fecha": "2026-11-22T13:03:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/NX6YB3MJT5FPJKKFKV5GGM7BOI.png?auth=33ea4ee2dc4efc4d480f1b459c2c3c3728d7ff528b95f8bff7d630e0f642d952&width=980&height=528&quality=75&smart=true",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/g-de-gestion/reportaje/radiografia-de-la-ia-en-las-empresas-de-peru-2026-segun-ey-ranking-y-desafios-noticia/",
-   "sintesis": "Solo un 3.1% de las empresas que participaron en “AI Pulse Perú”, de EY Perú, han logrado un nivel de liderazgo en la medición. ¿Qué hicieron y qué pueden aprender sus pares de ellas?",
-   "puntos": [
-    "Solo un 3.1% de las empresas que participaron en “AI Pulse Perú”, de EY Perú, han logrado un nivel de liderazgo en la medición.",
-    "¿Qué hicieron y qué pueden aprender sus pares de ellas?",
-    "Universidades en el Perú que ayudan a sus estudiantes a organizar sus planes de estudio con IA."
-   ],
-   "datos": [
-    {
-     "v": "3.1%",
-     "t": "porcentaje",
-     "c": "Solo un 3.1% de las empresas que participaron en “AI Pulse Perú”, de EY Perú, han logrado un nivel de liderazgo en la medición."
-    },
-    {
-     "v": "27.8%",
-     "t": "porcentaje",
-     "c": "Sin embargo, aunque ese sea el promedio nacional, un 27.8% de las compañías que participaron en el sondeo ya se ubica…"
-    },
-    {
-     "v": "5.2%",
-     "t": "porcentaje",
-     "c": "Además, un 5.2% se encuentra en la etapa de Escalamiento (rango de 71-85…"
-    },
-    {
-     "v": "50.2 puntos",
-     "t": "cantidad",
-     "c": "El promedio nacional se ubica en 50.2 puntos, según el Índice de Madurez en Inteligencia Artificial (IMIA)."
-    },
-    {
-     "v": "85 puntos",
-     "t": "cantidad",
-     "c": "…5.2% se encuentra en la etapa de Escalamiento (rango de 71-85 puntos) y un 3.1% alcanza el nivel de Liderazgo (rango de…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "9587146883",
-   "sector": "investigacion",
-   "titulo": "Más del 60% de las pruebas contra acusados de terrorismo se sostienen solo en el testimonio de agente especial",
-   "resumen": "",
-   "fuente": "OjoPúblico",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOW9MbmhDdVZnV1lhdjRobHBtTGI1eXA2WE1lSDlBQm5icWFYV1VUb3o1LXB6YVlsQWRVN0dVdVVPUU9Sd0RBRm92cUotV0U3RGZqTVdPVmhURFZESnVrNWdaMkljelk3OW5raWdDX0dkYzl0WWJfRzBZdk80Mi10dmdhSE5VM053dThVRDd1d2M?oc=5",
-   "fecha": "2026-11-22T13:00:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://ojo-publico.com/sites/default/files/2026-11/Plant%C3%B3n_y_vigilia_en_la_Dirctore_por_la_libertad_de_Brenda%20Jah_Pedro%20Mo_Fabrizio%20Ramos%20Macizo_OjoPublico.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://ojo-publico.com/6594/el-rol-del-agente-carlos-campos-contra-acusados-terrorismo",
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "Más del 60% de las pruebas contra acusados de terrorismo se sostienen solo en el testimonio de agente especial."
-    }
-   ],
-   "acceso": "restringido"
-  },
-  {
    "id": "16310cb631",
    "sector": "investigacion",
    "titulo": "Deutsche Bank: la alerta interna sobre los negocios del empresario Eric Wong",
@@ -10698,6 +10461,29 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "2ca0ad5486",
+   "sector": "economia",
+   "titulo": "El Fiscal de la Nación recibe dinero de una minera",
+   "resumen": "",
+   "fuente": "Hildebrandt en sus trece",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RNzBHdmRVSTF4MFlyOVd2UGF3cHVkdmhEY1JJajJoUkVYNkkwMFBZX05aQ0lCUGU1NGVjUnNreURoZVYxZ21fU3pEV0M3YURtQktXZmQ3OW5fMzlzXzVaamp2bG5SUzhFNlFqYUlR?oc=5",
+   "fecha": "2026-11-20T07:15:33Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.hildebrandtensustrece.com/storage/archivo/lnKeffgFKYekubHeuGDuMxJSDZKbzXjs8XN2uJG5.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3156",
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "605a674401",
    "sector": "nino",
    "titulo": "ENFEN mantiene activo estado de alerta El Niño costero y se espera que continúe hasta otoño 2024",
@@ -10756,46 +10542,6 @@ window.NOTICIAS = {
      "v": "4 de noviembre",
      "t": "fecha",
      "c": "El pasado 4 de noviembre, en una entrevista con este medio , el infectólogo Juan…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "da1b097775",
-   "sector": "nino",
-   "titulo": "Sector combustibles en emergencia nacional",
-   "resumen": "",
-   "fuente": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNmpvX1JkdXo0Zkthd3FzNk5BVnowbWNoYlU5Tnk3NkNwZmgzUldTOFk3cWVOVkF4cTFncE1vUm5JZ3BzZzVGLU00T2pKSXNqR3JqX0txQXRJbEdNa3pWMTdUNDFhMDNEVUx0TkN4VjU4UEFwcUF2TXlJSjNLMXdXcmxLdnM?oc=5",
-   "fecha": "2026-11-19T08:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elperuano.pe/fotografia/thumbnail/2026/11/19/000400599M.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elperuano.pe/noticia/309287-sector-combustibles-en-emergencia-nacional",
-   "sintesis": "Las actividades de hidrocarburos vinculadas al abastecimiento de combustibles en todo el pais fueron declaradas en situacion de emergencia por un periodo de hasta ocho meses, dispuso el Ministerio de Energia y Minas (Minem). La medida abarca toda la cadena operativa, desde el procesamiento, la refinación y el almacenamiento hasta la comercialización, según dispone la Resolución Ministerial N.° 490-2026-Minem/DM.",
-   "puntos": [
-    "Las actividades de hidrocarburos vinculadas al abastecimiento de combustibles en todo el pais fueron declaradas en situacion de emergencia por un periodo de hasta ocho meses, dispuso el Ministerio de Energia y Minas (Minem).",
-    "La medida abarca toda la cadena operativa, desde el procesamiento, la refinación y el almacenamiento hasta la comercialización, según dispone la Resolución Ministerial N.° 490-2026-Minem/DM.",
-    "La disposición responde al alto riesgo estructural y sistémico que enfrenta el suministro de combustibles líquidos y gas licuado de petróleo (GLP) debido a los eventos climáticos anómalos asociados al fenómeno El Niño (FEN) 2026-2027."
-   ],
-   "datos": [
-    {
-     "v": "67%",
-     "t": "porcentaje",
-     "c": "El Minem advirtió que el 67% de la matriz energética del Perú depende de los…"
-    },
-    {
-     "v": "28 de noviembre de 2026",
-     "t": "fecha",
-     "c": "…la Esperanza y el Fortalecimiento de la Democracia SÁBADO 28 de noviembre de 2026 Economía por un periodo de hasta ocho meses, ante el FEN…"
     }
    ],
    "acceso": "abierto"
@@ -11274,6 +11020,46 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "6eae7d45aa",
+   "sector": "nino",
+   "titulo": "Uva y arándano: manejo oportuno será clave para cerrar con éxito la campaña 2026-2027 ante El Niño costero",
+   "resumen": "",
+   "fuente": "Business Empresarial",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGpkWWY0MlFJVEVPODZodkVUMVRHZmlFcmRIS3hhZDJzWmw1ck03SVFQVFAtTE5DWWlDdk9MZmdLbnkwRFV2a1YySlB6X2VSdEhIcEtqaEs0Sjl4cWhKUTFmcU5aN3BUdm5VUFhRRldvTGswT2VMS1lKWXVWc05lRDNFd240cXFWUmp0NklzZjAxUm8xajVpcHYzcjlrUDNlVDU4cHdndGJZaGItQ2V3QnJnRzNIVkJZMDVtaFFfdFZnaUdWdnpfZzhIVERmZU1sR19LRHFGUjFZTzRESEE?oc=5",
+   "fecha": "2026-11-17T02:28:17Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.businessempresarial.com.pe/wp-content/uploads/2026/11/Uvas-Imagen.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.businessempresarial.com.pe/uva-y-arandano-manejo-oportuno-sera-clave-para-cerrar-con-exito-la-campana-2026-2027-ante-el-nino-costero/",
+   "sintesis": "Business Empresarial.- Cada racimo de uva y cada arándano que sale de los campos peruanos lleva detr Sin embargo, esta campaña trae consigo un desafío que no se puede ignorar.",
+   "puntos": [
+    "Business Empresarial.- Cada racimo de uva y cada arándano que sale de los campos peruanos lleva detr",
+    "Sin embargo, esta campaña trae consigo un desafío que no se puede ignorar.",
+    "El avance del Fenómeno de El Niño costero está elevando las temperaturas, incrementando la humedad y poniendo a…"
+   ],
+   "datos": [
+    {
+     "v": "US$ 1,050 millones",
+     "t": "monto",
+     "c": "…año los arándanos frescos generaron ventas al exterior por US$ 1,050 millones, mientras que las uvas frescas sumaron US$ 816 millones…"
+    },
+    {
+     "v": "US$ 816 millones",
+     "t": "monto",
+     "c": "…US$ 1,050 millones, mientras que las uvas frescas sumaron US$ 816 millones, consolidando a Estados Unidos como el principal destino…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "b76f26a2d5",
    "sector": "salud",
    "titulo": "La otra cara de la «inyección maravillosa» para adelgazar: riesgos, rebote y altos costos",
@@ -11309,158 +11095,44 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "a57f098b94",
-   "sector": "nino",
-   "titulo": "Niño Costero impactará hasta el invierno de 2027 y amenaza con lluvias intensas, inundaciones y nuevos récords de calor",
-   "resumen": "",
-   "fuente": "altavoz.pe",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVBBdjR1UzJkdDJ1eG1NUVFRNVhHVFJidnRwNEd3SGFNSXBvejc5dF9UY2xfdUZCLTRET2lDSFVlQzBHN2dmOWdJSk9WS1hrbmRCdk90TElxLU1EOTB3ZnBCTFlWVFRmWmhNdkhtNUF2NXZmV0FGSHg5WTZKRUlnYm00QUR5a0JkUk41Zi1xUlFIOXczQXluOEVBbjQ5empqMEZNQ1JpMW9wVnFReDF4aENieDVHM09IZGdZWHVaX1NpZmE3aTdwTjFnUnM5QkI4OW9ORDdtS1M5X1NOZlJN?oc=5",
-   "fecha": "2026-11-16T08:00:00Z",
-   "tipo": "comercial",
+   "id": "d3dafb3754",
+   "sector": "investigacion",
+   "titulo": "«Atentado terrorista» contra el periodista panameño Rolando Rodríguez",
+   "resumen": "Durante los últimos cuarenta años, Rolando Rodríguez ha participado en, o dirigido varias de las más importantes investigaciones periodísticas en Panamá y en Latinoamérica.",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/atentado-terrorista-contra-el-periodista-panameno-rolando-rodriguez/",
+   "fecha": "2026-11-16T15:12:07Z",
+   "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://altavoz.pe/wp-content/uploads/2023/05/fenomeno-del-nino-1.jpg",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/11/Incendian-casa-de-RR.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "contexto_latinoamerica_resumen"
    },
-   "ambito": "pendiente",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://altavoz.pe/locales/nino-costero-impactara-hasta-el-invierno-de-2027-y-amenaza-con-lluvias-intensas-inundaciones-y-nuevos-records-de-calor/",
-   "sintesis": "El ENFEN advierte que El Niño Costero tendrá magnitud extraordinaria hasta febrero de 2027 y continuará hasta el invierno, con lluvias intensas, inundaciones, oleajes anómalos y temperaturas récord en Perú El Fenómeno El Niño Costero continuará afectando al Perú hasta inicios del invierno de 2027 , con una magnitud extraordinaria durante los próximos meses y efectos que podrían intensificar las lluvias, elevar los caudales de los principales ríos y generar nuevos récords de temperatura en distintas regiones del país.",
+   "sintesis": "Durante los últimos cuarenta años, Rolando Rodríguez ha participado en, o dirigido varias de las más importantes investigaciones periodísticas en Desde el muy sonado –en su tiempo– caso del banco Banaico (en 1996), hasta el megacaso Lava Jato desde 2015 y los eventos actuales de corrupción que articulan a los…",
    "puntos": [
-    "El ENFEN advierte que El Niño Costero tendrá magnitud extraordinaria hasta febrero de 2027 y continuará hasta el invierno, con lluvias intensas, inundaciones, oleajes anómalos y temperaturas récord en Perú",
-    "El Fenómeno El Niño Costero continuará afectando al Perú hasta inicios del invierno de 2027 , con una magnitud extraordinaria durante los próximos meses y efectos que podrían intensificar las lluvias, elevar los caudales de los principales ríos y generar nuevos récords de temperatura en distintas regiones del país."
+    "Durante los últimos cuarenta años, Rolando Rodríguez ha participado en, o dirigido varias de las más importantes investigaciones periodísticas en",
+    "Desde el muy sonado –en su tiempo– caso del banco Banaico (en 1996), hasta el megacaso Lava Jato desde 2015 y los eventos actuales de corrupción que articulan a los…",
+    "Investigar a corruptos con poder nunca fue fácil, ni en Panamá, y eso lo sabe bien Rodríguez, que ha enfrentado y resistido acosos judiciales y presiones empresariales a lo largo de los años."
    ],
    "datos": [
     {
-     "v": "5,25%",
-     "t": "porcentaje",
-     "c": "PUEDES VER: Inflación en Perú alcanza el 5,25% y enciende las alarmas: proponen elevar la tasa de interés a 4,50%."
-    },
-    {
-     "v": "4,50%",
-     "t": "porcentaje",
-     "c": "PUEDES VER: Inflación en Perú alcanza el 5,25% y enciende las alarmas: proponen elevar la tasa de interés a 4,50%."
-    },
-    {
-     "v": "13 de noviembre",
+     "v": "14 de noviembre",
      "t": "fecha",
-     "c": "…(ENFEN) en su Comunicado Oficial N.° 20-2026, publicado el 13 de noviembre, en el que informó que el calentamiento anómalo del mar se…"
+     "c": "…Rodríguez tras el atentado producido en la madrugada del 14 de noviembre. por Gustavo Gorriti PUBLICADO lunes 16 DE noviembre, 2026…"
+    },
+    {
+     "v": "16 DE noviembre",
+     "t": "fecha",
+     "c": "…del 14 de noviembre. por Gustavo Gorriti PUBLICADO lunes 16 DE noviembre, 2026 A LAS 10:12 ACTUALIZADO lunes 16 DE noviembre, 2026…"
     }
    ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "5cf42fc3de",
-   "sector": "nino",
-   "titulo": "¡El Niño pone a Lima contra las cuerdas!",
-   "resumen": "",
-   "fuente": "El Montonero",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yaVRXaTBjT1lEZVpNV2tONUMwUEtsak5YRTExRUszNl9BQ1JBREgtMTl6dGFLUlJnU0R4MmxOeU5ScHhWVll1bHpzbzdVbHdFblZSZDVURGZueWIzVGxZbHBYQXZkOWZOS3lEZGpHN2FKd01TdXdBQkhB?oc=5",
-   "fecha": "2026-11-16T08:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elmontonero.pe/upload/uploads_images/editorial_economia2_1804.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elmontonero.pe/economia/el-nino-pone-a-lima-contra-las-cuerdas",
-   "sintesis": "Lima enfrenta un fenómeno de El Niño costero extraordinario y que dañará viviendas, servicios y empleos Desde el Comité Multisectorial Encargado del Estudio Nacional del Fenómeno El Niño (Enfen) se advierte que el calentamiento frente al litoral peruano está registrando su máxima intensidad desde el inicio del evento, y que la magnitud extraordinaria persistiría hasta febrero de 2027.",
-   "puntos": [
-    "Lima enfrenta un fenómeno de El Niño costero extraordinario y que dañará viviendas, servicios y empleos",
-    "Desde el Comité Multisectorial Encargado del Estudio Nacional del Fenómeno El Niño (Enfen) se advierte que el calentamiento frente al litoral peruano está registrando su máxima intensidad desde el inicio del evento, y que la magnitud extraordinaria persistiría hasta febrero de 2027.",
-    "Como consecuencia, en Lima se esperan lluvias anómalas y daños sobre la infraestructura."
-   ],
-   "datos": [
-    {
-     "v": "S/ 291 millones",
-     "t": "monto",
-     "c": "…del PBI nacional y podrían registrar pérdidas cercanas a S/ 291 millones diarios por interrupciones productivas."
-    },
-    {
-     "v": "14.2%",
-     "t": "porcentaje",
-     "c": "…viviendas en zonas expuestas a inundaciones y aniegos, el 14.2% de la población total del área estudiada."
-    },
-    {
-     "v": "23.7%",
-     "t": "porcentaje",
-     "c": "…economía: las regiones altamente vulnerables concentran el 23.7% del PBI nacional y podrían registrar pérdidas cercanas a…"
-    },
-    {
-     "v": "3.4 %",
-     "t": "porcentaje",
-     "c": "En este contexto, desde el Banco Central de Reserva se redujo la proyección de crecimiento económico para 2026 de 3.4 % a 3.2 %."
-    },
-    {
-     "v": "3.2 %",
-     "t": "porcentaje",
-     "c": "En este contexto, desde el Banco Central de Reserva se redujo la proyección de crecimiento económico para 2026 de 3.4 % a 3.2 %."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "7b587cf87c",
-   "sector": "nino",
-   "titulo": "El Niño costero y la economía peruana, 2026-2027",
-   "resumen": "",
-   "fuente": "La Prensa Regional",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMW1hY2J4Q2tCelhHRHdLZEU3TmlQSm1UaUh5MHp4a1A2eGhJOEZRM01IRlpfZkxacTFNU01XMU1BdjE4ckV0XzNzdHBGVWllZC1rczdIRG1rQWVnX011UERqN1F4WGo5cGlHVXJJd2IzSWxSNlNrM29xN25lLTA?oc=5",
-   "fecha": "2026-11-16T08:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://prensaregional.pe/wp-content/uploads/2026/11/El-Nino-costero-Difusion-scaled-1200x628-cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://prensaregional.pe/el-nino-costero-y-la-economia-peruana-2026-2027/",
-   "sintesis": "JORGE JINCHUÑA HUALLPA Con información verificada al 14 de noviembre de 2026, se puede decir que la caída de la pesca industrial es el efecto económico más claro registrado durante el presente año. Para 2027, las estimaciones consultadas sitúan el impacto de El Niño entre 1,1 y 1,3...",
-   "puntos": [
-    "JORGE JINCHUÑA HUALLPA Con información verificada al 14 de noviembre de 2026, se puede decir que la caída de la pesca industrial es el efecto económico más claro registrado durante el presente año.",
-    "Para 2027, las estimaciones consultadas sitúan el impacto de El Niño entre 1,1 y 1,3...",
-    "El principal riesgo adicional proviene de que el calentamiento extraordinario coincida con la temporada de lluvias, lo que puede interrumpir carreteras, encarecer el transporte y afectar la comercialización de productos agrícolas."
-   ],
-   "datos": [
-    {
-     "v": "31,66 %",
-     "t": "porcentaje",
-     "c": "Entre enero y agosto de 2026, la producción pesquera peruana se contrajo 31,66 % frente al mismo periodo de 2025."
-    },
-    {
-     "v": "73,15 %",
-     "t": "porcentaje",
-     "c": "La captura de anchoveta pasó de 3 147 083 a 845 051 toneladas, una reducción de 73,15 %, equivalente a 2 302 032 toneladas menos."
-    },
-    {
-     "v": "11,01 %",
-     "t": "porcentaje",
-     "c": "En el mismo periodo, la pesca marítima para consumo humano directo creció 11,01 %, lo que muestra que el…."
-    },
-    {
-     "v": "3,4 %",
-     "t": "porcentaje",
-     "c": "En septiembre, el Banco Central de Reserva del Perú (BCRP) redujo su previsión de crecimiento nacional para 2026 de 3,4 % a 3,2 %."
-    },
-    {
-     "v": "3,2 %",
-     "t": "porcentaje",
-     "c": "En septiembre, el Banco Central de Reserva del Perú (BCRP) redujo su previsión de crecimiento nacional para 2026 de 3,4 % a 3,2 %."
-    }
-   ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/atentado-terrorista-contra-el-periodista-panameno-rolando-rodriguez/"
   },
   {
    "id": "bf92f07830",
@@ -11489,6 +11161,29 @@ window.NOTICIAS = {
     "Frente al hostigamiento político, la polarización y la crisis de confianza, la red reclama compromisos concretos para proteger la integridad de la información."
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "66d14a96c6",
+   "sector": "investigacion",
+   "titulo": "Fracaso en Pataz",
+   "resumen": "",
+   "fuente": "Hildebrandt en sus trece",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yekNYc2FfTDM3aEo0VjRmbkZoMWpvOHJnbGVvRUZ5SDhheEhJSTRSQ2dYM0N4aUY1Y3dDZkt0RlNuNmdwdVpEUFhOc2txc1h4blNZWTJJNE5Nd0l3VmhGcXpkVjFVcTFzNFV6WjZB?oc=5",
+   "fecha": "2026-11-13T07:15:10Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.hildebrandtensustrece.com/storage/archivo/TSz2T4EFSgKu8vnP3JRKB3Y2tLCLSsGUENIEMtGo.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3145",
+   "acceso": "sin_verificar"
   },
   {
    "id": "fa7ed1736a",
@@ -11699,14 +11394,14 @@ window.NOTICIAS = {
    "enlace": "https://www.iebschool.com/hub/ai-act-2026-la-ue-retrasa-el-cumplimiento-de-la-ia-de-alto-riesgo-a-diciembre-de-2027/"
   },
   "ia-infra": {
-   "url": "https://i0.wp.com/fourweekmba.com/wp-content/uploads/2026/10/daily-roundup-12-oct-2026-ai-chips-racks-large-loads.png?fit=2400%2C1260&ssl=1",
-   "fuente": "FourWeekMBA",
-   "enlace": "https://fourweekmba.com/ai-daily-roundup-12-oct-2026-ai-chips-racks-large-loads/"
+   "url": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F67%2F3a%2F4b4b047c4c0ea9ceab449d6ec699%2F446274991.jpg&width=1200&height=630&fit=cover&removeAnimation=true&crop=3994x1539%2B3%2B188",
+   "fuente": "Bloomberg Government",
+   "enlace": "https://news.bgov.com/bloomberg-government-news/ai-regulation-chip-exports-data-centers-form-2026-tech-fights"
   },
   "deporte": {
-   "url": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/10/08/6ac7c909f6daf0dda50fdcf4.jpg",
-   "fuente": "La República",
-   "enlace": "https://larepublica.pe/deportes/2026/10/08/tabla-de-posiciones-torneo-clausura-y-acumulado-de-la-liga-1-2026-683392"
+   "url": "https://www.infobae.com/resizer/v2/W6XQTQ5TXRAFRCAAPQUSMH2EOE.png?auth=a6d1474aa5efde4b988e04e13a9177f91f5a8ce0e815d138b9ce80329746b2df&smart=true&width=1024&height=512&quality=85",
+   "fuente": "Infobae",
+   "enlace": "https://www.infobae.com/peru/deportes/2026/08/15/tabla-de-posiciones-liga-1-peru-2026-en-vivo-hoy-partidos-fecha-5-torneo-clausura-acumulada-alianza-lima-universitario-sporting-cristal-melgar-cienciano-sport-boys/"
   },
   "investigacion": {
    "url": "https://cpj.org/wp-content/uploads/2021/11/000_14M7IR.jpg?resize=1200,814&strip=all&quality=80",
@@ -12376,28 +12071,10 @@ window.NOTICIAS = {
   "fecha": "2026-11-13",
   "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-20-2026/?wpdmdl=2218",
   "alerta": "Alerta de El Niño Costero",
-  "comprobado": "2026-11-29T11:57:05Z",
+  "comprobado": "2026-11-29T18:42:45Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-11-26T00:59:37Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 365,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "ONU Noticias"
-   ]
-  },
   {
    "t": "2026-11-26T02:15:12Z",
    "fuentes_ok": 19,
@@ -12889,6 +12566,24 @@ window.NOTICIAS = {
    ],
    "sin_datos": [
     "Wayka"
+   ]
+  },
+  {
+   "t": "2026-11-29T18:41:38Z",
+   "fuentes_ok": 27,
+   "fuentes": 28,
+   "nuevas": 366,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "ONU Noticias"
    ]
   }
  ]
