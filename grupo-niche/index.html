@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Grupo Niche Archivo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --bg: #f6efe4;
+  --panel: #fffaf2;
+  --fg: #221a14;
+  --muted: #6b5d50;
+  --line: #e3d6c3;
+  --gold: #9a6412;
+  --magenta: #b8325a;
+  --teal: #1f7a72;
+  --hero-a: #3a0f1f;
+  --hero-b: #7a1f3d;
+  --hero-fg: #fbf1e3;
+  --display: "Anton", "Impact", "Arial Narrow Bold", sans-serif;
+  --body: "Work Sans", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161110;
+    --panel: #1f1814;
+    --fg: #f3e9da;
+    --muted: #b3a291;
+    --line: #3a2f27;
+    --gold: #e8b04a;
+    --magenta: #ef7a9a;
+    --teal: #5fc2b8;
+    --hero-a: #1a0810;
+    --hero-b: #4a1227;
+    --hero-fg: #fbf1e3;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161110;
+  --panel: #1f1814;
+  --fg: #f3e9da;
+  --muted: #b3a291;
+  --line: #3a2f27;
+  --gold: #e8b04a;
+  --magenta: #ef7a9a;
+  --teal: #5fc2b8;
+  --hero-a: #1a0810;
+  --hero-b: #4a1227;
+  --hero-fg: #fbf1e3;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 48px;
+}
+.wrap { max-width: 980px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: 0.01em; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(30px, 6vw, 44px); text-transform: uppercase; line-height: 1.05; }
+h3 { font-size: 22px; text-transform: uppercase; line-height: 1.1; }
+p { margin: 0 0 14px; max-width: 65ch; }
+a { color: var(--magenta); }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Hero */
+.hero {
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
+  padding-bottom: 64px;
+  background: radial-gradient(circle at 85% 20%, var(--hero-b) 0 22%, transparent 23%), linear-gradient(160deg, var(--hero-a), var(--hero-b));
+  color: var(--hero-fg);
+  margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px)));
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  overflow: hidden;
+  position: relative;
+}
+.hero .wrap { position: relative; }
+.kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #f2c46d; margin: 0 0 14px; }
+.hero h1 { font-size: clamp(64px, 15vw, 150px); line-height: 0.9; text-transform: uppercase; }
+.hero .lead { font-size: clamp(17px, 2.4vw, 20px); max-width: 52ch; margin-top: 22px; color: #f3dcc4; }
+.tambor { position: absolute; right: -60px; top: 30px; width: min(420px, 70vw); opacity: 0.22; pointer-events: none; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-size: 13px; color: #f3dcc4; }
+.hero-meta strong { color: #fff; font-weight: 600; }
+
+nav.toc { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+nav.toc .wrap { display: flex; gap: 6px 18px; flex-wrap: wrap; padding-block: 12px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+nav.toc a { color: var(--fg); text-decoration: none; }
+nav.toc a:hover { color: var(--magenta); }
+
+section { padding-block: 56px 8px; }
+section + section { border-top: 1px solid var(--line); margin-top: 40px; }
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.sec-note { color: var(--muted); font-size: 13px; max-width: 60ch; margin: 0; }
+
+/* Historia */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 26px 0 8px; }
+.fact { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; min-width: 0; }
+.fact .k { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.fact .v { font-family: var(--display); font-size: 26px; line-height: 1.15; margin-top: 4px; }
+.fact .s { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+/* Timeline */
+.timeline { position: relative; list-style: none; margin: 0; padding: 0 0 0 28px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+.tl-item { position: relative; padding: 0 0 26px; }
+.tl-item::before { content: ""; position: absolute; left: -26px; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--gold); }
+.tl-item.hot::before { background: var(--magenta); border-color: var(--magenta); }
+.tl-year { font-family: var(--display); font-size: 26px; line-height: 1; color: var(--gold); }
+.tl-item h3 { font-size: 18px; margin: 6px 0 4px; }
+.tl-item p { margin: 0; font-size: 14.5px; }
+.tl-item .tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); margin-top: 6px; }
+.tl-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+button.chip { font: inherit; font-size: 13px; font-weight: 600; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; }
+button.chip[aria-pressed="true"] { background: var(--magenta); border-color: var(--magenta); color: #fff; }
+
+/* Discografía */
+.albums { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.album { background: var(--panel); border: 1px solid var(--line); padding: 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.album .yr { font-family: var(--display); font-size: 34px; color: var(--gold); line-height: 1; }
+.album h3 { font-size: 20px; overflow-wrap: anywhere; }
+.album .meta { font-size: 13px; color: var(--muted); }
+.album.key { border-color: var(--magenta); }
+.album .badge { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: var(--magenta); color: #fff; padding: 3px 8px; }
+details.more { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 16px; }
+details.more summary { cursor: pointer; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 13px; color: var(--magenta); }
+.comp { list-style: none; padding: 0; margin: 14px 0 0; columns: 2 260px; column-gap: 28px; font-size: 14px; }
+.comp li { break-inside: avoid; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.comp .y { color: var(--gold); font-weight: 700; margin-right: 8px; font-variant-numeric: tabular-nums; }
+
+/* Canciones */
+.search { width: 100%; max-width: 360px; font: inherit; padding: 10px 14px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 4px; }
+.songs { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.song { display: grid; grid-template-columns: 70px minmax(0, 1fr) auto; gap: 4px 16px; align-items: start; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.song .yr { font-family: var(--display); font-size: 24px; color: var(--gold); }
+.song h3 { font-size: 19px; text-transform: none; font-family: var(--body); font-weight: 700; letter-spacing: 0; }
+.song .by { font-size: 13px; color: var(--muted); margin: 2px 0 0; }
+.song .links { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
+.song .links a { white-space: nowrap; }
+@media (max-width: 560px) {
+  .song { grid-template-columns: 1fr; }
+  .song .yr { font-size: 20px; }
+}
+
+/* Giras */
+.gigs { display: grid; gap: 12px; }
+.gig { background: var(--panel); border-left: 4px solid var(--teal); padding: 14px 18px; border-radius: 3px; }
+.gig.past { border-left-color: var(--line); opacity: 0.75; }
+.gig .when { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); }
+.gig.past .when { color: var(--muted); }
+.gig h3 { font-family: var(--body); text-transform: none; font-size: 17px; font-weight: 700; letter-spacing: 0; margin: 4px 0; }
+.gig p { margin: 0; font-size: 14px; color: var(--muted); }
+
+/* Fuentes */
+.sources { font-size: 13.5px; padding-left: 20px; margin: 0; }
+.sources li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.caveat { border: 1px solid var(--line); background: var(--panel); padding: 16px 18px; font-size: 14px; border-radius: 3px; margin-bottom: 18px; }
+footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; font-size: 12.5px; color: var(--muted); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tambor { animation: spin 90s linear infinite; }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="tambor" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="96" fill="none" stroke="#f2c46d" stroke-width="2"/>
+    <circle cx="100" cy="100" r="74" fill="none" stroke="#f2c46d" stroke-width="2" stroke-dasharray="3 6"/>
+    <circle cx="100" cy="100" r="50" fill="none" stroke="#f2c46d" stroke-width="2"/>
+    <circle cx="100" cy="100" r="18" fill="#f2c46d"/>
+  </svg>
+  <div class="wrap">
+    <p class="kicker">Salsa caleña desde 1979</p>
+    <h1>Grupo<br>Niche</h1>
+    <p class="lead">Orquesta fundada en Bogotá por Jairo Varela, convertida en la voz de Cali con más de cuatro décadas de discos, giras y clásicos.</p>
+    <div class="hero-meta">
+      <span><strong>Fundadores:</strong> Jairo Varela y Alexis Lozano</span>
+      <span><strong>Sede:</strong> Cali, Colombia</span>
+      <span><strong>Último álbum de estudio citado:</strong> Niche Sinfónico (2023)</span>
+      <span><strong>Premio:</strong> Latin Grammy al mejor álbum de salsa 2023</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Secciones">
+  <div class="wrap">
+    <a href="#historia">Historia</a>
+    <a href="#linea">Línea de tiempo</a>
+    <a href="#discos">Discos</a>
+    <a href="#canciones">Canciones</a>
+    <a href="#giras">Gira y fechas</a>
+    <a href="#fuentes">Fuentes</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="historia">
+    <div class="sec-head"><h2>Historia</h2></div>
+    <p>Grupo Niche se funda en Bogotá en 1979 por Jairo Varela Martínez, músico y compositor nacido el 9 de diciembre de 1949, junto al trombonista y arreglista Alexis Lozano. Varela fue director, productor, compositor y vocalista, y escribió casi todo el repertorio. Lozano dejó el grupo para formar Orquesta Guayacán.</p>
+    <p>El primer disco, <em>Al Pasito</em>, sale en 1979 con el sello Daro. En 1983 la agrupación se establece en Cali, ciudad con la que quedará asociada. El gran salto llegó en 1984 con <em>No hay quinto malo</em> y su tema <em>Cali pachanguero</em>, que fue elegido canción oficial de la Feria de Cali. En 1990, <em>Cielo de tambores</em> alcanzó el tercer puesto de la lista de música tropical de Billboard, la mejor posición del grupo, y según Wikipedia es su producción más exitosa.</p>
+    <p>Jairo Varela murió el 8 de agosto de 2012, a los 62 años, de un infarto en su apartamento del sur de Cali. Su hija Yanila Varela tomó la dirección del grupo. En 2015 José Aguirre asumió la dirección musical. Tras la muerte de Varela se publicaron canciones que había dejado grabadas en demos en el álbum póstumo <em>Tocando el cielo con las manos</em> (2013), y en 2020 el disco <em>40</em> ganó un Grammy al mejor álbum latino tropical.</p>
+
+    <div class="facts">
+      <div class="fact"><div class="k">Ventas declaradas</div><div class="v">2 millones</div><div class="s">de discos en 40 años (La República)</div></div>
+      <div class="fact"><div class="k">Álbumes de estudio</div><div class="v">24</div><div class="s">según Wikipedia en inglés, entre 1979 y 2026</div></div>
+      <div class="fact"><div class="k">Mejor posición</div><div class="v">3.º</div><div class="s">Tropical, Billboard, en 1990</div></div>
+      <div class="fact"><div class="k">Ciudad</div><div class="v">Cali</div><div class="s">base del grupo desde 1983</div></div>
+    </div>
+  </section>
+
+  <section id="linea">
+    <div class="sec-head">
+      <h2>Línea de tiempo</h2>
+      <p class="sec-note">Fechas según Wikipedia en español e inglés, Radio Nacional, Buena Música e Infobae.</p>
+    </div>
+    <div class="tl-filter" role="group" aria-label="Filtrar línea de tiempo">
+      <button class="chip" aria-pressed="true" data-f="all">Todo</button>
+      <button class="chip" aria-pressed="false" data-f="hot">Hitos</button>
+    </div>
+    <ol class="timeline" id="timeline">
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">1979</div><h3>Nace la orquesta en Bogotá</h3><p>Fundada por Jairo Varela y Alexis Lozano. Primer disco, <em>Al Pasito</em>, con el sello Daro.</p><span class="tag">Origen</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">1981</div><h3>Querer es poder</h3><p>Segundo disco. Incluye <em>Buenaventura y Caney</em>.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">1983</div><h3>Llegada a Cali</h3><p>La agrupación se establece en Cali, donde crece y se consolida como orquesta emblemática de la ciudad. Ese año sale <em>¡Directo desde New York!</em>.</p><span class="tag">Ciudad</span></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">1984</div><h3>No hay quinto malo y Cali pachanguero</h3><p>El álbum que lanza el gran éxito. Su tema central, compuesto y producido por Varela, se convierte en canción oficial de la Feria de Cali.</p><span class="tag">Gran éxito</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">1985</div><h3>Triunfo</h3><p>Sexto disco de la banda. <em>Ana Milé</em>, cantada por Varela, se vuelve éxito radial.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">1986</div><h3>Llega Tito Gómez</h3><p>El cantante puertorriqueño Tito Gómez se une al grupo y permanece hasta 1989. Ese año se publican <em>Me huele a matrimonio</em> y <em>Con cuerdas</em>.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">1988</div><h3>Tapando el hueco</h3><p>Álbum con <em>Nuestro sueño</em> y <em>Cómo podré disimular</em>, que consolidan la popularidad del grupo.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">1990</div><h3>Cielo de tambores</h3><p>Tercer puesto de Tropical Albums en Billboard. Incluye el tema <em>Una aventura</em>, con la voz de Charlie Cardona.</p><span class="tag">Récord</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">1993</div><h3>Un alto en el camino y 12 años</h3><p>Dos lanzamientos de la etapa con Charlie Cardona como vocalista principal.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2001</div><h3>Propuesta</h3><p>Nominado al Grammy Latino en la categoría de mejor álbum de salsa.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2005</div><h3>Primera presentación en Japón</h3><p>Concierto que marca la presencia internacional del grupo.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2007</div><h3>Infarto de Varela</h3><p>Varela sufre un infarto que lo obliga a dejar el cigarrillo.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">2012</div><h3>Muere Jairo Varela</h3><p>El 8 de agosto, en Cali, a los 62 años. Su hija Yanila Varela queda al frente del grupo.</p><span class="tag">Duelo</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2013</div><h3>Tocando el cielo con las manos</h3><p>Álbum póstumo con composiciones de Varela grabadas en demos.</p></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2015</div><h3>35 Aniversario</h3><p>Publicado el 2 de octubre, con el sencillo <em>Niche como yo</em>. En agosto, José Aguirre asume la dirección musical.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">2020</div><h3>Disco 40</h3><p>Publicado el 28 de mayo. Gana el Grammy al mejor álbum latino tropical en 2021. En mayo, <em>Mi pueblo natal</em> de Varela se usa como himno en la campaña contra el coronavirus.</p><span class="tag">Grammy</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2022</div><h3>Rupelto Mena</h3><p>Lanzamiento de estudio citado por Wikipedia en inglés.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">2023</div><h3>Niche Sinfónico</h3><p>Gana el Latin Grammy al mejor álbum de salsa.</p><span class="tag">Latin Grammy</span></li>
+      <li class="tl-item" data-hot="0"><div class="tl-year">2025</div><h3>45 años y Legacy Tour</h3><p>Celebración en Bogotá con el álbum de reversiones <em>Clásicos 1.0</em>. Fechas en Movistar Arena de Bogotá, Bucaramanga y el Centro de Eventos Autopista Norte.</p></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">2026</div><h3>Niche Disco Tour</h3><p>Gira por América, Europa y Oceanía. Arranca el 21 de febrero en el Teatro La Fiesta, República Dominicana, y el 15 de julio actúa en el Hollywood Bowl de Los Ángeles en el espectáculo "Salsa Night" junto a Nathy Peluso.</p><span class="tag">Gira</span></li>
+      <li class="tl-item hot" data-hot="1"><div class="tl-year">2027</div><h3>Niche Sinfónico en Colombia</h3><p>Conciertos sinfónicos anunciados en Medellín y Bogotá para abril de 2027.</p><span class="tag">Próximo</span></li>
+    </ol>
+  </section>
+
+  <section id="discos">
+    <div class="sec-head">
+      <h2>Discos</h2>
+      <p class="sec-note">Álbumes de estudio según Wikipedia en inglés. Las recopilaciones están en la lista de abajo.</p>
+    </div>
+    <div class="albums">
+      <article class="album"><div class="yr">1979</div><h3>Al Pasito</h3><div class="meta">Debut. Sello Daro.</div></article>
+      <article class="album"><div class="yr">1981</div><h3>Querer es Poder</h3><div class="meta">Segundo disco.</div></article>
+      <article class="album"><div class="yr">1982</div><h3>Prepárate</h3><div class="meta">Codiscos.</div></article>
+      <article class="album"><div class="yr">1983</div><h3>¡Directo desde New York!</h3><div class="meta">Codiscos.</div></article>
+      <article class="album key"><span class="badge">Clave</span><div class="yr">1984</div><h3>No Hay Quinto Malo</h3><div class="meta">Lanza Cali pachanguero.</div></article>
+      <article class="album"><div class="yr">1985</div><h3>Triunfo</h3><div class="meta">Incluye Ana Milé.</div></article>
+      <article class="album"><div class="yr">1986</div><h3>Me Huele a Matrimonio</h3><div class="meta">Con Tito Gómez.</div></article>
+      <article class="album"><div class="yr">1986</div><h3>Con Cuerdas</h3><div class="meta">Codiscos.</div></article>
+      <article class="album"><div class="yr">1987</div><h3>Historia Musical</h3><div class="meta">Nuevas versiones de temas anteriores.</div></article>
+      <article class="album"><div class="yr">1988</div><h3>Tapando el Hueco</h3><div class="meta">Nuestro sueño y Cómo podré disimular.</div></article>
+      <article class="album"><div class="yr">1989</div><h3>Sutil y Contundente</h3><div class="meta">Sello Iempsa.</div></article>
+      <article class="album key"><span class="badge">Récord</span><div class="yr">1990</div><h3>Cielo de Tambores</h3><div class="meta">Tercer puesto de Tropical Albums de Billboard.</div></article>
+      <article class="album"><div class="yr">1991</div><h3>Llegando al 100%</h3><div class="meta">Incluye Busca por dentro, con Charlie Cardona.</div></article>
+      <article class="album"><div class="yr">1993</div><h3>Un Alto en el Camino</h3><div class="meta">Charlie Cardona como voz principal.</div></article>
+      <article class="album"><div class="yr">1995</div><h3>Huellas del Pasado</h3><div class="meta">Codiscos.</div></article>
+      <article class="album"><div class="yr">1996</div><h3>Etnia</h3><div class="meta">Incluye La canoa ranchá y La magia de tus besos.</div></article>
+      <article class="album"><div class="yr">1997</div><h3>A Prueba de Fuego</h3><div class="meta">Álbum de estudio.</div></article>
+      <article class="album"><div class="yr">1998</div><h3>Señales de Humo</h3><div class="meta">Sello Sony Music.</div></article>
+      <article class="album"><div class="yr">1999</div><h3>A Golpe de Folklore</h3><div class="meta">PPM Records.</div></article>
+      <article class="album"><div class="yr">2000</div><h3>Propuesta</h3><div class="meta">Nominado al Grammy Latino.</div></article>
+      <article class="album"><div class="yr">2001</div><h3>La Danza de la Chancaca</h3><div class="meta">PPM Records.</div></article>
+      <article class="album"><div class="yr">2002</div><h3>Control Absoluto</h3><div class="meta">PPM Records.</div></article>
+      <article class="album"><div class="yr">2004</div><h3>Imaginación</h3><div class="meta">Sello Sony Music. Algunas fuentes dan 2000.</div></article>
+      <article class="album"><div class="yr">2005</div><h3>Alive</h3><div class="meta">PPM Records y Universal Music Latino.</div></article>
+      <article class="album"><div class="yr">2013</div><h3>Tocando el Cielo con las Manos</h3><div class="meta">Álbum póstumo.</div></article>
+      <article class="album"><div class="yr">2015</div><h3>35 Aniversario</h3><div class="meta">Reversiones de clásicos, con Niche como yo.</div></article>
+      <article class="album key"><span class="badge">Grammy</span><div class="yr">2020</div><h3>40</h3><div class="meta">Mejor álbum latino tropical, Grammy 2021.</div></article>
+      <article class="album"><div class="yr">2022</div><h3>Rupelto Mena</h3><div class="meta">Álbum de estudio citado por Wikipedia en inglés.</div></article>
+      <article class="album key"><span class="badge">Latin Grammy</span><div class="yr">2023</div><h3>Niche Sinfónico</h3><div class="meta">Mejor álbum de salsa, Latin Grammy 2023.</div></article>
+    </div>
+
+    <details class="more">
+      <summary>Recopilaciones y en vivo</summary>
+      <ul class="comp">
+        <li><span class="y">1988</span>Historia Musical, Vol. 1</li>
+        <li><span class="y">1988</span>Grandes Éxitos</li>
+        <li><span class="y">1993</span>12 Años</li>
+        <li><span class="y">1993</span>Historia Musical, Vol. 2</li>
+        <li><span class="y">1994</span>Brillantes</li>
+        <li><span class="y">1994</span>The Best</li>
+        <li><span class="y">1995</span>Brillantes, Vol. 2</li>
+        <li><span class="y">1995</span>El Único: Best of Grupo Niche, Vol. 3</li>
+        <li><span class="y">1997</span>Cara A Cara</li>
+        <li><span class="y">1999</span>20th Anniversary</li>
+        <li><span class="y">2000</span>Siempre Una Aventura</li>
+        <li><span class="y">2000</span>Antología</li>
+        <li><span class="y">2001</span>Solamente Tú</li>
+        <li><span class="y">2001</span>20 Años: La Danza de la Chancaca</li>
+        <li><span class="y">2002</span>22 Ultimate Hits</li>
+        <li><span class="y">2005</span>20 Éxitos Originales</li>
+        <li><span class="y">2007</span>2 Grandes Voces</li>
+        <li><span class="y">2007</span>Una Aventura... La Historia</li>
+        <li><span class="y">2008</span>10 de Colección</li>
+        <li><span class="y">2009</span>Los Clásicos del Grupo Niche</li>
+        <li><span class="y">2010</span>Mis Favoritas</li>
+        <li><span class="y">2013</span>Frente A Frente</li>
+        <li><span class="y">2025</span>Clásicos 1.0 (reversiones)</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="canciones">
+    <div class="sec-head">
+      <h2>Canciones</h2>
+      <input class="search" id="q" type="search" placeholder="Buscar canción o disco" aria-label="Buscar canción o disco">
+    </div>
+    <p class="sec-note" style="margin-bottom:18px">Cada tema enlaza a búsquedas en Apple Music, Spotify y YouTube. Las letras no se reproducen aquí por derechos de autor. Apple Music y Spotify muestran la letra sincronizada en muchos temas mientras suena la grabación. Cuando las fuentes lo permiten, cada tarjeta incluye un resumen del tema con palabras propias.</p>
+    <ul class="songs" id="songs">
+      <li class="song" data-t="cali pachanguero no hay quinto malo 1984 varela">
+        <div class="yr">1984</div>
+        <div><h3>Cali pachanguero</h3><p class="by">Autor: Jairo Varela. Disco: No Hay Quinto Malo. Resumen: celebra a Cali con su ambiente festivo, y por eso fue elegida canción oficial de la Feria de Cali. Billboard la ubicó en el puesto 27 de las 50 canciones más importantes de la música latina (2018).</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Cali%20pachanguero" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Cali+pachanguero" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="ana mile triunfo 1985 varela">
+        <div class="yr">1985</div>
+        <div><h3>Ana Milé</h3><p class="by">Autor: por confirmar. Voz: Jairo Varela. Disco: Triunfo.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Ana%20Mil%C3%A9" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Ana+Mil%C3%A9" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="buenaventura y caney 1981 querer es poder alvaro del castillo">
+        <div class="yr">1981</div>
+        <div><h3>Buenaventura y Caney</h3><p class="by">Disco: Querer es Poder. Voz según Wikipedia: Álvaro del Castillo. Autor: por confirmar.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Buenaventura%20y%20Caney" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Buenaventura+y+Caney" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="tapando el hueco 1988 varela">
+        <div class="yr">1988</div>
+        <div><h3>Tapando el hueco</h3><p class="by">Autor: Jairo Varela. Disco: Tapando el Hueco. Según fuentes, Varela la grabó al menos cuatro veces. Oswaldo Román la versionó como "Cocomanía".</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Tapando%20el%20hueco" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Tapando+el+hueco" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="nuestro sueño como podre disimular 1988 tapando el hueco">
+        <div class="yr">1988</div>
+        <div><h3>Nuestro sueño y Cómo podré disimular</h3><p class="by">Disco: Tapando el Hueco. Según Wikipedia, dieron el éxito instantáneo al álbum. Autor: por confirmar.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Nuestro%20sue%C3%B1o" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Nuestro+sue%C3%B1o" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="una aventura cielo de tambores 1990 charlie cardona">
+        <div class="yr">1990</div>
+        <div><h3>Una aventura</h3><p class="by">Voz: Charlie Cardona. Disco: Cielo de Tambores. Una de las canciones más recordadas del álbum.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Una%20aventura" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Una+aventura" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="cielo de tambores 1990 richie valdes">
+        <div class="yr">1990</div>
+        <div><h3>Cielo de tambores</h3><p class="by">Tema que da nombre al álbum de 1990. Autor: por confirmar.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Cielo%20de%20tambores" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Cielo+de+tambores" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="busca por dentro charlie cardona llegando al 100 varela">
+        <div class="yr">1991</div>
+        <div><h3>Busca por dentro</h3><p class="by">Autor: Jairo Varela, quien la escribió como regalo para su esposa Gloria Bonilla. Voz: Charlie Cardona. Resumen: Varela la inspiró en un mapa del Valle del Cauca y en un recorrido aéreo que le permitió ubicar sus municipios. Según Radio Nacional, aparece en Llegando al 100%. Wikipedia la asocia a Cielo de tambores.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Busca%20por%20dentro" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Busca+por+dentro" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="la canoa ranchá la magia de tus besos etnia 1996 willy garcia">
+        <div class="yr">1996</div>
+        <div><h3>La canoa ranchá y La magia de tus besos</h3><p class="by">Disco: Etnia. Voces: Willy García, Álvaro Granobles y Javier Vásquez, según Wikipedia.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20La%20canoa%20rancha" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+La+canoa+rancha" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="mi pueblo natal varela charlie cardona himno 2020">
+        <div class="yr">s/d</div>
+        <div><h3>Mi pueblo natal</h3><p class="by">Autor: Jairo Varela. Resumen: canción sobre el lugar de origen. En mayo de 2020, una nueva versión se convirtió en himno de la campaña contra el coronavirus en Colombia (Radio Nacional).</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Mi%20pueblo%20natal" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Mi+pueblo+natal" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="un dia despues elvis magno 2009 varela">
+        <div class="yr">2009</div>
+        <div><h3>Un día después</h3><p class="by">Autor: Jairo Varela, quien dijo que era la mejor canción que había escrito. Voz: Elvis Magno.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Un%20d%C3%ADa%20despu%C3%A9s" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Un+d%C3%ADa+despu%C3%A9s" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="tocando el cielo con las manos 2013 varela">
+        <div class="yr">2013</div>
+        <div><h3>Tocando el cielo con las manos</h3><p class="by">Autor: Jairo Varela. Álbum póstumo de 2013. Versión de 2022 con Alejandro Iñigo.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Tocando%20el%20cielo%20con%20las%20manos" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Tocando+el+cielo+con+las+manos" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+      <li class="song" data-t="niche como yo 2015 35 aniversario elvis magno">
+        <div class="yr">2015</div>
+        <div><h3>Niche como yo</h3><p class="by">Sencillo de 35 Aniversario. Voz: Elvis Magno. Composiciones de Varela que no habían sido éxitos.</p></div>
+        <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Niche%20como%20yo" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Niche+como+yo" target="_blank" rel="noopener">YouTube</a></div>
+      </li>
+    </ul>
+    <p class="sec-note" style="margin-top:16px">"Autor: por confirmar" significa que las fuentes consultadas no dan el compositor. Catálogo completo de canciones con año y autor aún pendiente.</p>
+  </section>
+
+  <section id="giras">
+    <div class="sec-head"><h2>Gira y fechas</h2><p class="sec-note">Fechas según notas de prensa. Confirmar en las boleterías oficiales antes de viajar.</p></div>
+    <div class="gigs">
+      <div class="gig"><div class="when">21 feb 2026</div><h3>Niche Disco Tour: Teatro La Fiesta</h3><p>Santo Domingo, República Dominicana. Arranque de la gira 2026 (El Caribe).</p></div>
+      <div class="gig"><div class="when">15 jul 2026</div><h3>Hollywood Bowl, Los Ángeles: "Salsa Night"</h3><p>Comparten escenario con Nathy Peluso. Infobae titula la nota con Natti Natasha, pero el cuerpo del texto y el nombre del evento apuntan a Nathy Peluso.</p></div>
+      <div class="gig past"><div class="when">3 jul 2026</div><h3>Guatemala</h3><p>Parte de la gira Niche Disco Tour (Prensa Libre).</p></div>
+      <div class="gig past"><div class="when">1 oct 2026</div><h3>Madrid, Palacio Vistalegre</h3><p>Fecha ya pasada a la fecha de esta página (La Ganzúa).</p></div>
+      <div class="gig"><div class="when">abril 2027</div><h3>Niche Sinfónico: Medellín y Bogotá</h3><p>Conciertos anunciados en octubre de 2026 (Publimetro). Revisar venues y boletería en medios oficiales.</p></div>
+    </div>
+  </section>
+
+  <section id="fuentes">
+    <div class="sec-head"><h2>Fuentes</h2></div>
+    <div class="caveat">Datos verificados en Wikipedia en español e inglés, Radio Nacional, Buena Música e Infobae. Las notas de gira de 2026 y 2027 vienen de resultados de búsqueda y no se abrieron completas.</div>
+    <ol class="sources">
+      <li><a href="https://gruponiche.com/" target="_blank" rel="noopener">gruponiche.com, sitio oficial según Wikipedia</a></li>
+      <li><a href="https://es.wikipedia.org/wiki/Grupo_Niche" target="_blank" rel="noopener">Grupo Niche, Wikipedia en español</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Grupo_Niche" target="_blank" rel="noopener">Grupo Niche, Wikipedia en inglés</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Grupo_Niche_discography" target="_blank" rel="noopener">Grupo Niche discography, Wikipedia en inglés</a></li>
+      <li><a href="https://radionacional.co/musica/bandas-colombianas/las-inolvidables-del-grupo-niche" target="_blank" rel="noopener">Radio Nacional, Las inolvidables del Grupo Niche</a></li>
+      <li><a href="https://buenamusica.com/grupo-niche/biografia" target="_blank" rel="noopener">Buena Música, biografía</a></li>
+      <li><a href="https://www.infobae.com/colombia/2025/07/16/el-grupo-niche-celebra-45-anos-de-carrera-con-espectaculo-en-bogota-y-nuevo-album-de-estudio/" target="_blank" rel="noopener">Infobae, 45 años de Grupo Niche (2025)</a></li>
+      <li><a href="https://www.infobae.com/colombia/2026/02/19/grupo-niche-confirmo-fecha-en-el-prestigioso-hollywood-bowl-de-los-angeles-junto-a-natti-natasha/" target="_blank" rel="noopener">Infobae, Hollywood Bowl (2026)</a></li>
+      <li><a href="https://www.elheraldo.co/sociedad/2022/08/08/jairo-varela-una-decada-sin-el-gran-genio-del-grupo-niche-928945/" target="_blank" rel="noopener">El Heraldo, una década sin Jairo Varela (2022)</a></li>
+      <li><a href="https://www.elpais.com.co/entretenimiento/top-10-las-canciones-del-maestro-jairo-varela-que-se-convirtieron-en-leyenda.html" target="_blank" rel="noopener">El País, top 10 de canciones de Jairo Varela</a></li>
+      <li><a href="https://www.larepublica.co/ocio/grupo-niche-ha-vendido-dos-millones-de-discos-en-40-anos-2848249" target="_blank" rel="noopener">La República, dos millones de discos en 40 años</a></li>
+      <li><a href="https://www.elcaribe.com.do/gente/el-grupo-niche-iniciara-su-gira-de-2026-el-21-de-febrero-en-la-rd/" target="_blank" rel="noopener">El Caribe, gira 2026</a></li>
+      <li><a href="https://www.prensalibre.com/?p=25644797" target="_blank" rel="noopener">Prensa Libre, Guatemala 2026</a></li>
+      <li><a href="https://www.publimetro.co/entretenimiento/2026/10/15/niche-sinfonico-anuncia-conciertos-en-bogota-y-medellin-para-2027-fechas-y-cuando-comprar-boletas/" target="_blank" rel="noopener">Publimetro, Niche Sinfónico 2027</a></li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Página de fan hecha con fuentes públicas. No es un sitio oficial del grupo.</div>
+</footer>
+
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#timeline .tl-item');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.getAttribute('data-f');
+      chips.forEach(function (o) { o.setAttribute('aria-pressed', o === c ? 'true' : 'false'); });
+      items.forEach(function (it) {
+        it.hidden = !(f === 'all' || it.getAttribute('data-hot') === '1');
+      });
+    });
+  });
+
+  document.querySelectorAll('#songs .song').forEach(function (s) {
+    var title = s.querySelector('h3');
+    var box = s.querySelector('.links');
+    if (!title || !box) return;
+    var a = document.createElement('a');
+    a.href = 'https://open.spotify.com/search/' + encodeURIComponent('Grupo Niche ' + title.textContent);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Spotify';
+    box.insertBefore(a, box.children[0]);
+  });
+
+  var q = document.getElementById('q');
+  var songs = document.querySelectorAll('#songs .song');
+  q.addEventListener('input', function () {
+    var t = q.value.trim().toLowerCase();
+    songs.forEach(function (s) {
+      s.hidden = t !== '' && s.getAttribute('data-t').indexOf(t) === -1 && s.textContent.toLowerCase().indexOf(t) === -1;
+    });
+  });
+})();
+</script>
+</body>
+</html>
