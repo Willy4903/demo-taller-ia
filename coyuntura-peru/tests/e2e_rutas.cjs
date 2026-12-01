@@ -94,7 +94,12 @@ function ok(cond, msg) { comprobaciones++; if (!cond) { fallos.push(msg); consol
     // portada
     await p.goto(base + "#/"); await p.waitForTimeout(250);
     ok(await p.locator(".qs .q").count() === 3, `[${w}] portada: deben verse 3 tarjetas de preguntas`);
-    ok(await p.locator(".hero-stats .hero-stat").count() >= 3, `[${w}] portada: faltan indicadores dinámicos`);
+    // Los indicadores con más de 3 días salen de las tarjetas y pasan a la línea «Datos de referencia»:
+    // se cuentan ambos para que la prueba no dependa de la fecha del último comunicado del ENFEN.
+    const tarjetas = await p.locator(".hero-stats .hero-stat").count();
+    const enReferencia = await p.locator(".hero-stats .hero-ref").count()
+      ? (await p.locator(".hero-stats .hero-ref").innerText()).split(" · ").length : 0;
+    ok(tarjetas + enReferencia >= 3 && tarjetas >= 1, `[${w}] portada: faltan indicadores dinámicos (${tarjetas} recientes, ${enReferencia} de referencia)`);
     ok(await p.locator(".hero-content h1").innerText() === "PERÚ INFORMADO", `[${w}] portada: título editorial no renderizado`);
     ok(await p.locator(".home-topics a").count() === 4, `[${w}] portada: accesos temáticos incompletos`);
     ok(await p.locator(".hero-updated").count() === 1, `[${w}] portada: no aparece fecha de comprobación`);
