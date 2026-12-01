@@ -330,11 +330,11 @@ footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px;
       <h2>Canciones</h2>
       <input class="search" id="q" type="search" placeholder="Buscar canción o disco" aria-label="Buscar canción o disco">
     </div>
-    <p class="sec-note" style="margin-bottom:18px">Cada tema enlaza a búsquedas en Apple Music y YouTube. Las letras no se reproducen en esta página por derechos de autor. Apple Music y Spotify muestran letra sincronizada en muchos temas.</p>
+    <p class="sec-note" style="margin-bottom:18px">Cada tema enlaza a búsquedas en Apple Music, Spotify y YouTube. Las letras no se reproducen aquí por derechos de autor. Apple Music y Spotify muestran la letra sincronizada en muchos temas mientras suena la grabación. Cuando las fuentes lo permiten, cada tarjeta incluye un resumen del tema con palabras propias.</p>
     <ul class="songs" id="songs">
       <li class="song" data-t="cali pachanguero no hay quinto malo 1984 varela">
         <div class="yr">1984</div>
-        <div><h3>Cali pachanguero</h3><p class="by">Autor: Jairo Varela. Disco: No Hay Quinto Malo. Canción oficial de la Feria de Cali. Billboard la ubicó en el puesto 27 de las 50 canciones más importantes de la música latina (2018).</p></div>
+        <div><h3>Cali pachanguero</h3><p class="by">Autor: Jairo Varela. Disco: No Hay Quinto Malo. Resumen: celebra a Cali con su ambiente festivo, y por eso fue elegida canción oficial de la Feria de Cali. Billboard la ubicó en el puesto 27 de las 50 canciones más importantes de la música latina (2018).</p></div>
         <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Cali%20pachanguero" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Cali+pachanguero" target="_blank" rel="noopener">YouTube</a></div>
       </li>
       <li class="song" data-t="ana mile triunfo 1985 varela">
@@ -369,7 +369,7 @@ footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px;
       </li>
       <li class="song" data-t="busca por dentro charlie cardona llegando al 100 varela">
         <div class="yr">1991</div>
-        <div><h3>Busca por dentro</h3><p class="by">Autor: Jairo Varela, quien la escribió como regalo para su esposa Gloria Bonilla. Voz: Charlie Cardona. Según Radio Nacional, aparece en Llegando al 100%. Wikipedia la asocia a Cielo de tambores.</p></div>
+        <div><h3>Busca por dentro</h3><p class="by">Autor: Jairo Varela, quien la escribió como regalo para su esposa Gloria Bonilla. Voz: Charlie Cardona. Resumen: Varela la inspiró en un mapa del Valle del Cauca y en un recorrido aéreo que le permitió ubicar sus municipios. Según Radio Nacional, aparece en Llegando al 100%. Wikipedia la asocia a Cielo de tambores.</p></div>
         <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Busca%20por%20dentro" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Busca+por+dentro" target="_blank" rel="noopener">YouTube</a></div>
       </li>
       <li class="song" data-t="la canoa ranchá la magia de tus besos etnia 1996 willy garcia">
@@ -379,7 +379,7 @@ footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px;
       </li>
       <li class="song" data-t="mi pueblo natal varela charlie cardona himno 2020">
         <div class="yr">s/d</div>
-        <div><h3>Mi pueblo natal</h3><p class="by">Autor: Jairo Varela. Se usó en 2020 como himno en la campaña contra el coronavirus en Colombia (Radio Nacional).</p></div>
+        <div><h3>Mi pueblo natal</h3><p class="by">Autor: Jairo Varela. Resumen: canción sobre el lugar de origen. En mayo de 2020, una nueva versión se convirtió en himno de la campaña contra el coronavirus en Colombia (Radio Nacional).</p></div>
         <div class="links"><a href="https://music.apple.com/us/search?term=Grupo%20Niche%20Mi%20pueblo%20natal" target="_blank" rel="noopener">Apple Music</a><a href="https://www.youtube.com/results?search_query=Grupo+Niche+Mi+pueblo+natal" target="_blank" rel="noopener">YouTube</a></div>
       </li>
       <li class="song" data-t="un dia despues elvis magno 2009 varela">
@@ -451,6 +451,18 @@ footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px;
         it.hidden = !(f === 'all' || it.getAttribute('data-hot') === '1');
       });
     });
+  });
+
+  document.querySelectorAll('#songs .song').forEach(function (s) {
+    var title = s.querySelector('h3');
+    var box = s.querySelector('.links');
+    if (!title || !box) return;
+    var a = document.createElement('a');
+    a.href = 'https://open.spotify.com/search/' + encodeURIComponent('Grupo Niche ' + title.textContent);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Spotify';
+    box.insertBefore(a, box.children[0]);
   });
 
   var q = document.getElementById('q');
