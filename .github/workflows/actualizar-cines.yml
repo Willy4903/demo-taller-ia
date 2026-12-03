@@ -2,7 +2,8 @@ name: Actualizar cartelera de Cines
 
 on:
   schedule:
-    - cron: "35 11,19 * * *"
+    # Cada dos horas; se conserva la lógica de validación existente.
+    - cron: "35 */2 * * *"
   workflow_dispatch:
 
 permissions:
