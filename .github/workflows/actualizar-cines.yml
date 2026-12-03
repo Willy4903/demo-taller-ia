@@ -1,5 +1,6 @@
 name: Actualizar cartelera de Cines
 
+# Mantener datos comprobados y conservar el último corte válido ante fallos.
 on:
   schedule:
     # Cada dos horas; se conserva la lógica de validación existente.
