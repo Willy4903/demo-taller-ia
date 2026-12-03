@@ -375,7 +375,12 @@ dialog.album::backdrop { background: rgba(6, 5, 7, .74); -webkit-backdrop-filter
 .p-title { font-family: var(--display); font-weight: 700; font-size: 19px; line-height: 1.2; }
 .p-meta { font-size: 12.5px; color: var(--gold); margin-top: 2px; }
 .p-story { font-size: 13.5px; color: var(--cream-2); margin: 6px 0 0; max-height: 4.6em; overflow-y: auto; padding-right: 6px; }
-body.has-player { padding-bottom: 190px; }
+body.has-player { padding-bottom: 390px; }
+.player { max-height: 75dvh; overflow-y:auto; }
+.song[hidden] { display:none !important; }
+.song-filters .search-wrap {max-width:none;}
+#pPreview iframe {display:block;width:100%;border:0;border-radius:12px;}
+#pPreview .note{margin:6px 0;}
 @media (max-width: 760px) {
   .player { grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px 14px; padding: 14px; }
   .player .links { grid-column: 1 / -1; order: 4; }
@@ -459,6 +464,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     <a href="#linea">Línea de tiempo</a>
     <a href="#discos">Discografía</a>
     <a href="#canciones">Canciones</a>
+    <a href="#vocalistas">Vocalistas</a>
     <a href="#gira">Gira</a>
     <a href="#fuentes">Fuentes</a>
   </nav>
@@ -628,10 +634,13 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     <div class="container">
       <div class="sec-head reveal">
         <p class="eyebrow">Canciones</p>
-        <h2 id="h-canciones">Historias <em>detrás del tema</em></h2>
-        <p class="sec-intro">Pulsa «Escuchar / Historia» para abrir la ficha en el reproductor inferior, con enlaces a Apple Music, Spotify y YouTube. Las letras no se reproducen aquí por derechos de autor; esas plataformas las muestran sincronizadas en muchos temas.</p>
+        <h2 id="h-canciones">Cancionero <em>cronológico</em></h2>
+        <p class="sec-intro">Explora las grabaciones por año de lanzamiento, vocalista, autor o álbum. El año de escritura no se presupone: si no está documentado, se indica como desconocido. Escucha las versiones disponibles en reproductores autorizados y consulta las letras en Apple Music cuando estén disponibles.</p>
       </div>
       <div class="song-filters">
+        <div class="search-wrap"><label class="visually-hidden" for="songSearch">Buscar canción, autor o álbum</label><input class="field" id="songSearch" type="search" placeholder="Buscar canción, autor, álbum…"></div>
+        <div class="sel"><label class="visually-hidden" for="songYear">Año de lanzamiento</label><select class="field" id="songYear"><option value="all">Todos los años</option></select></div>
+        <div class="sel"><label class="visually-hidden" for="songOrder">Orden</label><select class="field" id="songOrder"><option value="asc">Más antiguas primero</option><option value="desc">Más recientes primero</option></select></div>
         <div class="sel">
           <label class="visually-hidden" for="voiceSel">Filtrar por vocalista</label>
           <select class="field" id="voiceSel"><option value="all">Todas las voces</option></select>
@@ -646,12 +655,27 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
           <button class="chip" type="button" data-sdec="2020" aria-pressed="false">2020s</button>
         </div>
       </div>
-      <div class="songs" id="songs"></div>
-      <p class="shelf-empty" id="songsEmpty" hidden>No hay canciones con esa combinación de voz y década.</p>
-      <p class="note" style="margin-top:22px">«Autor por confirmar» significa que las fuentes consultadas no nombran al compositor.</p>
+      <p class="note" id="songCount" role="status"></p><div class="songs" id="songs"></div>
+      <p class="shelf-empty" id="songsEmpty" hidden>No hay canciones que coincidan con los filtros.</p>
+      <p class="note" style="margin-top:22px">Catálogo en ampliación; los créditos no documentados se marcan por confirmar. Los años corresponden a grabaciones o lanzamientos, no necesariamente a la composición.</p>
     </div>
   </section>
 
+  <section class="sec glow-r" id="vocalistas" aria-labelledby="h-vocalistas"><div class="container"><div class="sec-head"><p class="eyebrow">Las voces del Niche</p><h2 id="h-vocalistas">Vocalistas <em>a través del tiempo</em></h2><p class="sec-intro">Selección histórica de intérpretes. Los años entre paréntesis indican grabaciones acreditadas, no permanencia completa en la orquesta.</p></div><div class="songs"><article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–2012</span></div><h3>Jairo Varela</h3><p class="meta">Quibdó, Colombia</p><p>Fundador, compositor, director y cantante; voz de Ana Milé.</p><button class="play" type="button" data-voice="Jairo Varela">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–1983</span></div><h3>Álvaro del Castillo</h3><p class="meta">Puerto Tejada, Colombia</p><p>Una de las primeras voces; Buenaventura y Caney.</p><button class="play" type="button" data-voice="Álvaro del Castillo">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1984–1986</span></div><h3>Moncho Santana</h3><p class="meta">Cali, Colombia</p><p>Voz emblemática de Cali pachanguero y Del puente pa' allá.</p><button class="play" type="button" data-voice="Moncho Santana">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1986–1989</span></div><h3>Tito Gómez</h3><p class="meta">Juana Díaz, Puerto Rico</p><p>Voz de Nuestro sueño y Tapando el hueco.</p><button class="play" type="button" data-voice="Tito Gómez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1989–2001</span></div><h3>Javier Vásquez</h3><p class="meta">Puerto Tejada, Colombia</p><p>Interpretó Sin sentimiento y Cali ají.</p><button class="play" type="button" data-voice="Javier Vásquez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1990–1996</span></div><h3>Charlie Cardona</h3><p class="meta">Bogotá, Colombia</p><p>Voz de Una aventura y Busca por dentro.</p><button class="play" type="button" data-voice="Charlie Cardona">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1994–2002</span></div><h3>Willy García</h3><p class="meta">Buenaventura, Colombia</p><p>Voz de La magia de tus besos y A prueba de fuego.</p><button class="play" type="button" data-voice="Willy García">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2004–2009</span></div><h3>Osvaldo Román</h3><p class="meta">Nueva York, Estados Unidos</p><p>Interpretó Culebra y Ni como amiga ni como amante.</p><button class="play" type="button" data-voice="Osvaldo Román">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Saulo «Sali» Sánchez</h3><p class="meta">Por confirmar</p><p>Voz de la primera grabación de Al pasito, según la ficha del disco.</p><button class="play" type="button" data-voice="Saulo «Sali» Sánchez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Héctor Viveros</h3><p class="meta">Por confirmar</p><p>Voz de Va pregonando y Tiempos de ayer.</p><button class="play" type="button" data-voice="Héctor Viveros">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1981 (grabación)</span></div><h3>Omer «Tuto» Jiménez</h3><p class="meta">Por confirmar</p><p>Voz de Homenaje de corazón, Digo yo y Consejo de madre.</p><button class="play" type="button" data-voice="Omer «Tuto» Jiménez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1981 (grabación)</span></div><h3>Floriza «Cocó» Lozano</h3><p class="meta">Por confirmar</p><p>Voz de Mi mamá me ha dicho y Nicolasa Santos.</p><button class="play" type="button" data-voice="Floriza «Cocó» Lozano">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Jorge Bassan</h3><p class="meta">Por confirmar</p><p>Voz de Rosa meneo.</p><button class="play" type="button" data-voice="Jorge Bassan">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2009 y 2015 (grabaciones)</span></div><h3>Elvis Magno</h3><p class="meta">Por confirmar</p><p>Voz de Un día después y Niche como yo, según el archivo.</p><button class="play" type="button" data-voice="Elvis Magno">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2020 (grabación)</span></div><h3>Alejandro Iñigo</h3><p class="meta">Por confirmar</p><p>Voz acreditada en Cosas bonitas en el archivo.</p><button class="play" type="button" data-voice="Alejandro Iñigo">Ver canciones</button></article></div><p class="note">Fuentes: <a href="https://www.senalcolombia.tv/cultura/cantantes-grupo-niche" target="_blank" rel="noopener">Señal Colombia</a>, <a href="https://es.wikipedia.org/wiki/Al_pasito" target="_blank" rel="noopener">Al pasito</a> y <a href="https://es.wikipedia.org/wiki/Querer_es_poder" target="_blank" rel="noopener">Querer es poder</a>. Selección no exhaustiva.</p></div></section>
   <section class="sec glow-r" id="gira" aria-labelledby="h-gira">
     <div class="container">
       <div class="sec-head reveal">
@@ -725,6 +749,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     <p class="p-story" id="pStory"></p>
   </div>
   <div class="links" id="pLinks"></div>
+  <div id="pPreview" hidden style="grid-column:1/-1"></div>
   <button class="icon-btn" type="button" id="pClose" aria-label="Cerrar ficha del tema"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </aside>
 
@@ -836,6 +861,12 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     { t: 'Cosas bonitas', y: 2020, album: '40', voz: 'Alejandro Iñigo', autor: 'Por confirmar', story: 'Incluida en 40, el disco ganador del Grammy al mejor álbum latino tropical. Wikipedia acredita una versión anterior con Yuri Toro.' }
   ];
 
+  const extraSongs = [{"t":"Rosa meneo","y":1979,"album":"Al Pasito","voz":"Jorge Bassan","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Primer mensaje","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez / Jairo Varela","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Va pregonando","y":1979,"album":"Al Pasito","voz":"Héctor Viveros","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Pinta pa' que","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"A ti, Barranquilla","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Tiempos de ayer","y":1979,"album":"Al Pasito","voz":"Héctor Viveros","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Homenaje de corazón","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Mi mamá me ha dicho","y":1981,"album":"Querer es Poder","voz":"Floriza «Cocó» Lozano","autor":"Folclore chocoano","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Digo yo","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Enamorado de ti","y":1981,"album":"Querer es Poder","voz":"Álvaro del Castillo","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Consejo de madre","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Nicolasa Santos","y":1981,"album":"Querer es Poder","voz":"Floriza «Cocó» Lozano","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Corazón sin corazón","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Tapando el hueco","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Jairo Varela","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"María Concepción","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Las mujeres están de moda","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"El amor vendrá","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Brilla el sol","y":1988,"album":"Tapando el Hueco","voz":"Jairo Varela","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Sin sentimiento","y":1990,"album":"Cielo de Tambores","voz":"Javier Vásquez","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Cali ají","y":1990,"album":"Cielo de Tambores","voz":"Javier Vásquez","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Debiera olvidarla","y":1990,"album":"Cielo de Tambores","voz":"Por confirmar","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Se pareció tanto a ti","y":1990,"album":"Cielo de Tambores","voz":"Por confirmar","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"}];
+  const credits = {"Al pasito":["Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","https://es.wikipedia.org/wiki/Al_pasito"],"Buenaventura y Caney":["Jairo Varela","https://es.wikipedia.org/wiki/Querer_es_poder"],"Ana Milé":["Jairo Varela","https://es.wikipedia.org/wiki/Triunfo_(%C3%A1lbum)"],"Nuestro sueño":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Cómo podré disimular":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Una aventura":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"],"Cielo de tambores":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"]};
+  const appleTracks = {"Cali pachanguero":"1712805812","Buenaventura y Caney":"1712807138","Ana Milé":"1712808062","Una aventura":"1862271669","Cielo de tambores":"321435763","Busca por dentro":"1676310953"};
+  const officialVideos = {"Cali pachanguero":"7KxkMLAZlzw","Ana Milé":"ak8VLf7KnOM","Sin sentimiento":"V0QmB-H8zCQ","Debiera olvidarla":"qg9XZrizRQE"};
+  SONGS.push(...extraSongs);
+  SONGS.forEach(s => {if(credits[s.t]) { [s.autor,s.src] = credits[s.t]; } s.apple=appleTracks[s.t]; s.youtube=officialVideos[s.t];});
   const GIGS = [
     { date: '2026-02-21', city: 'Santo Domingo, República Dominicana', venue: 'Teatro La Fiesta', tour: 'Niche Disco Tour', note: 'Arranque de la gira 2026.', src: 'El Caribe' },
     { date: '2026-07-03', city: 'Guatemala', venue: 'Concierto en Guatemala', tour: 'Niche Disco Tour', note: 'Recinto no especificado en la fuente.', src: 'Prensa Libre' },
@@ -1161,13 +1192,15 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
   const songsBox = $('#songs');
   const decade = (y) => Math.floor(y / 10) * 10;
   const decLabel = (y) => (y >= 2000 ? decade(y) + 's' : String(decade(y)).slice(2) + 's');
-  songsBox.innerHTML = SONGS.map((s, i) => `
+  songsBox.innerHTML = SONGS.map((s,i)=>({s,i})).sort((a,b)=>a.s.y-b.s.y || a.s.t.localeCompare(b.s.t,"es")).map(({s,i}) => `
     <article class="song reveal" data-i="${i}" data-voz="${esc(s.voz)}" data-dec="${decade(s.y)}">
       <div class="song-top"><span class="song-year">${s.y}</span><span class="song-dec">${decLabel(s.y)}</span></div>
       <h3>${esc(s.t)}</h3>
       <p class="meta"><span>Disco:</span> ${esc(s.album)}</p>
       <p class="meta"><span>Voz:</span> ${esc(s.voz)}</p>
-      <p class="meta"><span>Autor:</span> ${esc(s.autor)}</p>
+      <p class="meta"><span>Composición:</span> ${esc(s.autor)}</p>
+      <p class="meta"><span>Año de escritura:</span> No documentado</p>
+      ${s.src ? `<a class="note" href="${esc(s.src)}" target="_blank" rel="noopener">Fuente del crédito / ficha</a>` : ""}
       <button class="play" type="button" data-play="${i}"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Escuchar / Historia</button>
     </article>`).join('');
   const songCards = $$('.song', songsBox);
@@ -1176,17 +1209,24 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
   [...new Set(SONGS.map((s) => s.voz))].sort((a, b) => a.localeCompare(b, 'es')).forEach((v) => {
     const o = document.createElement('option'); o.value = v; o.textContent = v; voiceSel.appendChild(o);
   });
+  const songYear = $("#songYear"), songSearch = $("#songSearch"), songOrder = $("#songOrder");
+  [...new Set(SONGS.map(s=>s.y))].sort((a,b)=>a-b).forEach(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;songYear.appendChild(o);});
   let sDec = 'all';
   const applySongs = () => {
-    const v = voiceSel.value;
+    const v = voiceSel.value, term=norm(songSearch.value.trim());
     let shown = 0;
+    [...songCards].sort((a,b)=>{const x=SONGS[Number(a.dataset.i)],y=SONGS[Number(b.dataset.i)];return (songOrder.value==='desc' ? y.y-x.y : x.y-y.y) || x.t.localeCompare(y.t,'es');}).forEach(c=>songsBox.appendChild(c));
     songCards.forEach((c) => {
-      const ok = (v === 'all' || c.dataset.voz === v) && (sDec === 'all' || c.dataset.dec === sDec);
+      const s=SONGS[Number(c.dataset.i)];
+      const ok = (v === 'all' || c.dataset.voz === v) && (sDec === 'all' || c.dataset.dec === sDec) && (songYear.value==='all' || Number(songYear.value)===s.y) && (!term || norm([s.t,s.album,s.voz,s.autor].join(' ')).includes(term));
       c.hidden = !ok; if (ok) shown++;
     });
     $('#songsEmpty').hidden = shown !== 0;
+    $('#songCount').textContent = `${shown} de ${SONGS.length} fichas catalogadas`;
   };
   voiceSel.addEventListener('change', applySongs);
+  songYear.addEventListener('change',applySongs); songSearch.addEventListener('input',applySongs); songOrder.addEventListener('change',applySongs); applySongs();
+  document.querySelectorAll('[data-voice]').forEach(b=>b.addEventListener('click',()=>{voiceSel.value='all';songYear.value='all';sDec='all';$('[data-sdec]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.sdec==='all')));songSearch.value=b.dataset.voice;applySongs();document.getElementById('canciones').scrollIntoView();}));
   $$('[data-sdec]').forEach((b) => b.addEventListener('click', () => { sDec = b.dataset.sdec; $$('[data-sdec]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); applySongs(); }));
 
   const player = $('#player');
@@ -1195,15 +1235,20 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
   const openPlayer = (i) => {
     const s = SONGS[i];
     $('#pTitle').textContent = s.t;
-    $('#pMeta').textContent = `${s.y} · ${s.album} · Voz: ${s.voz}`;
+    $('#pMeta').textContent = `${s.y} · ${s.album} · Voz: ${s.voz} · Autor: ${s.autor}`;
     $('#pStory').textContent = s.story;
-    $('#pLinks').innerHTML = pills(s.t);
+    const appleUrl = s.apple ? "https://music.apple.com/us/song/"+s.apple : "https://music.apple.com/us/search?term="+q(s.t);
+    $('#pLinks').innerHTML = '<a class="link-pill" target="_blank" rel="noopener" href="'+appleUrl+'">Letra y créditos (Apple Music)</a>'+pills(s.t)+(s.youtube ? '<a class="link-pill" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+s.youtube+'">Grabación autorizada</a>' : '');
+    const preview=$('#pPreview'); preview.replaceChildren(); preview.hidden=false;
+    if(s.youtube || s.apple){const b=document.createElement('button');b.type='button';b.className='link-pill';b.textContent=s.youtube?'Reproducir video autorizado':'Escuchar muestra en Apple Music';b.addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title='Reproductor de '+s.t;frame.height=s.youtube?'220':'160';frame.allow='autoplay; encrypted-media; fullscreen';frame.allowFullscreen=true;frame.src=s.youtube?'https://www.youtube-nocookie.com/embed/'+s.youtube:'https://embed.music.apple.com/us/song/'+s.apple;preview.replaceChildren(frame);});preview.append(b);}
+    const note=document.createElement('p');note.className='note';note.textContent=s.youtube||s.apple?'Reproductor externo; versión y disponibilidad dependen de la plataforma.':'Muestra integrada pendiente de verificar; utiliza los enlaces de escucha.';preview.append(note);
     player.hidden = false;
     document.body.classList.add('has-player');
     songCards.forEach((c) => c.classList.toggle('playing', Number(c.dataset.i) === i));
   };
   const closePlayer = () => {
     player.hidden = true;
+    $('#pPreview').replaceChildren(); $('#pPreview').hidden=true;
     document.body.classList.remove('has-player');
     songCards.forEach((c) => c.classList.remove('playing'));
   };
