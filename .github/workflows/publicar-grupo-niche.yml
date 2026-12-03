@@ -3,6 +3,8 @@ name: Publicar Grupo Niche
 # Página estática de la carpeta grupo-niche/. Se publica en gh-pages/grupo-niche/ sin tocar el resto de la rama
 # (mismo patrón que Inglés con input en publicar-ingles-input.yml). Solo se publica desde main.
 on:
+  schedule:
+    - cron: '53 */2 * * *'
   push:
     branches: [main]
     paths:
@@ -31,7 +33,18 @@ jobs:
           ref: gh-pages
           path: sitio
       - name: Comprobar que existe la página
-        run: test -s fuente/grupo-niche/index.html
+        run: |
+          test -s fuente/grupo-niche/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path('fuente/grupo-niche/index.html')
+          text=p.read_text()
+          scripts=re.findall(r'<script>(.*?)</script>',text,re.S)
+          assert scripts, 'No hay scripts'
+          Path('/tmp/niche-check.js').write_text('\n'.join(scripts))
+          PY
+          node --check /tmp/niche-check.js
       - name: Copiar la página a gh-pages/grupo-niche/
         run: |
           rm -rf sitio/grupo-niche
