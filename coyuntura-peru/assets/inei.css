@@ -1,0 +1,80 @@
+/* PERÚ INFORMADO · Vista "Datos del Perú" basada en el INEI.
+   Usa los tokens de editorial.css (modo claro y oscuro). Acento: esmeralda de fuente oficial. */
+.ine{--ine:var(--green-t,#047857);--ine-s:var(--ok-bg,#ECFDF5);--ine-b:var(--ok-bd,#A7F3D0)}
+.ine-head{padding:8px 0 18px;border-bottom:1px solid var(--border);margin-bottom:20px}
+.ine-eye{margin:0 0 6px;font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ine)}
+.ine-head h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1.05;color:var(--head)}
+.ine-lead{max-width:62ch;margin:10px 0 14px;color:var(--tx2);font-size:16px;line-height:1.55}
+.ine-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;font-size:13px}
+.ine-meta div{display:flex;gap:6px;align-items:baseline}
+.ine-meta dt{color:var(--tx3)}
+.ine-meta dd{margin:0;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}
+.ine-meta a{color:var(--ine)}
+.ine-aviso{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:var(--warn-bg);border:1px solid var(--warn-bd);font-size:14px;color:var(--tx)}
+
+/* Destacados */
+.ine-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 22px}
+@media (max-width:980px){.ine-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ine-kpi{display:flex;flex-direction:column;gap:6px;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--border);border-top:3px solid var(--ine);box-shadow:var(--shadow);color:var(--tx);text-decoration:none;transition:transform .2s var(--ease),border-color .2s}
+.ine-kpi:hover{transform:translateY(-2px);border-color:var(--ine-b)}
+.ine-k{font-size:13px;font-weight:600;color:var(--tx2);line-height:1.3}
+.ine-kpi .ine-v{font-size:30px}
+.ine-p{margin-top:auto;font-size:12px;color:var(--tx3)}
+
+/* Cifras */
+.ine-cifra{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+.ine-v{font:800 26px/1.1 var(--serif);color:var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ine-un{font-size:13px;color:var(--tx3)}
+.ine-comp{margin:0;font-size:13px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.ine-comp span{font-size:10px;color:var(--tx3)}
+
+/* Tarjetas por tema */
+.ine-sec{margin:0 0 26px}
+.ine-sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 12px}
+.ine-sec-h h2{margin:0;font-size:20px;color:var(--head)}
+.ine-sec-h p{margin:0;font-size:13px;color:var(--tx3)}
+.ine-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.ine-card{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow)}
+.ine-card header{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.ine-tema{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ine)}
+.ine-nuevo{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--ine-s);border:1px solid var(--ine-b);color:var(--ine)}
+.ine-card h3{margin:0;font-size:15px;line-height:1.35;color:var(--tx)}
+.ine-n{margin:0;font-size:13px;line-height:1.45;color:var(--tx2)}
+.ine-card details{font-size:13px;color:var(--tx2)}
+.ine-card details summary{cursor:pointer;color:var(--tx3)}
+.ine-card details p{margin:6px 0 0}
+.ine-card footer{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--tx3)}
+.ine-card footer b{color:var(--tx2);font-weight:600}
+.ine-card footer a{margin-left:auto;color:var(--ine);font-weight:600}
+
+/* Regiones y publicaciones */
+.ine-dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.ine-reg,.ine-pub{padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow)}
+.ine-bars{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.ine-bars li{display:grid;grid-template-columns:108px 1fr 58px;align-items:center;gap:8px;font-size:13px}
+.ine-dep{color:var(--tx2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ine-track{position:relative;height:12px;border-radius:3px;background:var(--card2)}
+.ine-track i{position:absolute;top:0;bottom:0;left:0;width:var(--w);border-radius:3px;background:var(--ine)}
+.ine-bars li.neg .ine-track i{background:var(--red-t)}
+.ine-val{text-align:right;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}
+.ine-pie{margin:12px 0 0;font-size:12px;color:var(--tx3)}
+.ine-pie a,.ine-mas{color:var(--ine);font-weight:600}
+.ine-pub ol{list-style:none;margin:0;padding:0}
+.ine-pub li{display:grid;grid-template-columns:112px 1fr;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--border);font-size:14px;line-height:1.4}
+.ine-pub li:last-child{border-bottom:0}
+.ine-pub time{font-size:12px;color:var(--tx3);font-variant-numeric:tabular-nums;padding-top:2px}
+.ine-pub li a{color:var(--tx);text-decoration:none}
+.ine-pub li a:hover{color:var(--ine);text-decoration:underline}
+.ine-pend{grid-column:2;justify-self:start;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--warn-bg);border:1px solid var(--warn-bd);color:var(--gold-t)}
+.ine-mas{display:inline-block;margin-top:12px;font-size:13px}
+
+@media (max-width:860px){.ine-dos{grid-template-columns:1fr}}
+@media (max-width:520px){
+  .ine-kpis{grid-template-columns:1fr 1fr;gap:8px}
+  .ine-kpi{padding:12px}
+  .ine-kpi .ine-v{font-size:22px}
+  .ine-kpi .ine-comp{display:none}
+  .ine-bars li{grid-template-columns:92px 1fr 52px}
+  .ine-pub li{grid-template-columns:1fr}
+  .ine-pend{grid-column:1}
+}

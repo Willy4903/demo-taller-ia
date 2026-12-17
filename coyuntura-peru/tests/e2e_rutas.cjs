@@ -178,46 +178,33 @@ function ok(cond, msg) { comprobaciones++; if (!cond) { fallos.push(msg); consol
     ok(/pasando/.test(tit[0]) && /datos/.test(tit[1]) && /Niño/.test(tit[2]), `[${w}] portada: títulos de las tres preguntas (${tit.join(" / ")})`);
     ok(await p.locator(".q1 .q-go").getAttribute("href") === "#/noticias", `[${w}] la tarjeta Noticias no enlaza correctamente`);
     ok(await p.locator(".fresh dt").count() === 4, `[${w}] portada: cuatro fechas diferenciadas`);
-    // datos
+    // datos (INEI)
     await p.goto(base + "#/datos"); await p.waitForTimeout(300);
-    const nd = await p.locator(".dc").count(); ok(nd >= 17, `[${w}] datos: pocas tarjetas (${nd})`);
-    const sinCorte = await p.locator(".dc:not(:has(.dc-m b))").count(); ok(sinCorte === 0, `[${w}] datos: ${sinCorte} tarjetas sin fecha de corte`);
-    const sinUn = await p.locator(".dc .un:empty").count(); ok(sinUn === 0, `[${w}] datos: ${sinUn} cifras sin unidad`);
-    ok(await p.locator(".dc .pe-data-explain").count() === nd, `[${w}] datos: faltan interpretaciones desplegables`);
-    await p.locator(".dc .pe-data-explain").first().locator("summary").click();
-    ok(await p.locator(".dc .pe-data-explain[open]").count() === 1, `[${w}] datos: no abre explicación local`);
-
-    const temasDatos = ["IA", "Tecnología", "Deportes", "Economía", "Salud", "Ambiente", "Cultura", "Educación", "Otros"];
+    const INEI = JSON.parse(fs.readFileSync(path.join(RAIZ, "data", "inei.json"), "utf-8"));
+    const nd = await p.locator("#d-grid .ine-card").count();
+    ok(nd === INEI.indicadores.length && nd >= 15, `[${w}] datos: ${nd} tarjetas del INEI`);
+    ok(await p.locator("#d-grid .ine-card:not(:has(footer a[href^='https://www.gob.pe/institucion/inei/']))").count() === 0, `[${w}] datos: toda tarjeta enlaza a una nota del INEI`);
+    const fechasPub = await p.locator("#d-grid .ine-card footer").allInnerTexts();
+    ok(fechasPub.every(t => /Periodo: .+/.test(t) && /Publicado: \d{2}\/\d{2}\/\d{4}/.test(t)), `[${w}] datos: cada tarjeta indica periodo y fecha de publicación dd/mm/aaaa`);
+    ok(await p.locator("#d-grid .ine-un:empty").count() === 0, `[${w}] datos: cifras sin unidad`);
+    ok(await p.locator(".ine-kpi").count() === INEI.indicadores.filter(x => x.dest).length, `[${w}] datos: destacados`);
+    ok(/\d{2}\/\d{2}\/\d{4}/.test(await p.locator(".ine-meta").innerText()), `[${w}] datos: fecha de revisión visible`);
+    const temasDatos = INEI.temas.map(t => t.nombre);
     const filtrosDatos = p.locator("#d-chips");
-    const etiquetasDatos = await filtrosDatos.getByRole("button").allInnerTexts();
-    ok(etiquetasDatos.join("|") === ["Todo", ...temasDatos].join("|"), `[${w}] datos: nueve filtros en orden`);
-    ok(await p.locator("#d-grid h2").allInnerTexts().then(x => x.join("|") === temasDatos.join("|")),
-       `[${w}] datos: nueve grupos en la vista general`);
+    ok((await filtrosDatos.getByRole("button").allInnerTexts()).join("|") === ["Todos los temas", ...temasDatos].join("|"), `[${w}] datos: filtros por tema en orden`);
     let totalFiltrado = 0;
     for (const tema of temasDatos) {
       const filtro = filtrosDatos.getByRole("button", { name: tema, exact: true });
       await filtro.click();
-      const fichas = p.locator("#d-grid .dc");
-      const cantidad = await fichas.count();
+      const cantidad = await p.locator("#d-grid .ine-card").count();
       totalFiltrado += cantidad;
-      ok(await filtro.getAttribute("aria-pressed") === "true" &&
-         await p.locator("#d-grid h2").allInnerTexts().then(x => x.length === 1 && x[0] === tema),
-         `[${w}] datos: filtro ${tema} activo`);
-      ok(cantidad > 0 && cantidad === await fichas.locator('.dc-m a[href^="https://"]').count(),
-         `[${w}] datos: indicadores con fuente en ${tema}`);
-      if (tema === "IA") {
-        ok(await fichas.getByRole("heading", { name: "IA integrada en recursos humanos" }).isVisible() &&
-           await fichas.getByRole("heading", { name: "Hogares con conexión a internet" }).count() === 0,
-           `[${w}] datos: IA separada de Tecnología`);
-        const bancoMundial = fichas.filter({ has: p.getByRole("link", { name: /Banco Mundial y OIT/ }) });
-        ok(await bancoMundial.locator(".cifra").allInnerTexts().then(x => x.join("|") === "26–38 %|8–14 %|2–5 %"),
-           `[${w}] datos: estimaciones regionales de IA del Banco Mundial y la OIT`);
-        ok(await bancoMundial.locator('.dc-m a[href="https://doi.org/10.1596/1813-9450-10863"]').count() === 3,
-           `[${w}] datos: las estimaciones enlazan al estudio regional`);
-      }
+      ok(await filtro.getAttribute("aria-pressed") === "true" && cantidad > 0 &&
+         await p.locator("#d-grid h2").allInnerTexts().then(x => x.length === 1 && x[0] === tema), `[${w}] datos: filtro ${tema} activo`);
     }
     ok(totalFiltrado === nd, `[${w}] datos: cada indicador pertenece a un solo tema`);
-    await filtrosDatos.getByRole("button", { name: "Todo", exact: true }).click();
+    ok(await p.locator(".ine-bars li").count() === INEI.regiones.datos.length, `[${w}] datos: barras por departamento`);
+    if ((INEI.publicaciones || []).length) ok(await p.locator(".ine-pub li").count() > 0, `[${w}] datos: publicaciones recientes del INEI`);
+    await filtrosDatos.getByRole("button", { name: "Todos los temas", exact: true }).click();
 
     // El Niño
     await p.goto(base + "#/s/nino"); await p.waitForTimeout(300);

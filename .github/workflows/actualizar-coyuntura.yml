@@ -47,6 +47,11 @@ jobs:
       - name: Leer feeds y regenerar datos
         run: python coyuntura-peru/scripts/actualizar_noticias.py
 
+      # Lista de notas de prensa recientes del INEI (gob.pe) para #/datos.
+      # Si gob.pe no responde, conserva la lista anterior y no falla.
+      - name: Publicaciones recientes del INEI
+        run: python coyuntura-peru/scripts/actualizar_inei.py
+
       - name: Validar contenido
         run: python coyuntura-peru/scripts/validar_contenido.py
 
