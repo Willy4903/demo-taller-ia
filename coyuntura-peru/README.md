@@ -31,6 +31,15 @@ El sitio se sirve desde la rama `gh-pages` (Settings → Pages → Deploy from a
 
 El flujo `Actualizar PERÚ INFORMADO` corre cada 2 horas (minuto 17 de las horas pares, hora de Lima; GitHub puede retrasarlo), hace commit de los datos en `main` e invoca `CI y despliegue` para republicar. Para agregar o quitar medios, edita `FEEDS`. También puede lanzarse a mano desde la pestaña *Actions*.
 
+## Datos del Perú según el INEI (sección #/datos)
+
+La vista `#/datos` se basa en las notas de prensa más recientes del INEI en gob.pe:
+
+- `data/inei.json` guarda los indicadores curados. Cada uno lleva su valor, unidad, periodo que mide, fecha de publicación del INEI (`publicado`), comparación con el periodo anterior y el enlace a la nota exacta en gob.pe. `revisado` es el día de la última revisión manual.
+- `scripts/actualizar_inei.py` (biblioteca estándar) lee las dos primeras páginas de notas del INEI en gob.pe, guarda las 24 más recientes con fecha y hora, y regenera `data/inei.json` y `data/inei.js`. Marca en `sin_revisar` las notas publicadas después de `revisado` que aún no alimentan ningún indicador; la web las señala con «Aún no está en los indicadores». Si gob.pe no responde, conserva la lista anterior.
+- Para actualizar una cifra: edita el indicador en `data/inei.json` (valor, periodo, `publicado`, `u`), cambia `revisado` y ejecuta `python coyuntura-peru/scripts/actualizar_inei.py`.
+- La vista muestra destacados, tarjetas por tema con filtros, producción por departamento, las publicaciones recientes y, como complemento, el tipo de cambio del BCRP y series del Banco Mundial.
+
 ## Prensa del día (sección de #/datos)
 
 Cada día lee los PDF de diarios que se comparten en un grupo de Telegram y muestra en `#/datos`: síntesis (opcional), temas, tendencia de 7 días, palabras más repetidas (con ▲ en alza), regiones mencionadas, personas e instituciones, cifras citadas, agenda por diario y titulares con su página.

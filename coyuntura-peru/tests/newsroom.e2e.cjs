@@ -264,7 +264,7 @@ async function runViewport(browser, base, width, height) {
     await page.locator("#n-source").selectOption({ label: "Agencia Horizonte" });
     await page.locator("#n-sort").selectOption("antiguas");
     await page.evaluate(() => { location.hash = "#/datos"; });
-    await page.locator(".dc").first().waitFor();
+    await page.locator("#d-grid .ine-card").first().waitFor();
     await page.evaluate(() => { location.hash = "#/noticias"; });
     await page.locator("#n-source option").nth(1).waitFor({ state: "attached" });
     equal(await page.locator("#n-source").inputValue(), "Agencia Horizonte", `[${width}] conserva fuente al volver`);

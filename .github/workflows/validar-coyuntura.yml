@@ -43,6 +43,7 @@ jobs:
           node --check coyuntura-peru/sw.js
           node --check coyuntura-peru/data/editorial.js
           node --check coyuntura-peru/data/talleres.js
+          node --check coyuntura-peru/data/inei.js
           node --check coyuntura-peru/tests/e2e_rutas.cjs
 
       - name: Probar identidad visual y lectura ciudadana

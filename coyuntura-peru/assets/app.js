@@ -565,7 +565,7 @@
     var tc = bloqueTc(), tasa = dato("tasa"), infl = dato("inflobs"), deng = dato("dengue"), e = ultimoEnfen();
     var filas = [
       { inst: "BCRP", u: "https://www.bcrp.gob.pe", items: [tc ? { k: "Tipo de cambio", v: tc.v, c: tc.corte.split(" · ")[0], ref: /Referencial/.test(tc.fp), fecha: ((((NOT.indicadores || {}).tipo_cambio || {}).serie || []).slice(-1)[0] || {}).f } : null, tasa ? { k: "Tasa de referencia", v: tasa.v, c: tasa.corte } : null] },
-      { inst: "INEI", u: "https://www.inei.gob.pe", items: [infl ? { k: "Inflación anual, Lima", v: infl.v, c: infl.corte } : null] },
+      { inst: "INEI", u: "https://www.inei.gob.pe", items: [infl ? { k: "Inflación de 12 meses, Lima", v: infl.v, c: infl.corte, fecha: infl.fecha } : null] },
       { inst: "ENFEN", u: e.url || "https://www.gob.pe/enfen", items: [e.numero ? { k: "Estado del sistema de alerta", v: e.alerta || "Consultar boletín", c: e.txt, warn: true, fecha: e.fecha } : null] },
       { inst: "CDC-Minsa", u: "https://www.dge.gob.pe/portalnuevo/", items: [deng ? { k: "Dengue · fallecidos 2026", v: deng.v, c: deng.corte, warn: true, fecha: deng.fecha } : null] }
     ];
@@ -917,7 +917,89 @@
     });
     return bloques;
   }
+  /* ───── Datos del Perú según el INEI (data/inei.js) ───── */
+  function fDMA(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); return m ? m[3] + "/" + m[2] + "/" + m[1] : ""; }
+  function fDMAH(iso) {
+    try { var p = new Intl.DateTimeFormat("es-PE", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", hour12: false, timeZone: TZ }).formatToParts(new Date(iso)), o = {};
+      p.forEach(function (x) { o[x.type] = x.value; }); return o.day + "/" + o.month + "/" + o.year + " " + o.hour + ":" + o.minute; } catch (e) { return iso; }
+  }
+  function diasDesde(iso) { return (Date.now() - Date.parse(iso)) / 864e5; }
+  function cifraInei(x) {
+    var pct = /^%/.test(x.un), un = pct ? x.un.replace(/^%\s*/, "") : x.un;
+    return '<span class="ine-v">' + esc(pct ? x.v + " %" : x.v) + "</span>" + (un ? ' <span class="ine-un">' + esc(un) + "</span>" : "");
+  }
+  function compInei(x) {
+    if (!x.comp) return "";
+    var fl = x.tend === "sube" ? "▲" : x.tend === "baja" ? "▼" : "";
+    return '<p class="ine-comp">' + (fl ? '<span aria-hidden="true">' + fl + "</span> " : "") + esc(x.comp) + "</p>";
+  }
+  function tarjetaInei(x, temas) {
+    var nuevo = diasDesde(x.publicado + "T12:00:00-05:00") <= 7;
+    return '<article class="ine-card"><header><span class="ine-tema">' + esc(temas[x.tema] || "") + "</span>" + (nuevo ? '<span class="ine-nuevo">Nuevo</span>' : "") + "</header>" +
+      "<h3>" + esc(x.k) + '</h3><p class="ine-cifra">' + cifraInei(x) + "</p>" + compInei(x) + (x.n ? '<p class="ine-n">' + esc(x.n) + "</p>" : "") +
+      (x.c ? '<details class="pe-data-explain"><summary>Qué mide</summary><p>' + esc(x.c) + "</p></details>" : "") +
+      '<footer><span>Periodo: <b>' + esc(x.periodo) + '</b></span><span>Publicado: <b>' + esc(fDMA(x.publicado)) + '</b></span><a href="' + safeUrl(x.u) + '" target="_blank" rel="noopener noreferrer">Nota del INEI ↗</a></footer></article>';
+  }
+  function regionesInei(R) {
+    var max = Math.max.apply(null, R.datos.map(function (d) { return Math.abs(d[1]); }));
+    return '<section class="ine-sec ine-reg" aria-labelledby="ine-reg-h"><div class="ine-sec-h"><h2 id="ine-reg-h">' + esc(R.titulo) + "</h2><p>" + esc(R.periodo) + " · variación anual · publicado el " + esc(fDMA(R.publicado)) + "</p></div>" +
+      '<ul class="ine-bars">' + R.datos.map(function (d) {
+        var w = Math.round(Math.abs(d[1]) / max * 100), neg = d[1] < 0;
+        return '<li class="' + (neg ? "neg" : "pos") + '"><span class="ine-dep">' + esc(d[0]) + '</span><span class="ine-track"><i style="--w:' + w + '%"></i></span><span class="ine-val">' + (d[1] > 0 ? "+" : d[1] < 0 ? "−" : "") + esc(num(Math.abs(d[1]), 1)) + " %</span></li>";
+      }).join("") + '</ul><p class="ine-pie">' + esc(R.nota) + ' <a href="' + safeUrl(R.u) + '" target="_blank" rel="noopener noreferrer">Nota del INEI ↗</a></p></section>';
+  }
+  function publicacionesInei(I) {
+    var P = I.publicaciones || [];
+    if (!P.length) return "";
+    return '<section class="ine-sec ine-pub" aria-labelledby="ine-pub-h"><div class="ine-sec-h"><h2 id="ine-pub-h">Publicaciones recientes del INEI</h2><p>' +
+      (I.publicaciones_actualizado ? "Lista consultada en gob.pe el " + esc(fDMAH(I.publicaciones_actualizado)) + " (hora de Lima)." : "") + "</p></div><ol>" +
+      P.slice(0, 12).map(function (x) {
+        return '<li><time datetime="' + esc(x.fecha) + '">' + esc(fDMAH(x.fecha)) + '</time><a href="' + safeUrl(x.u) + '" target="_blank" rel="noopener noreferrer">' + esc(x.titulo) + "</a>" +
+          ((I.sin_revisar || []).indexOf(x.id) >= 0 ? '<span class="ine-pend">Aún no está en los indicadores</span>' : "") + "</li>";
+      }).join("") + '</ol><a class="ine-mas" href="' + safeUrl(I.fuente_u) + '" target="_blank" rel="noopener noreferrer">Todas las notas de prensa del INEI ↗</a></section>';
+  }
+  function pintarInei() {
+    var I = window.INEI, g = $("#d-grid"); if (!g || !I) return;
+    var temas = {}; I.temas.forEach(function (t) { temas[t.id] = t.nombre; });
+    $$("#d-chips [data-df]").forEach(function (b) { var a = b.getAttribute("data-df") === dFil; b.classList.toggle("on", a); b.setAttribute("aria-pressed", String(a)); });
+    var total = 0;
+    g.innerHTML = I.temas.filter(function (t) { return dFil === "todos" || t.id === dFil; }).map(function (t) {
+      var xs = I.indicadores.filter(function (x) { return x.tema === t.id; });
+      if (!xs.length) return ""; total += xs.length;
+      return '<section class="ine-sec" aria-labelledby="ine-' + t.id + '"><div class="ine-sec-h"><h2 id="ine-' + t.id + '">' + esc(t.nombre) + '</h2></div><div class="ine-grid">' + xs.map(function (x) { return tarjetaInei(x, temas); }).join("") + "</div></section>";
+    }).join("");
+    $("#d-estado").textContent = total + (total === 1 ? " indicador del INEI" : " indicadores del INEI");
+  }
+  function vistaInei() {
+    var I = window.INEI, D = ED.datos || { enlaces: [] };
+    var ultima = I.indicadores.map(function (x) { return x.publicado; }).sort().slice(-1)[0];
+    var dest = I.indicadores.filter(function (x) { return x.dest; });
+    var pend = (I.sin_revisar || []).length;
+    if (!/^(todos|economia|precios|empleo|vida|educacion|poblacion)$/.test(dFil)) dFil = "todos";
+    var h = '<div class="fade ine"><header class="ine-head"><p class="ine-eye">Fuente oficial · INEI</p><h1>Datos del Perú</h1>' +
+      '<p class="ine-lead">Las cifras más recientes del Instituto Nacional de Estadística e Informática. Cada una indica el periodo que mide y el día en que el INEI la publicó.</p>' +
+      '<dl class="ine-meta"><div><dt>Última nota usada</dt><dd>' + esc(fDMA(ultima)) + '</dd></div><div><dt>Indicadores revisados</dt><dd>' + esc(fDMA(I.revisado)) + "</dd></div>" +
+      (I.publicaciones_actualizado ? '<div><dt>Publicaciones consultadas</dt><dd>' + esc(fDMAH(I.publicaciones_actualizado)) + "</dd></div>" : "") +
+      '<div><dt>Fuente</dt><dd><a href="https://www.gob.pe/inei" target="_blank" rel="noopener noreferrer">gob.pe/inei ↗</a></dd></div></dl>' +
+      (pend ? '<p class="ine-aviso" role="note">El INEI publicó ' + pend + (pend === 1 ? " nota" : " notas") + ' después de la última revisión de indicadores. Están marcadas en «Publicaciones recientes del INEI».</p>' : "") + "</header>";
+    h += '<section class="ine-kpis" aria-label="Indicadores destacados">' + dest.map(function (x) {
+      return '<a class="ine-kpi" href="' + safeUrl(x.u) + '" target="_blank" rel="noopener noreferrer"><span class="ine-k">' + esc(x.k) + '</span><span class="ine-cifra">' + cifraInei(x) + "</span>" + compInei(x) + '<span class="ine-p">' + esc(x.periodo) + " · publicado " + esc(fDMA(x.publicado)) + "</span></a>";
+    }).join("") + "</section>";
+    h += '<div class="chips" id="d-chips" role="group" aria-label="Filtrar indicadores por tema">' + [{ id: "todos", nombre: "Todos los temas" }].concat(I.temas).map(function (t) {
+      return '<button type="button" class="chip" data-df="' + t.id + '" aria-pressed="false">' + esc(t.nombre) + "</button>"; }).join("") +
+      '</div><p class="nota-pie" id="d-estado" role="status"></p><div id="d-grid"></div>';
+    h += '<div class="ine-dos">' + regionesInei(I.regiones) + publicacionesInei(I) + "</div>";
+    var otras = indicadoresDinamicos();
+    if (otras.length) h += '<section class="ine-sec" aria-labelledby="ine-otras"><div class="ine-sec-h"><h2 id="ine-otras">Otras fuentes oficiales</h2><p>Complementan al INEI: tipo de cambio del BCRP y series anuales comparables del Banco Mundial.</p></div><div class="dp-b">' + otras.map(function (d) { return dataCard(d); }).join("") + "</div></section>";
+    h += '<p class="nota-pie"><a class="lk" href="#/s/nino">Consultar el pronóstico y las alertas de El Niño →</a></p>';
+    h += '<div id="pm-root"></div><details class="panel det"><summary>Dónde buscar más datos</summary>' +
+      D.enlaces.map(function (e) { return '<a class="fr" href="' + safeUrl(e.u) + '" target="_blank" rel="noopener noreferrer"><div><b>' + esc(e.n) + "</b><p>" + esc(e.d) + "</p></div><span>↗</span></a>"; }).join("") + "</details></div>";
+    setTimeout(pintarInei, 0);
+    setTimeout(pintarPrensa, 0);
+    return h;
+  }
   function pintarDatos() {
+    if (window.INEI && window.INEI.indicadores) return pintarInei();
     var g = $("#d-grid"); if (!g) return;
     $$("#d-chips [data-df]").forEach(function (boton) {
       var activo = boton.getAttribute("data-df") === dFil;
@@ -938,6 +1020,7 @@
   }
   function pintarPrensa() { var r = $("#pm-root"); if (r && window.PeruMedios) { try { window.PeruMedios.pintar(r, window.MEDIOS); } catch (e) { r.innerHTML = ""; } } }
   function vistaDatos() {
+    if (window.INEI && window.INEI.indicadores) return vistaInei();
     var D = ED.datos; if (!D) return vistaHome();
     var h = '<div class="fade"><div class="shead" style="--c:#38BDF8"><h1>Datos del Perú</h1><p>' + esc(D.intro) + '</p></div>';
     h += '<div class="chips" id="d-chips" role="group" aria-label="Filtrar datos por tema">' +
