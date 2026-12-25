@@ -23,9 +23,11 @@ B0 = B.copy()
 ex = lambda n, w=1: w*target('expression/units/caucasian/'+n)
 dos = lambda n, w=1: ex(n.replace('*', 'left'), w)+ex(n.replace('*', 'right'), w)
 EXPR = dict(boca=ex('mouth-open', .75)+ex('mouth-parling', .3), sonrisa=ex('mouth-corner-puller', .85)+ex('mouth-elevation', .15)+dos('eye-*-slit', .28)+ex('mouth-parling', .25), parpado=dos('eye-*-closure', 1.0), ceno=dos('eyebrows-*-down', .75)+ex('nose-compression', .25)+dos('eye-*-slit', .2), esfuerzo=ex('mouth-retraction', .55)+ex('mouth-parling', .75)+dos('eyebrows-*-down', .45)+dos('eye-*-slit', .45)+ex('nose-compression', .3), grito=ex('mouth-open', 1.0)+ex('mouth-corner-puller', .45)+ex('mouth-elevation', .3)+dos('eyebrows-*-down', .3)+dos('eye-*-slit', .35))
-X0 = REL.copy(); X0[:len(EXPR['parpado'])] -= .17*EXPR['parpado'][:len(X0)]   # parpados un poco mas abiertos que en la base
+X0 = REL.copy(); X0[:len(EXPR['parpado'])] -= .07*EXPR['parpado'][:len(X0)]   # parpados un poco mas abiertos que en la base
 FUE = (m('universal-male-young-maxmuscle-maxweight')-uni)*.42; DEL = (m('universal-male-young-averagemuscle-minweight')-uni)*.8
 baja_ = lambda X: (1-SM(X[:, 1], 6.7, 7.3))[:, None]
+_nk = np.nonzero((np.abs(X0[:, 0]) < 1.35) & (X0[:, 1] > 5.8) & (X0[:, 1] < 7.3))[0]; _th = np.arctan2(X0[_nk, 0], X0[_nk, 2]-ZC); _t = SM(X0[_nk, 1]-linea_cuello(_th), .27, .10)[:, None]   # el cuello entra holgado en la camiseta
+X0[_nk] = X0[_nk]*[1, 1, 1]-(X0[_nk]-np.array([0, 0, ZC]))*[1, 0, 1]*.075*_t
 class Part:
     def __init__(s): s.v = {}; s.P = []; s.UV = []; s.Wt = []; s.weld = []; s.D = []; s.T = []; s.z = []
     def add(s, key, p, uv, w, weld, src, z=0):
@@ -101,8 +103,9 @@ out['pelo'] = {}
 for n, p in HAIR.items():
     P, idx, w, o = mhclo(p, X0); v, vt, f, _ = load_obj(o); pt = Part()
     for q in f: pt.T += tri([pt.add(a, P[a], tuple(vt[u]), np.zeros(1), a, None, 1) for a, u in q])
-    P2 = np.array(pt.P); bi, bw = liga(P2); prof = cKDTree(X0[hh]).query(P2)[0]; we = {}; raiz = np.clip(prof/np.percentile(prof, 92), 0, 1); print('  ', n, len(P2), len(pt.T)); uvh = np.array(pt.UV); uvh = uvh-np.floor(uvh.min(0)) if uvh.min() < 0 or uvh.max() > 1 else uvh; esc = max(1., uvh.max())
-    out['pelo'][n] = dict(n=len(P2), pos=b64(Q(P2)), uv=b64(np.round(np.clip(uvh/esc, 0, 1)*65535).astype('<u2')), uvE=float(esc), weld=b64(np.array([we.setdefault(a, len(we)) for a in pt.weld], '<u2')), idx=b64(np.array(pt.T).astype('<u2')), raiz=b64(u8(raiz).astype('u1')), bi=bi, bw=bw)
+    P2 = np.array(pt.P); bi, bw = liga(P2); prof = cKDTree(X0[hh]).query(P2)[0]; we = {}; raiz = np.clip(prof/min(np.percentile(prof, 92), .16), 0, 1); print('  ', n, len(P2), len(pt.T)); uvh = np.array(pt.UV); uvh = uvh-np.floor(uvh.min(0)) if uvh.min() < 0 or uvh.max() > 1 else uvh; esc = max(1., uvh.max())
+    _, lo_ = simp(P2, np.array(pt.T), uvh/esc, np.zeros(len(P2), int), {'0': 1}, .26)
+    out['pelo'][n] = dict(n=len(P2), pos=b64(Q(P2)), uv=b64(np.round(np.clip(uvh/esc, 0, 1)*65535).astype('<u2')), uvE=float(esc), weld=b64(np.array([we.setdefault(a, len(we)) for a in pt.weld], '<u2')), idx=b64(np.array(pt.T).astype('<u2')), lod=b64(np.array(lo_).astype('<u2')), raiz=b64(u8(raiz).astype('u1')), bi=bi, bw=bw)
 json.dump(out, open(f'{OUT}/cuerpo.json', 'w'), separators=(',', ':')); print(os.path.getsize(f'{OUT}/cuerpo.json')//1024, 'KB')
 pickle.dump(dict(P=np.array(S.P), Wt=np.array(S.Wt), T=np.array(S.T), z=np.array(S.z), AO=AO), open(f'{W}/piel.pkl', 'wb'))
 if __name__ == '__main__':

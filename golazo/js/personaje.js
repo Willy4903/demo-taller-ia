@@ -43,12 +43,12 @@ export function geomRostro(L) {
   const m = cuerpo.piel, pos = new Float32Array(m.pos), base = m.pos
   const ap = (n, w) => { const q = cuerpo.morphs[n]; if (!q || !w) return; const s = q.s * w; for (let i = 0, j = 0; i < q.i.length; i++, j += 3) { const v = q.i[i] * 3; pos[v] += q.d[j] * s; pos[v + 1] += q.d[j + 1] * s; pos[v + 2] += q.d[j + 2] * s } }
   ap('africano', L.afr || 0); ap('asiatico', L.asi || 0); ap('mayor', (L.edad || 0) * .5); ap('comisuraP', .3); ap('cejaYP', .15)
-  for (const k in L.m || {}) { const w = L.m[k] * 1.55; if (cuerpo.morphs[k]) ap(k, w); else ap(k + (w > 0 ? 'P' : 'N'), Math.abs(w)) }
+  for (const k in L.m || {}) { const w = L.m[k] * 1.55 / (1 + .45 * Math.abs(L.m[k])); if (cuerpo.morphs[k]) ap(k, w); else ap(k + (w > 0 ? 'P' : 'N'), Math.abs(w)) }
   const piel = conLod(geom(m, pos), m), d = cuerpo.detalle, pd = new Float32Array(d.pos); sigue(d, pd, pos, base); const detalle = geom(d, pd); detalle.setIndex(new THREE.BufferAttribute(d.idx, 1)); let pelo = null
   if (L.pelo && cuerpo.pelo[L.pelo]) {
     const h = cuerpo.pelo[L.pelo], p = new Float32Array(h.pos), g = L.peloE ? L.peloE[1] : 1   // grosor: acerca el cabello al craneo
     if (g !== 1) for (let i = 0; i < h.n; i++) { const j = i * 3; let sx = 0, sy = 0, sz = 0; for (let k = 0; k < 3; k++) { const v = h.bi[j + k] * 3, w = h.bw[j + k] / 255; sx += base[v] * w; sy += base[v + 1] * w; sz += base[v + 2] * w } p[j] = sx + (p[j] - sx) * g; p[j + 1] = sy + (p[j + 1] - sy) * g; p[j + 2] = sz + (p[j + 2] - sz) * g }
-    sigue(h, p, pos, base); pelo = geom(h, p); pelo.setIndex(new THREE.BufferAttribute(h.idx, 1)); const J = cuerpo.joints[cuerpo.bones.indexOf('head')]; pelo.translate(-J[0], -J[1], -J[2])   // rigido: se cuelga del hueso
+    sigue(h, p, pos, base); pelo = geom(h, p); const J = cuerpo.joints[cuerpo.bones.indexOf('head')]; pelo.translate(-J[0], -J[1], -J[2]); pelo = conLod(pelo, h)   // rigido: se cuelga del hueso
   }
   return { piel, pelo, detalle }
 }
@@ -68,14 +68,14 @@ export class Figura {
     this.mPiel = mk(g.piel[0], matPiel(L, this.rt.texture, cuerpo.defPiel, { guantes: extra.guantes, manga: extra.guantes && k.c1 })); this.mKit = mk(this.gKit[0], matKit(kitTex, this.dorsal, cuerpo.defKit, { bot: L.bot, bot2: L.bot2, pecho: extra.pecho, ...cx })); this.uP = this.mPiel.material.userData.u; this.uK = this.mKit.material.userData.u
     this.mDet = mk(g.detalle, matDetalle(cuerpo.defDet, this.uP), false)
     const cab = this.huesos[cuerpo.bones.indexOf('head')]; cab.scale.setScalar(1.05)
-    if (g.pelo) { const m = this.pelo = new THREE.Mesh(g.pelo, matPelo(L.pelo, L.pc || '#1d1512', cuerpo.pelo[L.pelo].uvE, /corto|clasico|revuelto/.test(L.pelo) ? Math.min(.95, Math.max(.5, L.fade ?? .5)) : 0)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; cab.add(m) }
+    if (g.pelo) { this.gPelo = g.pelo; const m = this.pelo = new THREE.Mesh(g.pelo[0], matPelo(L.pelo, L.pc || '#1d1512', cuerpo.pelo[L.pelo].uvE, /corto|clasico|revuelto/.test(L.pelo) ? Math.min(.95, Math.max(.5, L.fade ?? .5)) : 0)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; cab.add(m) }
     if (L.vincha) { const v = new THREE.Mesh(new THREE.TorusGeometry(.083, .009, 6, 28), new THREE.MeshStandardMaterial({ color: L.vincha, roughness: .8 })); v.rotation.x = Math.PI / 2 - .2; v.scale.set(.97, 1.24, 1.7); v.position.set(0, .099, .024); cab.add(v) }
   }
   capitan(c) { const q = new THREE.Color(c || '#f4d03f'); this.uK.uCap.value.set(q.r, q.g, q.b, c === null ? 0 : 1) }
   /** Nivel de detalle: 0 primer plano, 1 lejano. cerca: activa boca y pestanas. */
-  lod(n, cerca = n === 0) { if (this._c !== cerca) { this._c = cerca; this.mDet.visible = cerca } if (this._l === n) return; this._l = n; this.mPiel.geometry = this.gPiel[n]; this.mKit.geometry = this.gKit[n] }
+  lod(n, cerca = n === 0) { if (this._c !== cerca) { this._c = cerca; this.mDet.visible = cerca } if (this._l === n) return; this._l = n; this.mPiel.geometry = this.gPiel[n]; this.mKit.geometry = this.gKit[n]; if (this.pelo) { this.pelo.geometry = this.gPelo[n]; this.pelo.castShadow = !n } }
   /** Recompone la textura del rostro (tras perder el contexto grafico). */
   repinta() { this.rt.dispose(); this.rt = componeRostro(this.L); this.mPiel.material.map = this.rt.texture }
-  libera() { this.gPiel.forEach(g => g.dispose()); this.mDet.geometry.dispose(); this.mDet.material.dispose(); this.rt.dispose(); this.dorsal.dispose(); this.mPiel.material.dispose(); this.mKit.material.dispose(); if (this.pelo) { this.pelo.geometry.dispose(); this.pelo.material.dispose() } this.esqueleto.dispose(); this.grupo.removeFromParent() }
+  libera() { this.gPiel.forEach(g => g.dispose()); this.mDet.geometry.dispose(); this.mDet.material.dispose(); this.rt.dispose(); this.dorsal.dispose(); this.mPiel.material.dispose(); this.mKit.material.dispose(); if (this.pelo) { this.gPelo.forEach(g => g.dispose()); this.pelo.material.dispose() } this.esqueleto.dispose(); this.grupo.removeFromParent() }
 }
 void textura; void usaRenderer

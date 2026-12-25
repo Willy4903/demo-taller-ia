@@ -52,7 +52,7 @@ if 'rostro' in QUE:
             c_ = int(r.uniform(120, 255)); px = lambda a, b_: (int((a-x0)*K*2*8), int((h_-(b_-y0)*K)*2*8)); cv2.line(im, px(cx-np.cos(an)*L_*.35, y-np.sin(an)*L_*.35), px(cx+np.cos(an)*L_*.65, y+np.sin(an)*L_*.65), c_, 3 if r.random() < .5 else 2, cv2.LINE_AA, 3)
         yy, xx = np.mgrid[0:h_, 0:w_]; X_ = x0+xx/K; Y_ = y0+(h_-yy)/K; tt = (X_-.155)/largo; cx, cy = eje(np.clip(tt, 0, 1)); so = np.exp(-((Y_-cy)/(gr(np.clip(tt, 0, 1))*.5+.004))**2*1.2)*S(tt, -.02, .1)*S(tt, 1.02, .85); im = cv2.resize(im, (w_, h_), interpolation=cv2.INTER_AREA).astype(np.float32)/255
         v = np.clip(im*1.05+so*.34*min(dens, 1.2), 0, 1); mx = ((ax-x0)*K).astype(np.float32); my = (h_-(Y-y0)*K).astype(np.float32); return np.where(ok & (Z > .8), cv2.remap(cv2.GaussianBlur(v, (0, 0), 1.6), mx, my, cv2.INTER_LINEAR, borderValue=0), 0).astype(np.float32)
-    ch = [ceja(1, .056, .62, .9), ceja(2, .07, .82, 1.0), ceja(3, .088, 1.1, .95, larga=1.1), ceja(4, .066, .8, .55, .42), ceja(5, .08, 1.0, 1.2, .40), ceja(6, .07, .85, 1.1, .41, True)]   # fina, media, poblada, recta, arqueada, con corte
+    ch = [ceja(1, .046, .50, .9), ceja(2, .058, .66, 1.0), ceja(3, .074, .90, .95, larga=1.05), ceja(4, .055, .64, .55, .42), ceja(5, .066, .80, 1.2, .40), ceja(6, .058, .70, 1.1, .41, True)]   # fina, media, poblada, recta, arqueada, con corte
     save(q8(*ch[:3]), 'm_cejas1.webp', quality=90, method=6); save(q8(*ch[3:]), 'm_cejas2.webp', quality=90, method=6)
     # ---------- relieve del rostro: normal desde el detalle de la piel + brillo por zona
     def relieve(lum, k0, k1, fz, mask):

@@ -8,7 +8,7 @@ import { aspecto, apellido } from './aspecto.js'
 import { cam as camSim, LX, LZ } from './partido.js'
 const { min, max, abs, hypot, sin, cos, PI, atan2 } = Math, lim = (v, a, b) => v < a ? a : v > b ? b : v, S = (a, b, t) => { t = lim((t - a) / (b - a), 0, 1); return t * t * (3 - 2 * t) }
 const V3 = THREE.Vector3, T1 = new V3(), T2 = new V3(), KP = 91
-export const CALIDAD = { alta: { dpr: 2.5, sombra: 2048, lod: 26 }, media: { dpr: 2, sombra: 2048, lod: 16 }, baja: { dpr: 1.25, sombra: 1024, lod: 6 } }
+export const CALIDAD = { alta: { dpr: 2.5, sombra: 2048, lod: 15 }, media: { dpr: 2, sombra: 1536, lod: 10 }, baja: { dpr: 1.25, sombra: 1024, lod: 5, kit: 0 } }
 const lum = h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * .3 + (n >> 8 & 255) * .59 + (n & 255) * .11) / 255 }
 const dist = (a, b) => { const p = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255] }, x = p(a), y = p(b); return hypot(x[0] - y[0], x[1] - y[1], x[2] - y[2]) }
 export function elegirKits(A, B) { const a = A.k; let b = B.k; if (dist(a.c1, b.c1) < 130 || (a.d !== 'liso' && b.d !== 'liso' && abs(lum(a.c1) - lum(b.c1)) < .2)) b = B.v; if (dist(a.c1, b.c1) < 110) b = { ...B.v, c1: lum(a.c1) > .5 ? '#1c2333' : '#f3f3f0', c2: '#888888', d: 'liso', sc: lum(a.c1) > .5 ? '#1c2333' : '#f3f3f0', mc: lum(a.c1) > .5 ? '#1c2333' : '#f3f3f0', nc: lum(a.c1) > .5 ? '#ffffff' : '#111111' }; return [a, b] }
@@ -22,9 +22,10 @@ export class Vista {
   constructor(canvas, calidad = 'alta') {
     this.cv = canvas; this.q = CALIDAD[calidad]; const r = this.r = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
     r.toneMapping = THREE.CustomToneMapping; usaRenderer(r, calidad === 'baja' ? 512 : 1024); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.setPixelRatio(min(devicePixelRatio || 1, this.q.dpr))
+    canvas.addEventListener('webglcontextrestored', () => setTimeout(() => { for (const f of this.figs) f.repinta(); this.arb?.f.repinta(); this.est?.reflejos() }, 60))   // iOS puede descartar la memoria grafica en segundo plano
     this.escala = 1; this.camara = new THREE.PerspectiveCamera(30, 2, .3, 900); this.modo = 'tele'; this.pos = new V3(0, 16, 48); this.mira = new V3(); this.fov = 30; this.figs = []; this.est = null; this.escena = new THREE.Scene(); this.tCam = 0; this.sacude = 0
   }
-  calidad(c) { this.q = CALIDAD[c]; this.escala = 1 }
+  calidad(c) { this.q = CALIDAD[c]; this.escala = 1; usaRenderer(this.r, c === 'baja' ? 512 : 1024) }
   tam(w, h) { this.w = w; this.h = h; this.r.setPixelRatio(min(devicePixelRatio || 1, this.q.dpr) * this.escala); this.r.setSize(w, h, false); this.camara.aspect = w / h; this.camara.updateProjectionMatrix() }
   /** Monta estadio, equipos y arbitro. avance(0..1) para la barra de carga. */
   async montar(P, eqs, op, avance = () => { }) {
@@ -36,8 +37,8 @@ export class Vista {
     const ka = { d: 'liso', c1: '#f7e017', c2: '#111111', sc: '#111111', mc: '#111111', nc: '#111111', v: '#111111', es: { f: 1, p: 3, a: '#111', b: '#fff', c: '#fff' } }; if (kits.some(k => dist(k.c1, ka.c1) < 120)) { ka.c1 = '#111111'; ka.v = '#ffffff'; ka.nc = '#ffffff' } const ta = texturaKit(ka, false); this.tk.push(ta)
     const f = new Figura(aspecto(['Árbitro Central', 'DF', 0, 60, 30, 0, 10]), ta, ka, '', '', { altura: 1.02 }); this.arb = { f, x: 6, z: -8, vx: 0, vz: 0, fr: 0, est: est0(), acc: null }; this.escena.add(f.grupo)
     const g = new THREE.SphereGeometry(.115, 24, 16); this.bal = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: this.tb ??= texBalon(), roughness: .38 })); this.bal.castShadow = true; this.escena.add(this.bal)
-    const mk = (c, e = 1) => { const m = new THREE.Mesh(new THREE.ConeGeometry(.2 * e, .3 * e, 4), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .95, depthTest: false, toneMapped: false })); m.rotation.x = PI; m.renderOrder = 9; this.escena.add(m); return m }; this.cur = mk('#ffd23f'); this.cur2 = mk('#ffffff', .62)
-    const an = this.anillo = new THREE.Mesh(new THREE.RingGeometry(.52, .64, 32), new THREE.MeshBasicMaterial({ color: '#ffd23f', transparent: true, opacity: .8, depthWrite: false, toneMapped: false })); an.rotation.x = -PI / 2; an.position.y = .02; this.escena.add(an)
+    const mk = (c, e = 1) => { const m = new THREE.Mesh(new THREE.ConeGeometry(.13 * e, .19 * e, 4), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .95, depthTest: false, toneMapped: false })); m.rotation.x = PI; m.renderOrder = 9; this.escena.add(m); return m }; this.cur = mk('#ffd23f'); this.cur2 = mk('#ffffff', .62)
+    const an = this.anillo = new THREE.Mesh(new THREE.RingGeometry(.50, .56, 40), new THREE.MeshBasicMaterial({ color: '#ffd23f', transparent: true, opacity: .6, depthWrite: false, toneMapped: false })); an.rotation.x = -PI / 2; an.position.y = .055; an.renderOrder = 2; this.escena.add(an)
     const fl = this.flecha = new THREE.Mesh(new THREE.PlaneGeometry(.5, 7), new THREE.MeshBasicMaterial({ color: '#ffd23f', transparent: true, opacity: .75, depthWrite: false, toneMapped: false })); fl.geometry.translate(0, 4.2, 0); fl.rotation.order = 'YXZ'; fl.rotation.x = -PI / 2; fl.visible = false; this.escena.add(fl); const pu = this.punto = new THREE.Mesh(new THREE.RingGeometry(.16, .26, 24), new THREE.MeshBasicMaterial({ color: '#ffd23f', depthTest: false, transparent: true, side: THREE.DoubleSide, toneMapped: false })); pu.rotation.y = PI / 2; pu.visible = false; this.escena.add(pu)
     this.grab = []; this.gt = 0; this.rep = null; this.tCam = 0; this.t = 0; this.corte = true; avance(.95); await pausa(); this.dibuja(0, 1); this.r.compile(this.escena, this.camara); avance(1)
   }
@@ -46,7 +47,7 @@ export class Vista {
   desmonta() { this.camara.clearViewOffset(); this.cer = false; this.conf?.dispose(); this.conf = null; this.vf = []; for (const f of this.figs) f.libera(); this.figs = []; this.arb?.f.libera(); this.arb = null; this.tk?.forEach(t => t.dispose()); this.est?.libera(); this.est = null; this.escena.clear(); this.escena.environment = null; this.rep = null }
 
   // ---------- animacion ----------
-  posa(f, q, dt) { const P = this.P; anima(f, q, dt, P ? this.ctx ??= { get t() { return P.t }, get bal() { return P.b }, animo: q => P.fase.tipo === 'festejo' ? q.eq === P.fase.eq ? 1 : -.8 : 0 } : { mira: this.vm === 'editor' ? null : this.camara.position, t: 0, animo: () => this.vm === 'menu' ? .25 : 0 }) }
+  posa(f, q, dt) { const P = this.P; anima(f, q, dt, P ? this.ctx ??= { get t() { return P.t }, get bal() { return P.b }, animo: q => P.fase.tipo === 'festejo' ? q.eq === P.fase.eq ? 1 : -.8 : 0 } : { mira: this.camara.position, t: 0, animo: () => this.vm === 'menu' ? .25 : 0 }) }
   arbitro(dt) {
     const r = this.arb, b = this.P.b; if (!r) return; const tx = lim(b.x * .82 + (b.x > 0 ? -7 : 7), -40, 40), tz = lim(b.z * .5 + (b.z > 0 ? -9 : 9), -24, 24), dx = tx - r.x, dz = tz - r.z, D = hypot(dx, dz), v = r.acc ? 0 : lim(D * .7 - .8, 0, 6.2); const ax = D ? dx / D * v : 0, az = D ? dz / D * v : 0, k = min(1, dt * 3); r.vx += (ax - r.vx) * k; r.vz += (az - r.vz) * k; r.x += r.vx * dt; r.z += r.vz * dt
     const f = hypot(r.vx, r.vz) > 1 ? atan2(r.vx, r.vz) : atan2(b.x - r.x, b.z - r.z); r.fr += angd2(r.fr, f) * min(1, dt * 7); if (r.acc) { r.acc.t += dt; if (r.acc.t > r.acc.dur) r.acc = null } r.f.est = r.est; this.posa(r.f, r, dt)
@@ -68,7 +69,7 @@ export class Vista {
     else if (F.tipo === 'libre' && F.directo) { const s = P.dir[F.eq], a = atan2(s * LX - b.x, -b.z); pos.set(b.x - sin(a) * 8.5 + cos(a) * .8, 2.8, b.z - cos(a) * 8.5 - sin(a) * .8); mi.set(b.x + sin(a) * 10, 1.4, b.z + cos(a) * 10); fov = 38; sua = 60 }
     else if (F.tipo === 'corner') { const s = Math.sign(b.x), k = Math.sign(b.z); pos.set(b.x + s * 5, 7.5, b.z + k * 9); mi.set(s * 42, 0, k * 8); fov = 42; sua = 60 }
     else {
-      const M = { tele: [11.5, 31, 22.5, .9, .5], cerca: [7.5, 22, 27, .95, .66], amplia: [19, 42, 27, .78, .42], fondo: [11, 0, 40, 1, 1] }[this.modo], ade = b.due ? b.due.vx * .55 : b.vx * .3; const fx = lim(b.x + lim(ade, -5, 5), -47, 47), fz = b.z
+      const M = { tele: [11, 30, 20.5, .9, .5], cerca: [7, 21, 25, .95, .66], amplia: [19, 42, 27, .78, .42], fondo: [11, 0, 40, 1, 1] }[this.modo], ade = b.due ? b.due.vx * .55 : b.vx * .3; const fx = lim(b.x + lim(ade, -5, 5), -47, 47), fz = b.z
       if (this.modo === 'fondo') { const s = P.dir[max(0, P.usuario)]; pos.set(b.x - s * 21, 11.5, fz * .82); mi.set(b.x + s * 7, 0, fz * .92); fov = 42 } else { pos.set(fx * M[3], M[0], M[1] + fz * M[4]); mi.set(fx, .6 + b.y * .12, fz * .78 - 1.2); fov = M[2] * (asp < 1.9 ? 1.12 : 1) }
     }
     const k = this.corte ? 1 : min(1, dt * sua); this.corte = false; this.pos.lerp(pos, k); this.mira.lerp(mi, k); this.fov += (fov - this.fov) * (k > .9 ? 1 : k); this.fijaCam()
@@ -86,7 +87,7 @@ export class Vista {
       this.camaraJuego(dt)
     }
     // marcadores
-    const s = P.sel, F = P.fase, ver = !this.rep && !this.esp && F.tipo !== 'festejo' && F.tipo !== 'fin' && P.usuario >= 0, yo = ver && s && !s.exp; this.cur.visible = this.anillo.visible = !!yo; if (yo) { const h = 2.12 * this.figs[s.id].esc; this.cur.position.set(s.x, h + sin(this.t * 5) * .05, s.z); this.cur.rotation.y = this.t * 2; this.anillo.position.set(s.x, .02, s.z) }
+    const s = P.sel, F = P.fase, ver = !this.rep && !this.esp && F.tipo !== 'festejo' && F.tipo !== 'fin' && P.usuario >= 0, yo = ver && s && !s.exp; this.cur.visible = this.anillo.visible = !!yo; if (yo) { const h = 2.12 * this.figs[s.id].esc; this.cur.position.set(s.x, h + sin(this.t * 5) * .05, s.z); this.cur.rotation.y = this.t * 2; this.anillo.position.set(s.x, .055, s.z) }
     const pp = ver && P.pasePara && P.pasePara !== s ? P.pasePara : null; this.cur2.visible = !!pp; if (pp) this.cur2.position.set(pp.x, 2.1, pp.z); const ap = ver && F.eq === P.usuario && ['corner', 'libre', 'lateral', 'meta'].includes(F.tipo) && !F.pateo; this.flecha.visible = ap && !F.directo; if (ap) { this.flecha.position.set(P.b.x, .03, P.b.z); this.flecha.rotation.y = P.ap.ang + PI } const pt = ver && F.eq === P.usuario && !F.pateo && (F.tipo === 'penal' || F.directo && F.tipo === 'libre'); this.punto.visible = pt; if (pt) this.punto.position.set(P.dir[F.eq] * (LX - .2), 1.1, P.ap.z)
     const cp = this.camara.position, L2 = this.q.lod; for (const f of this.figs) f.lod(f.grupo.position.distanceTo(cp) * (this.fov / 30) > L2 ? 1 : 0); this.arb?.f.lod(1)
     const fo = this.rep ? this.bal.position : this.esp || F.tipo === 'festejo' ? this.mira : this.bal.position, an = cp.distanceTo(fo) * Math.tan(this.fov * PI / 360), ce = an < 3.2; this.est.paso(dt, fo, ce ? 9 : an < 7 ? 20 : 34, ce && this.q.lod > 8); this.sombras(); this.r.render(this.escena, this.camara)

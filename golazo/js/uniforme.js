@@ -82,7 +82,7 @@ function bandera(x, r, [d, cs, ...ex]) { // insignia circular con los colores de
 }
 /** Dorsal de cada jugador: espalda (nombre y numero) y numero chico para short y pecho. Alfa premultiplicado. */
 export function texturaDorsal(num, nombre, k) {
-  const c = lienzo(512, 640), x = c.getContext('2d'), nc = k.nc || '#fff', bo = k.nb; x.textAlign = 'center'
+  const c = lienzo(384, 480), x = c.getContext('2d'), nc = k.nc || '#fff', bo = k.nb; x.textAlign = 'center'; x.scale(.75, .75)
   const t = (s, cx, y, px, max, w, col) => { x.font = `${w} ${px}px ${letra}`; x.save(); x.translate(cx, y); x.scale(Math.min(1, max / x.measureText(s).width), 1); if (bo) { x.lineWidth = px * .085; x.lineJoin = 'round'; x.strokeStyle = bo; x.strokeText(s, 0, 0) } x.fillStyle = col; x.fillText(s, 0, 0); x.restore() }
   if (nombre) t(nombre.toUpperCase(), 256, 84, 82, 470, 600, nc); t(String(num), 256, 496, 440, 360, 700, nc)
   const sn = k.sn || (k.sc && Math.abs(lum(k.sc) - lum(nc)) < .28 ? (lum(k.sc) > .5 ? '#16181d' : '#f4f4f2') : nc); t(String(num), 128, 628, 110, 200, 700, sn); t(String(num), 384, 628, 110, 200, 700, nc)
