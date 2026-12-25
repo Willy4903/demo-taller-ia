@@ -84,7 +84,7 @@ export class Vista {
       else if (e.n === 'primer') { const q = e.q, a = q.f + .5 - u * .5; pos.set(q.x + sin(a) * 2.7, 1.72, q.z + cos(a) * 2.7); mi.set(q.x, 1.5, q.z); fov = 24 }
       else if (e.n === 'arbitro') { const q = this.arb; pos.set(q.x + sin(q.fr + .3) * 4.2, 1.7, q.z + cos(q.fr + .3) * 4.2); mi.set(q.x, 1.5, q.z); fov = 28 }
     } else if (F.tipo === 'festejo') { const q = F.q; if (F.t < 2.1) { const s = q.z >= 0 ? 1 : -1; pos.set(q.x + F.s * 7.5, 1.9, q.z + s * 5.5); mi.set(q.x, 1.15, q.z); fov = 34; sua = 5; if (!F.c1) { F.c1 = 1; this.corte = true } } else { const a = q.f + sin((F.t - 2.1) * .35) * .55; pos.set(q.x + sin(a) * 5.2, 1.5, q.z + cos(a) * 5.2); mi.set(q.x, .98, q.z); fov = 34; sua = 60; if (!F.c2) { F.c2 = 1; this.corte = true } } }
-    else if (F.tipo === 'penal' || F.pateo && F.lan && F.tipo === 'penal') { const s = Math.sign(b.x); pos.set(b.x - s * 9.5, 2.9, .9); mi.set(s * LX, 1.15, 0); fov = 34; sua = 60 }
+    else if (F.tipo === 'penal' || P.camPen && (P.tanda || P.t < P.camPen.h)) { const s = F.tipo === 'penal' ? P.dir[F.eq] : P.camPen.s; pos.set(s * (LX - 20.5), 2.9, .9); mi.set(s * LX, 1.15, 0); fov = 34; sua = 60 }
     else if (F.tipo === 'libre' && F.directo) { const s = P.dir[F.eq], a = atan2(s * LX - b.x, -b.z); pos.set(b.x - sin(a) * 8.5 + cos(a) * .8, 2.8, b.z - cos(a) * 8.5 - sin(a) * .8); mi.set(b.x + sin(a) * 10, 1.4, b.z + cos(a) * 10); fov = 38; sua = 60 }
     else if (F.tipo === 'corner') { const s = Math.sign(b.x), k = Math.sign(b.z); pos.set(b.x + s * 5, 7.5, b.z + k * 9); mi.set(s * 42, 0, k * 8); fov = 42; sua = 60 }
     else {

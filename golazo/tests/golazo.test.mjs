@@ -29,3 +29,7 @@ test('motor: gol del usuario, saque del rival y cambios', () => {
 test('motor: el adelantado se sanciona', () => {
   const ev = [], P = new Partido({ equipos: [eq('PER'), eq('CHI')], usuario: -1, nivel: 2, dur: 150, ev: t => ev.push(t) }), a = P.p[8], b = P.p[9]; P.fase = { tipo: 'juego', t: 0 }; for (const o of P.p.slice(12)) P.colocar(o, 5, o.i * 3 - 18); P.colocar(a, 10, 0); P.colocar(b, 30, 0); P.b.due = P.b.ult = a; P.b.x = 10; P.b.z = 0; P.pasa(a, b, .4); P.toma(b); assert.ok(ev.includes('offside')); assert.equal(P.fase.sig.eq, 1)
 })
+test('motor: la tanda de penales con usuario termina, con goles y atajadas de ambos lados', () => {
+  let g = 0, n = 0; for (let k = 0; k < 12; k++) { const P = new Partido({ equipos: [eq('PER'), eq('CHI')], usuario: 0, nivel: 1, dur: 150 }), I = { mx: 0, mz: 0, sprint: false, pres: false, ev: [] }; P.iniTanda(); let i = 0; while (!P.fin && i++ < 60 * 200) { I.mz = k % 2 ? 1 : -1; if (P.fase.tipo === 'penal' && P.fase.eq === 0 && P.fase.t > .6 && !P.fase.pateo) I.ev.push({ b: 'tiro', q: .5 }); P.paso(1 / 60, I) } assert.ok(P.fin); assert.ok(P.ganaTanda === 0 || P.ganaTanda === 1); for (const t of P.tanda.g) for (const x of t) { n++; g += x } }
+  assert.ok(g / n > .45 && g / n < .95, 'conversion ' + g / n)
+})

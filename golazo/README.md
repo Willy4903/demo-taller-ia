@@ -63,7 +63,7 @@ node golazo/tests/sim_usuario.mjs     # usuario automático contra cada dificult
 
 ## Limitaciones
 
-- Los rostros son aproximaciones hechas con rasgos paramétricos, no escaneos ni fotos. Solo 146 estrellas tienen rasgos definidos a mano; en los demás el tono de piel, el peinado y la barba son estimaciones y pueden no coincidir con la persona.
+- Los rostros son aproximaciones hechas con rasgos paramétricos, no escaneos ni fotos. Solo 145 estrellas tienen rasgos definidos a mano; en los demás el tono de piel, el peinado y la barba son estimaciones y pueden no coincidir con la persona.
 - Las medias son una estimación propia. Los jugadores de FC Cajamarca y Juan Pablo II (en el juego, Cajamarca Gavilán y Chongoyape Blanco) son inventados porque la fuente no tenía sus planteles. El plantel de Perú combina convocatorias recientes con referentes.
 - Clubes con nombre, escudo y patrocinador ficticios. Los nombres de jugadores y torneos son reales: una publicación comercial exigiría licencias de imagen y de marca, y conviene consultarlo antes de difundirlo ampliamente.
 - Probado con Chromium emulando un iPhone 14 Pro; falta probarlo en un teléfono real y en Safari.

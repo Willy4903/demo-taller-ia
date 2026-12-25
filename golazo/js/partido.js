@@ -60,7 +60,7 @@ export class Partido {
 
   // ---------- pelota parada ----------
   colocar(q, x, z, f) { q.x = x; q.z = z; q.vx = q.vz = 0; q.acc = null; q.bl = 0; q.plan = null; if (f !== undefined) q.f = f }
-  limpia() { const b = this.b; b.due = null; b.vx = b.vy = b.vz = b.ef = 0; b.y = RB; this.pasePara = null; this.fuera = null; this.orden = null; this.tray = []; for (const q of this.p) { q.acc = null; q.bl = 0; q.plan = null; q.reg = q.inm = 0; q.cor = 0 } }
+  limpia() { const b = this.b; b.due = null; b.dentro = false; b.vx = b.vy = b.vz = b.ef = 0; b.y = RB; this.pasePara = null; this.fuera = null; this.orden = null; this.tray = []; for (const q of this.p) { q.acc = null; q.bl = 0; q.plan = null; q.reg = q.inm = 0; q.cor = 0 } }
   saque(s, ini) {
     this.limpia(); this.b.x = this.b.z = 0
     for (const q of this.p) { if (q.exp) continue; const d = this.dir[q.eq]; if (q.gk) { this.colocar(q, -d * 50, 0, atan2(0, d)); continue } const x = min(-1.5, -38 + q.sx * 36), z = q.sz * 27; let X = x * d; if (hypot(X, z) < 9.6 && q.eq !== s) X = -d * 10; this.colocar(q, X, z, d > 0 ? PI / 2 : -PI / 2) }
@@ -127,7 +127,7 @@ export class Partido {
     if (F.pateo) return
     if (F.tipo === 'lateral') { b.x = q.x + sin(q.f) * .1; b.z = q.z + cos(q.f) * .1; b.y = 2.15 }
     if (u) {
-      if (hypot(I.mx, I.mz) > .25) { const a = atan2(I.mx, I.mz); if (F.tipo === 'penal' || F.directo) { this.ap.z = lim(this.ap.z + I.mz * dt * 6, -4.3, 4.3); this.ap.ang = atan2(d * LX - b.x, this.ap.z - b.z) } else this.ap.ang += angd(this.ap.ang, a) * min(1, dt * 9) }
+      if (hypot(I.mx, I.mz) > .25) { const a = atan2(I.mx, I.mz); if (F.tipo === 'penal' || F.directo) { this.ap.z = lim(this.ap.z + I.mz * dt * 5.5, F.tipo === 'penal' ? -3.25 : -4.3, F.tipo === 'penal' ? 3.25 : 4.3); this.ap.ang = atan2(d * LX - b.x, this.ap.z - b.z) } else this.ap.ang += angd(this.ap.ang, a) * min(1, dt * 9) }
       if (F.tipo !== 'lateral' && F.tipo !== 'penal') q.f = this.ap.ang; else if (F.tipo === 'lateral') q.f += angd(q.f, this.ap.ang) * min(1, dt * 6)
     } else if (this.usuario === 1 - F.eq && F.tipo === 'penal') { if (abs(I.mz) > .3) this.gkU = sign(I.mz) * min(1, abs(I.mz) * 1.2); }
     const ev = u ? I.ev.shift() : null, espera = { saque: 1.2, lateral: 1.1, corner: 1.6, meta: 1.4, libre: 1.8, penal: 2.2 }[F.tipo]; I.ev.length = 0
@@ -137,7 +137,7 @@ export class Partido {
     const arranca = (clip, del, fn, des = 0) => this.accion(q, clip, del, () => { this.fase = { tipo: 'juego', t: 0 }; b.ult = q; b.antes = null; fn(); this.ev('pateo', { q, tipo: F.tipo, pot }) }, des)
     if (F.tipo === 'saque') arranca('pase', .12, () => this.pasa(q, F.rec, .3))
     else if (F.tipo === 'lateral') { q.acc = null; const t = this.buscaPase(q, ang, u ? 1 : .4, 26) || F.rec; arranca('lateral', .5, () => { b.due = null; const dx = (t ? t.x + t.vx * .5 : q.x + sin(ang) * 10) - q.x, dz = (t ? t.z + t.vz * .5 : q.z + cos(ang) * 10) - q.z, D = min(24, hypot(dx, dz)), a = atan2(dx, dz), T = .35 + D / 17; b.x = q.x + sin(q.f) * .3; b.z = sign(q.z) * (LZ - .05); b.y = 2.1; b.vx = sin(a) * D / T; b.vz = cos(a) * D / T; b.vy = (G * T * T / 2 - 1.5) / T; this.pasePara = t; q.inm = 0; q.bl = .3 }) }
-    else if (F.tipo === 'penal') { const z = u ? this.ap.z : (random() < .5 ? -1 : 1) * rnd(1.6, 3.4), y = u ? lim(.25 + (pot - .25) * 3, .2, 3.2) : rnd(.2, 1.9), er = (105 - q.a.tir) / 100 * (u ? .55 : .9); arranca('remate', .42, () => { this.tiroA(q, lim(z, -4.6, 4.6) + gau() * er, max(.15, y + gau() * er * .6), 21 + pot * 8, 0); this.gkPenal(F.eq) }, .45) }
+    else if (F.tipo === 'penal') { const z = u ? this.ap.z : (random() < .5 ? -1 : 1) * rnd(1.6, 3.4), y = u ? lim(.25 + (pot - .25) * 3, .2, 3.2) : rnd(.2, 1.9), er = (105 - q.a.tir) / 100 * (u ? .55 : .9); arranca('remate', .42, () => { this.tiroA(q, lim(z, -4.6, 4.6) + gau() * er, max(.15, y + gau() * er * .6), 21 + pot * 8, 0); this.camPen = { s: d, h: this.t + 1.3 }; this.gkPenal(F.eq) }, .45) }
     else if (F.directo && cual === 'tiro') { const zt = u ? this.ap.z : (random() < .5 ? -1 : 1) * rnd(1.8, 3.3), er = (108 - q.a.tir) / 100 * (u ? 1 : 1.5); arranca('colocado', .42, () => this.tiroA(q, zt + gau() * er * 1.6, lim(.9 + pot * 2 + gau() * er, .2, 5), 20 + pot * 7, -sign(zt || 1) * rnd(3, 7), true), .3) }
     else if (F.tipo === 'corner' && cual !== 'pase') { const D = u ? 22 + pot * 22 : rnd(28, 39), tx = u ? b.x + sin(ang) * D : d * (LX - rnd(5, 11)), tz = u ? b.z + cos(ang) * D : rnd(-4, 4); arranca('colocado', .42, () => this.globo(tx, tz, 1.25, -sign(b.z) * d * 5), .3) }
     else if (cual === 'centro' || F.tipo === 'meta') { const D = 24 + pot * 34, t = u ? null : this.mios(F.eq).filter(o => o !== q && !o.gk).sort(() => random() - .5)[0], a = u ? ang : atan2(t.x - b.x, t.z - b.z), DD = u ? D : hypot(t.x - b.x, t.z - b.z); arranca('canon', .45, () => this.globo(b.x + sin(a) * DD, b.z + cos(a) * DD, 1.0, 0), .3) }
