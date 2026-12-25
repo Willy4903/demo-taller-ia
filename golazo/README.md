@@ -55,7 +55,7 @@ Los scripts de `tools/` se corren en este orden (necesitan numpy, scipy, opencv,
 2. `gen_kit.py`: aplana los paneles como patrones de costura y hornea pliegues, oclusión y costuras.
 3. `gen_cuerpo.py`: exporta cuerpo, manos, expresiones, cabellos y uniforme (`cuerpo.json`).
 4. `gen_texturas.py`: piel, barba, cejas, tatuajes, tejido. `gen_entorno.py`: césped y público.
-5. `gen_anim.py`: clips de acción (`anim.json`). `gen_mm.py`: base de motion matching (`mov.bin`).
+5. `gen_anim.py`: clips de acción (`anim.json`). `gen_mm.py`: base de motion matching (`mov.json`).
 
 Para corregir un plantel, el rostro o la media de alguien: `tools/estrellas.txt`, `tools/selecciones.txt`, `tools/clubes.txt` y `python3 construir.py` dentro de `tools/`. También se puede desde el juego, en Editar jugadores (solo afecta a ese navegador).
 
