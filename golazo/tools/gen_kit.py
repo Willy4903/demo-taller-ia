@@ -232,14 +232,17 @@ def kit(hornear=True):
             if an.max()-an.min() > np.pi: an = np.where(an < 0, an+2*np.pi, an)
             z.tri(i, [(X+10+u[i[k]]*(Wd-20), Y+H/2+an[k]/(2*np.pi)*(H-24)) for k in range(3)], (10, an.max() > np.pi))
         src = np.array(z.src); out['P'].append(P[src]); out['uv'].append(np.array(z.uv)); out['W'].append(ww[src]); out['Wo'].append(ww[src]); out['weld'].append(src+nw); out['T'].append(np.array(z.T)+o); out['tag'].append(np.full(len(src), 4)); out['suelto'].append(np.zeros(len(src))); o += len(src); nw += len(us)
-        Pt, Tt = tacos(P, u, ys, zz, sg, cx); w_ = np.zeros((len(Pt), len(BN))); fr = SM((Pt[:, 2]-zz[0])/(zz[1]-zz[0]), .45, .7); w_[:, b('foot'+s)] = 1-fr; w_[:, b('toe'+s)] = fr; out['P'].append(Pt); out['uv'].append(np.tile([X+Wd/2, Y+H-4], (len(Pt), 1))); out['W'].append(w_); out['Wo'].append(w_); out['weld'].append(np.arange(len(Pt))+nw); out['T'].append(Tt+o); out['tag'].append(np.full(len(Pt), 5)); out['suelto'].append(np.zeros(len(Pt))); o += len(Pt); nw += len(Pt)
+        Pt, Tt = tacos(P, u, ys, zz, sg, cx); w_ = ww[cKDTree(P[:, [0, 2]]+(P[:, 1:2]-ys > .3)*50).query(Pt[:, [0, 2]])[1]]; cada = len(Pt)//10; w_ = np.repeat(np.array([w_[i*cada:(i+1)*cada].mean(0) for i in range(10)]), cada, 0); out['P'].append(Pt); out['uv'].append(np.tile([X+Wd/2, Y+H-4], (len(Pt), 1))); out['W'].append(w_); out['Wo'].append(w_); out['weld'].append(np.arange(len(Pt))+nw); out['T'].append(Tt+o); out['tag'].append(np.full(len(Pt), 5)); out['suelto'].append(np.zeros(len(Pt))); o += len(Pt); nw += len(Pt)
     r = {k: np.concatenate(v) for k, v in out.items()}
     if hornear:
         m_ = txt[..., 3] > 0; txt[~m_] = [0, 0, 1, 1]; n = txt[..., :3]; n /= np.linalg.norm(n, axis=2, keepdims=True)+1e-9
         im = rellena(np.dstack([n[..., 0], n[..., 1], txt[..., 3]]), m_, 8); im[~m_ & (rellena(np.dstack([m_*1.]*3), m_, 8)[..., 0] == 0)] = [0, 0, 1]
         for nz_ in ('shortF', 'shortE'):
             X, Y, Wd, H = ATL[nz_]; yy, xx = np.mgrid[0:H, 0:Wd]; k = np.exp(-((xx-Wd/2)/46.)**4)*S_(yy, 130, 200); k = k[..., None].astype(np.float32); r_ = im[Y:Y+H, X:X+Wd]; sv = cv2.GaussianBlur(r_, (0, 0), 14); sv[..., :2] *= .5; sv[..., 2] = np.maximum(sv[..., 2], .55); im[Y:Y+H, X:X+Wd] = r_*(1-k)+sv*k
-        im = np.nan_to_num(im, nan=0.); im[..., 2] = np.maximum(cv2.bilateralFilter(im[..., 2].astype(np.float32), 7, .2, 3), .3); im[..., :2] = np.clip(im[..., :2], -.8, .8)
+        im = np.nan_to_num(im, nan=0.)
+        for nz_ in ('frente', 'espalda', 'mangaI', 'mangaD', 'shortF', 'shortE'):   # axilas y dobleces cerrados: el relieve se apaga donde la tela se da la vuelta
+            X, Y, Wd, H = ATL[nz_]; r_ = im[Y:Y+H, X:X+Wd].astype(np.float32); du = (np.hypot(r_[..., 0], r_[..., 1]) > .62).astype(np.float32); k = np.clip(cv2.GaussianBlur(cv2.dilate(du, np.ones((9, 9), np.uint8)), (0, 0), 9)*1.7, 0, 1)[..., None]; sv = cv2.GaussianBlur(r_, (0, 0), 22); sv[..., :2] *= .45; sv[..., 2] = np.maximum(sv[..., 2], .6); im[Y:Y+H, X:X+Wd] = r_*(1-k)+sv*k
+        im[..., 2] = np.maximum(cv2.bilateralFilter(im[..., 2].astype(np.float32), 7, .2, 3), .3); im[..., :2] = np.clip(im[..., :2], -.8, .8)
         np.save(f'{W}/ropa_n.npy', im.astype(np.float32)); np.save(f'{W}/ropa_m.npy', rellena(mas[..., :6], mas[..., 6] > 0, 5).astype(np.float32))
     return r
 if __name__ == '__main__':

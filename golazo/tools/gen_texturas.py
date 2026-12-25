@@ -17,7 +17,7 @@ if 'rostro' in QUE:
     for f, g in zip(F, G):
         if g != 'body': continue
         a = [x for x, _ in f]; uv = VT[[u for _, u in f]]; p = B[a]
-        if uv[:, 0].min() > HB[0]-.002 and uv[:, 1].min() > .16 and p[:, 1].min() > 5.5 and abs(p[:, 0]).max() < 1.6:
+        if uv[:, 0].min() > HB[0]-.002 and uv[:, 1].min() > .144 and p[:, 1].min() > 5.5 and abs(p[:, 0]).max() < 1.6:
             h = huv(uv); q = np.stack([h[:, 0]*N, (1-h[:, 1])*N], 1)
             for i in range(1, len(f)-1): UVh.append(q[[0, i, i+1]]); Ph.append(p[[0, i, i+1]])
     im = np.zeros((N, N, 4)); raster_attr(im, np.array(UVh, np.float64), np.array(Ph, np.float64), .06); ok = im[..., 3] > 0; pos = im[..., :3]; X, Y, Z = [np.where(ok, pos[..., i], -99) for i in range(3)]; ax = abs(X)

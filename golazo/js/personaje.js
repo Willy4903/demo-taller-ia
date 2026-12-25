@@ -8,7 +8,7 @@ export { tonoPiel, uBorde, uTiempo, usaRenderer } from './materiales.js'
 export { hex } from './recursos.js'
 export const cuerpo = {}
 export const PELOS = ['corto1', 'corto2', 'corto3', 'corto4', 'afro', 'medio', 'largo', 'cola', 'mono', 'clasico', 'revuelto']
-const IMGS = ['piel_clara', 'piel_oscura', 'piel_asia', 'piel_mayor', 'piel_cuerpo', 'm_barba', 'm_craneo', 'm_cejas1', 'm_cejas2', 'n_rostro', 'n_mayor', 'tatuaje', 'tesela', 'tejido', 'n_ropa', 'm_ropa1', 'm_ropa2', 'boca', ...PELOS.map(n => 'pelo_' + n)]
+const IMGS = ['piel_clara', 'piel_oscura', 'piel_asia', 'piel_mayor', 'piel_cuerpo', 'm_barba', 'm_craneo', 'm_cejas1', 'm_cejas2', 'n_rostro', 'n_mayor', 'tatuaje', 'tesela', 'tejido', 'n_ropa', 'm_ropa1', 'm_ropa2', 'boca', 'cesped', 'publico', ...PELOS.map(n => 'pelo_' + n)]
 export const EXPR = ['boca', 'sonrisa', 'parpado', 'ceno', 'esfuerzo', 'grito']
 export async function cargarCuerpo(avance = () => {}) {
   let hechos = 0; const total = IMGS.length + 1, paso = () => avance(++hechos / total)
@@ -68,7 +68,7 @@ export class Figura {
     this.mPiel = mk(g.piel[0], matPiel(L, this.rt.texture, cuerpo.defPiel, { guantes: extra.guantes, manga: extra.guantes && k.c1 })); this.mKit = mk(this.gKit[0], matKit(kitTex, this.dorsal, cuerpo.defKit, { bot: L.bot, bot2: L.bot2, pecho: extra.pecho, ...cx })); this.uP = this.mPiel.material.userData.u; this.uK = this.mKit.material.userData.u
     this.mDet = mk(g.detalle, matDetalle(cuerpo.defDet, this.uP), false)
     const cab = this.huesos[cuerpo.bones.indexOf('head')]; cab.scale.setScalar(1.05)
-    if (g.pelo) { const m = this.pelo = new THREE.Mesh(g.pelo, matPelo(L.pelo, L.pc || '#1d1512', cuerpo.pelo[L.pelo].uvE, /corto|clasico|revuelto/.test(L.pelo) ? Math.min(1, L.fade ?? .45) : 0)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; cab.add(m) }
+    if (g.pelo) { const m = this.pelo = new THREE.Mesh(g.pelo, matPelo(L.pelo, L.pc || '#1d1512', cuerpo.pelo[L.pelo].uvE, /corto|clasico|revuelto/.test(L.pelo) ? Math.min(.95, Math.max(.5, L.fade ?? .5)) : 0)); m.castShadow = true; m.receiveShadow = true; m.frustumCulled = false; cab.add(m) }
     if (L.vincha) { const v = new THREE.Mesh(new THREE.TorusGeometry(.083, .009, 6, 28), new THREE.MeshStandardMaterial({ color: L.vincha, roughness: .8 })); v.rotation.x = Math.PI / 2 - .2; v.scale.set(.97, 1.24, 1.7); v.position.set(0, .099, .024); cab.add(v) }
   }
   capitan(c) { const q = new THREE.Color(c || '#f4d03f'); this.uK.uCap.value.set(q.r, q.g, q.b, c === null ? 0 : 1) }

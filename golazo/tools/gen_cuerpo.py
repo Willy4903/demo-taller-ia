@@ -36,13 +36,13 @@ S = Part(); una = lambda a: ([a]*3, [1, 0, 0]); HU = huv(VT); BOCA_F = []
 RAD = np.hypot(X0[:, 0], X0[:, 2]-.12); CUE = linea_cuello(np.arctan2(X0[:, 0], X0[:, 2]-ZC))
 for f in bf:
     a = [x for x, _ in f]; u = [x for _, x in f]; p = X0[a]; uv = VT[u]; c = p.mean(0); s = 'L' if c[0] > 0 else 'R'; arm = WG[a][:, [b('uarm'+s), b('larm'+s), b('hand'+s)]].sum(1).min()
-    if uv[:, 0].min() > HB[0]-.002 and uv[:, 1].min() > .16 and p[:, 1].min() > 5.75 and abs(p[:, 0]).max() < 1.45: S.T += tri([S.add(('b', i), X0[i], HU[j], WG[i], ('b', i), una(i), 0) for i, j in f])   # cara y craneo
+    if uv[:, 0].min() > HB[0]-.002 and uv[:, 1].min() > .144 and p[:, 1].min() > 5.75 and abs(p[:, 0]).max() < 1.45: S.T += tri([S.add(('b', i), X0[i], HU[j], WG[i], ('b', i), una(i), 0) for i, j in f])   # cara y craneo
     elif p[:, 1].min() > 7.0 and abs(p[:, 0]).max() < .7 and uv[:, 1].max() < .7: BOCA_F.append(f)   # interior de la boca
     elif p[:, 1].min() > 5.9 and abs(p[:, 0]).max() < 1.5:
         rc = radio_cuello(np.arctan2(c[0], c[2]-ZC)); dy = (p[:, 1]-CUE[a])
         if c[1] < 6.0 or abs(c[0]) > .5 and RAD[a].mean() > rc-.02 and dy.mean() < .4 or dy.max() < .0: continue
         S.T += tri([S.add(('b', i), X0[i], VT[j], WG[i], ('b', i), una(i), 1) for i, j in f])   # cuello
-    elif arm > .5 and ((p-J[b('uarm'+s)])@((J[b('larm'+s)]-J[b('uarm'+s)])/np.linalg.norm(J[b('larm'+s)]-J[b('uarm'+s)]))).min() > .85: S.T += tri([S.add(('b', i), X0[i], VT[j], WG[i], ('b', i), una(i), 2 if WG[a][:, b('hand'+s)].min() > .55 else 1) for i, j in f])   # brazo (1) y mano (2)
+    elif arm > .5 and ((p-J[b('uarm'+s)])@((J[b('larm'+s)]-J[b('uarm'+s)])/np.linalg.norm(J[b('larm'+s)]-J[b('uarm'+s)]))).min() > 1.22: S.T += tri([S.add(('b', i), X0[i], VT[j], WG[i], ('b', i), una(i), 2 if WG[a][:, b('hand'+s)].min() > .55 else 1) for i, j in f])   # brazo (1) y mano (2)
     elif p[:, 1].max() < -1.0 and p[:, 1].min() > -4.45: S.T += tri([S.add(('b', i), X0[i], VT[j], WG[i], ('b', i), una(i), 1) for i, j in f])   # muslo y rodilla
 def cloth(idx, w): ww = np.maximum((WG[idx]*w[..., None]).sum(1), 0); return ww/ww.sum(1, keepdims=True)
 P, idx, w, o = mhclo(f'{SYS}/eyes/low-poly/low-poly.mhclo', REL); _, vt, f, _ = load_obj(o); cw = cloth(idx, w); OJOS = [np.array([s*.314, 8.201, 1.46]) for s in (1, -1)]
@@ -104,7 +104,7 @@ for n, p in HAIR.items():
     P2 = np.array(pt.P); bi, bw = liga(P2); prof = cKDTree(X0[hh]).query(P2)[0]; we = {}; raiz = np.clip(prof/np.percentile(prof, 92), 0, 1); print('  ', n, len(P2), len(pt.T)); uvh = np.array(pt.UV); uvh = uvh-np.floor(uvh.min(0)) if uvh.min() < 0 or uvh.max() > 1 else uvh; esc = max(1., uvh.max())
     out['pelo'][n] = dict(n=len(P2), pos=b64(Q(P2)), uv=b64(np.round(np.clip(uvh/esc, 0, 1)*65535).astype('<u2')), uvE=float(esc), weld=b64(np.array([we.setdefault(a, len(we)) for a in pt.weld], '<u2')), idx=b64(np.array(pt.T).astype('<u2')), raiz=b64(u8(raiz).astype('u1')), bi=bi, bw=bw)
 json.dump(out, open(f'{OUT}/cuerpo.json', 'w'), separators=(',', ':')); print(os.path.getsize(f'{OUT}/cuerpo.json')//1024, 'KB')
-pickle.dump(dict(S=S, O=O, us=us, uo=uo, AO=AO), open(f'{W}/piel.pkl', 'wb'))
+pickle.dump(dict(P=np.array(S.P), Wt=np.array(S.Wt), T=np.array(S.T), z=np.array(S.z), AO=AO), open(f'{W}/piel.pkl', 'wb'))
 if __name__ == '__main__':
     from previa import ver
     ps = lbs(np.array(S.P), np.array(S.Wt), A, t); pk = lbs(K['P'], K['W'], A, t); Ts = np.array(S.T); c = np.array([[.72, .5, .4], [.72, .5, .4], [.72, .5, .4], [.9, .9, .9]])[np.array(S.z)]*AO[:, None]**.7; col = np.array([[0, 0, 0], [.75, .08, .1], [.9, .9, .9], [.9, .9, .9], [.1, .1, .12], [.6, .6, .6]])[K['tag']]

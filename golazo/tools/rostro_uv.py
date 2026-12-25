@@ -3,8 +3,8 @@ import numpy as np
 from scipy.interpolate import PchipInterpolator as PC
 HB = (.635, .165, 1.0, .865)
 _a = ([-.03, 0, .28, .42, .9, 1.0, 1.03], [-.01, .004, .125, .265, .93, .996, 1.008])
-_c = ([-.03, 0, .215, .30, .455, .61, .695, 1.0, 1.03], [-.012, .004, .118, .2, .47, .74, .824, .994, 1.01])
-WA, WC = PC(*_a), PC(*_c); _f = np.linspace(-.03, 1.03, 4000); IA = lambda x: np.interp(x, WA(_f), _f); IC = lambda x: np.interp(x, WC(_f), _f)
+_c = ([-.034, 0, .215, .30, .455, .61, .695, 1.0, 1.034], [.0015, .012, .118, .2, .47, .74, .824, .990, .9985])
+WA, WC = PC(*_a), PC(*_c); _f = np.linspace(-.034, 1.034, 4000); IA = lambda x: np.interp(x, WA(_f), _f); IC = lambda x: np.interp(x, WC(_f), _f)
 def huv(u):
     """UV de MakeHuman -> UV del atlas (v hacia arriba)."""
     u = np.asarray(u); return np.stack([WA((u[..., 0]-HB[0])/(HB[2]-HB[0])), WC((u[..., 1]-HB[1])/(HB[3]-HB[1]))], -1)
