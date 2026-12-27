@@ -32,8 +32,6 @@ jobs:
       - name: Planteles, torneos y motor del partido
         run: node --test golazo/tests/golazo.test.mjs
       - run: npx playwright install --with-deps chromium
-      - name: Diagnostico temporal
-        run: timeout 240 node golazo/tests/diag.cjs || true
       - name: Prueba de humo con iPhone 14 Pro emulado
         run: node golazo/tests/humo.cjs && node golazo/tests/humo.cjs --vertical
 
