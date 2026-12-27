@@ -59,7 +59,7 @@ export class Figura {
     this.grupo = new THREE.Group(); this.L = L; const h = extra.altura || 1, an = L.ancho || 1; this.esc = h
     this.huesos = esqueleto(); this.raiz = new THREE.Group(); this.raiz.add(this.huesos[0]); this.grupo.add(this.raiz); this.raiz.scale.set(h * an, h, h * an); this.raiz.position.y = -cuerpo.suelo * h; this.raiz.updateMatrixWorld(true)
     const sk = this.esqueleto = new THREE.Skeleton(this.huesos, cuerpo.joints.map(j => new THREE.Matrix4().makeTranslation(-j[0], -j[1], -j[2])))
-    const g = geomRostro(L); this.gPiel = g.piel; this.gKit = cuerpo.gKit; this.rt = componeRostro(L); this.dorsal = texturaDorsal(num, nombre, k); const cx = { fuerte: L.fuerte || 0, delgado: L.delgado || 0 }
+    const g = geomRostro(L); this.gPiel = g.piel; this.gKit = cuerpo.gKit; this.det = extra.detalle; this.rt = componeRostro(L, this.det); this.dorsal = texturaDorsal(num, nombre, k); const cx = { fuerte: L.fuerte || 0, delgado: L.delgado || 0 }
     const mk = (geo, mat, som = true) => { const m = new THREE.SkinnedMesh(geo, mat); m.bind(sk, new THREE.Matrix4()); m.frustumCulled = false; m.castShadow = som; m.receiveShadow = true; this.grupo.add(m); return m }
     this.mPiel = mk(g.piel[0], matPiel(L, this.rt.texture, cuerpo.defPiel, { guantes: extra.guantes, manga: extra.guantes && k.c1 })); this.mKit = mk(this.gKit[0], matKit(kitTex, this.dorsal, cuerpo.defKit, { bot: L.bot, bot2: L.bot2, pecho: extra.pecho, ...cx })); this.uP = this.mPiel.material.userData.u; this.uK = this.mKit.material.userData.u
     this.mDet = mk(g.detalle, matDetalle(cuerpo.defDet, this.uP), false)
@@ -70,7 +70,7 @@ export class Figura {
   /** Nivel de detalle: 0 primer plano, 1 lejano. cerca: activa boca y pestanas. */
   lod(n, cerca = n === 0) { if (this._c !== cerca) { this._c = cerca; this.mDet.visible = cerca } if (this._l === n) return; this._l = n; this.mPiel.geometry = this.gPiel[n]; this.mKit.geometry = this.gKit[n]; this.pelo.lod(n) }
   /** Recompone la textura del rostro (tras perder el contexto grafico). */
-  repinta() { this.rt.dispose(); this.rt = componeRostro(this.L); this.mPiel.material.map = this.rt.texture }
+  repinta() { this.rt.dispose(); this.rt = componeRostro(this.L, this.det); this.mPiel.material.map = this.rt.texture }
   libera() { this.gPiel.forEach(g => g.dispose()); this.mDet.geometry.dispose(); this.mDet.material.dispose(); this.rt.dispose(); this.dorsal.dispose(); this.mPiel.material.dispose(); this.mKit.material.dispose(); this.pelo.libera(); this.esqueleto.dispose(); this.grupo.removeFromParent() }
 }
 void textura; void usaRenderer

@@ -54,7 +54,7 @@ function material(L, c, uBorde) {
       vec3 objectTangent = vec3( tangent.xyz );
       #endif`).replace('#include <begin_vertex>', 'vec3 transformed = pc + uCen;')
     s.fragmentShader = `varying vec3 vDat, vPosC, vFl; varying vec2 vCh; varying float vT, vUp; uniform vec4 uRiz; uniform vec3 uCol, uPun; uniform float uSem, uBorde, uFad; uniform mat4 modelViewMatrix; vec3 gT = vec3( 0., 1., 0. ), gN = vec3( 0. ); float gMec = 1., gRaiz = 1.;${GLSL_CORTE}${ruido}\n` + s.fragmentShader.replace('#include <lights_physical_pars_fragment>', BRILLO).replace('#include <map_fragment>', `
-      vec3 k = corte( vDat, abs( vPosC.x ) * 100. ); vec2 q = vCh; float t = vT, px = max( length( dFdx( vCh ) ), length( dFdy( vCh ) ) );   // cm por pixel
+      vec3 k = corte( vDat, abs( vPosC.x ) * 100. ); vec2 q = vCh; float t = vT; if ( k.x < .32 || k.y < - .4 ) discard; float px = max( length( dFdx( vCh ) ), length( dFdy( vCh ) ) );   // cm por pixel
       float fc = mix( 1.5, 2.9, uRiz.x ) * mix( 1.4, .8, smoothstep( 1., 4., k.x ) ); vec2 ci = floor( q * fc ), cf = fract( q * fc ) - .5; vec3 hc = h3( ci + uSem ); vec2 dc = cf - ( hc.xy - .5 ) * .45;
       float ju = uRiz.y * t * 1.15; vec2 qs = q + dc / fc * ju; float mec = length( dc ) * ( 1. + ju );                                       // las puntas se juntan en mechones
       float gi = uRiz.x * smoothstep( .05, .5, t ); qs += gi * .30 * vec2( cos( t * 9. + hc.z * 6.28 ), sin( t * 9. + hc.z * 6.28 ) );         // rizo: la seccion gira al subir
@@ -94,7 +94,7 @@ function banda(p, color, fina, k) {
 export class Pelo {
   constructor(L, pos, base, J, uBorde) {
     const c = this.c = corteDe(L), p = rejilla(pos, base, J); R._c = R.cen.map((v, e) => v - J[e]); this.grupo = new THREE.Group(); this.capas = []; geos ??= { d: new THREE.BufferAttribute(new Uint8Array(R.dat), 3, true), a: new THREE.BufferAttribute(R.ang, 2), i: [indices(1, 1), indices(2, 2)] }
-    if (max(c.al, c.si, c.nu) > .3) { const m = this.mat = material(L, c, uBorde), alto = max(c.al, c.si, c.la * .8, c.nu); m.userData.u.uCen.value.set(...R._c); const pa = new THREE.BufferAttribute(p, 3), nc = [Math.round(min(30, 8 + alto * 5)), alto > 1.5 ? 5 : 3]
+    if (max(c.al, c.si, c.nu) > .3) { const m = this.mat = material(L, c, uBorde), alto = max(c.al, c.si, c.la * .8, c.nu); m.userData.u.uCen.value.set(...R._c); const pa = new THREE.BufferAttribute(p, 3), nc = [Math.round(min(24, 8 + alto * 4.5)), alto > 1.5 ? 5 : 3]
       for (const l of [0, 1]) { const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', pa); g.setAttribute('normal', pa); g.setAttribute('dat', geos.d); g.setAttribute('ang', geos.a); g.setIndex(geos.i[l]); g.setAttribute('capa', capas(nc[l])); g.instanceCount = nc[l]; const q = new THREE.Mesh(g, m); q.frustumCulled = false; q.receiveShadow = true; q.visible = !l; this.grupo.add(q); this.capas.push(q) } }
     if (c.rn || c.mo) { const t = this.tubos = tubos(c, p, L.sem || .3, L); if (t) { t.castShadow = true; t.frustumCulled = false; this.grupo.add(t) } }
     if (L.vincha) { this.banda = banda(p, L.vincha, /^#[01]/.test(L.vincha), c); this.grupo.add(this.banda) }

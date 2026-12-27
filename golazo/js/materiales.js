@@ -43,7 +43,7 @@ function compositor() {
       for ( int i = 0; i < 5; i ++ ) { float f = float( i ) + sem.z * 31.; vec2 p = vec2( .4 + h1( f ) * .5, .2 + h1( f + 9. ) * .6 ); col *= 1. - .5 * step( h1( f + 3. ), .55 ) * smoothstep( .0042, .0016, length( ( u - p ) * vec2( 1., 1.1 ) ) ); }   // lunares
       float lb = cr.b * lab.x; vec3 lc = vec3( T.r * .80 + .05, T.g * .60, T.b * .62 ); col = mix( col, lc * dot( col, vec3( .3333 ) ) / dot( T, vec3( .3333 ) ), lb );
       // cuero cabelludo rapado y degradado
-      float pelo = 0.; vec3 ka = texture2D( mCab, u ).rgb, kc = corte( ka, abs( u.y - .4705 ) * 42. ); if ( cra.x > 0. ) {
+      float pelo = 0.; vec3 ka = texture2D( mCab, u ).rgb; if ( cra.x > 0. && ka.x > .15 ) { vec3 kc = corte( ka, abs( u.y - .4705 ) * 42. );
         float gr = ( .5 - t1.r * .5 - t2.g * .3 ) * .55, s = smoothstep( -.10, .34, kc.y + gr ) * cra.x; s *= smoothstep( .02, .55, kc.x ) * .62 + .38 * smoothstep( .3, 1.3, kc.x );   // cuanto mas corto, mas piel se ve
         s *= mix( 1., smoothstep( .28, .62, ka.y ), cra.y * ( 1. - kc.z ) ); float k = .6 + .7 * t2.r;
         if ( uDir.w > .5 ) { float y = abs( fract( ( u.y - .4705 ) * 42. / 15. * uDir.w + .5 ) - .5 ) * 2.; s *= mix( 1., .35, smoothstep( .66, .9, y ) ); }
@@ -51,17 +51,17 @@ function compositor() {
       // barba: sombra + hebras
       float B = clamp( ba.r * bar.x + ba.g * bar.y + ba.b * bar.z, 0., 1. ); if ( B > .01 ) { float he = max( t1.r, t2.r * .9 ), den = smoothstep( .9 - B * .95, 1.12 - B * .8, he * .75 + .25 * t1.g ); float al = clamp( B * .60 + den * ( .25 + .35 * B ), 0., .93 ); col = mix( col, bc * ( .55 + .8 * t2.g * t1.r + .25 * he ), al ); pelo = max( pelo, al ); }
       // cejas
-      { float dv = abs( u.y - .4705 ), x = clamp( ( dv - .033 ) / .143, 0., 1. ), arco = mix( mix( .3835, .3625, smoothstep( 0., .5, x ) ), .389, smoothstep( .55, 1., x ) * .95 );   // eje de la ceja, de la nariz hacia la sien
+      if ( abs( u.x - .377 ) < .055 && abs( u.y - .4705 ) < .195 ) { float dv = abs( u.y - .4705 ), x = clamp( ( dv - .033 ) / .143, 0., 1. ), arco = mix( mix( .3835, .3625, smoothstep( 0., .5, x ) ), .389, smoothstep( .55, 1., x ) * .95 );   // eje de la ceja, de la nariz hacia la sien
         float des = mix( mix( cej.x, cej.y, smoothstep( 0., .5, x ) ), cej.z, smoothstep( .5, 1., x ) ) * .0021, gro = cej2.x * .0105 * mix( .80, 1., smoothstep( 0., .25, x ) ) * mix( 1., .30, smoothstep( .45, 1., x ) );
-        vec2 hp = vec2( u.x * 3. + dv * ( 1.2 + x * 2. ), u.y ); float hs = texture2D( tes, vec2( ( u.x + dv * mix( -.6, 1.6, smoothstep( 0., .4, x ) ) ) * 16., dv * 9. + sem.x ) ).r, hf = texture2D( tes, hp * 7. + sem.y ).g, y = ( u.x - arco + des ) / gro;
+        vec2 hp = vec2( u.x * 3. + dv * ( 1.2 + x * 2. ), u.y ); float hs = textureLod( tes, vec2( ( u.x + dv * mix( -.6, 1.6, smoothstep( 0., .4, x ) ) ) * 16., dv * 9. + sem.x ), 2.2 ).r, hf = textureLod( tes, hp * 7. + sem.y, 1.6 ).g, y = ( u.x - arco + des ) / gro;
         float e = smoothstep( 1.15, .45, abs( y ) + ( hf - .4 ) * .5 ) * smoothstep( .024, .040, dv + ( hs - .5 ) * .006 ) * smoothstep( .184, .165, dv ) * cej2.y; e *= .60 + .55 * max( hs, hf ); e = clamp( e, 0., 1. );
         e = max( e, cej2.z * smoothstep( .034, .0, dv ) * smoothstep( .022, .004, abs( u.x - .385 ) ) * hf ); col = mix( col, mix( cc, col * .5, .18 ) * ( .75 + .5 * hf ), e * .93 ); pelo = max( pelo, e ); }
       col = clamp( col, 0., 1. ); gl_FragColor = vec4( mix( col / 12.92, pow( ( col + .055 ) / 1.055, vec3( 2.4 ) ), step( .04045, col ) ), 1. - pelo ); }` })
   const e = new THREE.Scene(), mq = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); mq.frustumCulled = false; e.add(mq); return { m, e, cam: new THREE.Camera() }
 }
 /** Compone el rostro de un jugador (tono, rasgos, barba, cejas, rapado) en una textura propia. */
-export function componeRostro(L) {
-  const tam_ = L.estrella || tam < 1024 ? tam : 768; comp ??= compositor(); const u = comp.m.uniforms, T = tonoPiel(L.t), osc = Math.min(1, Math.max(0, (L.t - .5) / .25)), asi = Math.min(1, L.asi || 0), edad = Math.min(1, L.edad || 0), v3 = a => a.map(x => x / 255), pc = L.pc || '#1d1512', bc = L.bc || pc, [bm, bch, bj] = L.barba || [0, 0, 0]
+export function componeRostro(L, detalle = true) {
+  const tam_ = L.estrella && detalle || tam < 1024 ? tam : 768; comp ??= compositor(); const u = comp.m.uniforms, T = tonoPiel(L.t), osc = Math.min(1, Math.max(0, (L.t - .5) / .25)), asi = Math.min(1, L.asi || 0), edad = Math.min(1, L.edad || 0), v3 = a => a.map(x => x / 255), pc = L.pc || '#1d1512', bc = L.bc || pc, [bm, bch, bj] = L.barba || [0, 0, 0]
   u.W.value.set((1 - osc) * (1 - asi) * (1 - edad), osc, (1 - osc) * asi, (1 - osc) * (1 - asi) * edad); u.T.value.fromArray(v3(T)); u.pc.value.fromArray(v3(hex(pc))); u.bc.value.fromArray(v3(hex(bc))); u.cc.value.fromArray(v3(hex(L.cc || pc)))
   u.lab.value.set(L.labio ?? .35, 0, 0, 0); u.bar.value.set(bj, bch, bm, 0); u.cra.value.set(L.craneo ?? 1, L.fade || 0, L.trenzas || 0, 0); const ct = uCorte(corteDe(L)); for (const k in ct) u[k].value.copy(ct[k].value); const cj = L.cej || [0, -1.2, 1]; u.cej.value.set(...cj, 0); u.cej2.value.set(L.cejaG ?? 1, L.cejaF ?? 1, L.entre || 0, 0); let h = 0; for (const c of JSON.stringify(L.m || {})) h = (h * 31 + c.charCodeAt(0)) >>> 0; u.sem.value.set(h % 97 / 97, h % 89 / 89, h % 83 / 83, 0)
   const rt = new THREE.WebGLRenderTarget(tam_, tam_, { colorSpace: THREE.SRGBColorSpace, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, depthBuffer: false, anisotropy: 4 }), pr = R.getRenderTarget(), tm = R.toneMapping, xs = R.shadowMap.autoUpdate; R.shadowMap.autoUpdate = false; R.toneMapping = THREE.NoToneMapping; R.setRenderTarget(rt); R.render(comp.e, comp.cam); R.setRenderTarget(pr); R.toneMapping = tm; R.shadowMap.autoUpdate = xs; return rt
