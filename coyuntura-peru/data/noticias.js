@@ -1,13 +1,13 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2027-01-02T07:41:41Z",
+ "generado": "2027-01-02T16:13:43Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "ParseError: mismatched tag: line 37, column 123",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "ultimo_ok": "2026-12-31T10:43:25Z",
    "ultima_nota": "2026-12-18T23:01:10Z"
   },
@@ -16,7 +16,7 @@ window.NOTICIAS = {
    "procedencia": "sin datos",
    "error": "ParseError: mismatched tag: line 37, column 63",
    "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
@@ -26,10 +26,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 2,
    "ultima_nota": "2026-12-30T21:42:05Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -37,81 +37,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2026-12-29T04:23:45Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 3,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "La Mula": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-   "comprobado": "2027-01-02T07:41:41Z",
-   "ultimo_ok": "2027-01-02T00:40:28Z",
-   "ultima_nota": "2026-12-31T23:46:00Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://www.lamula.pe/feed/",
+   "comprobado": "2027-01-02T16:13:43Z",
+   "n": 15,
+   "ultima_nota": "2027-01-02T14:00:00Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2026-12-30T20:54:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T01:00:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T15:53:21Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T04:09:11Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T16:11:08Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2027-01-02T11:22:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T07:22:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T16:03:00Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "La República": {
    "ok": true,
@@ -119,28 +120,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T00:17:49Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T14:43:51Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T06:39:38Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T15:40:27Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T03:02:10Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T16:05:15Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Expreso": {
    "ok": true,
@@ -148,131 +149,158 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T06:37:33Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T08:04:23Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T04:51:59Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T14:02:41Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T07:07:17Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T14:44:07Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T05:05:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T13:25:00Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T05:09:45Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T16:07:37Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T06:12:05Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T15:53:39Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2026-12-31T12:00:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2027-01-02T00:31:43Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-02T02:24:40Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T09:01:35Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
-   "ultima_nota": "2027-01-01T11:00:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultima_nota": "2027-01-02T11:00:00Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2027-01-01T03:00:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2027-01-02T07:41:41Z",
+   "comprobado": "2027-01-02T16:13:43Z",
    "n": 15,
    "ultima_nota": "2026-12-31T22:15:00Z",
-   "ultimo_ok": "2027-01-02T07:41:41Z"
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   },
   "Google Noticias · IA en el mundo": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "comprobado": "2027-01-02T07:41:41Z",
-   "ultimo_ok": "2027-01-02T00:40:28Z",
-   "ultima_nota": "2027-01-01T22:52:00Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
+   "comprobado": "2027-01-02T16:13:43Z",
+   "n": 15,
+   "ultima_nota": "2027-01-02T07:55:45Z",
+   "ultimo_ok": "2027-01-02T16:13:43Z"
   }
  },
  "items": [
   {
-   "id": "126ba6094b",
+   "id": "dccf5177db",
    "sector": "coyuntura",
-   "titulo": "Estados Unidos e Israel atacan Irán EN VIVO: Última hora de los nuevos bombardeos a gran escala",
-   "resumen": "Las fuerzas armadas de Estados Unidos e Israel lanzaron este viernes ataques contra múltiples objetivos en Irán, que repondió disparando misiles y drones contra objetivos israelíes y estadounidenses en Medio Oriente",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-e-israel-atacan-iran-en-vivo-donald-trump-ultima-hora-de-los-nuevos-bombardeos-a-gran-escala-gadi-eisenkort-lbposting-noticia/",
-   "fecha": "2027-01-02T11:22:00Z",
-   "tipo": "comercial",
+   "titulo": "Machu Picchu: suspenden servicio del tren local entre Puente Ruinas e Hidroeléctrica",
+   "resumen": "Debido a los daños registrados entre los kilómetros 114 y 115 de la vía férrea Cusco-Machu Picchu, ocasionados por las intensas lluvias y el desborde del río Mandor, la empresa PeruRail informó la suspensión de las frecuencias extraordinarias del tren local entre las estaciones…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-machu-picchu-suspenden-servicio-del-tren-local-entre-puente-ruinas-e-hidroelectrica-1105928.aspx",
+   "fecha": "2027-01-02T16:11:08Z",
+   "tipo": "estatal",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/5CNEYZ6PZZBAXBR4V4MX7FFEQQ.jpg?auth=0ba601e5b8ae7e2304f8a2fc5ddbb1ebd9dd71fa880afcfafe9fc7259b7d0117&smart=true&width=7497&height=4998",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2025/12/31/001239279W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Debido a los daños registrados entre los kilómetros 114 y 115 de la vía férrea Cusco-Machu Picchu, ocasionados por las intensas lluvias y el desborde del río Mandor, la empresa PeruRail informó la suspensión de las frecuencias extraordinarias del tren local entre las estaciones…",
+   "puntos": [
+    "Debido a los daños registrados entre los kilómetros 114 y 115 de la vía férrea Cusco-Machu Picchu, ocasionados por las intensas lluvias y el desborde del río Mandor, la empresa PeruRail informó la suspensión de las frecuencias extraordinarias del tren local entre las estaciones…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-machu-picchu-suspenden-servicio-del-tren-local-entre-puente-ruinas-e-hidroelectrica-1105928.aspx"
+  },
+  {
+   "id": "5dcf229d20",
+   "sector": "mundo",
+   "titulo": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump promete continuar los ataques hasta cumplir “todos los objetivos militares” y lograr una “victoria total”",
+   "resumen": "El republicano asegura que Irán trató de asesinarle tres veces | Teherán asegura haber atacado ocho buques petroleros y gaseros en el golfo Pérsico y el mar de Omán| Medios israelíes dan por muerto al líder supremo iraní, Mojtaba Jameneí, e Irán lo niega | Al menos 97 muertos,…",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+   "fecha": "2027-01-02T16:07:37Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/JJGJIMW5HFFGVO2TCVOLIQHA3I.jpg?auth=10648bb58246e3fe2f99675ad4c54313a7b7f9e07bd055eacc0ac9308624fa93",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -281,21 +309,2947 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/mundo/oriente-medio/estados-unidos-e-israel-atacan-iran-en-vivo-donald-trump-ultima-hora-de-los-nuevos-bombardeos-a-gran-escala-gadi-eisenkort-lbposting-noticia/",
-   "sintesis": "Las fuerzas armadas de Estados Unidos e Israel lanzaron este viernes ataques contra múltiples objetivos en Irán, según informaron funcionarios estadounidenses e israelíes al medio digital Axios Un caza F-35 del Ejército de Estados Unidos sobrevuela durante ejercicios militares conjuntos de Polonia y países aliados de la OTAN en Orzysz, al noroeste de Polonia, el 17 de septiembre de 2025. (Foto de Wojtek RADWANSKI / AFP).",
+   "sintesis": "El republicano asegura que Irán trató de asesinarle tres veces | Teherán asegura haber atacado ocho buques petroleros y gaseros en el golfo Pérsico y el mar de Omán| Medios israelíes dan por muerto al líder supremo iraní, Mojtaba Jameneí, e Irán lo niega | Al menos 97 muertos, según el balance oficial El presidente de Estados Unidos, Donald Trump, ha asegurado que el Ejército mantendrá su ofensiva contra Irán hasta alcanzar una “victoria total”.",
    "puntos": [
-    "Las fuerzas armadas de Estados Unidos e Israel lanzaron este viernes ataques contra múltiples objetivos en Irán, según informaron funcionarios estadounidenses e israelíes al medio digital Axios",
-    "Un caza F-35 del Ejército de Estados Unidos sobrevuela durante ejercicios militares conjuntos de Polonia y países aliados de la OTAN en Orzysz, al noroeste de Polonia, el 17 de septiembre de 2025. (Foto de Wojtek RADWANSKI / AFP).",
-    "Seguir en Guardar Por Redacción EC 01/01/2027, 07:39 p.m."
+    "El republicano asegura que Irán trató de asesinarle tres veces | Teherán asegura haber atacado ocho buques petroleros y gaseros en el golfo Pérsico y el mar de Omán| Medios israelíes dan por muerto al líder supremo iraní, Mojtaba Jameneí, e Irán lo niega | Al menos 97 muertos, según el balance oficial",
+    "El presidente de Estados Unidos, Donald Trump, ha asegurado que el Ejército mantendrá su ofensiva contra Irán hasta alcanzar una “victoria total”.",
+    "“Seguiremos adelante hasta que se hayan cumplido todos los objetivos militares”, ha afirmado Trump en una comparecencia en Mar-a-Lago."
    ],
    "datos": [
     {
-     "v": "17 de septiembre de 2025",
+     "v": "161 personas",
+     "t": "cantidad",
+     "c": "Mientras, al menos 161 personas han muerto en Irán y más de 765 han resultado heridas a…"
+    },
+    {
+     "v": "48 víctimas",
+     "t": "cantidad",
+     "c": "…de Teherán registra el mayor número de fallecidos, con 48 víctimas mortales, seguida por las provincias de Fars y de Sistán y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
+  },
+  {
+   "id": "4db1f58c1a",
+   "sector": "coyuntura",
+   "titulo": "Anuncian cortes de luz en Lima este 4 y 5 de enero: conoce los distritos y sectores afectados",
+   "resumen": "Los cortes tendrán una duración de hasta nueve horas y comprenderán avenidas, calles, urbanizaciones y asentamientos humanos. Revisa si tu dirección aparece en la lista.",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/anuncian-cortes-de-luz-en-lima-este-4-y-5-de-enero-conoce-los-distritos-y-sectores-afectados/",
+   "fecha": "2027-01-02T16:05:15Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/BUSKDG6TZBAQ7BIFJ46JW3K2RI.jpg?auth=48d746ecbf5793800766bbb886e152c3b0a457444ac8e58f01b85b7e8617de1e&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los cortes tendrán una duración de hasta nueve horas y comprenderán avenidas, calles, urbanizaciones y asentamientos humanos. Revisa si tu dirección aparece en la lista.",
+   "puntos": [
+    "Los cortes tendrán una duración de hasta nueve horas y comprenderán avenidas, calles, urbanizaciones y asentamientos humanos.",
+    "Revisa si tu dirección aparece en la lista.",
+    "Un paisaje urbano nocturno de Lima muestra edificios residenciales con y sin iluminación, lo que indica un corte de energía en algunas zonas de la ciudad. (Andina) 02 Ene, 2027 11:05 a. m."
+   ],
+   "datos": [
+    {
+     "v": "5 de enero",
      "t": "fecha",
-     "c": "…aliados de la OTAN en Orzysz, al noroeste de Polonia, el 17 de septiembre de 2025. (Foto de Wojtek RADWANSKI / AFP)."
+     "c": "Anuncian cortes de luz en Lima este 4 y 5 de enero: conoce los distritos y sectores afectados."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/anuncian-cortes-de-luz-en-lima-este-4-y-5-de-enero-conoce-los-distritos-y-sectores-afectados/"
+  },
+  {
+   "id": "c7da627f43",
+   "sector": "coyuntura",
+   "titulo": "Perú era objetivo de Irán desde 2024: Informe desclasificado de EE. UU. revela operaciones de Teherán",
+   "resumen": "Documento del Centro Nacional de Contraterrorismo estadounidense ubica al país sudamericano entre los blancos de complots vinculados al régimen de la República Islámica en los últimos años",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/peru-era-objetivo-de-iran-desde-2024-informe-desclasificado-de-ee-uu-revela-operaciones-de-teheran/",
+   "fecha": "2027-01-02T16:04:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/524YYYQAEVABDMZH4QLYTIUM7A.jpg?auth=54a6b84817310f861d3adf20986df84becdea1bb1d0c806a051fbfcfcb1f5a8a&smart=true&width=1800&height=1200",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Documento del Centro Nacional de Contraterrorismo estadounidense ubica al país sudamericano entre los blancos de complots vinculados al régimen de la República Islámica en los últimos años Agregar a favoritos Perú era objetivo de Irán desde 2024: Informe desclasificado de EE.",
+   "puntos": [
+    "Documento del Centro Nacional de Contraterrorismo estadounidense ubica al país sudamericano entre los blancos de complots vinculados al régimen de la República Islámica en los últimos años",
+    "Agregar a favoritos Perú era objetivo de Irán desde 2024: Informe desclasificado de EE.",
+    "Un documento oficial desclasificado señala los países objetivo de operaciones letales iraníes que fueron desarticuladas desde 2020, con Perú resaltado en un círculo rojo."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero de 2027",
+     "t": "fecha",
+     "c": "…(NCTC) de Estados Unidos , desclasificado el 1 de enero de 2027 por la Casa Blanca, ubica a Perú entre los países donde se…"
+    },
+    {
+     "v": "1 de diciembre de 2026",
+     "t": "fecha",
+     "c": "El reporte, fechado originalmente el 1 de diciembre de 2026, señala que desde 2024 se identificaron complots…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/peru-era-objetivo-de-iran-desde-2024-informe-desclasificado-de-ee-uu-revela-operaciones-de-teheran/"
+  },
+  {
+   "id": "11f30010cd",
+   "sector": "politica",
+   "titulo": "Remediación ambiental entra en discusión del Congreso: dos proyectos buscan “destrabar” fondos",
+   "resumen": "La Cámara de Diputados tiene en agenda dos proyectos de Ley que apuntan a eliminar las trabas que dificultan el uso de recursos para rehabilitar zonas contaminadas por las actividades petroleras.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/remediacion-ambiental-entra-a-discusion-del-congreso-dos-proyectos-buscan-destrabar-fondos-para-este-fin-en-peru-noticia/",
+   "fecha": "2027-01-02T16:03:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/FWXOSRCPDFGVRAIQJQ2AYPXKGQ.jpg?auth=6c15ceb3681139608bfa2bb07d83027a1c7423140c0dbb5f3739568329e5541b&smart=true&width=1200&height=799",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La Cámara de Diputados tiene en agenda dos proyectos de Ley que apuntan a eliminar las trabas que dificultan el uso de recursos para rehabilitar zonas contaminadas por las actividades petroleras.",
+   "puntos": [
+    "La Cámara de Diputados tiene en agenda dos proyectos de Ley que apuntan a eliminar las trabas que dificultan el uso de recursos para rehabilitar zonas contaminadas por las actividades petroleras."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/remediacion-ambiental-entra-a-discusion-del-congreso-dos-proyectos-buscan-destrabar-fondos-para-este-fin-en-peru-noticia/"
+  },
+  {
+   "id": "6358b9d523",
+   "sector": "coyuntura",
+   "titulo": "Cecilia Bracamonte presentó por primera vez a su esposa Liliana Schiantarelli en un mensaje de Año Nuevo",
+   "resumen": "La intérprete de música criolla difundió una fotografía con su pareja y agradeció a las personas que la acompañaron durante 2026",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/cecilia-bracamonte-presento-por-primera-vez-a-su-esposa-liliana-schiantarelli-en-un-mensaje-de-ano-nuevo/",
+   "fecha": "2027-01-02T16:02:32Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/VK65CLNIEZEX5F2EYOK3HXD3ZE.jpg?auth=62ddd957daef9df88daa2faa0d53c98e3ba1ec144c0fbda2c39acf872bb68d5c&smart=true&width=1920&height=1082",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La intérprete de música criolla difundió una fotografía con su pareja y agradeció a las personas que la acompañaron durante 2026 Cecilia Bracamonte mostró a su esposa por primera vez 02 Ene, 2027 11:02 a. m.",
+   "puntos": [
+    "La intérprete de música criolla difundió una fotografía con su pareja y agradeció a las personas que la acompañaron durante 2026",
+    "Cecilia Bracamonte mostró a su esposa por primera vez 02 Ene, 2027 11:02 a. m.",
+    "EST Guardar Cecilia Bracamonte presentó por primera vez a su esposa, Liliana Schiantarelli , en una publicación por el inicio de 2027."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "La artista difundió la imagen el 1 de enero a través de sus redes sociales."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/cecilia-bracamonte-presento-por-primera-vez-a-su-esposa-liliana-schiantarelli-en-un-mensaje-de-ano-nuevo/"
+  },
+  {
+   "id": "5d01834926",
+   "sector": "politica",
+   "titulo": "Presidenta Keiko Fujimori supervisa en Tumbes puente aéreo para ciudadanos varados",
+   "resumen": "La presidenta de la república, Keiko Fujimori, llegó a la región Tumbes para liderar la activación del puente aéreo humanitario que permitirá trasladar a ciudadanos varados debido a las emergencias registradas por las intensas lluvias.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-presidenta-keiko-fujimori-supervisa-tumbes-puente-aereo-para-ciudadanos-varados-1105922.aspx",
+   "fecha": "2027-01-02T16:02:16Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344719W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La presidenta de la república, Keiko Fujimori, llegó a la región Tumbes para liderar la activación del puente aéreo humanitario que permitirá trasladar a ciudadanos varados debido a las emergencias registradas por las intensas lluvias.",
+   "puntos": [
+    "La presidenta de la república, Keiko Fujimori, llegó a la región Tumbes para liderar la activación del puente aéreo humanitario que permitirá trasladar a ciudadanos varados debido a las emergencias registradas por las intensas lluvias."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-presidenta-keiko-fujimori-supervisa-tumbes-puente-aereo-para-ciudadanos-varados-1105922.aspx"
+  },
+  {
+   "id": "df9d7ce522",
+   "sector": "coyuntura",
+   "titulo": "Reniec: sigue estos pasos para reservar una cita vía web y tramitar tu DNI",
+   "resumen": "Ante el incremento de temperaturas y el registro de lluvias en diferentes partes del Perú, además del aumento de trámites de identificación durante verano, el Registro Nacional de Identificación y Estado Civil (Reniec) recuerda a la ciudadanía que pueden reservar sus citas para…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-reniec-sigue-estos-pasos-para-reservar-una-cita-via-web-y-tramitar-tu-dni-1105923.aspx",
+   "fecha": "2027-01-02T16:00:34Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344717W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Ante el incremento de temperaturas y el registro de lluvias en diferentes partes del Perú, además del aumento de trámites de identificación durante verano, el Registro Nacional de Identificación y Estado Civil (Reniec) recuerda a la ciudadanía que pueden reservar sus citas para…",
+   "puntos": [
+    "Ante el incremento de temperaturas y el registro de lluvias en diferentes partes del Perú, además del aumento de trámites de identificación durante verano, el Registro Nacional de Identificación y Estado Civil (Reniec) recuerda a la ciudadanía que pueden reservar sus citas para…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-reniec-sigue-estos-pasos-para-reservar-una-cita-via-web-y-tramitar-tu-dni-1105923.aspx"
+  },
+  {
+   "id": "42880552e4",
+   "sector": "economia",
+   "titulo": "Mincetur presenta guía para llevar los servicios de las mipymes al mundo",
+   "resumen": "El Ministerio de Comercio Exterior y Turismo (Mincetur) presentó la “Guía para la Exportación de Servicios”, una herramienta que busca ayudar a las micro, pequeñas y medianas empresas (mipymes) peruanas a transformar su talento, conocimiento y experiencia en una oferta…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-mincetur-presenta-guia-para-llevar-los-servicios-las-mipymes-al-mundo-1105910.aspx",
+   "fecha": "2027-01-02T16:00:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/09/16/001315632W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Ministerio de Comercio Exterior y Turismo (Mincetur) presentó la “Guía para la Exportación de Servicios”, una herramienta que busca ayudar a las micro, pequeñas y medianas empresas (mipymes) peruanas a transformar su talento, conocimiento y experiencia en una oferta…",
+   "puntos": [
+    "El Ministerio de Comercio Exterior y Turismo (Mincetur) presentó la “Guía para la Exportación de Servicios”, una herramienta que busca ayudar a las micro, pequeñas y medianas empresas (mipymes) peruanas a transformar su talento, conocimiento y experiencia en una oferta…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-mincetur-presenta-guia-para-llevar-los-servicios-las-mipymes-al-mundo-1105910.aspx"
+  },
+  {
+   "id": "728b048317",
+   "sector": "politica",
+   "titulo": "ESPN EN VIVO por Internet — cómo ver partido FC Barcelona vs. Espanyol EN DIRECTO en TV y Disney Plus Online",
+   "resumen": "Transmisión oficial vía ESPN EN VIVO ONLINE para ver el partido FC Barcelona vs. Espanyol por la Jornada 18 de LaLiga EA Sports 2026-27 en el RCDE Stadium de Barcelona, España.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/sports/espn-en-vivo-por-internet-como-ver-partido-fc-barcelona-vs-espanyol-en-directo-en-futbol-libre-tv-y-disney-plus-online-video-nnda-nnrt-noticia/",
+   "fecha": "2027-01-02T16:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/NRZCC7U2EVFM5L5O2FMAZM5REE.jpg?auth=67a3e49f956c77cbd9c4ef4bee109fae4c09d08fd662bf4b6d7482495c581880&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Transmisión oficial vía ESPN EN VIVO ONLINE para ver el partido FC Barcelona vs. Espanyol por la Jornada 18 de LaLiga EA Sports 2026-27 en el RCDE Stadium de Barcelona, España.",
+   "puntos": [
+    "Transmisión oficial vía ESPN EN VIVO ONLINE para ver el partido FC Barcelona vs.",
+    "Espanyol por la Jornada 18 de LaLiga EA Sports 2026-27 en el RCDE Stadium de Barcelona, España.",
+    "Se terminan las celebraciones de Año Nuevo para dar paso a la acción en LaLiga EA Sports ."
+   ],
+   "datos": [
+    {
+     "v": "2 de enero",
+     "t": "fecha",
+     "c": "…horas de Madrid (17:00 de Buenos Aires) de este sábado 2 de enero y se disputará en el RCDE Stadium de Barcelona, España.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/sports/espn-en-vivo-por-internet-como-ver-partido-fc-barcelona-vs-espanyol-en-directo-en-futbol-libre-tv-y-disney-plus-online-video-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "8229419ef8",
+   "sector": "economia",
+   "titulo": "Accidentes en playas: ¿en qué casos se puede exigir una indemnización a la municipalidad?",
+   "resumen": "Conozca cuándo una municipalidad puede ser responsable por accidentes en playas públicas y qué requisitos deben cumplirse para exigir una indemnización.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/accidentes-en-playas-en-que-casos-se-puede-exigir-una-indemnizacion-a-la-municipalidad-noticia/",
+   "fecha": "2027-01-02T16:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/6ZUDGZGGAZDJLFCAJU2TPBGFGA.png?auth=92887558072ccc67e7d5e7710846f20d790c6df2b1056403fcdd7af5078354f3&smart=true&width=1671&height=941",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Conozca cuándo una municipalidad puede ser responsable por accidentes en playas públicas y qué requisitos deben cumplirse para exigir una indemnización.",
+   "puntos": [
+    "Conozca cuándo una municipalidad puede ser responsable por accidentes en playas públicas y qué requisitos deben cumplirse para exigir una indemnización."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/accidentes-en-playas-en-que-casos-se-puede-exigir-una-indemnizacion-a-la-municipalidad-noticia/"
+  },
+  {
+   "id": "dc8ddc334b",
+   "sector": "coyuntura",
+   "titulo": "Lima 2027 establece un nuevo récord con un registro de 74,807 voluntarios inscritos",
+   "resumen": "Los Juegos Panamericanos y Parapanamericanos a celebrarse este año establecen un nuevo récord al cerrar la inscripción de voluntarios con 74,807 solicitudes recibidas hasta el filo de la medianoche.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-lima-2027-establece-un-nuevo-record-un-registro-74807-voluntarios-inscritos-1105927.aspx",
+   "fecha": "2027-01-02T15:59:34Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344718W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los Juegos Panamericanos y Parapanamericanos a celebrarse este año establecen un nuevo récord al cerrar la inscripción de voluntarios con 74,807 solicitudes recibidas hasta el filo de la medianoche.",
+   "puntos": [
+    "Los Juegos Panamericanos y Parapanamericanos a celebrarse este año establecen un nuevo récord al cerrar la inscripción de voluntarios con 74,807 solicitudes recibidas hasta el filo de la medianoche."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-lima-2027-establece-un-nuevo-record-un-registro-74807-voluntarios-inscritos-1105927.aspx"
+  },
+  {
+   "id": "ab7a0e55ee",
+   "sector": "economia",
+   "titulo": "Ciudad aeropuerto: Grupo chileno Flesan levanta oficinas y alista nuevos frentes en 2027",
+   "resumen": "Grupo Flesan, que factura US$ 400 millones entre Chile y Perú, alista nuevos frentes en infraestructura, minería e inmobiliario. Entre sus obras en curso figura el primer edificio de oficinas de la ciudad aeropuerto del Jorge Chávez.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/grupo-flesan-factura-us-400-millones-y-va-por-mineria-e-inmobiliario-que-alista-en-peru-noticia/",
+   "fecha": "2027-01-02T15:58:08Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/DRY4A3B33ZGZDCLFTOQT4XIP7Y.jpeg?auth=04dbb54ca2572d4229095661d573ed79f5322eeca4699249b2beaf7d217f562f&smart=true&width=1600&height=1167",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Grupo Flesan, que factura US$ 400 millones entre Chile y Perú, alista nuevos frentes en infraestructura, minería e inmobiliario. Entre sus obras en curso figura el primer edificio de oficinas de la ciudad aeropuerto del Jorge Chávez.",
+   "puntos": [
+    "Grupo Flesan, que factura US$ 400 millones entre Chile y Perú, alista nuevos frentes en infraestructura, minería e inmobiliario.",
+    "Entre sus obras en curso figura el primer edificio de oficinas de la ciudad aeropuerto del Jorge Chávez."
+   ],
+   "datos": [
+    {
+     "v": "US$ 400 millones",
+     "t": "monto",
+     "c": "Grupo Flesan, que factura US$ 400 millones entre Chile y Perú, alista nuevos frentes en infraestructura, minería e inmobiliario."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/empresas/grupo-flesan-factura-us-400-millones-y-va-por-mineria-e-inmobiliario-que-alista-en-peru-noticia/"
+  },
+  {
+   "id": "95167b16b3",
+   "sector": "investigacion",
+   "titulo": "Carlos Arias Lazarte asume este lunes 4 la presidencia del Poder Judicial para el periodo 2027-2028",
+   "resumen": "Magistrado jurará como máxima autoridad de este poder del Estado luego de que se archivara la investigación en su contra por presunta corrupción",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/carlos-arias-lazarte-asume-este-lunes-4-la-presidencia-del-poder-judicial-para-el-periodo-2027-2028/",
+   "fecha": "2027-01-02T15:56:22Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/6NORXK6TERCEVGG3575UZULJEA.jpg?auth=808608315ebba79f09bba088f5d05b5253a232bd51d216a777df3147b69802d7&smart=true&width=2048&height=1152",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Magistrado jurará como máxima autoridad de este poder del Estado luego de que se archivara la investigación en su contra por presunta corrupción Carlos Arias Lazarte interviene desde un estrado oficial tras ser elegido presidente del Poder Judicial para el período 2027-2028.",
+   "puntos": [
+    "Magistrado jurará como máxima autoridad de este poder del Estado luego de que se archivara la investigación en su contra por presunta corrupción",
+    "Carlos Arias Lazarte interviene desde un estrado oficial tras ser elegido presidente del Poder Judicial para el período 2027-2028.",
+    "EST Guardar El juez supremo titular Carlos Arias Lazarte jurará este 4 de enero como presidente del Poder Judicial para el periodo 2027-2028, en una ceremonia que se realizará en el Salón Manuel Vidaurre del Palacio Nacional de Justicia y que contará con la presencia de la jefa de Estado, Keiko Fujimori Higuchi ."
+   ],
+   "datos": [
+    {
+     "v": "4 de enero",
+     "t": "fecha",
+     "c": "…El juez supremo titular Carlos Arias Lazarte jurará este 4 de enero como presidente del Poder Judicial para el periodo…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/carlos-arias-lazarte-asume-este-lunes-4-la-presidencia-del-poder-judicial-para-el-periodo-2027-2028/"
+  },
+  {
+   "id": "444b99863c",
+   "sector": "mundo",
+   "titulo": "🔴 En directo: Irán reporta al menos 161 muertos y 765 heridos por los bombardeos de EE. UU. e Israel",
+   "resumen": "",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/medio-oriente/20270102-en-directo-israel-confirma-que-atac%C3%B3-al-l%C3%ADder-supremo-iran%C3%AD-y-busca-determinar-si-muri%C3%B3",
+   "fecha": "2027-01-02T15:53:39Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "sintesis": "El presidente de Estados Unidos, Donald Trump, se pronunció este sábado tras la ofensiva militar conjunta con Israel contra Irán, que dejó al menos 161 muertos, según el último balance de las autoridades… Primera modificación: 02/01/2027 - 10:24 Última modificación: 02/01/2027 - 17:13",
+   "puntos": [
+    "El presidente de Estados Unidos, Donald Trump, se pronunció este sábado tras la ofensiva militar conjunta con Israel contra Irán, que dejó al menos 161 muertos, según el último balance de las autoridades…",
+    "Primera modificación: 02/01/2027 - 10:24 Última modificación: 02/01/2027 - 17:13",
+    "La Guardia Revolucionaria iraní prometió responder \"con contundencia\" a los bombardeos."
+   ],
+   "datos": [
+    {
+     "v": "765 heridos",
+     "t": "cantidad",
+     "c": "🔴 En directo: Irán reporta al menos 161 muertos y 765 heridos por los bombardeos de EE."
+    },
+    {
+     "v": "2 de enero",
+     "t": "fecha",
+     "c": "A continuación, la información más relevante del 2 de enero relacionada con la ofensiva de Estados Unidos e Israel…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/medio-oriente/20270102-en-directo-israel-confirma-que-atac%C3%B3-al-l%C3%ADder-supremo-iran%C3%AD-y-busca-determinar-si-muri%C3%B3"
+  },
+  {
+   "id": "bf8ecd0df0",
+   "sector": "politica",
+   "titulo": "Jeanette Alonzo descarta que Rafael López Aliaga tome decisiones en la Municipalidad de Lima: “Yo soy la que voy a tomar las decisiones”",
+   "resumen": "La alcaldesa de Lima, Jeanette Alonzo, aseguró que será ella quien tome las decisiones de gestión en la Municipalidad Metropolitana de Lima… The post Jeanette Alonzo descarta que Rafael López Aliaga tome decisiones en la Municipalidad de Lima: “Yo soy la que voy a tomar las…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/politica/jeanette-alonzo-descarta-que-rafael-lopez-aliaga-tome-decisiones-en-la-municipalidad-de-lima-yo-soy-la-que-voy-a-tomar-las-decisiones/",
+   "fecha": "2027-01-02T15:53:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2027/01/982539600_30020836690843214_5959593612065909990_n-1152x768.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/politica/jeanette-alonzo-descarta-que-rafael-lopez-aliaga-tome-decisiones-en-la-municipalidad-de-lima-yo-soy-la-que-voy-a-tomar-las-decisiones/"
+  },
+  {
+   "id": "defc1870c9",
+   "sector": "politica",
+   "titulo": "Pronabec abre la primera etapa de selección de Beca 18-2027: conoce cómo postular y hasta cuándo",
+   "resumen": "Al menos el 50 % de las 6.000 becas se destinará prioritariamente a postulantes que hayan ingresado a centros educativos estatales, según el orden de mérito",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/pronabec-abre-la-primera-etapa-de-seleccion-de-beca-18-2027-conoce-como-postular-y-hasta-cuando/",
+   "fecha": "2027-01-02T15:49:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/L7AEHWKV2RH33OI4EQ7IJ4GCGE.jpg?auth=4dfd6fee3d43bda9391c7781c9005a5bc2afcdec442aec29321121f4d0d510c7&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Al menos el 50 % de las 6.000 becas se destinará prioritariamente a postulantes que hayan ingresado a centros educativos estatales, según el orden de mérito El concurso otorgará una ventaja en la puntuación a quienes elijan instituciones de educación superior públicas. (Andina/Pronabec) 02 Ene, 2027 10:49 a. m.",
+   "puntos": [
+    "Al menos el 50 % de las 6.000 becas se destinará prioritariamente a postulantes que hayan ingresado a centros educativos estatales, según el orden de mérito",
+    "El concurso otorgará una ventaja en la puntuación a quienes elijan instituciones de educación superior públicas. (Andina/Pronabec) 02 Ene, 2027 10:49 a. m.",
+    "EST Guardar El Programa Nacional de Becas y Crédito Educativo (Pronabec) iniciará este jueves 7 de enero la postulación al primer momento de la Etapa de Selección de Beca 18-2027 ."
+   ],
+   "datos": [
+    {
+     "v": "50 %",
+     "t": "porcentaje",
+     "c": "Al menos el 50 % de las 6.000 becas se destinará prioritariamente a…"
+    },
+    {
+     "v": "30 %",
+     "t": "porcentaje",
+     "c": "La primera oportunidad comprende el 30 % de las 6.000 vacantes ofrecidas en esta convocatoria."
+    },
+    {
+     "v": "7 de enero",
+     "t": "fecha",
+     "c": "…Becas y Crédito Educativo (Pronabec) iniciará este jueves 7 de enero la postulación al primer momento de la Etapa de Selección…"
+    },
+    {
+     "v": "25 de febrero",
+     "t": "fecha",
+     "c": "El plazo para presentar sus solicitudes culminará el 25 de febrero.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/pronabec-abre-la-primera-etapa-de-seleccion-de-beca-18-2027-conoce-como-postular-y-hasta-cuando/"
+  },
+  {
+   "id": "551f6688d8",
+   "sector": "nino",
+   "titulo": "EN VIVO | Lluvias por El Niño elevan el caudal de los ríos en Perú: Senamhi alerta sobre posibles desbordes",
+   "resumen": "Los ríos Piura, Chicama, Huaura, Checras, Rímac y otros afluentes registraron incrementos de sus caudales y niveles durante el 1 y 2 de enero de 2027. El Senamhi reportó estaciones en umbral amarillo, naranja y condición extrema. Conoce cuáles son los ríos bajo vigilancia, qué…",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/en-vivo-lluvias-por-el-nino-elevan-el-caudal-de-los-rios-en-peru-senamhi-alerta-sobre-posibles-desbordes/",
+   "fecha": "2027-01-02T15:48:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/A4G6NNC77RH6HFLHOHHQT2VKJI.jpg?auth=fa3295149ebb72024929449660f94a12dbfd792ba13b1209a979f5ef080a7910&smart=true&width=1599&height=899",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los ríos Piura, Chicama, Huaura, Checras, Rímac y otros afluentes registraron incrementos de sus caudales y niveles durante el 1 y 2 de enero de 2027. El Senamhi reportó estaciones en umbral amarillo, naranja y condición extrema.",
+   "puntos": [
+    "Los ríos Piura, Chicama, Huaura, Checras, Rímac y otros afluentes registraron incrementos de sus caudales y niveles durante el 1 y 2 de enero de 2027.",
+    "El Senamhi reportó estaciones en umbral amarillo, naranja y condición extrema.",
+    "Conoce cuáles son los ríos bajo vigilancia, qué localidades podrían resultar afectadas y qué significan los niveles de alerta"
+   ],
+   "datos": [
+    {
+     "v": "2 de enero de 2027",
+     "t": "fecha",
+     "c": "…incrementos de sus caudales y niveles durante el 1 y 2 de enero de 2027."
+    },
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "Durante las últimas horas del 1 de enero y la madrugada del 2 de enero de 2027 , el Servicio…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/en-vivo-lluvias-por-el-nino-elevan-el-caudal-de-los-rios-en-peru-senamhi-alerta-sobre-posibles-desbordes/"
+  },
+  {
+   "id": "d438d62943",
+   "sector": "economia",
+   "titulo": "Planes de inversión bajo la lupa del Indecopi: ¿desde cuándo deben ser informados?",
+   "resumen": "Indecopi analiza el deber de informar sobre proyectos de inversión durante el control previo de fusiones y adquisiciones.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/indecopi-pone-bajo-la-lupa-los-planes-de-inversion-desde-cuando-deben-ser-informados-si-estan-en-medio-de-una-fusion-y-adquisicion-noticia/",
+   "fecha": "2027-01-02T15:47:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/I4G4WGPDDVBOTMISDD3ZD3C3CM.png?auth=60c67cd42132e9b25ad485321751ef74ed220343ada4dfd992cf585d029058f3&smart=true&width=1536&height=1024",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Indecopi analiza el deber de informar sobre proyectos de inversión durante el control previo de fusiones y adquisiciones. Durante los procedimientos de control previo de fusiones y adquisiciones, el Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi) puede solicitar información sobre los planes o proyectos de inversión de las empresas involucradas.",
+   "puntos": [
+    "Indecopi analiza el deber de informar sobre proyectos de inversión durante el control previo de fusiones y adquisiciones.",
+    "Durante los procedimientos de control previo de fusiones y adquisiciones, el Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi) puede solicitar información sobre los planes o proyectos de inversión de las empresas involucradas.",
+    "Recientemente, el Tribunal del Indecopi puso la mira en este tema."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/indecopi-pone-bajo-la-lupa-los-planes-de-inversion-desde-cuando-deben-ser-informados-si-estan-en-medio-de-una-fusion-y-adquisicion-noticia/"
+  },
+  {
+   "id": "7fa94e965b",
+   "sector": "economia",
+   "titulo": "PCM autoriza poner demanda contra la Ley de la homologación del incentivo del CAFAE, a pedido del MEF",
+   "resumen": "Luego del anunció del MEF, el gobierno de Keiko Fujimori ya avanza para ‘bajarse’ la Ley 32424, que establece la homologación del Incentivo Único CAFAE para los servidores bajo el régimen 276",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/pcm-autoriza-poner-demanda-contra-la-ley-de-la-homologacion-del-incentivo-del-cafae-a-pedido-del-mef/",
+   "fecha": "2027-01-02T15:46:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/TJIBBAXU3BGWPMBPTYXZI7Y3WU.jpg?auth=4957bdebae6a08abc14c7d6ee85938ff72b1a86a9ff46620ed19200b8ca10bac&smart=true&width=1280&height=720",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Luego del anunció del MEF, el gobierno de Keiko Fujimori ya avanza para ‘bajarse’ la Ley 32424, que establece la homologación del Incentivo Único CAFAE para los servidores bajo el régimen 276 El MEF avanza contra la Ley de homologación del incentivo del CAFAE. - Crédito MEF 02 Ene, 2027 10:46 a. m.",
+   "puntos": [
+    "Luego del anunció del MEF, el gobierno de Keiko Fujimori ya avanza para ‘bajarse’ la Ley 32424, que establece la homologación del Incentivo Único CAFAE para los servidores bajo el régimen 276",
+    "El MEF avanza contra la Ley de homologación del incentivo del CAFAE. - Crédito MEF 02 Ene, 2027 10:46 a. m.",
+    "Ahora, la PCM ha autorizado poner esta demanda finalmente."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/pcm-autoriza-poner-demanda-contra-la-ley-de-la-homologacion-del-incentivo-del-cafae-a-pedido-del-mef/"
+  },
+  {
+   "id": "0168c94694",
+   "sector": "coyuntura",
+   "titulo": "Suspenden agua potable en Machu Picchu Pueblo por crecida de río Aguas Calientes",
+   "resumen": "El servicio de agua potable fue suspendido en la ciudad de Machu Picchu Pueblo debido a los daños que ocasionó la crecida del río Aguas Calientes, informó la Subgerencia de Gestión Ambiental y el área técnica de la municipalidad distrital de Machu Picchu.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-suspenden-agua-potable-machu-picchu-pueblo-crecida-rio-aguas-calientes-1105924.aspx",
+   "fecha": "2027-01-02T15:46:28Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344715W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El servicio de agua potable fue suspendido en la ciudad de Machu Picchu Pueblo debido a los daños que ocasionó la crecida del río Aguas Calientes, informó la Subgerencia de Gestión Ambiental y el área técnica de la municipalidad distrital de Machu Picchu.",
+   "puntos": [
+    "El servicio de agua potable fue suspendido en la ciudad de Machu Picchu Pueblo debido a los daños que ocasionó la crecida del río Aguas Calientes, informó la Subgerencia de Gestión Ambiental y el área técnica de la municipalidad distrital de Machu Picchu."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-suspenden-agua-potable-machu-picchu-pueblo-crecida-rio-aguas-calientes-1105924.aspx"
+  },
+  {
+   "id": "e48fefdf89",
+   "sector": "coyuntura",
+   "titulo": "PedidosYa y una logística a prueba ante El Niño: medidas y nuevos proveedores",
+   "resumen": "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias. Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo…",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/",
+   "fecha": "2027-01-02T15:45:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/MXP7AAWCANCLPENF2QMN6IBV2Q.jpg?auth=07b6d503b8ff154915f8942c8a60d67246b334934df8529e4add2da581d75a70&smart=true&width=1299&height=866",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias. Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo…",
+   "puntos": [
+    "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias.",
+    "Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo…"
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/"
+  },
+  {
+   "id": "1875b3808b",
+   "sector": "deporte",
+   "titulo": "Sporting Cristal vendió a Santiago González al Independiente Rivadavia de Argentina: el módico monto que se pagó por su pase",
+   "resumen": "Los ‘rimenses’ cedieron al atacante pese a que renovó hasta el 2028 y lo que sorprendió más fue la cifra por la que realizó el traspado al fútbol argentino",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2027/01/02/sporting-cristal-vendio-a-santiago-gonzalez-al-independiente-rivadavia-de-argentina-el-modico-monto-que-se-pago-por-su-pase/",
+   "fecha": "2027-01-02T15:43:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/FAKLNHS7KVBQBFPJMU4WGC42Y4.jpg?auth=723326375b522f831ace253284140704414023457fb76d4e8605f90c8fca511c&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los ‘rimenses’ cedieron al atacante pese a que renovó hasta el 2028 y lo que sorprendió más fue la cifra por la que realizó el traspado al fútbol argentino EST Guardar Sporting Cristal aceptó una oferta de Argentina por Santiago González y decidió desprenderse de uno de sus principales recursos ofensivos para la temporada 2027.",
+   "puntos": [
+    "Los ‘rimenses’ cedieron al atacante pese a que renovó hasta el 2028 y lo que sorprendió más fue la cifra por la que realizó el traspado al fútbol argentino",
+    "EST Guardar Sporting Cristal aceptó una oferta de Argentina por Santiago González y decidió desprenderse de uno de sus principales recursos ofensivos para la temporada 2027.",
+    "La noticia sorprendió a los hinchas celestes, pues el extremo aparecía como una pieza prevista para afrontar la Liga 1 y la Copa Sudamericana."
+   ],
+   "datos": [
+    {
+     "v": "70%",
+     "t": "porcentaje",
+     "c": "La operación contemplaría la venta del 70% de los derechos deportivos del atacante a la ‘Lepra’ mendocina.."
+    },
+    {
+     "v": "1,5 millones de euros",
+     "t": "escala",
+     "c": "…debido a que González llegó a tener una cotización de 1,5 millones de euros durante su mejor etapa con el equipo rimense."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2027/01/02/sporting-cristal-vendio-a-santiago-gonzalez-al-independiente-rivadavia-de-argentina-el-modico-monto-que-se-pago-por-su-pase/"
+  },
+  {
+   "id": "bebdd035cc",
+   "sector": "economia",
+   "titulo": "Hambre cero al 2040, la ambiciosa apuesta de la minería formal",
+   "resumen": "En Enfoque de los Sábados, el ingeniero y empresario Raúl Benavides, director de la compañía de minas Buenaventura, explicó que el crecimiento económico no basta para que el país salga de la pobreza.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/videos/enfoque-de-los-sabados/raul-benavides-propone-eliminar-la-pobreza-extrema-en-el-peru-para-el-2040-noticia-1725401",
+   "fecha": "2027-01-02T15:40:27Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/foque-2027-01-02-10-07-37-27595-1944519mp4_1944520.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En Enfoque de los Sábados, el ingeniero y empresario Raúl Benavides, director de la compañía de minas Buenaventura, explicó que el crecimiento económico no basta para que el país salga de la pobreza.",
+   "puntos": [
+    "En Enfoque de los Sábados, el ingeniero y empresario Raúl Benavides, director de la compañía de minas Buenaventura, explicó que el crecimiento económico no basta para que el país salga de la pobreza."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://rpp.pe/videos/enfoque-de-los-sabados/raul-benavides-propone-eliminar-la-pobreza-extrema-en-el-peru-para-el-2040-noticia-1725401"
+  },
+  {
+   "id": "8006fb6b18",
+   "sector": "coyuntura",
+   "titulo": "MTC cierra el tránsito en la carretera Olmos-Piura por incremento del caudal de quebrada",
+   "resumen": "El tránsito vehicular permanece restringido en ambos sentidos en el badén Querpón, ubicado en el kilómetro 130 de la carretera Olmos-Piura, en Lambayeque, debido al aumento del caudal de la quebrada por las intensas lluvias, informó el Ministerio de Transportes y Comunicaciones…",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/mtc-cierra-el-transito-en-la-carretera-olmos-piura-por-incremento-del-caudal-de-quebrada-noticia/",
+   "fecha": "2027-01-02T15:39:16Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/KZNSIJV2XZEBJNNYX7HSCJWL2M.jpg?auth=d2cf95f9e307983d353204a54a195228f9aaf2f4dcf00eaf799bd38376045782&smart=true&width=1600&height=1200",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El tránsito vehicular permanece restringido en ambos sentidos en el badén Querpón, ubicado en el kilómetro 130 de la carretera Olmos-Piura, en Lambayeque, debido al aumento del caudal de la quebrada por las intensas lluvias, informó el Ministerio de Transportes y Comunicaciones…",
+   "puntos": [
+    "El tránsito vehicular permanece restringido en ambos sentidos en el badén Querpón, ubicado en el kilómetro 130 de la carretera Olmos-Piura, en Lambayeque, debido al aumento del caudal de la quebrada por las intensas lluvias, informó el Ministerio de Transportes y Comunicaciones…"
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/peru/mtc-cierra-el-transito-en-la-carretera-olmos-piura-por-incremento-del-caudal-de-quebrada-noticia/"
+  },
+  {
+   "id": "89ce9a39eb",
+   "sector": "economia",
+   "titulo": "Florida pone límites a los cajeros de criptomonedas: la ley HB 505 firmada por DeSantis establece nuevas reglas y reembolsos por estafas a partir de enero",
+   "resumen": "La ley HB 505 de Florida pone nuevas reglas a los cajeros de criptomonedas para proteger a los consumidores de estafas. Conoce qué cambia desde el 1 de enero.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/usa/florida-pone-limites-a-los-cajeros-de-criptomonedas-la-ley-hb-505-firmada-por-desantis-establece-nuevas-reglas-y-reembolsos-por-estafas-a-partir-de-enero-estados-unidos-nnda-nnlt-noticia/",
+   "fecha": "2027-01-02T15:36:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/SUXLTT4LMRHWHFQQFQ3VZZGEW4.jpg?auth=b108f9fcaf5e1a131cf988f73c903a0eda58e8d30755294a5e66db3f56a4d1eb&smart=true&width=1200&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La ley HB 505 de Florida pone nuevas reglas a los cajeros de criptomonedas para proteger a los consumidores de estafas. Una llamada urgente, una voz que dice ser de una oficina oficial y una orden angustiosa: hay que correr a depositar efectivo.",
+   "puntos": [
+    "La ley HB 505 de Florida pone nuevas reglas a los cajeros de criptomonedas para proteger a los consumidores de estafas.",
+    "Una llamada urgente, una voz que dice ser de una oficina oficial y una orden angustiosa: hay que correr a depositar efectivo.",
+    "Así arrancan muchos fraudes que terminan frente a aparatos que lucen como cajeros de banco, pero sirven para comprar monedas virtuales con billetes, instalados en gasolineras de Florida, colmados, tiendas de celulares o parqueos de supermercados."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "Conoce qué cambia desde el 1 de enero.."
+    },
+    {
+     "v": "26 de junio de 2026",
+     "t": "fecha",
+     "c": "La ley HB 505 , que el gobernador Ron DeSantis firmó el 26 de junio de 2026, entró en vigor el pasado 1 de enero de 2027 con topes…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/usa/florida-pone-limites-a-los-cajeros-de-criptomonedas-la-ley-hb-505-firmada-por-desantis-establece-nuevas-reglas-y-reembolsos-por-estafas-a-partir-de-enero-estados-unidos-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "f78c32f8b9",
+   "sector": "coyuntura",
+   "titulo": "¿Por qué la lengua awajún no es solo una forma de hablar y cuál es el motivo para que los peruanos se sientan orgullosos de poseerla?",
+   "resumen": "La referente awajún contó cómo el temor de una madre a que su hija fuera discriminada la impulsó a promover la comunicación de los pueblos originarios desde sus propias voces",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/por-que-la-lengua-awajun-no-es-solo-una-forma-de-hablar-y-cual-es-el-motivo-para-que-los-peruanos-se-sientan-orgullosos-de-poseerla/",
+   "fecha": "2027-01-02T15:36:01Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/PYGRSNVN4FHFNPIUED4WSKKHSU.png?auth=1fa502d076d30e9ef9a56582e5b2a210fc55dd0da6571bbde7000d5491fe1e8c&smart=true&width=2752&height=1536",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La referente awajún contó cómo el temor de una madre a que su hija fuera discriminada la impulsó a promover la comunicación de los pueblos originarios desde sus propias voces Una madre indígena habla al oído de su hija en el porche de una vivienda tradicional situada en la Amazonía peruana. (Imagen Ilustrativa Infobae) 02 Ene, 2027 07:44 a. m.",
+   "puntos": [
+    "La referente awajún contó cómo el temor de una madre a que su hija fuera discriminada la impulsó a promover la comunicación de los pueblos originarios desde sus propias voces",
+    "Una madre indígena habla al oído de su hija en el porche de una vivienda tradicional situada en la Amazonía peruana. (Imagen Ilustrativa Infobae) 02 Ene, 2027 07:44 a. m.",
+    "EST Guardar Yanua Atamain impulsa la preservación de la lengua awajún como una forma de defender la identidad de su pueblo , frente a situaciones de discriminación que llevan a algunas familias a priorizar el español en la crianza de sus hijos."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/por-que-la-lengua-awajun-no-es-solo-una-forma-de-hablar-y-cual-es-el-motivo-para-que-los-peruanos-se-sientan-orgullosos-de-poseerla/"
+  },
+  {
+   "id": "318655ba73",
+   "sector": "coyuntura",
+   "titulo": "Cecilia Bracamonte presenta por primera vez a su esposa y sorprende con romántica publicación",
+   "resumen": "La cantante peruana Cecilia Bracamonte sorprendió a sus seguidores al compartir una fotografía junto a su esposa, Liliana, mostrando públicamente un momento…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/ellosellas/cecilia-bracamonte-presenta-por-primera-vez-a-su-esposa-y-sorprende-con-romantica-publicacion/",
+   "fecha": "2027-01-02T15:31:20Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2027/01/mary-13-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La cantante peruana Cecilia Bracamonte sorprendió a sus seguidores al compartir una fotografía junto a su esposa, Liliana, mostrando públicamente un momento…",
+   "puntos": [
+    "La cantante peruana Cecilia Bracamonte sorprendió a sus seguidores al compartir una fotografía junto a su esposa, Liliana, mostrando públicamente un momento…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/ellosellas/cecilia-bracamonte-presenta-por-primera-vez-a-su-esposa-y-sorprende-con-romantica-publicacion/"
+  },
+  {
+   "id": "ca7b1cbfa0",
+   "sector": "investigacion",
+   "titulo": "OEFA supervisa relleno sanitario de Pongor en Áncash y botadero de Jaquira en Cusco",
+   "resumen": "En el marco de las acciones de la mesa de trabajo interinstitucional para la atención de la problemática de residuos sólidos, el Ministerio del Ambiente (Minam), a través del Organismo de Evaluación y Fiscalización Ambiental (OEFA), continúa las supervisiones en el relleno…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-oefa-supervisa-relleno-sanitario-pongor-ancash-y-botadero-jaquira-cusco-1105917.aspx",
+   "fecha": "2027-01-02T15:30:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344711W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "En el marco de las acciones de la mesa de trabajo interinstitucional para la atención de la problemática de residuos sólidos, el Ministerio del Ambiente (Minam), a través del Organismo de Evaluación y Fiscalización Ambiental (OEFA), continúa las supervisiones en el relleno…",
+   "puntos": [
+    "En el marco de las acciones de la mesa de trabajo interinstitucional para la atención de la problemática de residuos sólidos, el Ministerio del Ambiente (Minam), a través del Organismo de Evaluación y Fiscalización Ambiental (OEFA), continúa las supervisiones en el relleno…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-oefa-supervisa-relleno-sanitario-pongor-ancash-y-botadero-jaquira-cusco-1105917.aspx"
+  },
+  {
+   "id": "5ac367be2f",
+   "sector": "coyuntura",
+   "titulo": "Rentabilidad de fondos de AFP cayó este año: ¿qué afiliados se afectaron más?",
+   "resumen": "Los fondos de pensiones administrados por las AFP, que exhibieron un rumbo destellante hasta septiembre, recortaron parte de esas ganancias y cierran el año con rentabilidad modesta.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/tu-dinero/fondos-de-pensiones-rentabilidad-cayo-este-ano-que-afiliados-se-afectaron-mas-noticia/",
+   "fecha": "2027-01-02T15:30:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/TLTCZRTXKFDDVIN3EW3FAGNW7M.png?auth=18ab0e606127a24f89570978f7ec6539693aa54e5ad542dd3bd6fcc3f18080f0&smart=true&width=1400&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Los fondos de pensiones administrados por las AFP, que exhibieron un rumbo destellante hasta septiembre, recortaron parte de esas ganancias y cierran el año con rentabilidad modesta. La cartera gestionada por las entidades previsionales se sobrepuso al traspié que significó el estallido de la guerra en Irán a fin de febrero y supo sortear también la incertidumbre electoral local, merced a la diversificación de sus inversiones.",
+   "puntos": [
+    "Los fondos de pensiones administrados por las AFP, que exhibieron un rumbo destellante hasta septiembre, recortaron parte de esas ganancias y cierran el año con rentabilidad modesta.",
+    "La cartera gestionada por las entidades previsionales se sobrepuso al traspié que significó el estallido de la guerra en Irán a fin de febrero y supo sortear también la incertidumbre electoral local, merced a la diversificación de sus inversiones.",
+    "Esta performance llevó a las AFP a obtener rentabilidad promedio de 5.6% en el fondo 1, 13.7% en el tipo 2, y 22.9 % en el fondo 3 entre enero y septiembre último."
+   ],
+   "datos": [
+    {
+     "v": "US$ 100",
+     "t": "monto",
+     "c": "…acentuó su impacto con precios del petróleo superiores a US$ 100 el barril, que aunque luego descendieron a menos de US$ 90…"
+    },
+    {
+     "v": "US$ 90",
+     "t": "monto",
+     "c": "…100 el barril, que aunque luego descendieron a menos de US$ 90 (hoy en US$ 87), presionaron, junto con el diésel, la…"
+    },
+    {
+     "v": "US$ 87",
+     "t": "monto",
+     "c": "…que aunque luego descendieron a menos de US$ 90 (hoy en US$ 87), presionaron, junto con el diésel, la inflación en todos…"
+    },
+    {
+     "v": "5.6%",
+     "t": "porcentaje",
+     "c": "…llevó a las AFP a obtener rentabilidad promedio de 5.6% en el fondo 1, 13.7% en el tipo 2, y 22.9 % en el fondo 3…"
+    },
+    {
+     "v": "13.7%",
+     "t": "porcentaje",
+     "c": "…AFP a obtener rentabilidad promedio de 5.6% en el fondo 1, 13.7% en el tipo 2, y 22.9 % en el fondo 3 entre enero y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/tu-dinero/fondos-de-pensiones-rentabilidad-cayo-este-ano-que-afiliados-se-afectaron-mas-noticia/"
+  },
+  {
+   "id": "e612749581",
+   "sector": "economia",
+   "titulo": "Minem aprueba nuevo plan estratégico para orientar su gestión hasta el 2030",
+   "resumen": "El Ministerio de Energía y Minas (Minem) aprobó la actualización de su Plan Estratégico Institucional (PEI) 2025-2030, documento que establece los objetivos y las acciones que orientarán la gestión del sector durante los próximos años.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/minem-aprueba-nuevo-plan-estrategico-para-orientar-su-gestion-hasta-el-2030-noticia/",
+   "fecha": "2027-01-02T15:28:12Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/Q2X5YBIS3RDN7AXXTILQOO7UC4.jpeg?auth=4d99d807784c74dc79e90856594b73440db2c9ce36e8f5ea6e45e66760ddb123&smart=true&width=1600&height=900",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El Ministerio de Energía y Minas (Minem) aprobó la actualización de su Plan Estratégico Institucional (PEI) 2025-2030, documento que establece los objetivos y las acciones que orientarán la gestión del sector durante los próximos años.",
+   "puntos": [
+    "El Ministerio de Energía y Minas (Minem) aprobó la actualización de su Plan Estratégico Institucional (PEI) 2025-2030, documento que establece los objetivos y las acciones que orientarán la gestión del sector durante los próximos años."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/minem-aprueba-nuevo-plan-estrategico-para-orientar-su-gestion-hasta-el-2030-noticia/"
+  },
+  {
+   "id": "73ef524b00",
+   "sector": "investigacion",
+   "titulo": "MTPE habilitará plataforma para denunciar incumplimientos laborales durante emergencia por El Niño",
+   "resumen": "Los trabajadores podrán denunciar posibles vulneraciones de sus derechos laborales a través de una nueva plataforma digital que centralizará estos reclamos y los derivará a la autoridad competente.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/mtpe-habilitara-plataforma-para-denunciar-incumplimientos-laborales-durante-emergencia-por-el-nino-noticia/",
+   "fecha": "2027-01-02T15:27:31Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/NEIL7KWAPBHLNCYU3I7G5VTU4Y.jpg?auth=9792666e3a705e36595d3e3aa5c16fdd4c3f199501cefa03e8b04a3b7e761fc9&smart=true&width=1024&height=683",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Los trabajadores podrán denunciar posibles vulneraciones de sus derechos laborales a través de una nueva plataforma digital que centralizará estos reclamos y los derivará a la autoridad competente.",
+   "puntos": [
+    "Los trabajadores podrán denunciar posibles vulneraciones de sus derechos laborales a través de una nueva plataforma digital que centralizará estos reclamos y los derivará a la autoridad competente."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/peru/mtpe-habilitara-plataforma-para-denunciar-incumplimientos-laborales-durante-emergencia-por-el-nino-noticia/"
+  },
+  {
+   "id": "345abaf048",
+   "sector": "ia",
+   "titulo": "Shadow AI: el ‘secreto a voces’ de la IA que ya usan los empleados en empresas peruanas",
+   "resumen": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "fecha": "2027-01-02T15:25:05Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/XJN36X7WVVEIDAHSFHW566RMVU.png?auth=5a8c882f15c2f253dede4137748ef122abb21d0280dc91f97b22ca8a540f0750&smart=true&width=1536&height=1024",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
+   "puntos": [
+    "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles.",
+    "Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/"
+  },
+  {
+   "id": "6c1fb9a556",
+   "sector": "coyuntura",
+   "titulo": "Cusco: suspenden trenes de pasajeros en un tramo del ferrocarril suroriente por lluvias",
+   "resumen": "La empresa Ferrocarril Transandino S.A. (FTSA) informó hoy sábado 2 de enero que suspendió la circulación de trenes de pasajeros entre los kilómetros Kms 114 y 115,del ferrocarril suroriente, en Cusco.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/cusco-suspenden-trenes-de-pasajeros-en-un-tramo-del-ferrocarril-suroriente-por-lluvias-noticia/",
+   "fecha": "2027-01-02T15:24:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/KQB7MD7H5JE77O6UHSXHRQGPMI.jpg?auth=0d660a7c0f6cc1e456688cc162bbe2dedf0c9faf2c044e3ea253102e7dd55163&smart=true&width=580&height=330",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La empresa Ferrocarril Transandino S.A. (FTSA) informó hoy sábado 2 de enero que suspendió la circulación de trenes de pasajeros entre los kilómetros Kms 114 y 115,del ferrocarril suroriente, en Cusco.",
+   "puntos": [
+    "La empresa Ferrocarril Transandino S.A. (FTSA) informó hoy sábado 2 de enero que suspendió la circulación de trenes de pasajeros entre los kilómetros Kms 114 y 115,del ferrocarril suroriente, en Cusco."
+   ],
+   "datos": [
+    {
+     "v": "2 de enero",
+     "t": "fecha",
+     "c": "…Ferrocarril Transandino S.A. (FTSA) informó hoy sábado 2 de enero que suspendió la circulación de trenes de pasajeros entre…"
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/peru/cusco-suspenden-trenes-de-pasajeros-en-un-tramo-del-ferrocarril-suroriente-por-lluvias-noticia/"
+  },
+  {
+   "id": "99f920605a",
+   "sector": "coyuntura",
+   "titulo": "Carlos Arias asume el lunes Presidencia del Poder Judicial para el periodo 2027-2028",
+   "resumen": "El juez supremo Carlos Arias Lazarte asumirá el lunes 4 de enero la Presidencia del Poder Judicial para el periodo 2027-2028, en una ceremonia solemne que contará con la participación de las altas autoridades del país.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-carlos-arias-asume-lunes-presidencia-del-poder-judicial-para-periodo-20272028-1105920.aspx",
+   "fecha": "2027-01-02T15:24:13Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/03/001336793W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El juez supremo Carlos Arias Lazarte asumirá el lunes 4 de enero la Presidencia del Poder Judicial para el periodo 2027-2028, en una ceremonia solemne que contará con la participación de las altas autoridades del país.",
+   "puntos": [
+    "El juez supremo Carlos Arias Lazarte asumirá el lunes 4 de enero la Presidencia del Poder Judicial para el periodo 2027-2028, en una ceremonia solemne que contará con la participación de las altas autoridades del país."
+   ],
+   "datos": [
+    {
+     "v": "4 de enero",
+     "t": "fecha",
+     "c": "El juez supremo Carlos Arias Lazarte asumirá el lunes 4 de enero la Presidencia del Poder Judicial para el periodo…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-carlos-arias-asume-lunes-presidencia-del-poder-judicial-para-periodo-20272028-1105920.aspx"
+  },
+  {
+   "id": "b6ce2bb03c",
+   "sector": "nino",
+   "titulo": "Lima alcanza una sensación térmica superior a los 40 °C: Senamhi registra temperaturas extremas en dos distritos",
+   "resumen": "Lima Metropolitana comenzó el 2027 con una sensación térmica superior a los 40 °C en algunos sectores. El Servicio Nacional de Meteorología… The post Lima alcanza una sensación térmica superior a los 40 °C: Senamhi registra temperaturas extremas en dos distritos appeared first…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/sociedad/lima-alcanza-una-sensacion-termica-superior-a-los-40-c-senamhi-registra-temperaturas-extremas-en-dos-distritos/",
+   "fecha": "2027-01-02T15:21:22Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/07/calor-969x768.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Lima Metropolitana comenzó el 2027 con una sensación térmica superior a los 40 °C en algunos sectores.",
+   "puntos": [
+    "Lima Metropolitana comenzó el 2027 con una sensación térmica superior a los 40 °C en algunos sectores."
+   ],
+   "datos": [
+    {
+     "v": "40 °C",
+     "t": "temperatura",
+     "c": "Lima alcanza una sensación térmica superior a los 40 °C: Senamhi registra temperaturas extremas en dos distritos."
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/sociedad/lima-alcanza-una-sensacion-termica-superior-a-los-40-c-senamhi-registra-temperaturas-extremas-en-dos-distritos/"
+  },
+  {
+   "id": "7c1e43a813",
+   "sector": "coyuntura",
+   "titulo": "Trump acusa a Irán de mentir y de seguir desarrollando armas nucleares y químicas: \"Son personas con muy malas intenciones\"",
+   "resumen": "Donald Trump sostuvo que Teherán incumplió un memorando de entendimiento con Washington al continuar desarrollando armas nucleares. Además, acusó al régimen iraní de planear ataques químicos y pidió a los demócratas respaldar la ofensiva militar.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/mundo/actualidad/donald-trump-acusa-a-iran-de-mentir-y-de-seguir-desarrollando-armas-nucleares-y-quimicas-son-personas-con-muy-malas-intenciones-noticia-1725395",
+   "fecha": "2027-01-02T15:19:46Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/582358_1944515.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Donald Trump sostuvo que Teherán incumplió un memorando de entendimiento con Washington al continuar desarrollando armas nucleares. Además, acusó al régimen iraní de planear ataques químicos y pidió a los demócratas respaldar la ofensiva militar.",
+   "puntos": [
+    "Donald Trump sostuvo que Teherán incumplió un memorando de entendimiento con Washington al continuar desarrollando armas nucleares.",
+    "Además, acusó al régimen iraní de planear ataques químicos y pidió a los demócratas respaldar la ofensiva militar.",
+    "\"Buscan obtener armas nucleares como nadie."
+   ],
+   "datos": [
+    {
+     "v": "7 de octubre de 2023",
+     "t": "fecha",
+     "c": "…ser el culpable de los ataques de Hamás contra Israel el 7 de octubre de 2023, de haber asesinado a personal militar estadounidense…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-acusa-a-iran-de-mentir-y-de-seguir-desarrollando-armas-nucleares-y-quimicas-son-personas-con-muy-malas-intenciones-noticia-1725395"
+  },
+  {
+   "id": "f5276e2ec8",
+   "sector": "coyuntura",
+   "titulo": "Pasco: Temblor de magnitud 4.2 sacude distrito de Huancabamba en Oxapampa",
+   "resumen": "Un sismo de magnitud 4.2 se registró esta mañana en el distrito de Huancabamba de la provincia de Oxapampa, en el departamento de Pasco, informó el Centro Sismológico Nacional del Instituto Geofísico del Perú (IGP).",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-pasco-temblor-magnitud-42-sacude-distrito-huancabamba-oxapampa-1105921.aspx",
+   "fecha": "2027-01-02T15:17:20Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia2/Thumbnail/2008/07/04/000066760W.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Un sismo de magnitud 4.2 se registró esta mañana en el distrito de Huancabamba de la provincia de Oxapampa, en el departamento de Pasco, informó el Centro Sismológico Nacional del Instituto Geofísico del Perú (IGP).",
+   "puntos": [
+    "Un sismo de magnitud 4.2 se registró esta mañana en el distrito de Huancabamba de la provincia de Oxapampa, en el departamento de Pasco, informó el Centro Sismológico Nacional del Instituto Geofísico del Perú (IGP)."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-pasco-temblor-magnitud-42-sacude-distrito-huancabamba-oxapampa-1105921.aspx"
+  },
+  {
+   "id": "d770bcc74b",
+   "sector": "deporte",
+   "titulo": "San Martín vs. Atenea EN VIVO: ¿a qué hora juegan y dónde ver HOY la fecha 1 de la fase 2 de la Liga Peruana de Vóley?",
+   "resumen": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317",
+   "fecha": "2027-01-02T15:15:46Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/01/240824_1944371.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317",
+   "sintesis": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
+   "puntos": [
+    "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea.",
+    "Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
+    "La Liga Peruana de Vóley 2026-2027 entra en una nueva etapa y los equipos vuelven a la cancha con la mira puesta en la clasificación a los playoffs."
+   ],
+   "datos": [
+    {
+     "v": "3-0",
+     "t": "marcador",
+     "c": "Las ‘santas’ vencieron por 3-0 a Atenea el pasado 28 de noviembre, durante la primera fase del torneo."
+    },
+    {
+     "v": "28 de noviembre",
+     "t": "fecha",
+     "c": "Las ‘santas’ vencieron por 3-0 a Atenea el pasado 28 de noviembre, durante la primera fase del torneo."
+    },
+    {
+     "v": "2 de enero de 2027",
+     "t": "fecha",
+     "c": "…partido entre San Martín y Atenea se disputará este sábado 2 de enero de 2027 en el Coliseo Lucha Fuentes de Villa El Salvador…"
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "ff85c61ec6",
+   "sector": "economia",
+   "titulo": "Texfina redobla apuesta por el Callao: el plan para ganar capacidad en planta de tejido",
+   "resumen": "Entre enero y agosto, los envíos de confecciones sumaron US$ 764.1 millones, con una baja de 5.7% frente al mismo periodo de 2025, según la Asociación de Exportadores (ADEX). En ese contexto, Texfina S.A., empresa textil con más de siete décadas en el sector que produce la tela…",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/texfina-proyecta-inversion-en-el-callao-mas-capacidad-de-produccion-tela-en-los-planes-noticia/",
+   "fecha": "2027-01-02T15:15:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/6726NFVPUFBU3CGJPWAMGWAJCA.jpg?auth=4df0a693a64bcbc32b92f810cc79cd5008aa2c15230a3cabcdc34d6ee9e5f71d&smart=true&width=1177&height=716",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Entre enero y agosto, los envíos de confecciones sumaron US$ 764.1 millones, con una baja de 5.7% frente al mismo periodo de 2025, según la Asociación de Exportadores (ADEX). En ese contexto, Texfina S.A., empresa textil con más de siete décadas en el sector que produce la tela para la confección, presentó un proyecto para ampliar su área de tejeduría en Bocanegra (Callao).",
+   "puntos": [
+    "Entre enero y agosto, los envíos de confecciones sumaron US$ 764.1 millones, con una baja de 5.7% frente al mismo periodo de 2025, según la Asociación de Exportadores (ADEX).",
+    "En ese contexto, Texfina S.A., empresa textil con más de siete décadas en el sector que produce la tela para la confección, presentó un proyecto para ampliar su área de tejeduría en Bocanegra (Callao).",
+    "La empresa fabrica tejidos de punto a base de algodón, poliéster y mezclas."
+   ],
+   "datos": [
+    {
+     "v": "US$ 764.1 millones",
+     "t": "monto",
+     "c": "Entre enero y agosto, los envíos de confecciones sumaron US$ 764.1 millones, con una baja de 5.7% frente al mismo periodo de 2025…"
+    },
+    {
+     "v": "5.7%",
+     "t": "porcentaje",
+     "c": "…confecciones sumaron US$ 764.1 millones, con una baja de 5.7% frente al mismo periodo de 2025, según la Asociación de…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/empresas/texfina-proyecta-inversion-en-el-callao-mas-capacidad-de-produccion-tela-en-los-planes-noticia/"
+  },
+  {
+   "id": "3db8a9f024",
+   "sector": "economia",
+   "titulo": "7 claves que marcarán el rumbo de la economía peruana en 2027",
+   "resumen": "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN). Para este año, tras una desaceleración prevista para el avance del PBI en el primer trimestre, se espera un rebote en la segunda parte del año.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/economia-peruana-2027-7-claves-que-marcaran-el-rumbo-de-la-dinamica-de-peru-noticia/",
+   "fecha": "2027-01-02T15:15:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/GB762NA43JDLJOCCQRF4EASZBA.png?auth=2b733e178d814c3c1107d9380b5801dc8ff82e8e7e383086acafa8033dfe2e99&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN). Para este año, tras una desaceleración prevista para el avance del PBI en el primer trimestre, se espera un rebote en la segunda parte del año.",
+   "puntos": [
+    "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN).",
+    "Para este año, tras una desaceleración prevista para el avance del PBI en el primer trimestre, se espera un rebote en la segunda parte del año."
+   ],
+   "datos": [
+    {
+     "v": "3.1%",
+     "t": "porcentaje",
+     "c": "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN)."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/economia-peruana-2027-7-claves-que-marcaran-el-rumbo-de-la-dinamica-de-peru-noticia/"
+  },
+  {
+   "id": "ea641edf71",
+   "sector": "coyuntura",
+   "titulo": "¿Cuál es la situación en Machupicchu tras las intensas lluvias que elevaron el caudal del río Aguas Calientes?",
+   "resumen": "A través de RPP, el subprefecto del distrito de Machupicchu, Maycol Ugarte, informó que el nivel del río ya disminuyó, pero pidió reforzar las medidas de prevención en la zona.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/cusco/machupicchu-asi-quedo-el-distrito-tras-las-intensas-lluvias-y-el-incremento-del-caudal-del-rio-aguas-calientes-noticia-1725391",
+   "fecha": "2027-01-02T15:10:41Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/sco-machu-picchu-2027-01-02-09-21-25-25935-video-converter-1944509mp4_1944510.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "A través de RPP, el subprefecto del distrito de Machupicchu, Maycol Ugarte, informó que el nivel del río ya disminuyó, pero pidió reforzar las medidas de prevención en la zona. Compartir Cusco Share Machupicchu Machupicchu 00:00 · 10:55 Las lluvias intensas registradas el último viernes en el distrito de Machupicchu , en Cusco , generaron alarma tras el incremento del caudal del río Aguas Calientes .",
+   "puntos": [
+    "A través de RPP, el subprefecto del distrito de Machupicchu, Maycol Ugarte, informó que el nivel del río ya disminuyó, pero pidió reforzar las medidas de prevención en la zona.",
+    "Compartir Cusco Share Machupicchu Machupicchu 00:00 · 10:55 Las lluvias intensas registradas el último viernes en el distrito de Machupicchu , en Cusco , generaron alarma tras el incremento del caudal del río Aguas Calientes .",
+    "En declaraciones al programa La Rotativa del Aire de RPP , Maycol Ugarte, subprefecto del distrito y presidente de la Cámara de Comercio de Machupicchu, informó que la situación afectó los baños termales y alguno los muros de contención."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/cusco/machupicchu-asi-quedo-el-distrito-tras-las-intensas-lluvias-y-el-incremento-del-caudal-del-rio-aguas-calientes-noticia-1725391"
+  },
+  {
+   "id": "3443a6429f",
+   "sector": "coyuntura",
+   "titulo": "LaLiga EA Sports: Por una nueva edición de el derbi gallego, Celta recibe a Deportivo",
+   "resumen": "Celta y Deportivo se miden en el Estadio de Balaídos mañana a las 15:00 horas.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-por-una-nueva-edicion-de-el-derbi-gallego-celta-recibe-a-deportivo-noticia-1725394",
+   "fecha": "2027-01-02T15:09:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/1944508.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Celta y Deportivo se miden en el Estadio de Balaídos mañana a las 15:00 horas. Ambos equipos buscarán la victoria para escalar en la tabla de posiciones, después de haber sido derrotados en el partido que cada uno disputó la fecha anterior.",
+   "puntos": [
+    "Celta y Deportivo se miden en el Estadio de Balaídos mañana a las 15:00 horas.",
+    "Ambos equipos buscarán la victoria para escalar en la tabla de posiciones, después de haber sido derrotados en el partido que cada uno disputó la fecha anterior.",
+    "Celta no pudo ante Atlético de Madrid en el Abanca-Balaídos."
+   ],
+   "datos": [
+    {
+     "v": "14 puntos",
+     "t": "cantidad",
+     "c": "El anfitrión está en el décimo séptimo puesto con 14 puntos (2 PG - 8 PE - 7 PP), mientras que la visita acumula 19…"
+    },
+    {
+     "v": "5 de mayo",
+     "t": "fecha",
+     "c": "Se enfrentaron por última vez, en este certamen, el 5 de mayo, en el torneo España - LaLiga Santander 2017-2018, y fue un empate por 1 a 1.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-por-una-nueva-edicion-de-el-derbi-gallego-celta-recibe-a-deportivo-noticia-1725394"
+  },
+  {
+   "id": "1c359fd846",
+   "sector": "coyuntura",
+   "titulo": "¡Atención, mototaxistas! MTC publica cronograma de pago en ventanilla del bono de S/200",
+   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) informó que ya se encuentra disponible el cronograma de pago en ventanilla del bono extraordinario de 200 soles, dirigido a más de 91,000 conductores de mototaxis de Loreto, Ucayali y Madre de Dios que no disponen de una…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-atencion-mototaxistas-mtc-publica-cronograma-pago-ventanilla-del-bono-s200-1105828.aspx",
+   "fecha": "2027-01-02T15:05:27Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/01/001344525W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Ministerio de Transportes y Comunicaciones (MTC) informó que ya se encuentra disponible el cronograma de pago en ventanilla del bono extraordinario de 200 soles, dirigido a más de 91,000 conductores de mototaxis de Loreto, Ucayali y Madre de Dios que no disponen de una…",
+   "puntos": [
+    "El Ministerio de Transportes y Comunicaciones (MTC) informó que ya se encuentra disponible el cronograma de pago en ventanilla del bono extraordinario de 200 soles, dirigido a más de 91,000 conductores de mototaxis de Loreto, Ucayali y Madre de Dios que no disponen de una…"
+   ],
+   "datos": [
+    {
+     "v": "S/200",
+     "t": "monto",
+     "c": "MTC publica cronograma de pago en ventanilla del bono de S/200."
+    },
+    {
+     "v": "200 soles",
+     "t": "cantidad",
+     "c": "…de pago en ventanilla del bono extraordinario de 200 soles, dirigido a más de 91,000 conductores de mototaxis de…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-atencion-mototaxistas-mtc-publica-cronograma-pago-ventanilla-del-bono-s200-1105828.aspx"
+  },
+  {
+   "id": "e3a9121cd3",
+   "sector": "economia",
+   "titulo": "Inflación en 2026 subió más por alza de pasajes del transporte público, costo de taxis y precio de los menús",
+   "resumen": "Estos fueron los tres productos o servicios que más incidieron en que la inflación subiera. El costo de vida en el país aumentó el año que se fue, y este aún tendría mayores impactos por el fenómeno El Niño este 2027",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/inflacion-en-2026-subio-mas-por-alza-de-pasajes-del-transporte-publico-costo-de-taxis-y-precio-de-los-menus/",
+   "fecha": "2027-01-02T15:05:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/RG4USCGX75ABPHNZ43XMTGDSPY.jpg?auth=67b72e9f56d0693c69f5977220e092fc8629ef956e0e404b7ffd65fa94c9e5c4&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Estos fueron los tres productos o servicios que más incidieron en que la inflación subiera. El costo de vida en el país aumentó el año que se fue, y este aún tendría mayores impactos por el fenómeno El Niño este 2027",
+   "puntos": [
+    "Estos fueron los tres productos o servicios que más incidieron en que la inflación subiera.",
+    "El costo de vida en el país aumentó el año que se fue, y este aún tendría mayores impactos por el fenómeno El Niño este 2027",
+    "El 2026 le dijo adiós a la 'luca', el pasaje mínimo de S/1 ya no va más. - Crédito Andina 02 Ene, 2027 10:05 a. m."
+   ],
+   "datos": [
+    {
+     "v": "S/1",
+     "t": "monto",
+     "c": "El 2026 le dijo adiós a la 'luca', el pasaje mínimo de S/1 ya no va más. - Crédito Andina 02 Ene, 2027 10:05 a. m."
+    },
+    {
+     "v": "7,46%",
+     "t": "porcentaje",
+     "c": "…al Consumidor de Lima Metropolitana se incrementó en 7,46% en comparación con el 2025, con una tasa promedio mensual…"
+    },
+    {
+     "v": "0,60%",
+     "t": "porcentaje",
+     "c": "…comparación con el 2025, con una tasa promedio mensual de 0,60%."
+    },
+    {
+     "v": "8,46%",
+     "t": "porcentaje",
+     "c": "El mismo INEI incide que este es el resultado anual más alto desde el año 2022 (8,46%).."
+    },
+    {
+     "v": "85,0%",
+     "t": "porcentaje",
+     "c": "…resalta que estas tres divisiones en conjunto aportan el 85,0% de la variación anual del año 2026 , atenuado por la…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/inflacion-en-2026-subio-mas-por-alza-de-pasajes-del-transporte-publico-costo-de-taxis-y-precio-de-los-menus/"
+  },
+  {
+   "id": "6708e30370",
+   "sector": "politica",
+   "titulo": "ATU amplía hasta 2030 la permanencia de determinados taxis en Lima y Callao: conoce qué vehículos accederán al beneficio",
+   "resumen": "Un total de 29.017 vehículos alcanzarán el límite ordinario de permanencia entre 2026 y 2030, según los registros administrativos de la ATU",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/atu-amplia-hasta-2030-la-permanencia-de-determinados-taxis-en-lima-y-callao-conoce-que-vehiculos-accederan-al-beneficio/",
+   "fecha": "2027-01-02T15:01:10Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/ULHX4ZESJBFV7JOKLCJT7DC2GM.jpg?auth=ea7de452e6c6fcd17618e62a265f58ea11170abd9006f5b658af7d1d3ef8c89f&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Un total de 29.017 vehículos alcanzarán el límite ordinario de permanencia entre 2026 y 2030, según los registros administrativos de la ATU La ATU amplió temporalmente el plazo de permanencia de determinados taxis en Lima y Callao, con nuevas fechas límite de circulación según la modalidad del servicio y el año de fabricación de los vehículos. (Andina) 02 Ene, 2027 10:01 a. m.",
+   "puntos": [
+    "Un total de 29.017 vehículos alcanzarán el límite ordinario de permanencia entre 2026 y 2030, según los registros administrativos de la ATU",
+    "La ATU amplió temporalmente el plazo de permanencia de determinados taxis en Lima y Callao, con nuevas fechas límite de circulación según la modalidad del servicio y el año de fabricación de los vehículos. (Andina) 02 Ene, 2027 10:01 a. m.",
+    "EST Guardar La Autoridad de Transporte Urbano para Lima y Callao (ATU) aprobó una ampliación temporal de la antigüedad máxima de permanencia de los vehículos que brindan el servicio de taxi en Lima y Callao."
+   ],
+   "datos": [
+    {
+     "v": "15 años",
+     "t": "cantidad",
+     "c": "…de Transporte Especial en la modalidad de Taxi fija en 15 años la antigüedad máxima ordinaria para estas unidades.."
+    },
+    {
+     "v": "31 de diciembre de 2026",
+     "t": "fecha",
+     "c": "La disposición fue oficializada mediante la Resolución de Presidencia Ejecutiva N.º 317-2026-ATU/PE , publicada el 31 de diciembre de 2026."
+    },
+    {
+     "v": "30 de noviembre de 2026",
+     "t": "fecha",
+     "c": "…registros administrativos de la ATU, con información al 30 de noviembre de 2026, 29.017 automóviles llegarán al máximo de permanencia…"
+    },
+    {
+     "v": "31 de diciembre de 2030",
+     "t": "fecha",
+     "c": "…incluidos en la disposición podrán operar hasta el 31 de diciembre de 2030, mientras que los ejecutivos tendrán como fecha máxima el…"
+    },
+    {
+     "v": "31 de diciembre de 2027",
+     "t": "fecha",
+     "c": "…mientras que los ejecutivos tendrán como fecha máxima el 31 de diciembre de 2027. (Andina) ¿Qué taxis podrán acogerse a la ampliación de…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/atu-amplia-hasta-2030-la-permanencia-de-determinados-taxis-en-lima-y-callao-conoce-que-vehiculos-accederan-al-beneficio/"
+  },
+  {
+   "id": "a9fb74cb58",
+   "sector": "coyuntura",
+   "titulo": "La Libertad: río Chicama alcanza umbral rojo y aumenta el riesgo de un desborde e inundación",
+   "resumen": "El Instituto de Defensa Civil recomendó a la población a no realizar actividades ni cruzar el cause del río Chicama por el alto riesgo de desborde.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/la-libertad/la-libertad-rio-chicama-alcanza-umbral-rojo-y-aumenta-el-riesgo-de-un-desborde-e-inundacion-noticia-1725390",
+   "fecha": "2027-01-02T15:00:47Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/535053_1944504.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Instituto de Defensa Civil recomendó a la población a no realizar actividades ni cruzar el cause del río Chicama por el alto riesgo de desborde. Compartir La Libertad Share La Libertad La Libertad 00:00 · 02:03 El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que el río Chicama, ubicado en la región La Libertad, registró un nivel de 3.28 mm al cierre del 1 de enero, en la estación hidrológica Salinar, en la provincia de Ascope.",
+   "puntos": [
+    "El Instituto de Defensa Civil recomendó a la población a no realizar actividades ni cruzar el cause del río Chicama por el alto riesgo de desborde.",
+    "Compartir La Libertad Share La Libertad La Libertad 00:00 · 02:03 El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que el río Chicama, ubicado en la región La Libertad, registró un nivel de 3.28 mm al cierre del 1 de enero, en la estación hidrológica Salinar, en la provincia de Ascope.",
+    "Este registro ubica al río en el umbral rojo , el máximo nivel de alerta hidrológica."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "…La Libertad, registró un nivel de 3.28 mm al cierre del 1 de enero, en la estación hidrológica Salinar, en la provincia de…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/la-libertad/la-libertad-rio-chicama-alcanza-umbral-rojo-y-aumenta-el-riesgo-de-un-desborde-e-inundacion-noticia-1725390"
+  },
+  {
+   "id": "2e370123ff",
+   "sector": "coyuntura",
+   "titulo": "ONP: conoce aquí el cronograma de pensiones para enero de 2027",
+   "resumen": "La Oficina de Normalización Previsional (ONP) dio a conocer las fechas de pago de pensiones correspondientes a enero de 2027 para los jubilados del Sistema Nacional de Pensiones (SNP), afiliados al régimen del Decreto Ley N.° 19990.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-onp-conoce-aqui-cronograma-pensiones-para-enero-2027-1105913.aspx",
+   "fecha": "2027-01-02T15:00:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2019/09/05/000617727W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La Oficina de Normalización Previsional (ONP) dio a conocer las fechas de pago de pensiones correspondientes a enero de 2027 para los jubilados del Sistema Nacional de Pensiones (SNP), afiliados al régimen del Decreto Ley N.° 19990.",
+   "puntos": [
+    "La Oficina de Normalización Previsional (ONP) dio a conocer las fechas de pago de pensiones correspondientes a enero de 2027 para los jubilados del Sistema Nacional de Pensiones (SNP), afiliados al régimen del Decreto Ley N.° 19990."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-onp-conoce-aqui-cronograma-pensiones-para-enero-2027-1105913.aspx"
+  },
+  {
+   "id": "7aaed0f62a",
+   "sector": "coyuntura",
+   "titulo": "¿Vas a la playa este verano? Aprende a disfrutarla sin contaminarla",
+   "resumen": "Con el inicio de la temporada de verano 2027 y el incremento de visitantes a las playas del litoral peruano, el Ministerio del Ambiente (MINAM) brinda recomendaciones para disfrutar de estos espacios de manera responsable y contribuir a la conservación de los ecosistemas…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-vas-a-playa-este-verano-aprende-a-disfrutarla-sin-contaminarla-1105907.aspx",
+   "fecha": "2027-01-02T15:00:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/09/26/001318684W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Con el inicio de la temporada de verano 2027 y el incremento de visitantes a las playas del litoral peruano, el Ministerio del Ambiente (MINAM) brinda recomendaciones para disfrutar de estos espacios de manera responsable y contribuir a la conservación de los ecosistemas…",
+   "puntos": [
+    "Con el inicio de la temporada de verano 2027 y el incremento de visitantes a las playas del litoral peruano, el Ministerio del Ambiente (MINAM) brinda recomendaciones para disfrutar de estos espacios de manera responsable y contribuir a la conservación de los ecosistemas…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-vas-a-playa-este-verano-aprende-a-disfrutarla-sin-contaminarla-1105907.aspx"
+  },
+  {
+   "id": "69f58a29fb",
+   "sector": "deporte",
+   "titulo": "Tabla de posiciones de la Fase 2 por la Liga Peruana de Vóley 2026/27 HOY: así van los equipos en la fecha 1 del torneo nacional",
+   "resumen": "La fecha inaugural tendrá cinco partidos entre el sábado 2 y domingo 3 de enero, en una jornada que puede modificar la pelea por los cupos a los 'playoffs'",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2027/01/02/tabla-de-posiciones-fase-2-liga-peruana-de-voley-2026-2027-hoy-partidos-fecha-1-alianza-lima-universitario-san-martin-regatas/",
+   "fecha": "2027-01-02T15:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/4ZYWLG2YTNG5TI5VB6C5FCF2SY.png?auth=e6f70dbcd833c95884a1e5330b0965b3e193c0aa0ef4174be7e29274d0222b8d&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La fecha inaugural tendrá cinco partidos entre el sábado 2 y domingo 3 de enero, en una jornada que puede modificar la pelea por los cupos a los 'playoffs' EST Guardar La Liga Peruana de Vóley 2026/2027 se reanuda este fin de semana con la Fase 2, que se llevará a cabo en el Polideportivo ‘Lucha’ Fuentes de Villa El Salvador, con miras a afrontar la segunda parte de la temporada.",
+   "puntos": [
+    "La fecha inaugural tendrá cinco partidos entre el sábado 2 y domingo 3 de enero, en una jornada que puede modificar la pelea por los cupos a los 'playoffs'",
+    "EST Guardar La Liga Peruana de Vóley 2026/2027 se reanuda este fin de semana con la Fase 2, que se llevará a cabo en el Polideportivo ‘Lucha’ Fuentes de Villa El Salvador, con miras a afrontar la segunda parte de la temporada.",
+    "Los diez clubes clasificados volverán a competir tras el receso de fin de año."
+   ],
+   "datos": [
+    {
+     "v": "30 puntos",
+     "t": "cantidad",
+     "c": "…llegará como líder luego de cerrar la etapa inicial con 30 puntos y abrirá su participación el sábado frente a Atlético…"
+    },
+    {
+     "v": "25 puntos",
+     "t": "cantidad",
+     "c": "La escuadra chorrillana, tercera en la clasificación con 25 puntos, será el primer equipo que saldrá a la cancha, cuando…"
+    },
+    {
+     "v": "3-2",
+     "t": "marcador",
+     "c": "…su último encuentro ante Circolo Sportivo Italiano por 3-2, mientras que Olva Latino cerró la primera fase con una…"
+    },
+    {
+     "v": "3-0",
+     "t": "marcador",
+     "c": "…que Olva Latino cerró la primera fase con una derrota por 3-0 frente a Alianza Lima."
+    },
+    {
+     "v": "3 de enero",
+     "t": "fecha",
+     "c": "…tendrá cinco partidos entre el sábado 2 y domingo 3 de enero, en una jornada que puede modificar la pelea por los cupos…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2027/01/02/tabla-de-posiciones-fase-2-liga-peruana-de-voley-2026-2027-hoy-partidos-fecha-1-alianza-lima-universitario-san-martin-regatas/"
+  },
+  {
+   "id": "368b92bc50",
+   "sector": "coyuntura",
+   "titulo": "Serie A: Se enfrentan Bologna y Juventus por la fecha 17",
+   "resumen": "En la previa de Bologna vs Juventus, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Renato Dall`Ara. El árbitro designado será Fabio Maresca.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-se-enfrentan-bologna-y-juventus-por-la-fecha-17-noticia-1725393",
+   "fecha": "2027-01-02T14:49:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/1944503.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En la previa de Bologna vs Juventus, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Renato Dall`Ara. El árbitro designado será Fabio Maresca.",
+   "puntos": [
+    "En la previa de Bologna vs Juventus, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Renato Dall`Ara.",
+    "El árbitro designado será Fabio Maresca.",
+    "Por la fecha 17 , Bologna y Juventus se enfrentan mañana desde las 14:45 horas en el estadio Renato Dall`Ara."
+   ],
+   "datos": [
+    {
+     "v": "25 puntos",
+     "t": "cantidad",
+     "c": "El anfitrión está en el octavo puesto con 25 puntos (7 PG - 4 PE - 5 PP), mientras que la visita acumula 27…"
+    },
+    {
+     "v": "19 de abril",
+     "t": "fecha",
+     "c": "La última vez que jugaron en contra en este torneo fue el 19 de abril, en el torneo Italia - Serie A 2025-2026, y Juventus se…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-se-enfrentan-bologna-y-juventus-por-la-fecha-17-noticia-1725393"
+  },
+  {
+   "id": "7d9ad74955",
+   "sector": "coyuntura",
+   "titulo": "Liga de Francia: PSG juega ante Lens para mantenerse en la punta",
+   "resumen": "En la previa de Lens vs PSG, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Stade Bollaert-Delelis. El árbitro designado será Mathieu Vernice.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-psg-juega-ante-lens-para-mantenerse-en-la-punta-noticia-1725392",
+   "fecha": "2027-01-02T14:49:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/1944501.1750898478?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En la previa de Lens vs PSG, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Stade Bollaert-Delelis. El árbitro designado será Mathieu Vernice.",
+   "puntos": [
+    "En la previa de Lens vs PSG, todo lo que tienes que saber de la cita que está prevista para mañana desde las 14:45 horas en el estadio Stade Bollaert-Delelis.",
+    "El árbitro designado será Mathieu Vernice.",
+    "Por la fecha 15 de la Ligue 1, Lens y PSG se enfrentan mañana desde las 14:45 horas en el estadio Stade Bollaert-Delelis."
+   ],
+   "datos": [
+    {
+     "v": "20 puntos",
+     "t": "cantidad",
+     "c": "El anfitrión está en el décimo puesto con 20 puntos (6 PG - 2 PE - 6 PP), mientras que la visita acumula 35…"
+    },
+    {
+     "v": "13 de mayo",
+     "t": "fecha",
+     "c": "La última vez que jugaron en contra en este torneo fue el 13 de mayo, en el torneo Francia - Ligue 1 2025-2026, y PSG se quedó…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-psg-juega-ante-lens-para-mantenerse-en-la-punta-noticia-1725392"
+  },
+  {
+   "id": "d16eb92361",
+   "sector": "deporte",
+   "titulo": "Real Madrid sigue en mala racha: confirmó nueva lesión de Trent Alexander-Arnold",
+   "resumen": "Real Madrid no dio a conocer el tiempo de ausencia del inglés, pero estaría fuera de las canchas por tres semanas.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-confirmo-nueva-lesion-de-trent-alexander-arnold-laliga-noticia-1725385",
+   "fecha": "2027-01-02T14:45:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/014301_1944498.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Real Madrid no dio a conocer el tiempo de ausencia del inglés, pero estaría fuera de las canchas por tres semanas. El cuadro español informó que el futbolista inglés Trent Alexander-Arnold sufrió una \"lesión en el sóleo\" de su pierna izquierda.",
+   "puntos": [
+    "Real Madrid no dio a conocer el tiempo de ausencia del inglés, pero estaría fuera de las canchas por tres semanas.",
+    "El cuadro español informó que el futbolista inglés Trent Alexander-Arnold sufrió una \"lesión en el sóleo\" de su pierna izquierda.",
+    "\"Tras las pruebas realizadas a nuestro jugador Trent Alexander-Arnold por los Servicios Médicos del Real Madrid se le ha diagnosticado una lesión en el sóleo izquierdo\", confirmó."
+   ],
+   "datos": [
+    {
+     "v": "28 años",
+     "t": "cantidad",
+     "c": "El jugador de 28 años se suma a la lista de lesionados del Real Madrid de los…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/real-madrid-confirmo-nueva-lesion-de-trent-alexander-arnold-laliga-noticia-1725385"
+  },
+  {
+   "id": "59f26b1e36",
+   "sector": "tecnologia",
+   "titulo": "¿Eres universitario y te gusta la tecnología? Concurso podrá llevarte a China",
+   "resumen": "Huawei anunció el inicio de las inscripciones en el Perú para la Huawei ICT Competition 2026-2027, una competencia tecnológica internacional dirigida a estudiantes de universidades e institutos de educación superior que busca fortalecer sus conocimientos prácticos en…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-eres-universitario-y-te-gusta-tecnologia-concurso-podra-llevarte-a-china-1105915.aspx",
+   "fecha": "2027-01-02T14:44:16Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/02/001344707W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Huawei anunció el inicio de las inscripciones en el Perú para la Huawei ICT Competition 2026-2027, una competencia tecnológica internacional dirigida a estudiantes de universidades e institutos de educación superior que busca fortalecer sus conocimientos prácticos en…",
+   "puntos": [
+    "Huawei anunció el inicio de las inscripciones en el Perú para la Huawei ICT Competition 2026-2027, una competencia tecnológica internacional dirigida a estudiantes de universidades e institutos de educación superior que busca fortalecer sus conocimientos prácticos en…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-eres-universitario-y-te-gusta-tecnologia-concurso-podra-llevarte-a-china-1105915.aspx"
+  },
+  {
+   "id": "c83c94c9a2",
+   "sector": "mundo",
+   "titulo": "EE.UU. e Israel lanzan ataques conjuntos contra Irán, que acusa a Trump de \"mentir\" para justificar la nueva agresión",
+   "resumen": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-02T14:44:07Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c38/live/10691590-0696-11f2-8081-b9b364688bcc.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo",
+   "sintesis": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares. El presidente de Estados Unidos, Donald Trump, confirmó que su país e Israel emprendieron una nueva serie de ataques contra Irán este viernes por la noche.",
+   "puntos": [
+    "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
+    "El presidente de Estados Unidos, Donald Trump, confirmó que su país e Israel emprendieron una nueva serie de ataques contra Irán este viernes por la noche.",
+    "La televisión estatal iraní había informado previamente que se oyeron explosiones en varias ciudades del país, incluida la capital, Teherán."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "ffe9ed09fc",
+   "sector": "nino",
+   "titulo": "Inflación cierra en 7,46% en Lima Metropolitana en 2026 y El Niño pasa factura al Perú",
+   "resumen": "Empieza el 2027 y ya se sabe cuánto de inflación tuvo el Perú desde enero, a causa del fenómeno El Niño 2026, que trajo lluvias y mayores temperaturas",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/01/el-nino-pasa-factura-al-peru-lima-metropolitana-cierra-el-2026-con-inflacion-746/",
+   "fecha": "2027-01-02T14:25:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/O3RQRMLS3BDBLI2A6VDQXKCHHU.jpeg?auth=1c1258332b4200d44800af8f49a49409e5bbd4514c513423877fe2daab478093&smart=true&width=1600&height=900",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Empieza el 2027 y ya se sabe cuánto de inflación tuvo el Perú desde enero, a causa del fenómeno El Niño 2026, que trajo lluvias y mayores temperaturas Fenómeno El Niño Créditos AFP 02 Ene, 2027 09:25 a. m.",
+   "puntos": [
+    "Empieza el 2027 y ya se sabe cuánto de inflación tuvo el Perú desde enero, a causa del fenómeno El Niño 2026, que trajo lluvias y mayores temperaturas",
+    "Fenómeno El Niño Créditos AFP 02 Ene, 2027 09:25 a. m.",
+    "EST Guardar Perú recibe un nuevo año pero con el peor resultado."
+   ],
+   "datos": [
+    {
+     "v": "7,46%",
+     "t": "porcentaje",
+     "c": "Inflación cierra en 7,46% en Lima Metropolitana en 2026 y El Niño pasa factura al Perú."
+    },
+    {
+     "v": "7,10%",
+     "t": "porcentaje",
+     "c": "…Nacional , del 2026, al mes de diciembre, ha acumulado 7,10%, uno de sus niveles más altos desde el 2023.."
+    },
+    {
+     "v": "6,8%",
+     "t": "porcentaje",
+     "c": "…en su momento que la inflación anual cerraría 2026 en 6,8%, tras registrar una variación de 6,3% en noviembre, por el…"
+    },
+    {
+     "v": "6,3%",
+     "t": "porcentaje",
+     "c": "…cerraría 2026 en 6,8%, tras registrar una variación de 6,3% en noviembre, por el encarecimiento de alimentos y…"
+    },
+    {
+     "v": "8,5%",
+     "t": "porcentaje",
+     "c": "De concretarse la previsión, sería el mayor cierre inflacionario desde 2022 , cuando los precios al consumidor aumentaron 8,5%.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/01/el-nino-pasa-factura-al-peru-lima-metropolitana-cierra-el-2026-con-inflacion-746/"
+  },
+  {
+   "id": "6f9482ad51",
+   "sector": "salud",
+   "titulo": "Egresados de la UNI desarrollan casaca que protege contra las picaduras del mosquito del dengue y los rayos UV",
+   "resumen": "Un emprendimiento peruano creó una prenda con tecnología textil de tres capas que genera una barrera física frente al Aedes aegypti. La iniciativa nació después de que uno de sus integrantes contrajera dengue en tres ocasiones y ya registra pedidos dentro y fuera del país.",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/egresados-de-la-uni-desarrollan-casaca-que-protege-contra-las-picaduras-del-mosquito-del-dengue-y-los-rayos-uv/",
+   "fecha": "2027-01-02T14:24:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/VKBSQHZJRBB5BHDSOEFE5EIICA.jpg?auth=09cc1e7a7bb9a367d59dbcc20163a9e82dc894fef69a5ece5bb9940b9f72e763&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Un emprendimiento peruano creó una prenda con tecnología textil de tres capas que genera una barrera física frente al Aedes aegypti. La iniciativa nació después de que uno de sus integrantes contrajera dengue en tres ocasiones y ya registra pedidos dentro y fuera del país.",
+   "puntos": [
+    "Un emprendimiento peruano creó una prenda con tecnología textil de tres capas que genera una barrera física frente al Aedes aegypti.",
+    "La iniciativa nació después de que uno de sus integrantes contrajera dengue en tres ocasiones y ya registra pedidos dentro y fuera del país.",
+    "Cuatro estudiantes de la Universidad Nacional de Ingeniería visten casacas diseñadas contra la picadura del mosquito del dengue junto a un esquema de la fibra textil. (Andina) 02 Ene, 2027 09:24 a. m."
+   ],
+   "datos": [
+    {
+     "v": "32 años",
+     "t": "cantidad",
+     "c": "Brayan Barboza Girón, de 32 años y líder del proyecto, explicó a la Agencia Andina que el producto ha pasado por cinco versiones."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2027/01/02/egresados-de-la-uni-desarrollan-casaca-que-protege-contra-las-picaduras-del-mosquito-del-dengue-y-los-rayos-uv/"
+  },
+  {
+   "id": "3851a381e1",
+   "sector": "nino",
+   "titulo": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbm5fbERnMWJkME9IRVUtbGhieHFFVHgyN1NYempnT1d4ZDBoTFdwa0xzem5pcHBVLUJoMUdhNmdPUE5uWW1iYUFqR19ndk4taDBLa1FSRXYtOGgwZEJ5ejJmRjBiUzlCV0hNeGxtU0ExQ3lkclJOdVhOZFRmYVZmNjhSYzFvX2ZlVG9wZmdmTmxlUGQ3Vy0ta0V2aXcwVGNCUXVmV2UwTFVuU2FGZU5wWUNaUVgycWxGUnBLVC1kaHBrdGhQWUl2azln0gHPAUFVX3lxTE1DRGhsY01oUC1yMnRQLTZfRnJMdDlOdS1hZ1FyaWNlaGh4Y011OEhUMmZvcTM2UnFuRDlHb0lIUEtmb3A0UGlXVWdUUS1lX2J4YmRxRkdtU3JpcnhxM3h4T0F1ZWdlYUxFOE9GZkk5UXFVN0xKRElaVUpqVUFuaEVHekNub2JYZG9PUFBtQU5OX0EtWlJKU2VWbVRNQ0wwMjZ2UU90SnctblY2WXdJUm1pc1BjdE1YbjdzeHFJYTlXRlRTSDEtdmM0UFRNM25xcw?oc=5",
+   "fecha": "2027-01-02T14:22:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2027/01/01/6b3830f3487dc75cba085678.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://larepublica.pe/politica/2027/01/01/por-primera-vez-en-30-anos-academia-diplomatica-frena-su-ingreso-alegando-el-nino-40055",
+   "sintesis": "La medida del canciller Carlos Espá revive el recuerdo del cierre impuesto por la dictadura de Fujimori. Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas.",
+   "puntos": [
+    "La medida del canciller Carlos Espá revive el recuerdo del cierre impuesto por la dictadura de Fujimori.",
+    "Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas.",
+    "Resumen Escuchar Compartir A mediados de diciembre, 33 jóvenes de nueve regiones celebraron su incorporación al Servicio Diplomático, el cuerpo de profesionales que representa al Perú en el exterior."
+   ],
+   "datos": [
+    {
+     "v": "30 años",
+     "t": "cantidad",
+     "c": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño."
+    },
+    {
+     "v": "31 de diciembre",
+     "t": "fecha",
+     "c": "El 31 de diciembre se enteraron de que tendrán que aguardar, sin saber hasta cuándo.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "2a9dbf79e8",
+   "sector": "politica",
+   "titulo": "¿Qué busca Trump con los ataques contra Irán y Cuba antes del cambio en el Congreso estadounidense? Diplomático lo explica",
+   "resumen": "El exembajador de Perú en Estados Unidos, Harold Forsyth, advirtió que la ofensiva de EE.UU. e Israel contra Irán podría desencadenar una escalada regional, debido a la capacidad militar y de resistencia iraní. Señaló que Teherán ya inició represalias que podrían afectar a…",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/videos/ampliacion-de-noticias/que-busca-trump-con-los-ataques-contra-iran-y-cuba-antes-del-cambio-en-el-congreso-estadounidense-diplomatico-lo-explica-noticia-1725388",
+   "fecha": "2027-01-02T14:16:03Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/542454_1944496.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El exembajador de Perú en Estados Unidos, Harold Forsyth, advirtió que la ofensiva de EE.UU. e Israel contra Irán podría desencadenar una escalada regional, debido a la capacidad militar y de resistencia iraní. Señaló que Teherán ya inició represalias que podrían afectar a…",
+   "puntos": [
+    "El exembajador de Perú en Estados Unidos, Harold Forsyth, advirtió que la ofensiva de EE.UU. e Israel contra Irán podría desencadenar una escalada regional, debido a la capacidad militar y de resistencia iraní.",
+    "Señaló que Teherán ya inició represalias que podrían afectar a…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://rpp.pe/videos/ampliacion-de-noticias/que-busca-trump-con-los-ataques-contra-iran-y-cuba-antes-del-cambio-en-el-congreso-estadounidense-diplomatico-lo-explica-noticia-1725388"
+  },
+  {
+   "id": "013089a53a",
+   "sector": "politica",
+   "titulo": "Brighton no dejó dudas: con gol de Diego Gómez, derrotó 4-2 a Manchester United por la fecha 19 de la Premier League",
+   "resumen": "Manchester United no pudo ante Brighton: cayó 4-2 por la fecha 19 de la Premier League.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-brighton-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-19-premier-league-2027-via-espn-disney-partidos-de-hoy-noticia-1725286",
+   "fecha": "2027-01-02T14:15:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/152615_1944497.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Manchester United no pudo ante Brighton: cayó 4-2 por la fecha 19 de la Premier League. Brighton se reafirmó en la zona de Champions League, por delante del Manchester City, tras derrotar -con un gol del paraguayo Diego Gómez- 4 a 2 al Manchester United por la fecha 19 de la Premier League.",
+   "puntos": [
+    "Manchester United no pudo ante Brighton: cayó 4-2 por la fecha 19 de la Premier League.",
+    "Brighton se reafirmó en la zona de Champions League, por delante del Manchester City, tras derrotar -con un gol del paraguayo Diego Gómez- 4 a 2 al Manchester United por la fecha 19 de la Premier League.",
+    "Este sábado, los Reds se repuso a los dos primeros contratiempos."
+   ],
+   "datos": [
+    {
+     "v": "34 puntos",
+     "t": "cantidad",
+     "c": "Brighton llega a este compromiso ubicado en el tercer puesto de la Premier League , con 34 puntos en 18 partidos."
+    },
+    {
+     "v": "4-2",
+     "t": "marcador",
+     "c": "Brighton no dejó dudas: con gol de Diego Gómez, derrotó 4-2 a Manchester United por la fecha 19 de la Premier League."
+    },
+    {
+     "v": "1-0",
+     "t": "marcador",
+     "c": "Al minuto 9 perdía por 1-0, por el gol de De Cuyper desde el sector izquierdo, asistido finamente por Chema Andrés."
+    },
+    {
+     "v": "1-1",
+     "t": "marcador",
+     "c": "El equipo dirigido por Fabian Hürzeler viene de empatar 1-1 ante Tottenham y acumula seis encuentros consecutivos sin…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-brighton-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-19-premier-league-2027-via-espn-disney-partidos-de-hoy-noticia-1725286"
+  },
+  {
+   "id": "65c7bd7aea",
+   "sector": "investigacion",
+   "titulo": "Adolescente perpetró ataque armado contra restobar en La Perla: reportan una mujer fallecida y tres heridos",
+   "resumen": "Según fuentes policiales consultadas por RPP, el negocio ya era objeto de extorsiones por parte de una organización delictiva. Tras un enfrentamiento a balazos, agentes del Grupo Terna intervinieron al menor.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/callao/adolescente-perpetro-ataque-armado-contra-restobar-en-la-perla-reportan-una-mujer-fallecida-y-tres-heridos-noticia-1725386",
+   "fecha": "2027-01-02T14:09:05Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2027/01/02/240824_1944491.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Según fuentes policiales consultadas por RPP, el negocio ya era objeto de extorsiones por parte de una organización delictiva. Tras un enfrentamiento a balazos, agentes del Grupo Terna intervinieron al menor.",
+   "puntos": [
+    "Según fuentes policiales consultadas por RPP, el negocio ya era objeto de extorsiones por parte de una organización delictiva.",
+    "Tras un enfrentamiento a balazos, agentes del Grupo Terna intervinieron al menor.",
+    "Según versiones preliminares, al promediar las 11:15 p.m. del viernes, 1 de enero, un adolescente de 16 años llegó a bordo de una motocicleta al establecimiento, donde se realizaba un evento por Año Nuevo."
+   ],
+   "datos": [
+    {
+     "v": "16 años",
+     "t": "cantidad",
+     "c": "…las 11:15 p.m. del viernes, 1 de enero, un adolescente de 16 años llegó a bordo de una motocicleta al establecimiento, donde…"
+    },
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "…preliminares, al promediar las 11:15 p.m. del viernes, 1 de enero, un adolescente de 16 años llegó a bordo de una…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/callao/adolescente-perpetro-ataque-armado-contra-restobar-en-la-perla-reportan-una-mujer-fallecida-y-tres-heridos-noticia-1725386"
+  },
+  {
+   "id": "3b1ba58238",
+   "sector": "salud",
+   "titulo": "Lambayeque en alerta sanitaria por brote de Covid-19 con posible nueva variante",
+   "resumen": "Médicos del Hospital Regional Lambayeque reportan sobre siete casos en estado crítico hospitalizados y el desborde de la capacidad del nosocomio en su Unidad de Trauma Shock",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2027/01/lambayeque-en-alerta-sanitaria-por-brote-de-covid-19-con-posible-nueva-variante/",
+   "fecha": "2027-01-02T14:02:41Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2027/01/hospital-regional-lambayeque-6b3902acab0b9.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Covid-19: Médicos Hospital Regional Lambayeque reportan siete casos estado crítico hospitalizados desborde capacidad Unidad de Trauma Shock Así lo informó el doctor Antonio Quispe, médico Epidemiólogo en su cuenta de X.",
+   "puntos": [
+    "Covid-19: Médicos Hospital Regional Lambayeque reportan siete casos estado crítico hospitalizados desborde capacidad Unidad de Trauma Shock",
+    "Así lo informó el doctor Antonio Quispe, médico Epidemiólogo en su cuenta de X.",
+    "De acuerdo con lo que informa el mensaje que escribió, los hechos registrados en el reporte clínico son los siguientes:"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2027/01/lambayeque-en-alerta-sanitaria-por-brote-de-covid-19-con-posible-nueva-variante/"
+  },
+  {
+   "id": "e9590bfa4a",
+   "sector": "mundo",
+   "titulo": "Susana Mangana: 'Irán tiene una sólida capacidad de sustitución de su liderazgo'",
+   "resumen": "Irán cuenta con mecanismos para sustituir a sus dirigentes, por lo que su estructura de poder no se tambalearía de inmediato ante la pérdida de una figura de su liderazgo. Para provocar un cambio más profundo, Trump podría verse obligado a desplegar tropas en territorio iraní,…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-susana-mangana-ir%C3%A1n-tiene-una-s%C3%B3lida-capacidad-de-sustituci%C3%B3n-de-su-liderazgo",
+   "fecha": "2027-01-02T13:59:55Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/83eab1ce-d9f3-11f1-9e62-d18c5759e759/w:1024/p:16x9/000-D6368MR.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Irán cuenta con mecanismos para sustituir a sus dirigentes, por lo que su estructura de poder no se tambalearía de inmediato ante la pérdida de una figura de su liderazgo. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "Irán cuenta con mecanismos para sustituir a sus dirigentes, por lo que su estructura de poder no se tambalearía de inmediato ante la pérdida de una figura de su liderazgo.",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "datos": [
+    {
+     "v": "3 de enero",
+     "t": "fecha",
+     "c": "…iraní, una decisión políticamente difícil después de este 3 de enero con la instalación del nuevo Congreso donde el magnate ya…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-susana-mangana-ir%C3%A1n-tiene-una-s%C3%B3lida-capacidad-de-sustituci%C3%B3n-de-su-liderazgo"
+  },
+  {
+   "id": "90bf17af02",
+   "sector": "mundo",
+   "titulo": "Estos son los puntos claves de Irán atacados por EE. UU. e Israel en las últimas horas",
+   "resumen": "El Organismo Internacional de Energía Atómica (OIEA) informó en la red social X que Irán le notificó que el complejo nuclear de Isfahán también fue objeto de \"ataques aéreos y con misiles\" en la madrugada de este sábado, tras un reporte previo sobre la instalación de Fordow.…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-estos-son-los-puntos-claves-de-ir%C3%A1n-atacados-por-ee-uu-e-israel-en-las-%C3%BAltimas-horas",
+   "fecha": "2027-01-02T13:54:56Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/97c8f0c2-06b0-11f2-8d18-dda51d11c6f2/w:1024/p:16x9/ES-20270102-080213-080804-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El Organismo Internacional de Energía Atómica (OIEA) informó en la red social X que Irán le notificó que el complejo nuclear de Isfahán también fue objeto de \"ataques aéreos y con misiles\" en la madrugada… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "El Organismo Internacional de Energía Atómica (OIEA) informó en la red social X que Irán le notificó que el complejo nuclear de Isfahán también fue objeto de \"ataques aéreos y con misiles\" en la madrugada…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-estos-son-los-puntos-claves-de-ir%C3%A1n-atacados-por-ee-uu-e-israel-en-las-%C3%BAltimas-horas"
+  },
+  {
+   "id": "3613f4d7a8",
+   "sector": "mundo",
+   "titulo": "Trump incendia Oriente Próximo con su nueva ofensiva contra Irán",
+   "resumen": "Israel y Estados Unidos lanzan bombardeos masivos contra cientos de objetivos. Teherán responde con una oleada de ataques con misiles contra países vecinos. El nuevo Congreso de mayoría demócrata toma posesión el domingo",
+   "fuente": "El País América",
+   "url": "https://elpais.com/us/2027-01-02/trump-incendia-oriente-proximo-con-su-nueva-ofensiva-contra-iran.html",
+   "fecha": "2027-01-02T13:54:46Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/PKEO4VIN4ZEPLPLF5GN2UKXNCI.JPG?auth=1f0be995abf65cee4c55604b69fd8016c8fba9d1ea346a75ab55ce03bdd675f1",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Israel y Estados Unidos lanzan bombardeos masivos contra cientos de objetivos. Teherán responde con una oleada de ataques con misiles contra países vecinos.",
+   "puntos": [
+    "Israel y Estados Unidos lanzan bombardeos masivos contra cientos de objetivos.",
+    "Teherán responde con una oleada de ataques con misiles contra países vecinos.",
+    "El nuevo Congreso de mayoría demócrata toma posesión el domingo"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "2690eaf812",
+   "sector": "mundo",
+   "titulo": "Decenas de muertos y heridos en los países de la región atrapados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
+   "resumen": "La peor parte se la ha llevado Irak, donde aliados de ambos bandos han sido atacados y han fallecido al menos 42 milicianos chiíes, soldados del Ejército regular y civiles",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html",
+   "fecha": "2027-01-02T13:51:33Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LVEU2F6MLVENJOBLSRRMLCJ75I.jpg?auth=c43ca39f42a5723a9c4501e9818a985cdaef8d198c1c4eb99b76cd699e7a6b03",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La peor parte se la ha llevado Irak, donde aliados de ambos bandos han sido atacados y han fallecido al menos 42 milicianos chiíes, soldados del Ejército regular y civiles",
+   "puntos": [
+    "La peor parte se la ha llevado Irak, donde aliados de ambos bandos han sido atacados y han fallecido al menos 42 milicianos chiíes, soldados del Ejército regular y civiles"
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html"
+  },
+  {
+   "id": "6f5cd35739",
+   "sector": "mundo",
+   "titulo": "Nueva escalada bélica en Irán: muertos, destrucción y amenazas",
+   "resumen": "UU. e Israel han lanzado una nueva ofensiva masiva contra Irán. Trump cree posible que el líder supremo iraní haya muerto en los bombardeos. Teherán responde con ataques contra Israel y países del Golfo.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/nueva-escalada-bélica-en-irán-muertos-destrucción-y-amenazas/a-80335364?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2027-01-02T13:25:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80334798_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "UU. e Israel han lanzado una nueva ofensiva masiva contra Irán. Trump cree posible que el líder supremo iraní haya muerto en los bombardeos.",
+   "puntos": [
+    "UU. e Israel han lanzado una nueva ofensiva masiva contra Irán.",
+    "Trump cree posible que el líder supremo iraní haya muerto en los bombardeos.",
+    "Teherán responde con ataques contra Israel y países del Golfo."
+   ],
+   "datos": [
+    {
+     "v": "50%",
+     "t": "porcentaje",
+     "c": "Trump cifró en un \"50%\", \"quizá un 70%\", las probabilidades de que ambos hayan muerto."
+    },
+    {
+     "v": "70%",
+     "t": "porcentaje",
+     "c": "Trump cifró en un \"50%\", \"quizá un 70%\", las probabilidades de que ambos hayan muerto."
+    },
+    {
+     "v": "389 heridos",
+     "t": "cantidad",
+     "c": "Los bombardeos estadounidenses e israelíes han dejado al menos 97 muertos y 389 heridos en todo Irán, según el Ministerio de Sanidad iraní."
+    },
+    {
+     "v": "215 personas",
+     "t": "cantidad",
+     "c": "Su portavoz, Hossein Kermanpour, precisó que al menos 215 personas permanecen hospitalizadas.."
+    },
+    {
+     "v": "18 años",
+     "t": "cantidad",
+     "c": "Entre los heridos hay 25 menores de 18 años."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/nueva-escalada-b%C3%A9lica-en-ir%C3%A1n-muertos-destrucci%C3%B3n-y-amenazas/a-80335364"
+  },
+  {
+   "id": "8d50a876de",
+   "sector": "mundo",
+   "titulo": "¿Es realmente lo mejor para las tribus indígenas aisladas que no tengamos contacto con ellas?",
+   "resumen": "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-02T13:18:37Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b880/live/81b1b880-06b2-11f2-b295-c93e3a4dcb90.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir. Hombres, mujeres y niños del pueblo awá, algunos de ellos con arcos y flechas y collares de semillas, se encontraban en el límite del bosque pidiendo comida.",
+   "puntos": [
+    "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir.",
+    "Hombres, mujeres y niños del pueblo awá, algunos de ellos con arcos y flechas y collares de semillas, se encontraban en el límite del bosque pidiendo comida.",
+    "Unos hombres de una aldea cercana les lanzaron ñames antes de que el grupo se internara nuevamente entre los árboles."
+   ],
+   "datos": [
+    {
+     "v": "20 personas",
+     "t": "cantidad",
+     "c": "Desde entonces, un grupo de unas 20 personas ha regresado dos veces al día, según cuentan los habitantes de la zona.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/cm5yywv26yleo"
+  },
+  {
+   "id": "d083dfd5cf",
+   "sector": "politica",
+   "titulo": "Alcaldesa electa de Sumbilca fallece el día de su juramentación: primer regidor asumió la alcaldía",
+   "resumen": "La alcaldesa electa de Sumbilca, Nancy Rojas de la Cruz, falleció durante la madrugada del viernes 1 de enero, horas antes de…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/politica/alcaldesa-electa-de-sumbilca-fallece-el-dia-de-su-juramentacion-primer-regidor-asumio-la-alcaldia/",
+   "fecha": "2027-01-02T13:16:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2027/01/image-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "seccion_nacional_fuente"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La alcaldesa electa de Sumbilca, Nancy Rojas de la Cruz, falleció durante la madrugada del viernes 1 de enero, horas antes de…",
+   "puntos": [
+    "La alcaldesa electa de Sumbilca, Nancy Rojas de la Cruz, falleció durante la madrugada del viernes 1 de enero, horas antes de…"
+   ],
+   "datos": [
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "La alcaldesa electa de Sumbilca, Nancy Rojas de la Cruz, falleció durante la madrugada del viernes 1 de enero, horas antes de…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/politica/alcaldesa-electa-de-sumbilca-fallece-el-dia-de-su-juramentacion-primer-regidor-asumio-la-alcaldia/"
+  },
+  {
+   "id": "844662aa25",
+   "sector": "mundo",
+   "titulo": "Temporal golpea Europa: un muerto, heridos y miles de hogares sin luz",
+   "resumen": "La borrasca \"Eric\" deja un muerto en Austria, varios heridos y graves daños en Francia y el sur alemán. Miles de hogares se quedaron sin electricidad y el transporte sufrió importantes alteraciones.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/temporal-golpea-europa-un-muerto-heridos-y-miles-de-hogares-sin-luz/a-80335348?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2027-01-02T13:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80333065_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La borrasca \"Eric\" deja un muerto en Austria, varios heridos y graves daños en Francia y el sur alemán. Miles de hogares se quedaron sin electricidad y el transporte sufrió importantes alteraciones.",
+   "puntos": [
+    "La borrasca \"Eric\" deja un muerto en Austria, varios heridos y graves daños en Francia y el sur alemán.",
+    "Miles de hogares se quedaron sin electricidad y el transporte sufrió importantes alteraciones.",
+    "La borrasca, bautizada como \"Eric\" en Francia y \"Lotta\" en Alemania, azotó primero las costas de Bretaña y Normandía, con rachas superiores a los 130 kilómetros por hora."
+   ],
+   "datos": [
+    {
+     "v": "130 kilómetros",
+     "t": "cantidad",
+     "c": "…costas de Bretaña y Normandía, con rachas superiores a los 130 kilómetros por hora.."
+    },
+    {
+     "v": "200 personas",
+     "t": "cantidad",
+     "c": "Otro incidente obligó a desalojar a unas 200 personas en Baviera.."
+    },
+    {
+     "v": "2 de enero de 2026",
+     "t": "fecha",
+     "c": "…de emergencia durante la noche del viernes 1 al sábado 2 de enero de 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/temporal-golpea-europa-un-muerto-heridos-y-miles-de-hogares-sin-luz/a-80335348"
+  },
+  {
+   "id": "079591f98d",
+   "sector": "mundo",
+   "titulo": "Los mapas de la nueva oleada de ataques de EE UU e Israel y la respuesta de Irán",
+   "resumen": "Washington y Tel Aviv golpean varias ciudades y apuntan contra el líder supremo, mientras Teherán contraataca en Israel y el Golfo",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/los-mapas-de-la-nueva-oleada-de-ataques-de-ee-uu-e-israel-y-la-respuesta-de-iran.html",
+   "fecha": "2027-01-02T12:49:49Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/NO6KHJTA2FHRFERAESQBBSDPOU.png?auth=41d4fd4da4bf10f27721188b6e2e4ee9e93c618f929b40d8a855bf5ce3104d38&width=1200",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Washington y Tel Aviv golpean varias ciudades y apuntan contra el líder supremo, mientras Teherán contraataca en Israel y el Golfo",
+   "puntos": [
+    "Washington y Tel Aviv golpean varias ciudades y apuntan contra el líder supremo, mientras Teherán contraataca en Israel y el Golfo"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "b888b5c86a",
+   "sector": "mundo",
+   "titulo": "EE. UU. e Israel intentan determinar si Mojtaba Jamenei murió en los ataques contra Irán",
+   "resumen": "Mojtaba Jamenei, un clérigo chiita y político iraní, asumió como líder supremo el 8 de marzo, sucediendo a su padre, el ayatolá Alí Jamenei. Tras los ataques conjuntos de este 2 de enero, Estados Unidos e Israel están tratando de determinar si lograron eliminarlo.",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-intentan-determinar-si-mojtaba-jamenei-muri%C3%B3-en-los-ataques-contra-ir%C3%A1n",
+   "fecha": "2027-01-02T12:37:17Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/0b1d76cc-06a9-11f2-8c8a-595a5dbdf734/w:1024/p:16x9/capture-f1fb4cd0.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Mojtaba Jamenei, un clérigo chiita y político iraní, asumió como líder supremo el 8 de marzo, sucediendo a su padre, el ayatolá Alí Jamenei. Tras los ataques conjuntos de este 2 de enero, Estados Unidos…",
+   "puntos": [
+    "Mojtaba Jamenei, un clérigo chiita y político iraní, asumió como líder supremo el 8 de marzo, sucediendo a su padre, el ayatolá Alí Jamenei.",
+    "Tras los ataques conjuntos de este 2 de enero, Estados Unidos…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
+   ],
+   "datos": [
+    {
+     "v": "8 de marzo",
+     "t": "fecha",
+     "c": "Mojtaba Jamenei, un clérigo chiita y político iraní, asumió como líder supremo el 8 de marzo, sucediendo a su padre, el ayatolá Alí Jamenei."
+    },
+    {
+     "v": "2 de enero",
+     "t": "fecha",
+     "c": "Tras los ataques conjuntos de este 2 de enero, Estados Unidos…."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-intentan-determinar-si-mojtaba-jamenei-muri%C3%B3-en-los-ataques-contra-ir%C3%A1n"
+  },
+  {
+   "id": "731fbc119b",
+   "sector": "mundo",
+   "titulo": "Los mejores destinos turísticos para visitar en 2027 según la BBC (y los 2 que están en América Latina)",
+   "resumen": "Estos 20 destinos, elegidos por los editores de la BBC, ofrecen experiencias extraordinarias, nuevas razones para visitarlos y formas distintas de ver el mundo en 2027.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cmx22pn12nn0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-02T11:28:37Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c9ce/live/1912d3e0-0491-11f2-a67a-63892aec36a2.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Estos 20 destinos, elegidos por los editores de la BBC, ofrecen experiencias extraordinarias, nuevas razones para visitarlos y formas distintas de ver el mundo en 2027. Pero, ¿sabías que una de las islas más remotas del mundo invita ahora a los viajeros aventureros a descubrir sus costas?",
+   "puntos": [
+    "Estos 20 destinos, elegidos por los editores de la BBC, ofrecen experiencias extraordinarias, nuevas razones para visitarlos y formas distintas de ver el mundo en 2027.",
+    "Pero, ¿sabías que una de las islas más remotas del mundo invita ahora a los viajeros aventureros a descubrir sus costas?",
+    "¿O que, en 2027, quienes viajen a Japón podrán presenciar un antiguo ritual que solo tiene lugar una vez por generación?"
+   ],
+   "datos": [
+    {
+     "v": "92%",
+     "t": "porcentaje",
+     "c": "Con un 92% de sus mamíferos presentes solo en este lugar del planeta, Madagascar ofrece encuentros extraordinarios con la vida silvestre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/cmx22pn12nn0o"
+  },
+  {
+   "id": "9bb419ebb7",
+   "sector": "mundo",
+   "titulo": "¿Por qué Estados Unidos vuelve a actuar junto a Israel contra Irán?",
+   "resumen": "\"Estados Unidos está perdiendo posicionamiento geopolítico en Medio Oriente\" y, a juicio del doctor en Derecho Internacional Jaime Abedrapo, este es uno de los factores que han llevado a Donald Trump a aliarse nuevamente con Israel para atacar a Irán. Los ataques se registran a…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-por-qu%C3%A9-estados-unidos-vuelve-a-actuar-junto-a-israel-contra-ir%C3%A1n",
+   "fecha": "2027-01-02T10:34:44Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/44b58018-0696-11f2-bf95-b345180e84f4/w:1024/p:16x9/ES-20270102-041329-042158-CS.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "\"Estados Unidos está perdiendo posicionamiento geopolítico en Medio Oriente\" y, a juicio del doctor en Derecho Internacional Jaime Abedrapo, este es uno de los factores que han llevado a Donald Trump… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+   "puntos": [
+    "\"Estados Unidos está perdiendo posicionamiento geopolítico en Medio Oriente\" y, a juicio del doctor en Derecho Internacional Jaime Abedrapo, este es uno de los factores que han llevado a Donald Trump…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
+    "Para poder ver este contenido, debes desactivarla en este sitio."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-por-qu%C3%A9-estados-unidos-vuelve-a-actuar-junto-a-israel-contra-ir%C3%A1n"
+  },
+  {
+   "id": "5b81f60331",
+   "sector": "mundo",
+   "titulo": "Israel confirma haber atacado al líder supremo iraní, Mojtaba Jamenei, y busca determinar si murió",
+   "resumen": "Estados Unidos e Israel lanzaron una nueva ofensiva conjunta contra Irán, dirigida, entre otros objetivos, contra Mojtaba Jamenei y altos funcionarios iraníes. Donald Trump afirmó que la operación está \"lejos de terminar\" y que en un plazo de 24 a 48 horas podría conocerse si…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-israel-confirma-haber-atacado-al-l%C3%ADder-supremo-iran%C3%AD-mojtaba-jamenei-y-busca-determinar-si-muri%C3%B3",
+   "fecha": "2027-01-02T10:29:35Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/415508c6-0696-11f2-af09-595a5dbdf734/w:1024/p:16x9/capture-a734fa82.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Estados Unidos e Israel lanzaron una nueva ofensiva conjunta contra Irán, dirigida, entre otros objetivos, contra Mojtaba Jamenei y altos funcionarios iraníes. Donald Trump afirmó que la operación está…",
+   "puntos": [
+    "Estados Unidos e Israel lanzaron una nueva ofensiva conjunta contra Irán, dirigida, entre otros objetivos, contra Mojtaba Jamenei y altos funcionarios iraníes.",
+    "Donald Trump afirmó que la operación está…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-israel-confirma-haber-atacado-al-l%C3%ADder-supremo-iran%C3%AD-mojtaba-jamenei-y-busca-determinar-si-muri%C3%B3"
+  },
+  {
+   "id": "109abaeecf",
+   "sector": "mundo",
+   "titulo": "Claves del primer día de la nueva ofensiva de Estados Unidos e Israel contra Irán",
+   "resumen": "Irán confirmó que la instalación nuclear subterránea de Fordow fue alcanzada por los ataques, aunque descartó riesgos de contaminación radiactiva. La televisión estatal iraní informó de la muerte del exnegociador nuclear Saeed Jalili y su familia, mientras que la agencia…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/video/20270102-claves-del-primer-d%C3%ADa-de-la-nueva-ofensiva-de-estados-unidos-e-israel-contra-ir%C3%A1n",
+   "fecha": "2027-01-02T10:26:26Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/aaeb813e-0696-11f2-bc4c-b345180e84f4/w:1024/p:16x9/capture-09e85f1e.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Irán confirmó que la instalación nuclear subterránea de Fordow fue alcanzada por los ataques, aunque descartó riesgos de contaminación radiactiva. La televisión estatal iraní informó de la muerte del…",
+   "puntos": [
+    "Irán confirmó que la instalación nuclear subterránea de Fordow fue alcanzada por los ataques, aunque descartó riesgos de contaminación radiactiva.",
+    "La televisión estatal iraní informó de la muerte del…",
+    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/video/20270102-claves-del-primer-d%C3%ADa-de-la-nueva-ofensiva-de-estados-unidos-e-israel-contra-ir%C3%A1n"
+  },
+  {
+   "id": "fedf010688",
+   "sector": "mundo",
+   "titulo": "Eje intestino-cerebro: cómo lo que comemos influye en nuestro humor según la ciencia",
+   "resumen": "Investigaciones recientes han revelado que lo que ingerimos puede ayudar a nuestra salud mental.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c6n0059kyknwo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-02T10:23:47Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Investigaciones recientes han revelado que lo que ingerimos puede ayudar a nuestra salud mental. ¿Existen alimentos que puedan mejorar nuestro estado de ánimo, ayudarnos a afrontar el estrés e incluso complementar los efectos de los medicamentos utilizados para tratar los trastornos de salud mental?",
+   "puntos": [
+    "Investigaciones recientes han revelado que lo que ingerimos puede ayudar a nuestra salud mental.",
+    "¿Existen alimentos que puedan mejorar nuestro estado de ánimo, ayudarnos a afrontar el estrés e incluso complementar los efectos de los medicamentos utilizados para tratar los trastornos de salud mental?",
+    "La pregunta va más allá del subidón de azúcar que produce devorar un chocolate (o muchos)."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/c6n0059kyknwo"
+  },
+  {
+   "id": "e63db793e0",
+   "sector": "mundo",
+   "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo principal del nuevo ataque de EE UU contra Irán",
+   "resumen": "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto. Por ahora se ha confirmado el fallecimiento de Saeed Jalili, representante del ala más dura de la República Islámica",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+   "fecha": "2027-01-02T10:17:50Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/UPN5PQ3DVJFU3OUEPN3FVJSRGY.jpg?auth=457e97e161deb4a69b69f9f225864acf69dfe6ad2ca3a65a6f56b5a643572df9",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto. Por ahora se ha confirmado el fallecimiento de Saeed Jalili, representante del ala más dura de la República Islámica",
+   "puntos": [
+    "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto.",
+    "Por ahora se ha confirmado el fallecimiento de Saeed Jalili, representante del ala más dura de la República Islámica"
+   ],
+   "datos": [
+    {
+     "v": "50%",
+     "t": "porcentaje",
+     "c": "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto."
+    },
+    {
+     "v": "70%",
+     "t": "porcentaje",
+     "c": "Según Trump, hay un “50% de posibilidades, quizás un 70%” de que haya muerto."
+    }
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "f1e1dc231c",
+   "sector": "mundo",
+   "titulo": "Los israelíes regresan a los refugios bajo la primera oleada de proyectiles iraníes en meses",
+   "resumen": "Hogares y hospitales se trasladan al subsuelo en Tel Aviv entre el sonido de las sirenas y las recomendaciones estatales de acceder a sitios seguros",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/los-israelies-regresan-a-los-refugios-bajo-la-primera-oleada-de-proyectiles-iranies-en-meses.html",
+   "fecha": "2027-01-02T09:49:26Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/TF2V3Q2X35CUXH35S2TCUY3HZM.JPG?auth=dcb7cecf4f1f76cbd67f0ed28cbe05182f1c37230d1992c9e9930d8a3221d0b2",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Hogares y hospitales se trasladan al subsuelo en Tel Aviv entre el sonido de las sirenas y las recomendaciones estatales de acceder a sitios seguros",
+   "puntos": [
+    "Hogares y hospitales se trasladan al subsuelo en Tel Aviv entre el sonido de las sirenas y las recomendaciones estatales de acceder a sitios seguros"
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://elpais.com/internacional/2027-01-02/los-israelies-regresan-a-los-refugios-bajo-la-primera-oleada-de-proyectiles-iranies-en-meses.html"
+  },
+  {
+   "id": "6c13414cf8",
+   "sector": "deporte",
+   "titulo": "De vender droga a robar tenis Nike: el Cartel de Sinaloa irrumpe en el saqueo de trenes de carga en EE UU",
+   "resumen": "El robo de ferrocarriles en este lado de la frontera podría ser un síntoma de la crisis económica que atraviesa una de las mayores organizaciones criminales de México",
+   "fuente": "El País América",
+   "url": "https://elpais.com/us/2027-01-02/de-vender-droga-a-robar-tenis-nike-el-cartel-de-sinaloa-irrumpe-en-el-saqueo-de-trenes-de-carga-en-ee-uu.html",
+   "fecha": "2027-01-02T09:30:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/LS5VNOFYSVA7VK3AGRVEKBN4M4.jpg?auth=49945451df77a19ff8c3854fb1e9d6333a436f5d548c5aa46d8f4fc8ad25d4d3",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El robo de ferrocarriles en este lado de la frontera podría ser un síntoma de la crisis económica que atraviesa una de las mayores organizaciones criminales de México La región desértica del Inland Empire, a unos 60 kilómetros al este de Los Ángeles, ha sido durante décadas uno de los principales lugares de almacenamiento de droga del Cartel de Sinaloa.",
+   "puntos": [
+    "El robo de ferrocarriles en este lado de la frontera podría ser un síntoma de la crisis económica que atraviesa una de las mayores organizaciones criminales de México",
+    "La región desértica del Inland Empire, a unos 60 kilómetros al este de Los Ángeles, ha sido durante décadas uno de los principales lugares de almacenamiento de droga del Cartel de Sinaloa.",
+    "Pero la presencia de esta organización en el sur de California ahora se hace notar en otra actividad ilícita: el robo de mercancías que viajan en tren desde los puertos de San Pedro y Long Beach —el mayor complejo portuario de Estados Unidos y la principal puerta de entrada del comercio procedente de China— hacia distintos puntos del país."
+   ],
+   "datos": [
+    {
+     "v": "5 millones de dólares",
+     "t": "escala",
+     "c": "El valor de la mercancía que sustrajeron de los contenedores supera los 5 millones de dólares, de acuerdo con las fuerzas del orden.."
+    },
+    {
+     "v": "60 kilómetros",
+     "t": "cantidad",
+     "c": "La región desértica del Inland Empire, a unos 60 kilómetros al este de Los Ángeles, ha sido durante décadas uno de los…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/us/2027-01-02/de-vender-droga-a-robar-tenis-nike-el-cartel-de-sinaloa-irrumpe-en-el-saqueo-de-trenes-de-carga-en-ee-uu.html"
+  },
+  {
+   "id": "9b5665eab9",
+   "sector": "mundo",
+   "titulo": "De un rincón de la Patagonia al mundo: los científicos que custodian al dinosaurio más grande jamás conocido",
+   "resumen": "El Patagotitan mayorum fue descubierto hace poco más de una década en el sur de Argentina por investigadores del Museo Egidio Feruglio. Sus réplicas han llegado a Nueva York, Londres, Chicago, Sídney y España",
+   "fuente": "El País América",
+   "url": "https://elpais.com/argentina/2027-01-02/de-un-rincon-de-la-patagonia-al-mundo-los-cientificos-que-custodian-al-dinosaurio-mas-grande-jamas-conocido.html",
+   "fecha": "2027-01-02T09:30:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IH6F52MWLBBW7BFDHJB7XHUGLY.jpg?auth=f5c9ff1c49d1fe2de292e8a118c784eaf1a5f37940d46138241cd03bfbdd1b4d",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "contexto_latinoamerica_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El Patagotitan mayorum fue descubierto hace poco más de una década en el sur de Argentina por investigadores del Museo Egidio Feruglio. Sus réplicas han llegado a Nueva York, Londres, Chicago, Sídney y España",
+   "puntos": [
+    "El Patagotitan mayorum fue descubierto hace poco más de una década en el sur de Argentina por investigadores del Museo Egidio Feruglio.",
+    "Sus réplicas han llegado a Nueva York, Londres, Chicago, Sídney y España",
+    "Aurelio Hernández recorría junto a sus perros la tierra árida de La Flecha, una estancia perdida en la inmensa meseta patagónica , cuando divisó lo que le pareció una roca extraña."
+   ],
+   "datos": [
+    {
+     "v": "145 millones de años",
+     "t": "escala",
+     "c": "…del museo dedicada al período Cretácico, iniciado hace 145 millones de años."
+    },
+    {
+     "v": "1.400 kilómetros",
+     "t": "cantidad",
+     "c": "…paleontológica ubicada en la ciudad argentina de Trelew, 1.400 kilómetros al sur de Buenos Aires."
+    },
+    {
+     "v": "70 toneladas",
+     "t": "cantidad",
+     "c": "Medía casi 40 metros de largo y pesaba 70 toneladas."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/argentina/2027-01-02/de-un-rincon-de-la-patagonia-al-mundo-los-cientificos-que-custodian-al-dinosaurio-mas-grande-jamas-conocido.html"
+  },
+  {
+   "id": "19457f9d5f",
+   "sector": "mundo",
+   "titulo": "El presidente de Irán advierte de que la respuesta a los ataques de EE UU e Israel será “aplastante”",
+   "resumen": "Con cifras aún parciales de víctimas de los bombardeos, al menos 28 personas han muerto en Teherán, Mashhad y la provincia de Fars",
+   "fuente": "El País América",
+   "url": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html",
+   "fecha": "2027-01-02T09:29:06Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/IRSSHPKTJBKZ3GV5HGOB7WWNGU.jpg?auth=6f1269a056910a4992f15b265550fa743a2e4d3be26fb359f2afb63802a9ab54",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Con cifras aún parciales de víctimas de los bombardeos, al menos 28 personas han muerto en Teherán, Mashhad y la provincia de Fars",
+   "puntos": [
+    "Con cifras aún parciales de víctimas de los bombardeos, al menos 28 personas han muerto en Teherán, Mashhad y la provincia de Fars"
+   ],
+   "datos": [
+    {
+     "v": "28 personas",
+     "t": "cantidad",
+     "c": "Con cifras aún parciales de víctimas de los bombardeos, al menos 28 personas han muerto en Teherán, Mashhad y la provincia de Fars"
+    }
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "622916ecc5",
+   "sector": "economia",
+   "titulo": "¿Puedes obtener la green card si trabajaste sin autorización? Qué dice USCIS",
+   "resumen": "No todos los solicitantes enfrentan las mismas restricciones. USCIS contempla excepciones para familiares inmediatos de ciudadanos estadounidenses y ciertos solicitantes de residencia por empleo.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/puedes-obtener-la-green-card-si-trabajaste-sin-autorizacion-que-dice-uscis-estados-unidos-nnda-nnlt-noticia/",
+   "fecha": "2027-01-02T09:06:12Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/FQGK2M7YLFABXLMIOAYSO54CWM.jpg?auth=e8b420ca4e4ccfb713853d81f24d1705bf55cf79e4229da8d652d1ed5239bb2c&smart=true&width=1200&height=809",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "No todos los solicitantes enfrentan las mismas restricciones. USCIS contempla excepciones para familiares inmediatos de ciudadanos estadounidenses y ciertos solicitantes de residencia por empleo.",
+   "puntos": [
+    "No todos los solicitantes enfrentan las mismas restricciones.",
+    "USCIS contempla excepciones para familiares inmediatos de ciudadanos estadounidenses y ciertos solicitantes de residencia por empleo.",
+    "Si trabajaste sin autorización en Estados Unidos y ahora quieres obtener la green card , es posible que tengas dudas sobre tu trámite."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/puedes-obtener-la-green-card-si-trabajaste-sin-autorizacion-que-dice-uscis-estados-unidos-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "347f213894",
+   "sector": "mundo",
+   "titulo": "Por qué Trump vuelve a atacar Irán y por qué ahora, días después del operativo contra Cuba",
+   "resumen": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio.",
+   "fuente": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-02T08:52:33Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/51b8/live/372f6ac0-0688-11f2-a8b9-5b0bac4d155f.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio. La ofensiva conjunta entre Estados Unidos e Israel contra Irán producida el primer día de 2027, cuatro días después de un ataque contra Cuba sin precedentes desde la Guerra Fría, deja abierta la pregunta de qué busca el presidente Donald Trump con esta nueva serie de operaciones militares en el extranjero.",
+   "puntos": [
+    "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio.",
+    "La ofensiva conjunta entre Estados Unidos e Israel contra Irán producida el primer día de 2027, cuatro días después de un ataque contra Cuba sin precedentes desde la Guerra Fría, deja abierta la pregunta de qué busca el presidente Donald Trump con esta nueva serie de operaciones militares en el extranjero.",
+    "Más cuando en las elecciones de medio mandato de noviembre pasado, los estadounidenses votaron masivamente contra el Partido Republicano —el partido del presidente—, y las encuestas de opinión indicaban que los costos económicos de la guerra con Irán fueron una de las razones principales para que se diera este resultado."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/cqkggx83wzljo"
+  },
+  {
+   "id": "838074fa87",
+   "sector": "mundo",
+   "titulo": "La guerra regresa a Ucrania tras la frágil tregua de Año Nuevo",
+   "resumen": "Rusia y Ucrania reanudan los ataques tras una tregua de Año Nuevo marcada por miles de denuncias de incumplimiento. Ambos bandos se preparan para otra pausa por la Navidad ortodoxa.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/la-guerra-regresa-a-ucrania-tras-la-frágil-tregua-de-año-nuevo/a-80334706?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2027-01-02T08:30:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80334782_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Rusia y Ucrania reanudan los ataques tras una tregua de Año Nuevo marcada por miles de denuncias de incumplimiento. Ambos bandos se preparan para otra pausa por la Navidad ortodoxa.",
+   "puntos": [
+    "Rusia y Ucrania reanudan los ataques tras una tregua de Año Nuevo marcada por miles de denuncias de incumplimiento.",
+    "Ambos bandos se preparan para otra pausa por la Navidad ortodoxa.",
+    "Apenas expiró el alto el fuego de 48 horas, la aviación ucraniana advirtió del lanzamiento de numerosos aparatos no tripulados rusos y de posibles ataques con misiles balísticos."
+   ],
+   "datos": [
+    {
+     "v": "44 heridos",
+     "t": "cantidad",
+     "c": "Según el Ejército ucraniano, los ataques rusos causaron al menos 16 muertos y 44 heridos entre la población civil.."
+    },
+    {
+     "v": "8 de enero",
+     "t": "fecha",
+     "c": "La próxima está prevista entre el 6 y el 8 de enero, con motivo de la Navidad ortodoxa."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/la-guerra-regresa-a-ucrania-tras-la-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo/a-80334706"
+  },
+  {
+   "id": "d548bcc2a8",
+   "sector": "mundo",
+   "titulo": "Así ha sido la nueva oleada de bombardeos de Estados Unidos contra Irán",
+   "resumen": "En este vídeo también puedes ver la contraofensiva de Irán contra Israel en respuesta al ataque",
+   "fuente": "El País América",
+   "url": "https://elpais.com/videos/2027-01-02/asi-ha-sido-la-nueva-oleada-de-bombardeos-de-estados-unidos-contra-iran.html",
+   "fecha": "2027-01-02T08:16:43Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/6KMKFTEOABA6VCEUOQFOAEZLLY.jpg?auth=55518da6ccc0856b49ecacfec4d897caa42dcb882b003f6e1c9d590c5fa1c782",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En este vídeo también puedes ver la contraofensiva de Irán contra Israel en respuesta al ataque",
+   "puntos": [
+    "En este vídeo también puedes ver la contraofensiva de Irán contra Israel en respuesta al ataque"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "bba1841358",
+   "sector": "ia",
+   "titulo": "La ley de inteligencia artificial de Nueva York pone en aviso a OpenAI, Google y Anthropic",
+   "resumen": "",
+   "fuente": "Cryptopolitan",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qVF95b2tuRWVpOUU2dDVqZUlXNnBhdzN0OHh3RUhITHk0emNZWHZHT0pfcVdIMy1MTlJrZEVQY0tKQWYzY2hlVVJGVUtBZTNjTHV3cnY2M18zb2RLV0hIWXljN0JQRDlGMkJZV2Z2VllReEtrM1J0TjFiYnRIUQ?oc=5",
+   "fecha": "2027-01-02T07:55:45Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://www.cryptopolitan.com/wp-content/uploads/2027/01/New-Yorks-AI-law-puts-OpenAI-Google-and-Anthropic-on-notice.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://www.cryptopolitan.com/es/new-york-ai-law-openai-google-anthropic/",
+   "sintesis": "El 1 de enero de 2027, la Ley de Seguridad y Educación de Inteligencia Artificial Responsable (RAISE) de Nueva York entró en vigor plenamente. Los desarrolladores de IA ahora están obligados",
+   "puntos": [
+    "El 1 de enero de 2027, la Ley de Seguridad y Educación de Inteligencia Artificial Responsable (RAISE) de Nueva York entró en vigor plenamente.",
+    "Los desarrolladores de IA ahora están obligados",
+    "Los desarrolladores deben informar sobre los incidentes calificados dentro de las 72 horas, o dentro de las 24 horas para amenazas graves inminentes."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero de 2027",
+     "t": "fecha",
+     "c": "El 1 de enero de 2027, la Ley de Seguridad y Educación de Inteligencia…"
+    },
+    {
+     "v": "27 de marzo de 2026",
+     "t": "fecha",
+     "c": "…de Ley S8828 del Senado , que se convirtió en ley el 27 de marzo de 2026."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "ac35f313ff",
+   "sector": "nino",
+   "titulo": "El Niño: prevenir y responder",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FaE1jYUQ3dlJLTDVVd1cwNEZfV19uZE9YNlZiMVVXa1Y1VzZvOThxd215Tk5tRXRPemFQRWxfRl8zYUFOZGx1bHZndC1qUGhEc2dsX0Q3OW5oRzMweXptdXo0NE5KZ0V0WlRhVmdneTlPUQ?oc=5",
+   "fecha": "2027-01-02T07:43:15Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Jose-Cevasco.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-nino-prevenir-y-responder/",
+   "acceso": "sin_verificar"
   },
   {
    "id": "522c307e22",
@@ -331,44 +3285,16 @@ window.NOTICIAS = {
    "url_medio": "https://gestion.pe/economia/minem-amplia-medidas-excepcionales-para-evitar-desabastecimiento-de-combustibles-noticia/"
   },
   {
-   "id": "4a4a53f77c",
-   "sector": "coyuntura",
-   "titulo": "Por amor a su esposa: Mamdani recibió inyecciones durante siete meses para poder tener gatos",
-   "resumen": "El deseo de ella encontró una respuesta en el compromiso de él: meses de tratamiento para poder compartir su hogar con los gatos que ahora viven en Gracie Mansion.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/usa/local-us/por-amor-a-su-esposa-zohran-mamdani-recibio-inyecciones-durante-siete-meses-para-poder-tener-gatos-nnda-nnlt-noticia/",
-   "fecha": "2027-01-02T07:17:05Z",
+   "id": "46d1f07965",
+   "sector": "salud",
+   "titulo": "Una esperanza frente a la crisis",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdnRGMC14TTFTYUJ0bkdMeWkwaWgzTlZ4YkNfa0YyWmlBeDFMdmlWZ2NVc3JvYS1GMlhCN3ZHUmMzaHJ3OF9qVmgzMEpuQzgyVDM4NkhUdWdNQnNrODIwUEIwZm5YcEUwUmZVdHVmTWhCZ2l1LXJj?oc=5",
+   "fecha": "2027-01-02T07:14:23Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/ITEDUE4BZRFIVDGLTL26GDW4FY.jpg?auth=7612c15828a06a3e8999cc5d5e2f4d5ad9d150d678cdc6c46bf6dbbfc358b0f0&smart=true&width=1200&height=809",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El deseo de ella encontró una respuesta en el compromiso de él: meses de tratamiento para poder compartir su hogar con los gatos que ahora viven en Gracie Mansion. La esposa del alcalde de Nueva York, Rama Duwaji, quería un gato, pero había un obstáculo: Zohran Mamdani es alérgico.",
-   "puntos": [
-    "El deseo de ella encontró una respuesta en el compromiso de él: meses de tratamiento para poder compartir su hogar con los gatos que ahora viven en Gracie Mansion.",
-    "La esposa del alcalde de Nueva York, Rama Duwaji, quería un gato, pero había un obstáculo: Zohran Mamdani es alérgico.",
-    "Después de un tiempo de tratamiento, la pareja dio la bienvenida a Lovey y Dovey, los nuevos habitantes de Gracie Mansion."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/usa/local-us/por-amor-a-su-esposa-zohran-mamdani-recibio-inyecciones-durante-siete-meses-para-poder-tener-gatos-nnda-nnlt-noticia/"
-  },
-  {
-   "id": "4cf227f5af",
-   "sector": "coyuntura",
-   "titulo": "Sunafil y Reniec modifican sus horarios de atención desde el 4 de enero: ¿cuáles serán?",
-   "resumen": "Los usuarios que tengan previsto realizar trámites ante la Superintendencia Nacional de Fiscalización Laboral (Sunafil) y el Registro Nacional de Identificación y Estado Civil (Reniec) deberán tomar en cuenta los nuevos horarios de atención que regirán desde el lunes 4 de enero…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/sunafil-y-reniec-modifican-sus-horarios-de-atencion-desde-el-4-de-enero-cuales-seran-noticia/",
-   "fecha": "2027-01-02T07:14:54Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/3COOATT65BGQ3EC4SCSZWMCIHI.jpg?auth=66b99ab4d0af6d5ad1f12103e36de866bce69bc1c3a727f451c77231d0d7a8b2&smart=true&width=1612&height=961",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Angel-H.-Romero-Diaz-scaled.jpg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -376,48 +3302,33 @@ window.NOTICIAS = {
     "motivo": "sin_evidencia_geografica"
    },
    "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Los usuarios que tengan previsto realizar trámites ante la Superintendencia Nacional de Fiscalización Laboral (Sunafil) y el Registro Nacional de Identificación y Estado Civil (Reniec) deberán tomar en cuenta los nuevos horarios de atención que regirán desde el lunes 4 de enero…",
-   "puntos": [
-    "Los usuarios que tengan previsto realizar trámites ante la Superintendencia Nacional de Fiscalización Laboral (Sunafil) y el Registro Nacional de Identificación y Estado Civil (Reniec) deberán tomar en cuenta los nuevos horarios de atención que regirán desde el lunes 4 de enero…"
-   ],
-   "datos": [
-    {
-     "v": "4 de enero",
-     "t": "fecha",
-     "c": "Sunafil y Reniec modifican sus horarios de atención desde el 4 de enero: ¿cuáles serán?."
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/sunafil-y-reniec-modifican-sus-horarios-de-atencion-desde-el-4-de-enero-cuales-seran-noticia/"
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/una-esperanza-frente-a-la-crisis/",
+   "acceso": "sin_verificar"
   },
   {
-   "id": "c83c94c9a2",
-   "sector": "mundo",
-   "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
-   "resumen": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-02T07:07:17Z",
-   "tipo": "internacional",
+   "id": "1c65743e28",
+   "sector": "salud",
+   "titulo": "Necesitamos una política de Estado en salud",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVU3MU5NWGNxMlM3OEZEMmd5a3ZCQ2tQLXgwZ1BDcnpudTBjUExCZEkzMV9EbW1kUUYxWUZEaXotdlgzTUNsSi1rZS1pdkVMaHhpbExvQ2s4UHZXZ1MxZzJvVU1oN2YtWEpXb1o3ZDlLUDd5ZG8tMmtnS2FtSDgtVno1eUhVQQ?oc=5",
+   "fecha": "2027-01-02T06:52:54Z",
+   "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af68/live/02b2cb90-067c-11f2-8230-fbd81835ad29.jpg",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/09/Santiago-Vinces-Renteria-scaled.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
    },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo",
-   "sintesis": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares. El presidente de Estados Unidos, Donald Trump, confirmó que su país e Israel emprendieron una nueva serie de ataques contra Irán este viernes por la noche.",
-   "puntos": [
-    "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
-    "El presidente de Estados Unidos, Donald Trump, confirmó que su país e Israel emprendieron una nueva serie de ataques contra Irán este viernes por la noche.",
-    "La televisión estatal iraní había informado previamente que se oyeron explosiones en varias ciudades del país, incluida la capital, Teherán."
-   ],
-   "acceso": "abierto"
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/necesitamos-una-politica-de-estado-en-salud/",
+   "acceso": "sin_verificar"
   },
   {
    "id": "0a85265725",
@@ -475,75 +3386,6 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-inter-se-enfrentara-ante-sassuolo-por-la-fecha-17-noticia-1725354"
   },
   {
-   "id": "b6b83e4a8a",
-   "sector": "coyuntura",
-   "titulo": "Quién gana con el DL 1754",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GUUJTSU1kdzBiazE2YVNJc3UtMWFYSk1zWHBycmJZQWhkUXlMQWxkRkRVa0tyS2Y2Q012b2NsQ2NBNGNaNWhHaFQ3dzJ0U0R2YWFSeGM2Tl9peEdBb0Y2TjVkYTNHT1UySjZvTUJB?oc=5",
-   "fecha": "2027-01-02T06:37:33Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/01/Valeria-Leveratto-Landauro-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/quien-gana-con-el-dl-1754/",
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "0c900416b4",
-   "sector": "coyuntura",
-   "titulo": "Lo que callamos de visita",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0S2EzTXlnQmZLTFZYN1FyazdESlEwdUtNWktxYjFqeVlDY2lTMkxEX3FfaEhfdEk0M0FubElieFF1bjJ2dmVSM0lwZzR4NHE5WlRtazhuc0xLMjNvZjJlUi02MVVac3AtNXJnWkFB?oc=5",
-   "fecha": "2027-01-02T06:32:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2023/01/Sergio-Bolivar.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/lo-que-callamos-de-visita/",
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "94efffc637",
-   "sector": "coyuntura",
-   "titulo": "La vida cuesta más",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSLUNUZy03YS1FNDFxcFhsTDJuTFNZMXp5SlVvZXhGS0ZvOF9DNnJhTWs3a3ZjNUV6Y3VvNkl3MTh6Tk9pY0Z6NmJ5U2dmQWFxVWc2ZTB2VE1KSVN4WUtUQ212elg?oc=5",
-   "fecha": "2027-01-02T06:29:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Cristina-Luna-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/la-vida-cuesta-mas/",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "8552b18a70",
    "sector": "mundo",
    "titulo": "La guerra vuelve a estallar en Irán tras nuevos ataques de EE. UU. e Israel",
@@ -562,6 +3404,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/medio-oriente/20270102-la-guerra-vuelve-a-estallar-en-ir%C3%A1n-tras-nuevos-ataques-de-ee-uu-e-israel",
    "sintesis": "Estados Unidos e Israel lanzaron una nueva ola de bombardeos contra la República Islámica, que a su vez respondió con ataques aéreos contra cinco países de la región. El negociador nuclear iraní, Saeed Jalili, y el subsecretario iraní del Consejo Supremo de Seguridad Nacional, Ali Bagheri Kani, murieron en esta operación conjunta.",
    "puntos": [
     "Estados Unidos e Israel lanzaron una nueva ola de bombardeos contra la República Islámica, que a su vez respondió con ataques aéreos contra cinco países de la región.",
@@ -585,8 +3428,7 @@ window.NOTICIAS = {
      "c": "…24 \"La madre de todas las bombas\" cayó sobre Irán el 1 de enero de 2027, según informó el Ejército estadounidense al confirmar la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/medio-oriente/20270102-la-guerra-vuelve-a-estallar-en-ir%C3%A1n-tras-nuevos-ataques-de-ee-uu-e-israel"
+   "acceso": "abierto"
   },
   {
    "id": "fc850fa324",
@@ -607,84 +3449,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/peru/lluvias-en-vivo-peru-fenomeno-el-nino-causa-huaicos-e-inundaciones-en-el-norte-del-pais-y-lima-enero-2027-pronostico-senamhi-tumbes-y-piura-lbposting-noticia/",
    "sintesis": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú y Lima Este. #Áncash | El 31/12, un #Huaico causó daños en viviendas y una vía nacional en el caserío Racrao, distrito de Pariacoto (Huaraz). @ProviasNac_peru culminó la limpieza y restableció el tránsito en la PE-14.",
    "puntos": [
     "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú y Lima Este.",
     "#Áncash | El 31/12, un #Huaico causó daños en viviendas y una vía nacional en el caserío Racrao, distrito de Pariacoto (Huaraz). @ProviasNac_peru culminó la limpieza y restableció el tránsito en la PE-14.",
     "El #COEN continúa con el seguimiento de la emergencia."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/peru/lluvias-en-vivo-peru-fenomeno-el-nino-causa-huaicos-e-inundaciones-en-el-norte-del-pais-y-lima-enero-2027-pronostico-senamhi-tumbes-y-piura-lbposting-noticia/"
-  },
-  {
-   "id": "ff111bca07",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Perú: magnitud y epicentro de los sismos del sábado 2 de enero",
-   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimos-sismos-de-enero-2027-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/",
-   "fecha": "2027-01-02T05:54:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/QWMDDYO4OVEDXANLKSCMHY7W4M.png?auth=507842fdedd7184bb25dbe5ab9746685d9831103f40a607a539e44b3cce05d81&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
-    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2027-01-01 04:15:28 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
-   ],
-   "datos": [
-    {
-     "v": "2 de enero",
-     "t": "fecha",
-     "c": "Temblor en Perú: magnitud y epicentro de los sismos del sábado 2 de enero."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimos-sismos-de-enero-2027-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/"
-  },
-  {
-   "id": "d2d0129cec",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Chile: magnitud y epicentro de los sismos del sábado 2 de enero",
-   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-ultimos-sismos-de-enero-2027-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
-   "fecha": "2027-01-02T05:53:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/PLDAPH5LK5EUXL2322KCGT3L64.png?auth=9c587429129de90f0098d48a99b0c689761d82b87296d96591a7f63a042a7486&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2027-01-01 04:15:53 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
-   ],
-   "datos": [
-    {
-     "v": "2 de enero",
-     "t": "fecha",
-     "c": "Temblor en Chile: magnitud y epicentro de los sismos del sábado 2 de enero."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-ultimos-sismos-de-enero-2027-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "b3ea756530",
@@ -705,6 +3477,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/se-perdio-el-desfile-de-macys-y-ahora-teme-otra-desilusion-la-estudiante-que-espera-cumplir-su-sueno-en-el-desfile-de-las-rosas-nnda-nnlt-noticia/",
    "sintesis": "Después de una dolorosa decepción en Nueva York, la estudiante viajó a California con una ilusión renovada. Una nueva amenaza del clima la hizo temer que la historia se repitiera.",
    "puntos": [
     "Después de una dolorosa decepción en Nueva York, la estudiante viajó a California con una ilusión renovada.",
@@ -718,71 +3491,7 @@ window.NOTICIAS = {
      "c": "Al enterarse del aplazamiento, la estudiante de 22 años rompió en llanto.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/usa/local-us/se-perdio-el-desfile-de-macys-y-ahora-teme-otra-desilusion-la-estudiante-que-espera-cumplir-su-sueno-en-el-desfile-de-las-rosas-nnda-nnlt-noticia/"
-  },
-  {
-   "id": "54c021affe",
-   "sector": "coyuntura",
-   "titulo": "Israel lanza una nueva oleada de ataques contra misiles y sistemas de defensa de Irán",
-   "resumen": "Las Fuerzas Armadas israelíes dieron cuenta de esta nueva ola de ataques, que se produce en el marco del reinicio de la ofensiva junto con Estados Unidos contra Irán.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/israel-lanza-una-nueva-oleada-de-ataques-contra-misiles-y-sistemas-de-defensa-de-iran-noticia-1725352",
-   "fecha": "2027-01-02T05:48:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/02/104710_1944432.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Las Fuerzas Armadas israelíes dieron cuenta de esta nueva ola de ataques, que se produce en el marco del reinicio de la ofensiva junto con Estados Unidos contra Irán. Israel lanzó este sábado una nueva oleada de ataques \"contra el arsenal de misiles balísticos y los sistemas de defensa aérea\" de Irán, informó el Ejército israelí en un breve comunicado.",
-   "puntos": [
-    "Las Fuerzas Armadas israelíes dieron cuenta de esta nueva ola de ataques, que se produce en el marco del reinicio de la ofensiva junto con Estados Unidos contra Irán.",
-    "Israel lanzó este sábado una nueva oleada de ataques \"contra el arsenal de misiles balísticos y los sistemas de defensa aérea\" de Irán, informó el Ejército israelí en un breve comunicado.",
-    "El ataque, lanzado al filo de la una de la madrugada hora israelí, tuvo múltiples objetivos en Irán y provocó la muerte de Said Yalili, representante del líder supremo de Irán, Mojtaba Jameneí, en el Consejo Supremo de Seguridad Nacional."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/israel-lanza-una-nueva-oleada-de-ataques-contra-misiles-y-sistemas-de-defensa-de-iran-noticia-1725352"
-  },
-  {
-   "id": "d9ceace1aa",
-   "sector": "coyuntura",
-   "titulo": "Australia y Nueva Zelanda expresan su \"preocupación\" por el reinicio del conflicto en Irán",
-   "resumen": "Ambos países se pronunciaron tras la reciente ofensiva, que supone una reactivación a gran escala del conflicto iniciado el 28 de febrero de 2026.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/medio-oriente/australia-y-nueva-zelanda-expresan-su-preocupacion-por-el-reinicio-del-conflicto-en-iran-noticia-1725353",
-   "fecha": "2027-01-02T05:46:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/02/084408_1944430.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Ambos países se pronunciaron tras la reciente ofensiva, que supone una reactivación a gran escala del conflicto iniciado el 28 de febrero de 2026. Los Gobiernos de Australia y Nueva Zelanda expresaron su \"profunda preocupación\" por el reinicio del conflicto en Irán , a raíz de los ataques de EE.UU. e Israel contra el país persa y la respuesta de Teherán en algunos países de Oriente Medio.",
-   "puntos": [
-    "Ambos países se pronunciaron tras la reciente ofensiva, que supone una reactivación a gran escala del conflicto iniciado el 28 de febrero de 2026.",
-    "Los Gobiernos de Australia y Nueva Zelanda expresaron su \"profunda preocupación\" por el reinicio del conflicto en Irán , a raíz de los ataques de EE.UU. e Israel contra el país persa y la respuesta de Teherán en algunos países de Oriente Medio.",
-    "El primer ministro australiano, Anthony Albanese, urgió a Irán a retomar la \"diplomacia constructiva\" y reabrir el estrecho de Ormuz, punto clave para el tránsito de hidrocarburos desde la región a los mercados mundiales."
-   ],
-   "datos": [
-    {
-     "v": "28 de febrero de 2026",
-     "t": "fecha",
-     "c": "…una reactivación a gran escala del conflicto iniciado el 28 de febrero de 2026.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/medio-oriente/australia-y-nueva-zelanda-expresan-su-preocupacion-por-el-reinicio-del-conflicto-en-iran-noticia-1725353"
+   "acceso": "abierto"
   },
   {
    "id": "1dbbc499f5",
@@ -831,6 +3540,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/opinion/columnistas/frasco-vacio-por-mario-ghibellini-noticia/",
    "sintesis": "El 2027 ha empezado y vaya que nos hace falta una dosis de optimismo para enfrentarlo. Entre el mega Niño que nos azota y la criminalidad que no cede, el futuro inmediato luce gris para quienes habitamos este sufrido terruño.",
    "puntos": [
     "El 2027 ha empezado y vaya que nos hace falta una dosis de optimismo para enfrentarlo.",
@@ -844,8 +3554,7 @@ window.NOTICIAS = {
      "c": "…de intentos suyos de cobrarles “aportes” equivalentes al 10% de sus remuneraciones tanto a ellos como a sus…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/frasco-vacio-por-mario-ghibellini-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "ee839e19ca",
@@ -866,76 +3575,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mundo/oriente-medio/ali-bagheri-kani-muere-el-exjefe-negociador-nuclear-de-iran-en-bombardeos-de-estados-unidos-e-israel-noticia/",
    "sintesis": "Ali Bagheri Kani encabezó las negociaciones de Irán para intentar recuperar el acuerdo nuclear del 2015 y fue viceministro de Exteriores durante el Gobierno de Ebrahim Raisí El exjefe negociador nuclear iraní y actual responsable de Asuntos Internacionales del Consejo Supremo de Seguridad Nacional, Ali Bagheri Kani, murió este sábado en los bombardeos de Estados Unidos e Israel contra Irán , según fuentes cercanas al diplomático citadas por la agencia Tasnim.",
    "puntos": [
     "Ali Bagheri Kani encabezó las negociaciones de Irán para intentar recuperar el acuerdo nuclear del 2015 y fue viceministro de Exteriores durante el Gobierno de Ebrahim Raisí",
     "El exjefe negociador nuclear iraní y actual responsable de Asuntos Internacionales del Consejo Supremo de Seguridad Nacional, Ali Bagheri Kani, murió este sábado en los bombardeos de Estados Unidos e Israel contra Irán , según fuentes cercanas al diplomático citadas por la agencia Tasnim.",
     "“Fuentes cercanas al doctor Ali Bagheri Kani , responsable de Asuntos Internacionales de la Secretaría del Consejo Supremo de Seguridad Nacional, anunciaron que murió hace unas horas en los brutales ataques terroristas estadounidenses-sionistas” , informó la agencia, vinculada a la Guardia Revolucionaria iraní."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/oriente-medio/ali-bagheri-kani-muere-el-exjefe-negociador-nuclear-de-iran-en-bombardeos-de-estados-unidos-e-israel-noticia/"
-  },
-  {
-   "id": "874e1f523e",
-   "sector": "nino",
-   "titulo": "Si todo sale bien...",
-   "resumen": "En el 2027 habrá cambios importantes en el país. Será el inicio de una nueva era de crecimiento acelerado, reducción de la pobreza e integración social. Primero habrá que superar El Niño, que será catastrófico como no podemos imaginar. Pero acto seguido vendrá la…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/si-todo-sale-bien-por-jaime-de-althaus-noticia/",
-   "fecha": "2027-01-02T05:30:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/2GFJDX6OGJHQRPNJBCL7KNRI64.jpg?auth=ff6d233939c3156092e4480dec0d2bcbf98267f41ab7b31548922bece5041c3d&smart=true&width=1203&height=651",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "En el 2027 habrá cambios importantes en el país. Será el inicio de una nueva era de crecimiento acelerado, reducción de la pobreza e integración social.",
-   "puntos": [
-    "En el 2027 habrá cambios importantes en el país.",
-    "Será el inicio de una nueva era de crecimiento acelerado, reducción de la pobreza e integración social.",
-    "Primero habrá que superar El Niño, que será catastrófico como no podemos imaginar."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/si-todo-sale-bien-por-jaime-de-althaus-noticia/"
-  },
-  {
-   "id": "c08465fcaf",
-   "sector": "coyuntura",
-   "titulo": "Cuba con el lente de Venezuela",
-   "resumen": "A propósito del ataque de Estados Unidos a Cuba esta semana, ha sido oportuno hablar de la atroz dictadura en la isla caribeña que por décadas priva a sus ciudadanos de democracia y de derechos humanos, esa que muchos todavía romantizan alegando que, muy a pesar de la represión…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/cuba-con-el-lente-de-venezuela-por-augusto-townsend-noticia/",
-   "fecha": "2027-01-02T05:30:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/5ZJJSU7Y3BGB3IP2AAOINCYCG4.jpg?auth=13710edd666ce51975fc4a26e18d25a8da4e2d5458e2d04e7c66bcf6024bdbde&smart=true&width=650&height=469",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Estamos hablando de un país que, en lo que va de esta década, podría haber visto huir al 25% de su población, según estimaciones que compartió Will Freeman en un reciente artículo para el Council on Foreign… Como me ocurrió con los venezolanos tras el operativo militar de EE.UU. que llevó a la captura de Nicolás Maduro, es imposible no solidarizarse con quienes finalmente ven encajar un golpe al régimen que los oprime, sobre todo si han pasado años –o décadas en el caso cubano– viéndolo entronizado en el poder, invulnerable.",
-   "puntos": [
-    "Estamos hablando de un país que, en lo que va de esta década, podría haber visto huir al 25% de su población, según estimaciones que compartió Will Freeman en un reciente artículo para el Council on Foreign…",
-    "Como me ocurrió con los venezolanos tras el operativo militar de EE.UU. que llevó a la captura de Nicolás Maduro, es imposible no solidarizarse con quienes finalmente ven encajar un golpe al régimen que los oprime, sobre todo si han pasado años –o décadas en el caso cubano– viéndolo entronizado en el poder, invulnerable."
-   ],
-   "datos": [
-    {
-     "v": "25%",
-     "t": "porcentaje",
-     "c": "…en lo que va de esta década, podría haber visto huir al 25% de su población, según estimaciones que compartió Will…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/cuba-con-el-lente-de-venezuela-por-augusto-townsend-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "38a8d86034",
@@ -978,34 +3625,6 @@ window.NOTICIAS = {
    "url_medio": "https://elcomercio.pe/opinion/columnistas/pepe-el-vivo-por-cecilia-blume-noticia/"
   },
   {
-   "id": "a043d33edb",
-   "sector": "coyuntura",
-   "titulo": "Cusco: desborde del río Aguas Calientes provoca daños en infraestructura y obliga a evacuar a visitantes en Machupicchu",
-   "resumen": "Este desborde se registró en la parte alta, donde se encuentran los baños termales, allí se generó una corriente que arrastró lodo, troncos y ramas, por lo que los visitantes tuvieron que evacuar el complejo termal.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/cusco/cusco-desborde-del-rio-aguas-calientes-provoca-danos-en-infraestructura-y-obliga-a-evacuar-a-visitantes-en-machupicchu-noticia-1725350",
-   "fecha": "2027-01-02T05:25:27Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/02/d-20270101-wa0009-20270101214005-1944427mp4_1944428.jpg?width=860&quality=80",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Este desborde se registró en la parte alta, donde se encuentran los baños termales, allí se generó una corriente que arrastró lodo, troncos y ramas, por lo que los visitantes tuvieron que evacuar el complejo termal. El desborde del río Aguas Calientes , provocado por las intensas lluvias registradas en Machupicchu Pueblo , provincia cusqueña de Urubamba, causó daños en infraestructura de distintos sectores del distrito y obligó a evacuar a los visitantes de los baños termales.",
-   "puntos": [
-    "Este desborde se registró en la parte alta, donde se encuentran los baños termales, allí se generó una corriente que arrastró lodo, troncos y ramas, por lo que los visitantes tuvieron que evacuar el complejo termal.",
-    "El desborde del río Aguas Calientes , provocado por las intensas lluvias registradas en Machupicchu Pueblo , provincia cusqueña de Urubamba, causó daños en infraestructura de distintos sectores del distrito y obligó a evacuar a los visitantes de los baños termales.",
-    "El desborde se habría registrado en la parte alta, donde se encuentran los baños termales, mientras que en la zona baja no se reportó desborde del río, aunque sí afectaciones en la defensa ribereña."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/cusco/cusco-desborde-del-rio-aguas-calientes-provoca-danos-en-infraestructura-y-obliga-a-evacuar-a-visitantes-en-machupicchu-noticia-1725350"
-  },
-  {
    "id": "17c3baa465",
    "sector": "deporte",
    "titulo": "1927: Nadadoras peruanas",
@@ -1032,86 +3651,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://elcomercio.pe/opinion/efemerides/1927-nadadoras-peruanas-noticia/"
-  },
-  {
-   "id": "c022d1af9c",
-   "sector": "coyuntura",
-   "titulo": "Los primeros nacidos del 2027, declaración de emergencia en distritos del país y el proyecto para devolver el brevete a conductores que manejaron ebrios",
-   "resumen": "En el Semáforo de este sábado 2 de enero de 2027, conoce la postura de El Comercio sobre los siguientes temas. El primero: dos niñas y un niño fueron los primeros nacimientos registrados en el año que recién empieza. El segundo tema: el gobierno declaró en estado de emergencia…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/los-primeros-nacidos-del-2027-gobierno-declara-en-emergencia-1296-distritos-del-pais-y-el-proyecto-de-juntos-por-el-peru-para-devolver-el-brevete-a-conductores-con-licencias-canceladas-por-haber-manejado-en-estado-de-ebriedad-noticia/",
-   "fecha": "2027-01-02T05:16:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/E3X6RESKCBCE3CSVWN6PB72KOM.jpg?auth=3178fbac572def47f9b9de48b269f917329bbdcfd070ad796c91a8d070d79102&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "En el Semáforo de este sábado 2 de enero de 2027, conoce la postura de El Comercio sobre los siguientes temas. El primero: dos niñas y un niño fueron los primeros nacimientos registrados en el año que recién empieza.",
-   "puntos": [
-    "En el Semáforo de este sábado 2 de enero de 2027, conoce la postura de El Comercio sobre los siguientes temas.",
-    "El primero: dos niñas y un niño fueron los primeros nacimientos registrados en el año que recién empieza.",
-    "El segundo tema: el gobierno declaró en estado de emergencia 1.296 distritos de 22 regiones y del Callao por las lluvias y otros efectos del fenómeno de El Niño."
-   ],
-   "datos": [
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "…en estado de ebriedad puedan pedirla otra vez luego de 10 años…."
-    },
-    {
-     "v": "60 días",
-     "t": "cantidad",
-     "c": "La medida, oficializada ayer en un decreto supremo, es por 60 días."
-    },
-    {
-     "v": "2 de enero de 2027",
-     "t": "fecha",
-     "c": "En el Semáforo de este sábado 2 de enero de 2027, conoce la postura de El Comercio sobre los siguientes temas."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/los-primeros-nacidos-del-2027-gobierno-declara-en-emergencia-1296-distritos-del-pais-y-el-proyecto-de-juntos-por-el-peru-para-devolver-el-brevete-a-conductores-con-licencias-canceladas-por-haber-manejado-en-estado-de-ebriedad-noticia/"
-  },
-  {
-   "id": "82a1c83194",
-   "sector": "salud",
-   "titulo": "Media Luna Roja dice que ataques de EE. UU. e Israel alcanzan 27 provincias iraníes y dejan 10 muertos",
-   "resumen": "Las autoridades sanitarias iraníes han puesto en estado de alerta a todos los hospitales y centros médicos del país, mientras que las de aviación civil han cerrado el espacio aéreo nacional.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/media-luna-roja-dice-que-ataques-de-ee-uu-e-israel-alcanzan-27-provincias-iranies-y-dejan-10-muertos-noticia-1725348",
-   "fecha": "2027-01-02T05:13:37Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/02/320332_1944425.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Las autoridades sanitarias iraníes han puesto en estado de alerta a todos los hospitales y centros médicos del país, mientras que las de aviación civil han cerrado el espacio aéreo nacional. La Media Luna Roja iraní informó este sábado de que más de 27 de las 31 provincias del país han sido blanco de los ataques aéreos de Estados Unidos e Israel, que han dejado al menos diez muertos, entre ellos tres menores y el político ultraconservador Said Yalili, de acuerdo al reporte de los medios iraníes.",
-   "puntos": [
-    "Las autoridades sanitarias iraníes han puesto en estado de alerta a todos los hospitales y centros médicos del país, mientras que las de aviación civil han cerrado el espacio aéreo nacional.",
-    "La Media Luna Roja iraní informó este sábado de que más de 27 de las 31 provincias del país han sido blanco de los ataques aéreos de Estados Unidos e Israel, que han dejado al menos diez muertos, entre ellos tres menores y el político ultraconservador Said Yalili, de acuerdo al reporte de los medios iraníes.",
-    "“Más de 27 provincias han sido objeto de ataques aéreos”, afirmó el presidente de la Media Luna Roja iraní, Pirhosein Kolivand, al informar sobre los bombardeos contra zonas residenciales del país , según recogió la agencia estatal IRNA ."
-   ],
-   "datos": [
-    {
-     "v": "53 años",
-     "t": "cantidad",
-     "c": "Entre las víctimas figuran una niña de un año, un adolescente de quince y dos mujeres de 31 y 53 años, según la televisión estatal iraní.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/media-luna-roja-dice-que-ataques-de-ee-uu-e-israel-alcanzan-27-provincias-iranies-y-dejan-10-muertos-noticia-1725348"
   },
   {
    "id": "18f21c9bc3",
@@ -1142,38 +3681,10 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ffe3ef7853",
-   "sector": "coyuntura",
-   "titulo": "Piura: recuperan el cuerpo de la segunda víctima del arrastre de minivan en río Seco",
-   "resumen": "El cuerpo fue avistado por agricultores entre las aguas, a la altura del sector de Pabur, distrito de La Matanza.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/piura/piura-recuperan-el-cuerpo-de-la-segunda-victima-del-arrastre-de-minivan-en-rio-seco-noticia-1725349",
-   "fecha": "2027-01-02T05:10:24Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/02/271627_1944426.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El cuerpo fue avistado por agricultores entre las aguas, a la altura del sector de Pabur, distrito de La Matanza. Agentes de la Policía de Salvataje recuperaron esta tarde el cuerpo sin vida de otro de los pasajeros de l a minivan de la empresa de transportes Chule, que fue arrastrada por la corriente del río Seco , en el distrito de Buenos Aires, provincia de Morropón, en Piura .",
-   "puntos": [
-    "El cuerpo fue avistado por agricultores entre las aguas, a la altura del sector de Pabur, distrito de La Matanza.",
-    "Agentes de la Policía de Salvataje recuperaron esta tarde el cuerpo sin vida de otro de los pasajeros de l a minivan de la empresa de transportes Chule, que fue arrastrada por la corriente del río Seco , en el distrito de Buenos Aires, provincia de Morropón, en Piura .",
-    "Se trata de Manuel Cornejo Cruz, quien se convierte en la segunda víctima mortal de esta tragedia."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/piura/piura-recuperan-el-cuerpo-de-la-segunda-victima-del-arrastre-de-minivan-en-rio-seco-noticia-1725349"
-  },
-  {
    "id": "68dbe39650",
    "sector": "mundo",
-   "titulo": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en Washington",
-   "resumen": "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán",
+   "titulo": "“No estamos buscando un acuerdo”: un Trump desatado reaviva el conflicto de Irán en vísperas de perder el control del Congreso",
+   "resumen": "El presidente estadounidense desafía a los nuevos legisladores, de mayoría demócrata, al lanzar ataques contra Cuba y Teherán",
    "fuente": "El País América",
    "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
    "fecha": "2027-01-02T05:09:45Z",
@@ -1188,23 +3699,23 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán",
+   "sintesis": "El presidente estadounidense desafía a los nuevos legisladores, de mayoría demócrata, al lanzar ataques contra Cuba y Teherán",
    "puntos": [
-    "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán"
+    "El presidente estadounidense desafía a los nuevos legisladores, de mayoría demócrata, al lanzar ataques contra Cuba y Teherán"
    ],
    "acceso": "sin_verificar"
   },
   {
-   "id": "86493a6e4a",
+   "id": "5be4918d0f",
    "sector": "mundo",
-   "titulo": "EEUU e Israel lanzan intenso ataque contra Irán, que toma represalias",
+   "titulo": "Donald Trump: el ataque a Irán \"eclipsó nuestros primeros golpes\"",
    "resumen": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán.",
    "fuente": "DW Español",
-   "url": "https://www.dw.com/es/eeuu-e-israel-lanzan-intenso-ataque-contra-irán-que-toma-represalias/live-80334339?maca=spa-rss-sp-all-1122-xml-mrss",
+   "url": "https://www.dw.com/es/donald-trump-el-ataque-a-irán-eclipsó-nuestros-primeros-golpes/live-80334339?maca=spa-rss-sp-all-1122-xml-mrss",
    "fecha": "2027-01-02T05:05:00Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80334423_6.jpg",
+   "imagen": "https://static.dw.com/image/80335721_6.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -1213,31 +3724,21 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán. Los bombardeos alcanzaron al menos cuatro objetivos, entre ellos un cuartel general en Bagdad y varias instalaciones en el sur del país.",
+   "sintesis": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán. \"Las bombas estadounidenses e israelíes vuelven a llevar muerte y destrucción a la República Islámica de Irán\", lo que constituye una \"muestra del irrespeto total de esos gobiernos al derecho internacional, el diálogo, la paz y seguridad internacionales\", señaló Díaz-Canel en X. (afp, efe)",
    "puntos": [
     "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán.",
-    "Los bombardeos alcanzaron al menos cuatro objetivos, entre ellos un cuartel general en Bagdad y varias instalaciones en el sur del país.",
-    "Por el momento, se desconoce quién está detrás de los ataques."
+    "\"Las bombas estadounidenses e israelíes vuelven a llevar muerte y destrucción a la República Islámica de Irán\", lo que constituye una \"muestra del irrespeto total de esos gobiernos al derecho internacional, el diálogo, la paz y seguridad internacionales\", señaló Díaz-Canel en X. (afp, efe)",
+    "02/01/2027 2 de enero de 2027 Netanyahu apoya \"totalmente\" a Eisenkot en bombardeos contra Irán Noticias DW El ex primer ministro de Israel, Benjamin Netanyahu , declaró este sábado que apoya a su sucesor, Gadi Eisenkot —a quien ha criticado duramente—, en los bombardeos contra Irán, pero señaló que el objetivo debe ser derrocar a la república islámica."
    ],
    "datos": [
     {
-     "v": "20 heridos",
-     "t": "cantidad",
-     "c": "02/01/2027 2 de enero de 2027 Al menos 13 muertos y 20 heridos en el sur de Irán por bombardeos (prensa estatal) Al menos…"
-    },
-    {
-     "v": "13 personas",
-     "t": "cantidad",
-     "c": "…en el sur de Irán por bombardeos (prensa estatal) Al menos 13 personas murieron y 20 resultaron heridas en la provincia de Fars…"
-    },
-    {
      "v": "2 de enero de 2027",
      "t": "fecha",
-     "c": "02/01/2027 2 de enero de 2027 Al menos 13 muertos y 20 heridos en el sur de Irán por…"
+     "c": "02/01/2027 2 de enero de 2027 Netanyahu apoya \"totalmente\" a Eisenkot en bombardeos…"
     }
    ],
    "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/eeuu-e-israel-lanzan-intenso-ataque-contra-ir%C3%A1n-que-toma-represalias/live-80334339"
+   "url_medio": "https://www.dw.com/es/donald-trump-el-ataque-a-ir%C3%A1n-eclips%C3%B3-nuestros-primeros-golpes/live-80334339"
   },
   {
    "id": "7d8140c0ca",
@@ -1258,14 +3759,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elbuho.pe/2027/01/eeuu-e-israel-lanzan-ataque-sobre-una-isla-irani-en-el-estrecho-de-ormuz/",
    "sintesis": "The Associated Press El presidente estadounidense Donald Trump dijo el viernes que Estados Unidos e Israel han lanzado nuevos ataques conjuntos contra Irán, lo que marca un aparente regreso a operaciones importantes después de una pausa en el conflicto que inició hace 10 meses. Los medios estatales iraníes reportaron explosiones en diversas partes del país, […]",
    "puntos": [
     "The Associated Press El presidente estadounidense Donald Trump dijo el viernes que Estados Unidos e Israel han lanzado nuevos ataques conjuntos contra Irán, lo que marca un aparente regreso a operaciones importantes después de una pausa en el conflicto que inició hace 10 meses.",
     "Los medios estatales iraníes reportaron explosiones en diversas partes del país, […]",
     "Más tarde se escucharon explosiones en Irak y los Emiratos Árabes Unidos, lo que generó preocupación de que la guerra de Estados Unidos e Israel contra Irán amenace con extenderse a la región en general."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elbuho.pe/2027/01/eeuu-e-israel-lanzan-ataque-sobre-una-isla-irani-en-el-estrecho-de-ormuz/"
+   "acceso": "abierto"
   },
   {
    "id": "d9612677ed",
@@ -1286,6 +3787,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/medio-oriente/20270102-un-monstruo-de-casi-10-toneladas-cu%C3%A1les-son-las-capacidades-de-la-bomba-moab-usada-por-ee-uu-en-ir%C3%A1n",
    "sintesis": "El mayor artefacto explosivo en el arsenal convencional estadounidense se usó por primera vez en casi una década, en contra de un complejo de la Guardia Revolucionaria de Irán. La \"madre de todas las bombas\", como se conoce a esta arma, fue lanzada desde un avión Super Hércules, con el objetivo de inutilizar capacidades que interrumpían el tránsito por el estrecho de Ormuz.",
    "puntos": [
     "El mayor artefacto explosivo en el arsenal convencional estadounidense se usó por primera vez en casi una década, en contra de un complejo de la Guardia Revolucionaria de Irán.",
@@ -1299,8 +3801,7 @@ window.NOTICIAS = {
      "c": "Un monstruo de casi 10 toneladas: ¿cuáles son las capacidades de la bomba MOAB usada por EE."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/medio-oriente/20270102-un-monstruo-de-casi-10-toneladas-cu%C3%A1les-son-las-capacidades-de-la-bomba-moab-usada-por-ee-uu-en-ir%C3%A1n"
+   "acceso": "abierto"
   },
   {
    "id": "65941fa2bb",
@@ -1321,70 +3822,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20270102-busca-trump-la-ca%C3%ADda-del-r%C3%A9gimen-iran%C3%AD-o-desviar-la-atenci%C3%B3n-de-sus-problemas-internos",
    "sintesis": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre las verdaderas intenciones de Donald Trump. En medio de las tensiones políticas en Washington y la posibilidad de un mayor control demócrata…",
    "puntos": [
     "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre las verdaderas intenciones de Donald Trump.",
     "En medio de las tensiones políticas en Washington y la posibilidad de un mayor control demócrata…",
     "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-busca-trump-la-ca%C3%ADda-del-r%C3%A9gimen-iran%C3%AD-o-desviar-la-atenci%C3%B3n-de-sus-problemas-internos"
-  },
-  {
-   "id": "b3a4047c45",
-   "sector": "coyuntura",
-   "titulo": "Israelíes amanecen en los refugios, nueve meses después de la última ofensiva contra Irán",
-   "resumen": "Desde el Ejército israelí informaron que sus ciudadanos debían estar preparados ante la posibilidad de que se lancen misiles contra su territorio.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/medio-oriente/israelies-amanecen-en-los-refugios-nueve-meses-despues-de-la-ultima-ofensiva-contra-iran-noticia-1725347",
-   "fecha": "2027-01-02T04:44:34Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/015101_1944424.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Desde el Ejército israelí informaron que sus ciudadanos debían estar preparados ante la posibilidad de que se lancen misiles contra su territorio. Los israelíes amanecieron este sábado de vuelta en los refugios antiaéreos nueve meses después de la última ofensiva a Irán , con alarmas que sonaron en puntos de todo el país una veintena de veces sin que en las primeras horas se registraran heridos por las decenas de misiles lanzados por Irán en respuesta al ataque en su territorio.",
-   "puntos": [
-    "Desde el Ejército israelí informaron que sus ciudadanos debían estar preparados ante la posibilidad de que se lancen misiles contra su territorio.",
-    "Los israelíes amanecieron este sábado de vuelta en los refugios antiaéreos nueve meses después de la última ofensiva a Irán , con alarmas que sonaron en puntos de todo el país una veintena de veces sin que en las primeras horas se registraran heridos por las decenas de misiles lanzados por Irán en respuesta al ataque en su territorio.",
-    "Al filo de la una de la madrugada, los móviles del país sonaron al unísono activados por el Ejército israelí : \"Esta es una alerta para preparar a la población ante la posibilidad de que se lancen misiles hacia el Estado de Israel\", advertía en un mensaje."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/medio-oriente/israelies-amanecen-en-los-refugios-nueve-meses-despues-de-la-ultima-ofensiva-contra-iran-noticia-1725347"
-  },
-  {
-   "id": "de8254d6dd",
-   "sector": "coyuntura",
-   "titulo": "Irán dice que destruyó la sede del Ministerio de Defensa israelí y atacó bases de EE. UU. en cuatro países",
-   "resumen": "La Guardia Revolucionaria aseguró que en estos ataques también fueron \"alcanzadas y destruidas\" las bases militares israelíes de Palmahim, en el centro del país, y Haifa, en el norte.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/iran-dice-que-destruyo-la-sede-del-ministerio-de-defensa-israeli-y-ataco-bases-de-ee-uu-en-cuatro-paises-noticia-1725344",
-   "fecha": "2027-01-02T04:44:07Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/533753_1944421.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La Guardia Revolucionaria aseguró que en estos ataques también fueron \"alcanzadas y destruidas\" las bases militares israelíes de Palmahim, en el centro del país, y Haifa, en el norte. La Guardia Revolucionaria iraní afirmó haber destruido el Ministerio de Defensa israelí , atacado con drones y misiles dos bases militares en Israel y posiciones estadounidenses en Emiratos Árabes Unidos, Catar, Kuwait y Arabia Saudí, en represalia por los bombardeos de Estados Unidos e Israel.",
-   "puntos": [
-    "La Guardia Revolucionaria aseguró que en estos ataques también fueron \"alcanzadas y destruidas\" las bases militares israelíes de Palmahim, en el centro del país, y Haifa, en el norte.",
-    "La Guardia Revolucionaria iraní afirmó haber destruido el Ministerio de Defensa israelí , atacado con drones y misiles dos bases militares en Israel y posiciones estadounidenses en Emiratos Árabes Unidos, Catar, Kuwait y Arabia Saudí, en represalia por los bombardeos de Estados Unidos e Israel.",
-    "“En esta oleada de ataques fue destruido el Ministerio de Guerra del régimen sionista”, indicó el cuerpo militar de élite iraní en un nuevo comunicado."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/iran-dice-que-destruyo-la-sede-del-ministerio-de-defensa-israeli-y-ataco-bases-de-ee-uu-en-cuatro-paises-noticia-1725344"
+   "acceso": "abierto"
   },
   {
    "id": "c65ace0dcf",
@@ -1405,14 +3850,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20270102-qu%C3%A9-busca-trump-con-los-ataques-a-ir%C3%A1n-y-c%C3%B3mo-podr%C3%ADa-afectar-su-estrategia-el-congreso-de-ee-uu",
    "sintesis": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre los objetivos de Donald Trump y las consecuencias de su estrategia militar. Mientras algunos reportes apuntan a un intento de atacar…",
    "puntos": [
     "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre los objetivos de Donald Trump y las consecuencias de su estrategia militar.",
     "Mientras algunos reportes apuntan a un intento de atacar…",
     "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-qu%C3%A9-busca-trump-con-los-ataques-a-ir%C3%A1n-y-c%C3%B3mo-podr%C3%ADa-afectar-su-estrategia-el-congreso-de-ee-uu"
+   "acceso": "abierto"
   },
   {
    "id": "e4e0c642f4",
@@ -1440,83 +3885,16 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "a494e08a8c",
-   "sector": "coyuntura",
-   "titulo": "Lambayeque: Dos jóvenes fallecieron en Olmos por ahogamiento en quebradas San Juan de Garbanzal y Boca Chica",
-   "resumen": "Estas muertes se dan en un contexto de lluvias intensas y activación de quebradas en la región Lambayeque.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/lambayeque/lambayeque-dos-jovenes-fallecieron-en-olmos-por-ahogamiento-en-quebradas-san-juan-de-garbanzal-y-boca-chica-noticia-1725345",
-   "fecha": "2027-01-02T04:29:44Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/054305_1944423.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Estas muertes se dan en un contexto de lluvias intensas y activación de quebradas en la región Lambayeque. Dos jóvenes murieron en el distrito de Olmos , región Lambayeque , luego de ahogarse en las quebradas San Juan de Garbanzal y Boca Chica.",
-   "puntos": [
-    "Estas muertes se dan en un contexto de lluvias intensas y activación de quebradas en la región Lambayeque.",
-    "Dos jóvenes murieron en el distrito de Olmos , región Lambayeque , luego de ahogarse en las quebradas San Juan de Garbanzal y Boca Chica.",
-    "Así lo indicaron vecinos de la zona, quienes reportaron el caso de la joven Ashley More Gaarcía, quien había desaparecido tras ser arrastrada por la quebrada San Juan de Garbanzal ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/lambayeque/lambayeque-dos-jovenes-fallecieron-en-olmos-por-ahogamiento-en-quebradas-san-juan-de-garbanzal-y-boca-chica-noticia-1725345"
-  },
-  {
-   "id": "78e629a524",
-   "sector": "mundo",
-   "titulo": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?",
-   "resumen": "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor de los vehículos no tripulados a la isla, a los que atribuyen capacidades para…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270102-qui%C3%A9n-respalda-el-programa-de-drones-de-cuba-por-el-que-ee-uu-atac%C3%B3-a-la-isla",
-   "fecha": "2027-01-02T04:22:42Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/7ae442d6-0304-11f2-b5d3-b345180e84f4/w:1024/p:16x9/2026-12-28T155437Z-2091283468-RC23HPAP1QWU-RTRMADP-3-USA-TRUMP.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor… Por: FRANCE 24 Los organismos de inteligencia estadounidenses concluyeron que la industria de fabricación de drones militares de Cuba depende de la ayuda de China , según un informe desclasificado publicado el viernes 1 de enero de 2027, firmado por el director de la CIA , John Ratcliffe , y el director de inteligencia nacional, Jay Clayton.",
-   "puntos": [
-    "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor…",
-    "Por: FRANCE 24 Los organismos de inteligencia estadounidenses concluyeron que la industria de fabricación de drones militares de Cuba depende de la ayuda de China , según un informe desclasificado publicado el viernes 1 de enero de 2027, firmado por el director de la CIA , John Ratcliffe , y el director de inteligencia nacional, Jay Clayton."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero de 2027",
-     "t": "fecha",
-     "c": "…según un informe desclasificado publicado el viernes 1 de enero de 2027, firmado por el director de la CIA , John Ratcliffe , y el…"
-    },
-    {
-     "v": "3 de enero de 2026",
-     "t": "fecha",
-     "c": "…presidente venezolano Nicolás Maduro en la madrugada del 3 de enero de 2026 por las tropas estadounidenses.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20270102-qui%C3%A9n-respalda-el-programa-de-drones-de-cuba-por-el-que-ee-uu-atac%C3%B3-a-la-isla"
-  },
-  {
    "id": "ceca248c65",
    "sector": "mundo",
-   "titulo": "Estados Unidos lanza la “madre de todas las bombas” sobre Irán",
+   "titulo": "Estados Unidos lanza la “madre de todas las bombas” contra Irán",
    "resumen": "El artefacto explosivo mide como un autobús urbano, pesa 9,8 toneladas y no puede arrojarse desde un bombardero corriente",
    "fuente": "El País América",
    "url": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html",
    "fecha": "2027-01-02T04:15:05Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/T6IQH7X6TJO3JLV75DG5WODTO4.jpg?auth=b23bb051bb9de7bcf0fcab1fc5531d0c63665a6ef2d0e0ecfa30fe6a5d7fb52a",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/QMAHA52HBRC5TN6YVUXBPPMVII.jpg?auth=06e60c9ab3589637deba0c77bf31f10cc4eae517159034b7f80f9f1f1289b7e1",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -1525,6 +3903,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html",
    "sintesis": "El artefacto explosivo mide como un autobús urbano, pesa 9,8 toneladas y no puede arrojarse desde un bombardero corriente Estados Unidos ha lanzado este viernes sobre Irán la conocida como la “madre de todas las bombas ”, una GBU-43 de explosión aérea masiva, según ha anunciado el Comando Central de EEUU (Centcom).",
    "puntos": [
     "El artefacto explosivo mide como un autobús urbano, pesa 9,8 toneladas y no puede arrojarse desde un bombardero corriente",
@@ -1548,8 +3927,7 @@ window.NOTICIAS = {
      "c": "…GBU-57, conocida como “rompebúnkeres”, que pesa más, unas 13,6 toneladas, pero lleva menos de un tercio de la carga explosiva, ya…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html"
+   "acceso": "abierto"
   },
   {
    "id": "a3b76169e1",
@@ -1592,277 +3970,6 @@ window.NOTICIAS = {
    "url_medio": "https://gestion.pe/tu-dinero/inmobiliarias/de-prestamos-a-ser-accionista-una-nueva-opcion-para-invertir-en-departamentos-en-lima-noticia/"
   },
   {
-   "id": "dce4f8f8d1",
-   "sector": "salud",
-   "titulo": "Dosaje etílico a Yuriel Celi arroja el doble de alcohol permitido tras accidente en la Costa Verde, según certificado policial",
-   "resumen": "La muestra tomada al futbolista registró 1,00 gramos de alcohol por litro de sangre tras el despiste en San Miguel, que dejó otras dos jóvenes heridas. Yuriel Celi permanece detenido y su estado de salud es delicado.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/lima/policiales/dosaje-etilico-a-yuriel-celi-arroja-el-doble-de-alcohol-permitido-tras-accidente-en-la-costa-verde-segun-certificado-policial-noticia-1725343",
-   "fecha": "2027-01-02T04:10:52Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/270427_1944417.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La muestra tomada al futbolista registró 1,00 gramos de alcohol por litro de sangre tras el despiste en San Miguel, que dejó otras dos jóvenes heridas. Yuriel Celi permanece detenido y su estado de salud es delicado.",
-   "puntos": [
-    "La muestra tomada al futbolista registró 1,00 gramos de alcohol por litro de sangre tras el despiste en San Miguel, que dejó otras dos jóvenes heridas.",
-    "Yuriel Celi permanece detenido y su estado de salud es delicado.",
-    "Compartir Policiales Share El dosaje etílico de Yuriel Celi arrojó exceso de alcohol."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/lima/policiales/dosaje-etilico-a-yuriel-celi-arroja-el-doble-de-alcohol-permitido-tras-accidente-en-la-costa-verde-segun-certificado-policial-noticia-1725343"
-  },
-  {
-   "id": "6615ea73f4",
-   "sector": "coyuntura",
-   "titulo": "ATU amplía antigüedad máxima de vehículos de servicio de taxi en Lima y Callao",
-   "resumen": "La Autoridad de Transporte Urbano para Lima y Callao (ATU) aprobó la ampliación temporal de la antigüedad máxima de permanencia de vehículos destinados al servicio público de transporte especial en la modalidad de taxi en Lima y Callao.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-atu-amplia-antig%C3%BCedad-maxima-vehiculos-servicio-taxi-lima-y-callao-1105892.aspx",
-   "fecha": "2027-01-02T04:09:11Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2025/02/28/001147975W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La Autoridad de Transporte Urbano para Lima y Callao (ATU) aprobó la ampliación temporal de la antigüedad máxima de permanencia de vehículos destinados al servicio público de transporte especial en la modalidad de taxi en Lima y Callao.",
-   "puntos": [
-    "La Autoridad de Transporte Urbano para Lima y Callao (ATU) aprobó la ampliación temporal de la antigüedad máxima de permanencia de vehículos destinados al servicio público de transporte especial en la modalidad de taxi en Lima y Callao."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-atu-amplia-antigüedad-maxima-vehiculos-servicio-taxi-lima-y-callao-1105892.aspx"
-  },
-  {
-   "id": "40089229ee",
-   "sector": "salud",
-   "titulo": "Un representante de Mojtaba Jameneí en Consejo de Seguridad iraní muere en ataques de EE. UU. e Israel",
-   "resumen": "La televisión estatal iraní confirmó la muerte de Said Yalili, mientras que la agencia Tasnim, vinculada a la Guardia Revolucionaria, informó, citando a una fuente cercana al político, que su hijo también murió y su esposa resultó herida, quien fue trasladada a un hospital de…",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/un-representante-de-mojtaba-jamenei-en-consejo-de-seguridad-irani-muere-en-ataques-de-ee-uu-e-israel-noticia-1725342",
-   "fecha": "2027-01-02T04:08:37Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/065606_1944416.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La televisión estatal iraní confirmó la muerte de Said Yalili, mientras que la agencia Tasnim, vinculada a la Guardia Revolucionaria, informó, citando a una fuente cercana al político, que su hijo también murió y su esposa resultó herida, quien fue trasladada a un hospital de la zona. El político ultraconservador iraní Said Yalili , representante del líder supremo de Irán, Mojtaba Jameneí , en el Consejo Supremo de Seguridad Nacional, murió junto a su hijo en los nuevos ataques aéreos de Estados Unidos e Israel contra el país persa .",
-   "puntos": [
-    "La televisión estatal iraní confirmó la muerte de Said Yalili, mientras que la agencia Tasnim, vinculada a la Guardia Revolucionaria, informó, citando a una fuente cercana al político, que su hijo también murió y su esposa resultó herida, quien fue trasladada a un hospital de la zona.",
-    "El político ultraconservador iraní Said Yalili , representante del líder supremo de Irán, Mojtaba Jameneí , en el Consejo Supremo de Seguridad Nacional, murió junto a su hijo en los nuevos ataques aéreos de Estados Unidos e Israel contra el país persa ."
-   ],
-   "datos": [
-    {
-     "v": "61 años",
-     "t": "cantidad",
-     "c": "Yalili, de 61 años, era además miembro del Consejo de Discernimiento del…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/un-representante-de-mojtaba-jamenei-en-consejo-de-seguridad-irani-muere-en-ataques-de-ee-uu-e-israel-noticia-1725342"
-  },
-  {
-   "id": "9ff8d4e81c",
-   "sector": "coyuntura",
-   "titulo": "Empresas: ¿cómo evitar que las acciones solidarias se perciban como 'washing'?",
-   "resumen": "Diciembre concentra la mayor apuesta comercial del año en el Perú. Por un lado, empresas y emprendimientos aceleran sus campañas navideñas; por otro, millones de familias reorganizan su presupuesto y rutina frente al calor sofocante, lluvias intensas en regiones y alertas por…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-empresas-como-evitar-las-acciones-solidarias-se-perciban-como-washing-1105859.aspx",
-   "fecha": "2027-01-02T04:00:00Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/09/16/001315637W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Diciembre concentra la mayor apuesta comercial del año en el Perú. Por un lado, empresas y emprendimientos aceleran sus campañas navideñas; por otro, millones de familias reorganizan su presupuesto y rutina frente al calor sofocante, lluvias intensas en regiones y alertas por…",
-   "puntos": [
-    "Diciembre concentra la mayor apuesta comercial del año en el Perú.",
-    "Por un lado, empresas y emprendimientos aceleran sus campañas navideñas; por otro, millones de familias reorganizan su presupuesto y rutina frente al calor sofocante, lluvias intensas en regiones y alertas por…"
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-empresas-como-evitar-las-acciones-solidarias-se-perciban-como-washing-1105859.aspx"
-  },
-  {
-   "id": "e63db793e0",
-   "sector": "mundo",
-   "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
-   "resumen": "Los bombardeos matan a uno de los negociadores del programa nuclear iraní, Sayed Jalili, según ha confirmado Trump, mientras se desconoce el paradero del número uno del régimen",
-   "fuente": "El País América",
-   "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
-   "fecha": "2027-01-02T03:58:26Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/DMJRXNQJ5NKRBD7KKWVAV3BRF4.jpg?auth=5b0fa47a1649cefe9614a3786edd1643f4947ade6840380cc95a38a7e3ea27b3",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Los bombardeos matan a uno de los negociadores del programa nuclear iraní, Sayed Jalili, según ha confirmado Trump, mientras se desconoce el paradero del número uno del régimen",
-   "puntos": [
-    "Los bombardeos matan a uno de los negociadores del programa nuclear iraní, Sayed Jalili, según ha confirmado Trump, mientras se desconoce el paradero del número uno del régimen"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "9816607bd3",
-   "sector": "mundo",
-   "titulo": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
-   "resumen": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero",
-   "fuente": "El País América",
-   "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-   "fecha": "2027-01-02T03:53:55Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/BKADQNNILZF5RP4ELVWIXOUX3M.jpg?auth=68fb44d1f20b83b91e0c1bb48752fb26c23387301d297b16de8d5797a56ab3dd",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-   "sintesis": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero Un bombardeo militar en La Guajira, en el extremo norte de Colombia, ha dejado al menos 31 presuntos paramilitares muertos en la madrugada del Año Nuevo.",
-   "puntos": [
-    "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero",
-    "Un bombardeo militar en La Guajira, en el extremo norte de Colombia, ha dejado al menos 31 presuntos paramilitares muertos en la madrugada del Año Nuevo.",
-    "Así lo ha señalado el presidente Abelardo de la Espriella en X, donde primero se refirió a “aproximadamente 29″ bajas y luego actualizó la cifra."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 de la madrugada del 1 de enero."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "96c52b89e6",
-   "sector": "mundo",
-   "titulo": "Cronología del conflicto entre Estados Unidos, Israel e Irán",
-   "resumen": "La guerra que se reanudó este primero de marzo con los ataques de Estados Unidos e Israel contra Irán empezó hace meses con la llamada guerra de los 12 días en junio de 2025, antes de retomar en febrero de 2026. Desde julio, el conflicto estaba estancado con Irán bloqueando el…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-cronolog%C3%ADa-del-conflicto-entre-estados-unidos-israel-e-ir%C3%A1n",
-   "fecha": "2027-01-02T03:52:40Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/7b121c66-065f-11f2-bfe1-59ec80bf33d0/w:1024/p:16x9/AP27002127863529.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La guerra que se reanudó este primero de marzo con los ataques de Estados Unidos e Israel contra Irán empezó hace meses con la llamada guerra de los 12 días en junio de 2025, antes de retomar en febrero… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "La guerra que se reanudó este primero de marzo con los ataques de Estados Unidos e Israel contra Irán empezó hace meses con la llamada guerra de los 12 días en junio de 2025, antes de retomar en febrero…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "12 días",
-     "t": "cantidad",
-     "c": "…contra Irán empezó hace meses con la llamada guerra de los 12 días en junio de 2025, antes de retomar en febrero…."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-cronolog%C3%ADa-del-conflicto-entre-estados-unidos-israel-e-ir%C3%A1n"
-  },
-  {
-   "id": "3cf3828c8d",
-   "sector": "nino",
-   "titulo": "El Niño amenaza la agroexportación de palta peruana en 2027, según Moody’s",
-   "resumen": "El Fenómeno El Niño de magnitud extraordinaria será uno de los principales factores de riesgo para la agroexportación peruana de palta en 2027, según un informe de Moody’s Local Perú.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/fenomeno-el-nino-amenaza-la-agroexportacion-de-palta-peruana-en-2027-segun-moodys-noticia/",
-   "fecha": "2027-01-02T03:50:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/OBDUXGMGBRAHPL5NE25TSJDWJY.jpg?auth=064b1fee350f038a94844eb235c4136d12a5edc22f58e74a8522251ae606b109&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Fenómeno El Niño de magnitud extraordinaria será uno de los principales factores de riesgo para la agroexportación peruana de palta en 2027, según un informe de Moody’s Local Perú.",
-   "puntos": [
-    "El Fenómeno El Niño de magnitud extraordinaria será uno de los principales factores de riesgo para la agroexportación peruana de palta en 2027, según un informe de Moody’s Local Perú."
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/fenomeno-el-nino-amenaza-la-agroexportacion-de-palta-peruana-en-2027-segun-moodys-noticia/"
-  },
-  {
-   "id": "fb910c3403",
-   "sector": "mundo",
-   "titulo": "En directo: Irán confirma que la instalación nuclear subterránea de Fordow fue objeto de un ataque",
-   "resumen": "",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
-   "fecha": "2027-01-02T03:50:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/a6c6cda2-0637-11f2-adcc-59ec80bf33d0/w:1280/p:16x9/AP27001471451475.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
-   "sintesis": "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal. En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en…",
-   "puntos": [
-    "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal.",
-    "En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en…",
-    "Primera modificación: 02/01/2027 - 00:06 Última modificación: 02/01/2027 - 01:36"
-   ],
-   "datos": [
-    {
-     "v": "2 de enero de 2027",
-     "t": "fecha",
-     "c": "…Israel, vistos desde Hebrón, en la Cisjordania ocupada, el 2 de enero de 2027.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "ef9372a202",
    "sector": "politica",
    "titulo": "Estas son las principales leyes aprobadas por el Congreso bicameral en 2026",
@@ -1888,64 +3995,6 @@ window.NOTICIAS = {
    ],
    "acceso": "sin_verificar",
    "url_medio": "https://andina.pe/agencia/noticia-estas-son-las-principales-leyes-aprobadas-por-congreso-bicameral-2026-1104447.aspx"
-  },
-  {
-   "id": "54a09411ad",
-   "sector": "mundo",
-   "titulo": "Una mujer de 80 años y una joven de 22 mueren en el primer atentado de 2027 en Colombia",
-   "resumen": "El Ejército atribuye al ELN la responsabilidad por el estallido de varias bombas cerca de una instalación militar",
-   "fuente": "El País América",
-   "url": "https://elpais.com/america-colombia/2027-01-01/una-nina-y-una-anciana-mueren-en-el-primer-atentado-de-2027-en-colombia.html",
-   "fecha": "2027-01-02T03:42:59Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/ETTLRT6HXNOJNG7MUHY2EJVMKA.jpg?auth=8bb50adf2c6266d6cd497265828bb2bc921bfc778bac10f9c635f8e81a0f37a4",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El Ejército atribuye al ELN la responsabilidad por el estallido de varias bombas cerca de una instalación militar",
-   "puntos": [
-    "El Ejército atribuye al ELN la responsabilidad por el estallido de varias bombas cerca de una instalación militar"
-   ],
-   "datos": [
-    {
-     "v": "80 años",
-     "t": "cantidad",
-     "c": "Una mujer de 80 años y una joven de 22 mueren en el primer atentado de 2027 en Colombia."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "dba52e7d1e",
-   "sector": "coyuntura",
-   "titulo": "Aprueban dos convocatorias para entrega de bonos de alquiler de viviendas en emergencias",
-   "resumen": "El Gobierno, por intermedio del Ministerio de Vivienda y Construcción, aprobó dos convocatorias del año 2026 para el otorgamiento de bonos de arrendamiento de viviendas en casos de emergencias.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-aprueban-dos-convocatorias-para-entrega-bonos-alquiler-viviendas-emergencias-1105891.aspx",
-   "fecha": "2027-01-02T03:40:59Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/04/25/001274704W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El Gobierno, por intermedio del Ministerio de Vivienda y Construcción, aprobó dos convocatorias del año 2026 para el otorgamiento de bonos de arrendamiento de viviendas en casos de emergencias.",
-   "puntos": [
-    "El Gobierno, por intermedio del Ministerio de Vivienda y Construcción, aprobó dos convocatorias del año 2026 para el otorgamiento de bonos de arrendamiento de viviendas en casos de emergencias."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-aprueban-dos-convocatorias-para-entrega-bonos-alquiler-viviendas-emergencias-1105891.aspx"
   },
   {
    "id": "5e4ecc5eb8",
@@ -1974,138 +4023,16 @@ window.NOTICIAS = {
    "url_medio": "https://andina.pe/agencia/noticia-trump-los-ataques-iran-tomaran-mucho-tiempo-que-sea-necesario-1105890.aspx"
   },
   {
-   "id": "3818422f5c",
-   "sector": "nino",
-   "titulo": "Senamhi: pirotécnicos e incendios aumentaron contaminación del aire en Lima en año nuevo",
-   "resumen": "Durante la despedida de 2026 y las primeras horas del Año Nuevo 2027, Lima registró un incremento significativo de las concentraciones de material particulado con diámetro menor a 2.5 micras (PM2.5), principalmente en Lima norte y Lima este.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-senamhi-pirotecnicos-e-incendios-aumentaron-contaminacion-del-aire-lima-ano-nuevo-1105889.aspx",
-   "fecha": "2027-01-02T03:16:42Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/01/001344675W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Durante la despedida de 2026 y las primeras horas del Año Nuevo 2027, Lima registró un incremento significativo de las concentraciones de material particulado con diámetro menor a 2.5 micras (PM2.5), principalmente en Lima norte y Lima este.",
-   "puntos": [
-    "Durante la despedida de 2026 y las primeras horas del Año Nuevo 2027, Lima registró un incremento significativo de las concentraciones de material particulado con diámetro menor a 2.5 micras (PM2.5), principalmente en Lima norte y Lima este."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-senamhi-pirotecnicos-e-incendios-aumentaron-contaminacion-del-aire-lima-ano-nuevo-1105889.aspx"
-  },
-  {
-   "id": "9861164674",
-   "sector": "coyuntura",
-   "titulo": "EE. UU. e Israel lanzan nuevo ataque contra Irán, que anuncia respuesta \"contundente y decisiva\"",
-   "resumen": "Estados Unidos e Israel reanudaron durante los bombardeos contra Irán, donde se registraron fuertes explosiones en Teherán y otra decena de ciudades.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/ee-uu-e-israel-lanzan-nuevo-ataque-contra-iran-que-anuncia-respuesta-contundente-y-decisiva-live-3787",
-   "fecha": "2027-01-02T03:13:17Z",
+   "id": "f88d40948b",
+   "sector": "salud",
+   "titulo": "Crisis eléctrica con el ciudadano al final de la fila",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmhURnBUc1VvUGlBWGlQMXpaVDd1VHNRR0dhX0htSzVzWUZjeWRBZG9pcmp3YlRob2ZGM1lZY1A5Tkt2OFVkc2ptWDJpaVg5ZktqNlNKaHFSWjF0cmNxMHlNcG9wbGZwSmNuZU5aYWVFZ3NaRzhkVG5INWxrdExaM2VJWjd4NGhTN1FINGxDY1N2ZWROTG96SHpPTmZIUnZiX0pB0gGoAUFVX3lxTE1iRDdCRnFPd0RIcHFtMEtrcWNSc0d5U0ItM0J4dlAycTBqNGQ1ajE5R2EtVDF0WWo0aEJHU0RiMU95VjBzQ3lJZ0xjMi1qTzRiaGgzc3NOZ2lrMm51OFBTYTZXVVZ6WHViV3ViVkFFQWNVbW5GZjdjZ1pVelFnSERTVEE2bFdZRDY5eGhtVjYyRGo5Q0xhQVVmRGlRRi1VYTBaU0lYNzJUbA?oc=5",
+   "fecha": "2027-01-02T03:16:07Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/captura-de-pantalla-2027-01-01-221257_1944411.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Estados Unidos e Israel reanudaron durante los bombardeos contra Irán, donde se registraron fuertes explosiones en Teherán y otra decena de ciudades. Ahora El exjefe negociador nuclear iraní y actual responsable de Asuntos Internacionales del Consejo Supremo de Seguridad Nacional, Ali Bageri Kani, murió en los bombardeos de Estados Unidos e Israel contra Irán, según fuentes cercanas al diplomático citadas por la agencia Tasnim .",
-   "puntos": [
-    "Estados Unidos e Israel reanudaron durante los bombardeos contra Irán, donde se registraron fuertes explosiones en Teherán y otra decena de ciudades.",
-    "Ahora El exjefe negociador nuclear iraní y actual responsable de Asuntos Internacionales del Consejo Supremo de Seguridad Nacional, Ali Bageri Kani, murió en los bombardeos de Estados Unidos e Israel contra Irán, según fuentes cercanas al diplomático citadas por la agencia Tasnim .",
-    "La Media Luna Roja iraní informó que más de 27 de las 31 provincias del país han sido blanco de los ataques aéreos de Estados Unidos e Israel , que han dejado al menos diez muertos, entre ellos tres menores y el político ultraconservador Said Yalili, de acuerdo con el reporte de los medios iraníes."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/ee-uu-e-israel-lanzan-nuevo-ataque-contra-iran-que-anuncia-respuesta-contundente-y-decisiva-live-3787"
-  },
-  {
-   "id": "a52bede064",
-   "sector": "coyuntura",
-   "titulo": "Carta rosa de Medicare: qué significa y por qué debes responder antes del 1 de febrero de 2027",
-   "resumen": "El aviso rosa no es la notificación principal: te indica que busques una carta del Seguro Social con las instrucciones para enviar tus documentos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/usa/carta-rosa-de-medicare-que-significa-y-por-que-debes-responder-antes-del-1-de-febrero-de-2027-seguro-social-estados-unidos-nnda-nnlt-noticia/",
-   "fecha": "2027-01-02T03:07:07Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/7LK7ORFV3NHJRKHBCZJ4GZVAC4.jpg?auth=d2cd2d83226d1137faa37439c1ba1059227f78a8f296d5044eff7af4434f00f0&smart=true&width=1740&height=989",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El aviso rosa no es la notificación principal: te indica que busques una carta del Seguro Social con las instrucciones para enviar tus documentos. Si te llegó una carta rosa de Medicare , léela con calma y no la pases por alto.",
-   "puntos": [
-    "El aviso rosa no es la notificación principal: te indica que busques una carta del Seguro Social con las instrucciones para enviar tus documentos.",
-    "Si te llegó una carta rosa de Medicare , léela con calma y no la pases por alto.",
-    "Aunque parezca un aviso más, podría influir en tu cobertura médica en las próximas semanas, así que responder a tiempo es clave."
-   ],
-   "datos": [
-    {
-     "v": "1 de febrero de 2027",
-     "t": "fecha",
-     "c": "Carta rosa de Medicare: qué significa y por qué debes responder antes del 1 de febrero de 2027."
-    },
-    {
-     "v": "4 de enero de 2027",
-     "t": "fecha",
-     "c": "Quienes ya tenían Medicare en julio de 2025 recibieron un plazo de 18 meses, que vence el 4 de enero de 2027.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/usa/carta-rosa-de-medicare-que-significa-y-por-que-debes-responder-antes-del-1-de-febrero-de-2027-seguro-social-estados-unidos-nnda-nnlt-noticia/"
-  },
-  {
-   "id": "9d5670c63e",
-   "sector": "mundo",
-   "titulo": "¿Subestimaron EE. UU. e Israel la capacidad de resistencia militar de Irán?",
-   "resumen": "La nueva ofensiva de Estados Unidos e Israel contra Irán reabre interrogantes sobre la capacidad militar de Teherán y el verdadero alcance de los ataques contra su programa nuclear. Pese a las ofensivas anteriores, Irán mantiene capacidad de respuesta y una estructura de mando…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-subestimaron-ee-uu-e-israel-la-capacidad-de-resistencia-militar-de-ir%C3%A1n",
-   "fecha": "2027-01-02T03:05:34Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/be309eda-0657-11f2-9263-595a5dbdf734/w:1024/p:16x9/ES-20270101-200339-200929-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La nueva ofensiva de Estados Unidos e Israel contra Irán reabre interrogantes sobre la capacidad militar de Teherán y el verdadero alcance de los ataques contra su programa nuclear. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "La nueva ofensiva de Estados Unidos e Israel contra Irán reabre interrogantes sobre la capacidad militar de Teherán y el verdadero alcance de los ataques contra su programa nuclear.",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-subestimaron-ee-uu-e-israel-la-capacidad-de-resistencia-militar-de-ir%C3%A1n"
-  },
-  {
-   "id": "605554edef",
-   "sector": "coyuntura",
-   "titulo": "Machu Picchu bajo fuertes lluvias: río Aguas Calientes aumenta su caudal y el lodo invade los baños termales",
-   "resumen": "Las precipitaciones persistentes también provocaron la acumulación de piedras, ramas y escombros en las instalaciones turísticas, mientras guías reportaron el posible arrastre de un puente peatonal",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/machu-picchu-bajo-fuertes-lluvias-rio-aguas-calientes-aumenta-su-caudal-y-el-lodo-invade-los-banos-termales/",
-   "fecha": "2027-01-02T03:02:10Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/53JAUGCVVREZVLCGW3JJQROKUI.png?auth=9867c54892913270ee5fc2d6848a242a94b7a9a2b08cb73a84ddb790e0035530&smart=true&width=1920&height=1080",
+   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2027/01/01/6b386bbe46352736b20b51a1.jpg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -2113,98 +4040,23 @@ window.NOTICIAS = {
     "motivo": "sin_evidencia_geografica"
    },
    "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Las precipitaciones persistentes también provocaron la acumulación de piedras, ramas y escombros en las instalaciones turísticas, mientras guías reportaron el posible arrastre de un puente peatonal Un reporte periodístico informa sobre el incremento del caudal del río Aguas Calientes en el distrito de Machu Picchu, provincia de Urubamba, Cusco.",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://larepublica.pe/opinion/2027/01/01/crisis-electrica-con-el-ciudadano-al-final-de-la-fila-27474",
+   "sintesis": "El decreto por El Niño suspende las indemnizaciones por cortes y carga a todos los hogares el costo de reforzar el servicio. Tipo de trabajo: Opinión Explica ideas y extrae conclusiones basadas en la interpretación de hechos y datos.",
    "puntos": [
-    "Las precipitaciones persistentes también provocaron la acumulación de piedras, ramas y escombros en las instalaciones turísticas, mientras guías reportaron el posible arrastre de un puente peatonal",
-    "Un reporte periodístico informa sobre el incremento del caudal del río Aguas Calientes en el distrito de Machu Picchu, provincia de Urubamba, Cusco.",
-    "Las precipitaciones pluviales provocaron el arrastre de lodo, rocas y escombros hacia las zonas cercanas a la ribera, afectando también las instalaciones de los baños termales de la localidad."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/machu-picchu-bajo-fuertes-lluvias-rio-aguas-calientes-aumenta-su-caudal-y-el-lodo-invade-los-banos-termales/"
-  },
-  {
-   "id": "d05b615c3e",
-   "sector": "nino",
-   "titulo": "El día más caluroso de 2027 en Lima: sensación térmica superó los 40 °C en varios distritos",
-   "resumen": "Carabayllo y Puente Piedra registraron los valores más altos durante el 1 de enero, en una jornada vinculada a las condiciones del Fenómeno El Niño",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/el-dia-mas-caluroso-de-2027-en-lima-sensacion-termica-supero-los-40-c-en-varios-distritos/",
-   "fecha": "2027-01-02T02:59:12Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/K27MIY4XMVAMBHBHYALWLB3KZI.png?auth=900e47f01c8fce9bc0881866c00487fe063365e0731946392f5cba993c6d36dd&smart=true&width=1536&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Carabayllo y Puente Piedra registraron los valores más altos durante el 1 de enero, en una jornada vinculada a las condiciones del Fenómeno El Niño Una mujer se cubre del sol intenso en el centro histórico de Lima durante la alerta por el Fenómeno El Niño emitida por el Senamhi. (Imagen Ilustrativa Infobae) 01 Ene, 2027 09:59 p. m.",
-   "puntos": [
-    "Carabayllo y Puente Piedra registraron los valores más altos durante el 1 de enero, en una jornada vinculada a las condiciones del Fenómeno El Niño",
-    "Una mujer se cubre del sol intenso en el centro histórico de Lima durante la alerta por el Fenómeno El Niño emitida por el Senamhi. (Imagen Ilustrativa Infobae) 01 Ene, 2027 09:59 p. m.",
-    "EST Guardar El primer día de 2027 dejó en Lima una señal del verano que viene: la sensación térmica superó los 40 °C en Carabayllo y Puente Piedra , según el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) ."
+    "El decreto por El Niño suspende las indemnizaciones por cortes y carga a todos los hogares el costo de reforzar el servicio.",
+    "Tipo de trabajo: Opinión Explica ideas y extrae conclusiones basadas en la interpretación de hechos y datos.",
+    "Compartir En una casa de Piura o Chiclayo, un apagón en pleno verano malogra la comida de la semana y deja sin alivio a los ancianos y a los niños."
    ],
    "datos": [
     {
-     "v": "40 °C",
-     "t": "temperatura",
-     "c": "El día más caluroso de 2027 en Lima: sensación térmica superó los 40 °C en varios distritos."
-    },
-    {
-     "v": "40,7 °C",
-     "t": "temperatura",
-     "c": "Los registros de 40,7 °C y 40,4 °C, respectivamente, colocaron a la capital ante…"
-    },
-    {
-     "v": "40,4 °C",
-     "t": "temperatura",
-     "c": "Los registros de 40,7 °C y 40,4 °C, respectivamente, colocaron a la capital ante una jornada…"
-    },
-    {
-     "v": "37,7 °C",
-     "t": "temperatura",
-     "c": "Jesús María alcanzó 37,7 °C; La Molina , 37,1 °C; Santiago de Surco , 36,4 °C; San…"
-    },
-    {
-     "v": "37,1 °C",
-     "t": "temperatura",
-     "c": "Jesús María alcanzó 37,7 °C; La Molina , 37,1 °C; Santiago de Surco , 36,4 °C; San Martín de Porres , 35,2…"
+     "v": "31 de mayo",
+     "t": "fecha",
+     "c": "…del calor de El Niño, el dispositivo suspende hasta el 31 de mayo las compensaciones por interrupciones en las zonas más…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/el-dia-mas-caluroso-de-2027-en-lima-sensacion-termica-supero-los-40-c-en-varios-distritos/"
-  },
-  {
-   "id": "83804f54ca",
-   "sector": "salud",
-   "titulo": "Dengue en Lima: EsSalud habilitará dos hospitales con cerca de 150 camas para atender a pacientes",
-   "resumen": "El plan incluye espacios específicos en obstetricia, pediatría y emergencia del hospital Rebagliati, destinados a los casos con signos de alarma que requieran mayor complejidad",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/dengue-en-lima-essalud-habilitara-dos-hospitales-con-cerca-de-150-camas-para-atender-a-pacientes/",
-   "fecha": "2027-01-02T02:57:10Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/K6W7WPQS3JEGLOAFTHCPQ5A63I.png?auth=e72af78dd97ddccc523556dab1afc8ecf5ac9e17e02fd3ee89b55d7f26769774&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El plan incluye espacios específicos en obstetricia, pediatría y emergencia del hospital Rebagliati, destinados a los casos con signos de alarma que requieran mayor complejidad Una trabajadora sanitaria revisa un documento en una sala hospitalaria donde los pacientes permanecen en camas cubiertas con mosquiteros. (Agencia Andina) 01 Ene, 2027 09:56 p. m.",
-   "puntos": [
-    "El plan incluye espacios específicos en obstetricia, pediatría y emergencia del hospital Rebagliati, destinados a los casos con signos de alarma que requieran mayor complejidad",
-    "Una trabajadora sanitaria revisa un documento en una sala hospitalaria donde los pacientes permanecen en camas cubiertas con mosquiteros. (Agencia Andina) 01 Ene, 2027 09:56 p. m.",
-    "EST Guardar EsSalud destinará dos hospitales exclusivos para el seguimiento de pacientes con dengue en Lima Metropolitana , con una capacidad conjunta cercana a las 150 camas ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/dengue-en-lima-essalud-habilitara-dos-hospitales-con-cerca-de-150-camas-para-atender-a-pacientes/"
+   "acceso": "abierto"
   },
   {
    "id": "a29732a951",
@@ -2225,114 +4077,13 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/ir%C3%A1n-lanza-primera-oleada-de-misiles-y-drones-a-objetivos-eeuu-israel/a-80334306",
    "sintesis": "El gobierno iraní amenazó con desatar \"una guerra transfronteriza\" y llamó a la población a hacer una \"multitudinaria presencia en las plazas, calles y vías públicas\". “Los comandantes de las distintas fuerzas y unidades de la Guardia Revolucionaria están lanzando intensos y contundentes ataques con misiles y drones contra objetivos del enemigo estadounidense-sionista en la primera oleada de la operación Fath al Mobin (Victoria Manifiesta)”, indicó el cuerpo militar de élite en un comunicado difundido por la agencia Tasnim.",
    "puntos": [
     "El gobierno iraní amenazó con desatar \"una guerra transfronteriza\" y llamó a la población a hacer una \"multitudinaria presencia en las plazas, calles y vías públicas\".",
     "“Los comandantes de las distintas fuerzas y unidades de la Guardia Revolucionaria están lanzando intensos y contundentes ataques con misiles y drones contra objetivos del enemigo estadounidense-sionista en la primera oleada de la operación Fath al Mobin (Victoria Manifiesta)”, indicó el cuerpo militar de élite en un comunicado difundido por la agencia Tasnim."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/ir%C3%A1n-lanza-primera-oleada-de-misiles-y-drones-a-objetivos-eeuu-israel/a-80334306"
-  },
-  {
-   "id": "9414a0226e",
-   "sector": "mundo",
-   "titulo": "Video: Varios heridos después de que un avión aterrice con el morro tocando la pista en Fort Lauderdale, en Florida",
-   "resumen": "La nave de JetBlue tuvo un problema con el tren de aterrizaje. La aerolínea informó que cinco pasajeros resultaron heridos",
-   "fuente": "El País América",
-   "url": "https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html",
-   "fecha": "2027-01-02T02:56:31Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/5DWGXZU4DBHRXH7FDOQUEQRNTE.jpg?auth=e704342abef4da9ebdf8b3d8b3319a6140fcd1db128ec7b2dbb1f4be4785f5d3",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La nave de JetBlue tuvo un problema con el tren de aterrizaje. La aerolínea informó que cinco pasajeros resultaron heridos",
-   "puntos": [
-    "La nave de JetBlue tuvo un problema con el tren de aterrizaje.",
-    "La aerolínea informó que cinco pasajeros resultaron heridos",
-    "Un avión de JetBlue aterrizó este viernes con un desperfecto en su tren de aterrizaje delantero en el aeropuerto de Fort Lauderdale, en el sur del Estado de Florida , obligando la evacuación de emergencia de sus pasajeros por los toboganes de emergencia y una suspensión temporal del flujo en la concurrida instalación."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2027-01-02/varios-heridos-despues-de-que-un-avion-aterrice-con-la-nariz-tocando-la-pista-en-fort-lauderdale-en-florida.html"
-  },
-  {
-   "id": "c38b6cf187",
-   "sector": "economia",
-   "titulo": "Minem incorpora a mineros con ex Reinfo vigentes a plazo de adecuación de Ley MAPE",
-   "resumen": "El Ministerio de Energía y Minas (Minem) informó que ha efectuado la incorporación de mineros que estuvieron vigentes en el Reinfo, vigente hasta el 31 de diciembre de 2026, al plazo de adecuación, en el marco de lo establecido en la Ley de la Pequeña Minería y Minería…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-minem-incorpora-a-mineros-ex-reinfo-vigentes-a-plazo-adecuacion-ley-mape-1105887.aspx",
-   "fecha": "2027-01-02T02:51:09Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/01/001344668W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El Ministerio de Energía y Minas (Minem) informó que ha efectuado la incorporación de mineros que estuvieron vigentes en el Reinfo, vigente hasta el 31 de diciembre de 2026, al plazo de adecuación, en el marco de lo establecido en la Ley de la Pequeña Minería y Minería…",
-   "puntos": [
-    "El Ministerio de Energía y Minas (Minem) informó que ha efectuado la incorporación de mineros que estuvieron vigentes en el Reinfo, vigente hasta el 31 de diciembre de 2026, al plazo de adecuación, en el marco de lo establecido en la Ley de la Pequeña Minería y Minería…"
-   ],
-   "datos": [
-    {
-     "v": "31 de diciembre de 2026",
-     "t": "fecha",
-     "c": "…que estuvieron vigentes en el Reinfo, vigente hasta el 31 de diciembre de 2026, al plazo de adecuación, en el marco de lo establecido en…"
-    }
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-minem-incorpora-a-mineros-ex-reinfo-vigentes-a-plazo-adecuacion-ley-mape-1105887.aspx"
-  },
-  {
-   "id": "cfe4fa2602",
-   "sector": "nino",
-   "titulo": "Cancillería confirma que sí habrá concurso de admisión 2027 a la Academia Diplomática tras postergarlo por El Niño",
-   "resumen": "El ministerio encabezado por Carlos Espá atribuyó el aplazamiento a los riesgos asociados al fenómeno El Niño. Sin embargo, todavía no ha definido las fechas de inscripción, las evaluaciones ni el número de vacantes.",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/cancilleria-confirma-que-si-habra-concurso-de-admision-2027-a-la-academia-diplomatica-tras-postergarlo-por-el-nino/",
-   "fecha": "2027-01-02T02:45:35Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/ID2MNDKVEBAZPL273MUY32BYSQ.png?auth=b4443451f6efc5681de6182102b17267ad7232ab32e5346ee2ed7554126c489d&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El ministerio encabezado por Carlos Espá atribuyó el aplazamiento a los riesgos asociados al fenómeno El Niño. Sin embargo, todavía no ha definido las fechas de inscripción, las evaluaciones ni el número de vacantes.",
-   "puntos": [
-    "El ministerio encabezado por Carlos Espá atribuyó el aplazamiento a los riesgos asociados al fenómeno El Niño.",
-    "Sin embargo, todavía no ha definido las fechas de inscripción, las evaluaciones ni el número de vacantes.",
-    "Cancillería confirmó que el concurso de admisión 2027 de la Academia Diplomática se realizará durante los primeros meses del año."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "…Ministerio de Relaciones Exteriores confirmó este viernes 1 de enero que el concurso de admisión 2027 a la Academia Diplomática…"
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "…la Resolución Ministerial N.° 881-2026-RE, publicada el 31 de diciembre en el diario oficial El Peruano, Cancillería dispuso…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/cancilleria-confirma-que-si-habra-concurso-de-admision-2027-a-la-academia-diplomatica-tras-postergarlo-por-el-nino/"
+   "acceso": "abierto"
   },
   {
    "id": "543e820f23",
@@ -2362,77 +4113,16 @@ window.NOTICIAS = {
    "url_medio": "https://gestion.pe/peru/politica/elecciones-2026-14-distritos-volveran-a-las-urnas-en-comicios-complementarios-noticia/"
   },
   {
-   "id": "9928712bf7",
-   "sector": "mundo",
-   "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
-   "resumen": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
-   "fuente": "El País América",
-   "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
-   "fecha": "2027-01-02T02:41:36Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/4J57L7XZ5BID7FP26QZ6OBGRXU.jpg?auth=a466c1211ffa4ea8f590876422538db5981f62de08f772f2994f21578b24b993",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
-   "sintesis": "Teherán responde con lanzamientos de misiles contra Israel, que cierra su espacio aéreo. Trump describe la operación como “rara vez vista en la era militar moderna”",
-   "puntos": [
-    "Teherán responde con lanzamientos de misiles contra Israel, que cierra su espacio aéreo.",
-    "Trump describe la operación como “rara vez vista en la era militar moderna”",
-    "Estados Unidos e Israel han comenzado el año con nuevos bombardeos sobre Irán."
-   ],
-   "datos": [
-    {
-     "v": "28 de febrero de 2026",
-     "t": "fecha",
-     "c": "…ocasiones durante la guerra lanzada por estos países el 28 de febrero de 2026 por lo que ha hecho que surjan todo tipo de especulaciones…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "caf738362d",
-   "sector": "coyuntura",
-   "titulo": "Intensas lluvias causan arrastre de lodo y piedras que afectan la vía Cusco-Quillabamba",
-   "resumen": "Las intensas lluvias registradas en las últimas horas provocaron una emergencia en el río Aputinya del distrito de Huayopata, provincia cusqueña de La Convención, informó la Policía de Carreteras (Polcar) Quillabamba.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-intensas-lluvias-causan-arrastre-lodo-y-piedras-afectan-via-cuscoquillabamba-1105888.aspx",
-   "fecha": "2027-01-02T02:39:28Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/01/001344660W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las intensas lluvias registradas en las últimas horas provocaron una emergencia en el río Aputinya del distrito de Huayopata, provincia cusqueña de La Convención, informó la Policía de Carreteras (Polcar) Quillabamba.",
-   "puntos": [
-    "Las intensas lluvias registradas en las últimas horas provocaron una emergencia en el río Aputinya del distrito de Huayopata, provincia cusqueña de La Convención, informó la Policía de Carreteras (Polcar) Quillabamba."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-intensas-lluvias-causan-arrastre-lodo-y-piedras-afectan-via-cuscoquillabamba-1105888.aspx"
-  },
-  {
    "id": "332eaa20ee",
    "sector": "mundo",
    "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
-   "resumen": "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan de magnicidio",
+   "resumen": "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan para “dispersar aerosol de fentanilo sobre grandes centros poblados”",
    "fuente": "El País América",
    "url": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
    "fecha": "2027-01-02T02:35:20Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/OZJGE5U6UBH3FJB37ZNQ56A3LY.JPG?auth=06e8d4071adb30261a137be8fcd5f27de8f3b15c3acd4430ddc3c25fd54e6772",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/YFXTZIG6KJGRHPBLB5GVFL3DDQ.JPG?auth=28c4523eab3adcab71cb15b91ce8cb71c75dbe5afa8541a097362f11b467a6a9",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -2441,14 +4131,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html",
    "sintesis": "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan de magnicidio Donald Trump redobló este viernes su impopular ofensiva contra Irán al lanzar una nueva ola de ataques junto con Israel que, asegura, se debe a una “conducta crecientemente descarada” de este país y a que dio a Teherán “MUCHAS VECES” la oportunidad de negociar.",
    "puntos": [
     "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan de magnicidio",
     "Donald Trump redobló este viernes su impopular ofensiva contra Irán al lanzar una nueva ola de ataques junto con Israel que, asegura, se debe a una “conducta crecientemente descarada” de este país y a que dio a Teherán “MUCHAS VECES” la oportunidad de negociar.",
     "Los bombardeos tienen lugar días después de que el presidente estadounidense reflotara la posibilidad de iniciar nuevos ataques, a pesar de las advertencias de los demócratas que ya se preparan para frenar sus intervenciones militares cuando se hagan con el control del Congreso el domingo."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
+   "acceso": "abierto"
   },
   {
    "id": "61c2840e40",
@@ -2499,61 +4189,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2027/01/02/costos-judiciales-2027-cuanto-cuesta-iniciar-una-demanda-apelar-o-presentar-un-recurso-en-peru/"
-  },
-  {
-   "id": "518122adf0",
-   "sector": "economia",
-   "titulo": "Embargo de sueldo 2027: hasta S/ 2.850 de remuneración estarán protegidos, ¿qué pasa si ganas más?",
-   "resumen": "La normativa peruana establece límites para los descuentos por deudas bancarias, préstamos y otras obligaciones, pero contempla excepciones en casos de pensión alimentaria",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/embargo-de-sueldo-2027-hasta-s-2850-de-remuneracion-estaran-protegidos-que-pasa-si-ganas-mas/",
-   "fecha": "2027-01-02T02:29:05Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/Q7FCR45EH5FCXHTVVGPOBNKAKU.jpg?auth=993143a0136009af13f9fe2c6f0a65387392af02fa36f67ccfede1919fadbc42&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La normativa peruana establece límites para los descuentos por deudas bancarias, préstamos y otras obligaciones, pero contempla excepciones en casos de pensión alimentaria Si el sueldo supera ese límite, puede retenerse parte del excedente, pero no toda la remuneración .",
-   "puntos": [
-    "La normativa peruana establece límites para los descuentos por deudas bancarias, préstamos y otras obligaciones, pero contempla excepciones en casos de pensión alimentaria",
-    "Si el sueldo supera ese límite, puede retenerse parte del excedente, pero no toda la remuneración .",
-    "Las pensiones de alimentos tienen reglas especiales y ciertos ingresos y bienes también están protegidos."
-   ],
-   "datos": [
-    {
-     "v": "S/ 2.850",
-     "t": "monto",
-     "c": "Embargo de sueldo 2027: hasta S/ 2.850 de remuneración estarán protegidos, ¿qué pasa si ganas más?."
-    },
-    {
-     "v": "S/ 570",
-     "t": "monto",
-     "c": "…cinco URP — S/ 2.850 en 2027 , pues cada una equivale a S/ 570— son inembargables por deudas comunes."
-    },
-    {
-     "v": "S/ 4.000",
-     "t": "monto",
-     "c": "Con un sueldo de S/ 4.000, el excedente es S/ 1.150 y el embargo máximo, S/ 383,33 al mes."
-    },
-    {
-     "v": "S/ 1.150",
-     "t": "monto",
-     "c": "Con un sueldo de S/ 4.000, el excedente es S/ 1.150 y el embargo máximo, S/ 383,33 al mes."
-    },
-    {
-     "v": "S/ 383,33",
-     "t": "monto",
-     "c": "Con un sueldo de S/ 4.000, el excedente es S/ 1.150 y el embargo máximo, S/ 383,33 al mes."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/embargo-de-sueldo-2027-hasta-s-2850-de-remuneracion-estaran-protegidos-que-pasa-si-ganas-mas/"
   },
   {
    "id": "9fd3a801f8",
@@ -2614,6 +4249,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/eeuu-us%C3%B3-su-mayor-bomba-convencional-en-nuevos-ataques-a-ir%C3%A1n-medios/a-80334294",
    "sintesis": "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní. La \"Mother of All Bombs\" fue lanzada por un MC-130, un avión Super Hércules modificado, contra un complejo subterráneo en Irán, lo que supone el primer uso de la mayor bomba en el arsenal convencional estadounidense en casi una década.",
    "puntos": [
     "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní.",
@@ -2632,145 +4268,7 @@ window.NOTICIAS = {
      "c": "El uso de esta bomba de casi 10 toneladas, muestra la escala de esta nueva ola de ataques conjuntos…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/eeuu-us%C3%B3-su-mayor-bomba-convencional-en-nuevos-ataques-a-ir%C3%A1n-medios/a-80334294"
-  },
-  {
-   "id": "e32ab81a8f",
-   "sector": "economia",
-   "titulo": "Deudas judiciales 2027: cuánto dinero pueden embargar de tus cuentas bancarias y tu sueldo por orden de un juez",
-   "resumen": "El Código Procesal Civil diferencia las deudas comunes de las obligaciones alimentarias y establece porcentajes distintos para cada caso",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/deudas-judiciales-2027-cuanto-dinero-pueden-embargar-de-tus-cuentas-bancarias-y-tu-sueldo-por-orden-de-un-juez/",
-   "fecha": "2027-01-02T02:15:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/WAZV55TTQZAU7PZNI4ZTGUS3LE.png?auth=074cc509d0077b7777ed7788e0401b438effd93df3624da1ef4ac68d5a9efc4a&smart=true&width=2752&height=1536",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El Código Procesal Civil diferencia las deudas comunes de las obligaciones alimentarias y establece porcentajes distintos para cada caso Varios billetes de cien soles peruanos reposan sobre un escritorio junto a un mazo de juez, monedas, una calculadora y una balanza de la justicia con la bandera del Perú de fondo. (Imagen Ilustrativa Infobae) 01 Ene, 2027 09:15 p. m.",
-   "puntos": [
-    "El Código Procesal Civil diferencia las deudas comunes de las obligaciones alimentarias y establece porcentajes distintos para cada caso",
-    "Varios billetes de cien soles peruanos reposan sobre un escritorio junto a un mazo de juez, monedas, una calculadora y una balanza de la justicia con la bandera del Perú de fondo. (Imagen Ilustrativa Infobae) 01 Ene, 2027 09:15 p. m.",
-    "EST Guardar Tener una deuda pendiente puede derivar en un proceso judicial y, si existe una orden que lo autorice, en el embargo de parte de los ingresos o del dinero que una persona mantiene en el banco."
-   ],
-   "datos": [
-    {
-     "v": "S/ 5.700",
-     "t": "monto",
-     "c": "Para 2027, el cálculo de esa protección toma como referencia la nueva Unidad Impositiva Tributaria (UIT) , fijada en S/ 5.700."
-    },
-    {
-     "v": "S/ 570",
-     "t": "monto",
-     "c": "A partir de ese valor se obtiene una Unidad de Referencia Procesal (URP) de S/ 570, equivalente al 10 % de la UIT."
-    },
-    {
-     "v": "S/ 2.850",
-     "t": "monto",
-     "c": "Así, cinco URP representan S/ 2.850, monto que sirve como referencia para determinar qué parte…"
-    },
-    {
-     "v": "S/ 4.000",
-     "t": "monto",
-     "c": "Por ejemplo, si una persona percibe S/ 4.000 mensuales, primero se descuentan los S/ 2.850 inembargables."
-    },
-    {
-     "v": "S/ 1.150",
-     "t": "monto",
-     "c": "Sobre los S/ 1.150 restantes se aplica el límite de un tercio, por lo que la retención máxima referencial sería de S/ 383,33."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/deudas-judiciales-2027-cuanto-dinero-pueden-embargar-de-tus-cuentas-bancarias-y-tu-sueldo-por-orden-de-un-juez/"
-  },
-  {
-   "id": "18e6e90cba",
-   "sector": "economia",
-   "titulo": "Puerto de Chancay debe impulsar las exportaciones manufactureras hacia Asia",
-   "resumen": "A dos años de la inauguración del puerto de Chancay, el Instituto de Desarrollo Industrial Sostenible (IDIS) advirtió que, pese al dinamismo comercial alcanzado, el terminal aún no se ha convertido en un motor de industrialización de las regiones del Perú.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-puerto-chancay-debe-impulsar-las-exportaciones-manufactureras-hacia-asia-1105864.aspx",
-   "fecha": "2027-01-02T02:00:01Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/06/18/001290248W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "A dos años de la inauguración del puerto de Chancay, el Instituto de Desarrollo Industrial Sostenible (IDIS) advirtió que, pese al dinamismo comercial alcanzado, el terminal aún no se ha convertido en un motor de industrialización de las regiones del Perú.",
-   "puntos": [
-    "A dos años de la inauguración del puerto de Chancay, el Instituto de Desarrollo Industrial Sostenible (IDIS) advirtió que, pese al dinamismo comercial alcanzado, el terminal aún no se ha convertido en un motor de industrialización de las regiones del Perú."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-puerto-chancay-debe-impulsar-las-exportaciones-manufactureras-hacia-asia-1105864.aspx"
-  },
-  {
-   "id": "6767a74f95",
-   "sector": "mundo",
-   "titulo": "¿Los nuevos ataques contra Irán podrían ampliar el conflicto e involucrar a otros países?",
-   "resumen": "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente. Una posible respuesta iraní contra bases estadounidenses en Irak y Jordania amenaza con ampliar el conflicto y afectar los procesos de desarme…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-los-nuevos-ataques-contra-ir%C3%A1n-podr%C3%ADan-ampliar-el-conflicto-e-involucrar-a-otros-pa%C3%ADses",
-   "fecha": "2027-01-02T01:47:56Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/acaecad8-064d-11f2-80cd-595a5dbdf734/w:1024/p:16x9/ES-20270101-194251-194459-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente. Una posible respuesta iraní contra bases estadounidenses en Irak…",
-   "puntos": [
-    "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente.",
-    "Una posible respuesta iraní contra bases estadounidenses en Irak…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-los-nuevos-ataques-contra-ir%C3%A1n-podr%C3%ADan-ampliar-el-conflicto-e-involucrar-a-otros-pa%C3%ADses"
-  },
-  {
-   "id": "46e5d44458",
-   "sector": "mundo",
-   "titulo": "Ignacio Montes de Oca: \"Irán está desesperado, no tiene más alternativas que escalar el conflicto\"",
-   "resumen": "La nueva ofensiva de EE. UU. e Israel contra Irán reaviva las tensiones en Medio Oriente. Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones nucleares subterráneas iraníes. La escalada coincide con un momento político…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-ignacio-montes-de-oca-ir%C3%A1n-est%C3%A1-desesperado-no-tiene-m%C3%A1s-alternativas-que-escalar-el-conflicto",
-   "fecha": "2027-01-02T01:46:28Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/8a1ed7ee-064b-11f2-950e-59ec80bf33d0/w:1024/p:16x9/ES-20270101-192144-192845-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "UU. e Israel contra Irán reaviva las tensiones en Medio Oriente. Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones…",
-   "puntos": [
-    "UU. e Israel contra Irán reaviva las tensiones en Medio Oriente.",
-    "Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-ignacio-montes-de-oca-ir%C3%A1n-est%C3%A1-desesperado-no-tiene-m%C3%A1s-alternativas-que-escalar-el-conflicto"
+   "acceso": "abierto"
   },
   {
    "id": "673641e6f1",
@@ -2807,38 +4305,10 @@ window.NOTICIAS = {
    "url_medio": "https://gestion.pe/peru/politica/jeanette-alonzo-jura-como-alcaldesa-de-lima-y-anuncia-s100-millones-para-combatir-el-crimen-noticia/"
   },
   {
-   "id": "02beebd867",
-   "sector": "mundo",
-   "titulo": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente",
-   "resumen": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar a largo plazo las capacidades nucleares y militares iraníes y afirmó que la vía…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente",
-   "fecha": "2027-01-02T01:44:55Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/5917caf6-064c-11f2-a163-595a5dbdf734/w:1024/p:16x9/ES-20270101-193034-193601-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar a…",
-   "puntos": [
-    "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán.",
-    "En su mensaje, aseguró que el objetivo es debilitar a…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente"
-  },
-  {
    "id": "47b943b54a",
    "sector": "mundo",
    "titulo": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
-   "resumen": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso",
+   "resumen": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando tome posesión el nuevo Congreso",
    "fuente": "El País América",
    "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
    "fecha": "2027-01-02T01:31:06Z",
@@ -2853,12 +4323,12 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
    "sintesis": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso",
    "puntos": [
     "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html"
+   "acceso": "restringido"
   },
   {
    "id": "9d06c3052e",
@@ -2896,91 +4366,6 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2027/01/02/la-silla-vacia-y-la-banda-municipal-asi-fue-el-homenaje-a-la-alcaldesa-de-sumbilca-que-fallecio-antes-de-asumir-el-cargo/"
   },
   {
-   "id": "99e4a86564",
-   "sector": "politica",
-   "titulo": "Quién era Nancy Rojas de la Cruz, la alcaldesa electa de Sumbilca que falleció a pocas horas de juramentar",
-   "resumen": "Con 58 años y dos gestiones previas al frente de la comuna huaralina, la lideresa del PRIN murió la madrugada del 1 de enero tras sufrir complicaciones de salud que la llevaron a ser evacuada de emergencia hacia Lima",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/quien-era-nancy-rojas-de-la-cruz-la-alcaldesa-electa-de-sumbilca-que-fallecio-a-pocas-horas-de-juramentar/",
-   "fecha": "2027-01-02T01:25:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/FD6E4LMU4FHKRI7S3TOWV2WJJE.jpg?auth=78a1bbc7d237c0952187b37404f9d9f14b8c3b0e5c4b5cecda8e872a6bbfa142&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Con 58 años y dos gestiones previas al frente de la comuna huaralina, la lideresa del PRIN murió la madrugada del 1 de enero tras sufrir complicaciones de salud que la llevaron a ser evacuada de emergencia hacia Lima Fallece alcaldesa electa a pocas horas de asumir el cargo en Huaral.",
-   "puntos": [
-    "Con 58 años y dos gestiones previas al frente de la comuna huaralina, la lideresa del PRIN murió la madrugada del 1 de enero tras sufrir complicaciones de salud que la llevaron a ser evacuada de emergencia hacia Lima",
-    "Fallece alcaldesa electa a pocas horas de asumir el cargo en Huaral.",
-    "EST Guardar Nancy Rojas de la Cruz era una dirigente política de 58 años muy conocida en el distrito de Sumbilca , ubicado en la provincia limeña de Huaral ."
-   ],
-   "datos": [
-    {
-     "v": "58 años",
-     "t": "cantidad",
-     "c": "Con 58 años y dos gestiones previas al frente de la comuna huaralina…"
-    },
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "…huaralina, la lideresa del PRIN murió la madrugada del 1 de enero tras sufrir complicaciones de salud que la llevaron a ser…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/quien-era-nancy-rojas-de-la-cruz-la-alcaldesa-electa-de-sumbilca-que-fallecio-a-pocas-horas-de-juramentar/"
-  },
-  {
-   "id": "001022a742",
-   "sector": "politica",
-   "titulo": "¿Quién es Oliver Alonzo, el primer regidor que asumió la alcaldía de Sumbilca tras la muerte de Nancy Rojas?",
-   "resumen": "El nuevo burgomaestre ya había participado en los comicios distritales de 2018, cuando postuló por Fuerza Popular. Ocho años después integró la lista ganadora del PRIN y quedó habilitado para asumir el cargo tras el fallecimiento de la autoridad electa",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/quien-es-oliver-alonzo-el-primer-regidor-que-asumio-la-alcaldia-de-sumbilca-tras-la-muerte-de-nancy-rojas/",
-   "fecha": "2027-01-02T01:24:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/Q5UVLXZAZRGEZEUSZ2WLFYLM7Q.jpg?auth=578a74e6f4b5e37ce07ea74d303a6e031cf3afd808becb8794b46d97da7acc25&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El nuevo burgomaestre ya había participado en los comicios distritales de 2018, cuando postuló por Fuerza Popular. Ocho años después integró la lista ganadora del PRIN y quedó habilitado para asumir el cargo tras el fallecimiento de la autoridad electa",
-   "puntos": [
-    "El nuevo burgomaestre ya había participado en los comicios distritales de 2018, cuando postuló por Fuerza Popular.",
-    "Ocho años después integró la lista ganadora del PRIN y quedó habilitado para asumir el cargo tras el fallecimiento de la autoridad electa",
-    "Aunque su nombre cobró relevancia pública por esta sucesión inesperada, Alonzo Félix ya había participado en procesos electorales anteriores en el distrito, ubicado en la provincia de Huaral , región Lima."
-   ],
-   "datos": [
-    {
-     "v": "23 de julio de 2018",
-     "t": "fecha",
-     "c": "…la Resolución N.º 00410-2018-JEE-HRAL/JNE, emitida el 23 de julio de 2018."
-    },
-    {
-     "v": "13 de octubre de 2018",
-     "t": "fecha",
-     "c": "…del organismo electoral, publicada en El Peruano el 13 de octubre de 2018, consignó que el ahora alcalde tenía registrado su…"
-    },
-    {
-     "v": "4 de octubre de 2026",
-     "t": "fecha",
-     "c": "Para las elecciones municipales del 4 de octubre de 2026, Alonzo Félix volvió a ocupar el primer puesto entre los…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/quien-es-oliver-alonzo-el-primer-regidor-que-asumio-la-alcaldia-de-sumbilca-tras-la-muerte-de-nancy-rojas/"
-  },
-  {
    "id": "c7160e3d53",
    "sector": "mundo",
    "titulo": "Muere Louie Pérez, cofundador de Los Lobos, que popularizó \"La Bamba\"",
@@ -2999,6 +4384,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/muere-louie-p%C3%A9rez-cofundador-de-los-lobos-que-populariz%C3%B3-la-bamba/a-80334272",
    "sintesis": "El músico, fallecido a los 73 años, era uno de los principales compositores de la banda, en la que cantaba, tocaba la batería y la guitarra. Los Lobos es un grupo multigénero del este de Los Ángeles cuya música busca reflejar la experiencia de ser mexicoestadounidense en Estados Unidos .",
    "puntos": [
     "El músico, fallecido a los 73 años, era uno de los principales compositores de la banda, en la que cantaba, tocaba la batería y la guitarra.",
@@ -3022,228 +4408,7 @@ window.NOTICIAS = {
      "c": "Pérez, nacido en Los Ángeles el 29 de enero de 1953, murió en Nochevieja, informó la banda en su sitio web…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/muere-louie-p%C3%A9rez-cofundador-de-los-lobos-que-populariz%C3%B3-la-bamba/a-80334272"
-  },
-  {
-   "id": "3229cc2b87",
-   "sector": "politica",
-   "titulo": "Beca 18-2027: Preseleccionados podrán iniciar postulación al primer momento desde el 7 de enero",
-   "resumen": "Un total de 9,013 estudiantes preseleccionados de Beca 18-2027 podrán postular del 7 de enero al 25 de febrero al primer momento de la Etapa de Selección, con el objetivo de continuar en competencia por una de las becas que financian dicho programa, con recursos del Estado, una…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/beca-18-2027-preseleccionados-podran-iniciar-postulacion-al-primer-momento-desde-el-7-de-enero-noticia/",
-   "fecha": "2027-01-02T01:10:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/NXC7RPD2AVGCPGZ2V2OLWZ2XLY.png?auth=0a74e663fcaa6f63d88996b257ac571ab23f42f754c8c38090e795f68f621457&smart=true&width=1400&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Un total de 9,013 estudiantes preseleccionados de Beca 18-2027 podrán postular del 7 de enero al 25 de febrero al primer momento de la Etapa de Selección, con el objetivo de continuar en competencia por una de las becas que financian dicho programa, con recursos del Estado, una…",
-   "puntos": [
-    "Un total de 9,013 estudiantes preseleccionados de Beca 18-2027 podrán postular del 7 de enero al 25 de febrero al primer momento de la Etapa de Selección, con el objetivo de continuar en competencia por una de las becas que financian dicho programa, con recursos del Estado, una…"
-   ],
-   "datos": [
-    {
-     "v": "7 de enero",
-     "t": "fecha",
-     "c": "Beca 18-2027: Preseleccionados podrán iniciar postulación al primer momento desde el 7 de enero."
-    },
-    {
-     "v": "25 de febrero",
-     "t": "fecha",
-     "c": "…de Beca 18-2027 podrán postular del 7 de enero al 25 de febrero al primer momento de la Etapa de Selección, con el…"
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/beca-18-2027-preseleccionados-podran-iniciar-postulacion-al-primer-momento-desde-el-7-de-enero-noticia/"
-  },
-  {
-   "id": "7e765ffef4",
-   "sector": "economia",
-   "titulo": "Senace da luz verde a segunda ampliación de cantera Ñaupe del Corredor Vial Amazonas Norte",
-   "resumen": "La certificación corresponde al ITS presentado por la Concesionaria IIRSA Norte. Tendrá una inversión estimada de US$ 400,000 y cuenta con la opinión técnica favorable de la Autoridad Nacional del Agua.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/senace-da-luz-verde-a-segunda-ampliacion-de-cantera-naupe-del-corredor-vial-amazonas-norte-noticia/",
-   "fecha": "2027-01-02T01:10:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/ELJPKYKS4JETRJNYAZRQUGI65I.jpg?auth=45683bbdac3e751daa55a9da865af3ce82a99f08bc5dc8ca9fa4077ccbb109ef&smart=true&width=1259&height=711",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La certificación corresponde al ITS presentado por la Concesionaria IIRSA Norte. Tendrá una inversión estimada de US$ 400,000 y cuenta con la opinión técnica favorable de la Autoridad Nacional del Agua.",
-   "puntos": [
-    "La certificación corresponde al ITS presentado por la Concesionaria IIRSA Norte.",
-    "Tendrá una inversión estimada de US$ 400,000 y cuenta con la opinión técnica favorable de la Autoridad Nacional del Agua."
-   ],
-   "datos": [
-    {
-     "v": "US$ 400,000",
-     "t": "monto",
-     "c": "Tendrá una inversión estimada de US$ 400,000 y cuenta con la opinión técnica favorable de la Autoridad Nacional del Agua."
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/senace-da-luz-verde-a-segunda-ampliacion-de-cantera-naupe-del-corredor-vial-amazonas-norte-noticia/"
-  },
-  {
-   "id": "576de8a90c",
-   "sector": "politica",
-   "titulo": "¿De qué murió Nancy Rojas? Lo que se sabe del fallecimiento de la alcaldesa electa de Sumbilca antes de juramentar",
-   "resumen": "Pese a la ausencia de la electa, la ceremonia se realizó con un minuto de silencio y Oliver Edwar Alonzo Félix, primer regidor, asumió la alcaldía en su reemplazo",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/02/de-que-murio-nancy-rojas-lo-que-se-sabe-del-fallecimiento-de-la-alcaldesa-electa-de-sumbilca-antes-de-juramentar/",
-   "fecha": "2027-01-02T01:06:08Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/FLVJPCAANJAWTEFUZCB64ZVCJQ.png?auth=61c39e70dea798230f05b9a05075a59a738c52d6ee687e695b88cb8356330e56&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Pese a la ausencia de la electa, la ceremonia se realizó con un minuto de silencio y Oliver Edwar Alonzo Félix, primer regidor, asumió la alcaldía en su reemplazo Agregar a favoritos ¿De qué murió Nancy Rojas?",
-   "puntos": [
-    "Pese a la ausencia de la electa, la ceremonia se realizó con un minuto de silencio y Oliver Edwar Alonzo Félix, primer regidor, asumió la alcaldía en su reemplazo",
-    "Agregar a favoritos ¿De qué murió Nancy Rojas?",
-    "Se informa sobre el trágico y repentino fallecimiento de Judith Nancy Rojas de la Cruz, quien había sido elegida como alcaldesa del distrito de Sumbilca, en Huaral."
-   ],
-   "datos": [
-    {
-     "v": "58 años",
-     "t": "cantidad",
-     "c": "La exautoridad, de 58 años , presentó complicaciones de salud el último día…."
-    },
-    {
-     "v": "1 de enero de 2027",
-     "t": "fecha",
-     "c": "…de Huaral, falleció durante la madrugada del viernes 1 de enero de 2027 , pocas horas antes de la ceremonia en la que debía asumir…"
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "Los problemas de salud de Nancy Rojas comenzaron el miércoles 31 de diciembre , cuando se encontraba en Sumbilca."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/02/de-que-murio-nancy-rojas-lo-que-se-sabe-del-fallecimiento-de-la-alcaldesa-electa-de-sumbilca-antes-de-juramentar/"
-  },
-  {
-   "id": "5309c7a9b5",
-   "sector": "politica",
-   "titulo": "San Martín: Reportan naufragio de bote con 40 personas en río Huayabamba",
-   "resumen": "Un bote a motor que transportaba aproximadamente a 40 personas naufragó hoy en el río Huayabamba, distrito de Huicungo, provincia de Mariscal Cáceres de la Región San Martín, accidente que dejó un muerto en forma preliminar, según informó el Gobierno Regional de San Martín.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-san-martin-reportan-naufragio-bote-40-personas-rio-huayabamba-1105883.aspx",
-   "fecha": "2027-01-02T01:02:20Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2027/01/01/001344648W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Un bote a motor que transportaba aproximadamente a 40 personas naufragó hoy en el río Huayabamba, distrito de Huicungo, provincia de Mariscal Cáceres de la Región San Martín, accidente que dejó un muerto en forma preliminar, según informó el Gobierno Regional de San Martín.",
-   "puntos": [
-    "Un bote a motor que transportaba aproximadamente a 40 personas naufragó hoy en el río Huayabamba, distrito de Huicungo, provincia de Mariscal Cáceres de la Región San Martín, accidente que dejó un muerto en forma preliminar, según informó el Gobierno Regional de San Martín."
-   ],
-   "datos": [
-    {
-     "v": "40 personas",
-     "t": "cantidad",
-     "c": "San Martín: Reportan naufragio de bote con 40 personas en río Huayabamba."
-    }
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-san-martin-reportan-naufragio-bote-40-personas-rio-huayabamba-1105883.aspx"
-  },
-  {
-   "id": "8a809603f6",
-   "sector": "mundo",
-   "titulo": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
-   "resumen": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar el escrutinio sobre sus decisiones. A través de Truth Social, el mandatario…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
-   "fecha": "2027-01-02T00:44:41Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/1b30d17c-0644-11f2-87fe-dda51d11c6f2/w:1024/p:16x9/ES-20270101-191127-191422-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "41 víctimas",
-     "t": "cantidad",
-     "c": "…medida 01/01/2027 Video content Vídeo Suiza recuerda a las 41 víctimas del incendio en la discoteca Constellation un año después…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica"
-  },
-  {
-   "id": "25afc741f1",
-   "sector": "mundo",
-   "titulo": "EE. UU. e Israel atacan Irán: ¿hasta dónde llegará la ofensiva?",
-   "resumen": "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba Jamenei. De acuerdo con el diario israelí Haaretz, la decisión de atacar se…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva",
-   "fecha": "2027-01-02T00:41:33Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/84d6c1b0-0642-11f2-85eb-595a5dbdf734/w:1024/p:16x9/ES-20270101-190322-190457-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "datos": [
-    {
-     "v": "41 víctimas",
-     "t": "cantidad",
-     "c": "…medida 01/01/2027 Video content Vídeo Suiza recuerda a las 41 víctimas del incendio en la discoteca Constellation un año después…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva"
+   "acceso": "abierto"
   },
   {
    "id": "853d7ef860",
@@ -3264,8 +4429,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2027/01/01/espanol/mundo/eeuu-bombardea-iran.html",
+   "imagen_intentos": 2,
    "sintesis": "UU. e Israel lanzan nuevos ataques a Irán The New York Times",
    "puntos": [
     "UU. e Israel lanzan nuevos ataques a Irán The New York Times"
@@ -3273,327 +4438,16 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "f5f6e05500",
-   "sector": "economia",
-   "titulo": "Inflación en Lima se situó en 7,46% al cierre del año, la más alta desde mayo del 2023: papa, pescados y transportes presionaron",
-   "resumen": "El aumento de precios en Lima Metropolitana superó incluso la expectativa del Banco Central de Reserva que proyectaba un avance de 6,8%.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/peru/inflacion-cerro-el-2026-con-un-crecimiento-de-746-en-lima-metropolitana-noticia/",
-   "fecha": "2027-01-02T00:30:17Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/KUDEZHRDPJH3VHB32J7PYP6TMY.jpg?auth=67f596d7656dcf0356de3db1171f9b8e2188c5b47164157b484ce7cfba6013ea&smart=true&width=937&height=625",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El aumento de precios en Lima Metropolitana superó incluso la expectativa del Banco Central de Reserva que proyectaba un avance de 6,8%. Los precios de los principales productos y servicios que consumidos los peruanos tuvieron un año de fuerte aumento.",
-   "puntos": [
-    "El aumento de precios en Lima Metropolitana superó incluso la expectativa del Banco Central de Reserva que proyectaba un avance de 6,8%.",
-    "Los precios de los principales productos y servicios que consumidos los peruanos tuvieron un año de fuerte aumento.",
-    "Según el informe de inflación del Instituto Nacional de Estadística e Informática (INEI), durante todo el 2026 tuvo un avance de 7,46% en Lima Metropolitana y a nivel nacional 7,10%."
-   ],
-   "datos": [
-    {
-     "v": "7,46%",
-     "t": "porcentaje",
-     "c": "Inflación en Lima se situó en 7,46% al cierre del año, la más alta desde mayo del 2023: papa, pescados y transportes presionaron."
-    },
-    {
-     "v": "6,8%",
-     "t": "porcentaje",
-     "c": "El aumento de precios en Lima Metropolitana superó incluso la expectativa del Banco Central de Reserva que proyectaba un avance de 6,8%.. ."
-    },
-    {
-     "v": "7,10%",
-     "t": "porcentaje",
-     "c": "…avance de 7,46% en Lima Metropolitana y a nivel nacional 7,10%.."
-    },
-    {
-     "v": "1,37%",
-     "t": "porcentaje",
-     "c": "Solo en diciembre, los precios crecieron 1,37% en Lima Metropolitana, impulsados por el aumento de…"
-    },
-    {
-     "v": "3,33%",
-     "t": "porcentaje",
-     "c": "…informe, los alimentos y bebidas no alcohólicas crecieron 3,33% en diciembre, debido a la subida en los precios de…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/peru/inflacion-cerro-el-2026-con-un-crecimiento-de-746-en-lima-metropolitana-noticia/"
-  },
-  {
-   "id": "75e221ff40",
-   "sector": "politica",
-   "titulo": "Ministro Shinno identifica transformadores eléctricos con cierto recalentamiento en algunos distritos",
-   "resumen": "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/",
-   "fecha": "2027-01-02T00:30:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/6XNU262I4JA5NCEEQYUBWXWMNI.png?auth=6f7653f3c9723cdc00f968812fe58319cac215374718a14d1a6c7ab6a0dacfaa&smart=true&width=441&height=290",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos. En el marco de la emergencia del sistema eléctrico , el titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno, indicó que hay zonas de Lima donde habría un recalentamiento de los transformadores, como en los distritos de San Martín de Porres, San Juan de Lurigancho y Villa El Salvador.",
-   "puntos": [
-    "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos.",
-    "En el marco de la emergencia del sistema eléctrico , el titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno, indicó que hay zonas de Lima donde habría un recalentamiento de los transformadores, como en los distritos de San Martín de Porres, San Juan de Lurigancho y Villa El Salvador.",
-    "“Hay localidades, San Martín de Porres, San Juan de Lurigancho, Villa El Salvador , otras zonas del sur también muy puntuales donde tenían cierto recalentamiento los transformadores eléctricos”, señaló en RPP."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Como se recuerda, la emergencia del sistema eléctrico está en vigencia desde este 1 de enero hasta el 31 de mayo de este año.."
-    },
-    {
-     "v": "31 de mayo",
-     "t": "fecha",
-     "c": "Como se recuerda, la emergencia del sistema eléctrico está en vigencia desde este 1 de enero hasta el 31 de mayo de este año.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/"
-  },
-  {
-   "id": "e49e23d0c6",
-   "sector": "economia",
-   "titulo": "Viajes y descansos en 2027: las fechas de los feriados federales que caen en fin de semana",
-   "resumen": "Tres feriados federales cambiarán de día en 2027 y dejarán fines de semana largos para los empleados federales.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/usa/viajes-y-descansos-en-2027-las-fechas-de-los-feriados-federales-que-caen-en-fin-de-semana-en-eeuu-nnda-nnlt-noticia/",
-   "fecha": "2027-01-02T00:16:39Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/A665BJ7CDFH4VH25LCWWM7IKGA.jpg?auth=3c10759c8361e88ef88841f0b8fea938274f4b1772141f19bcac4c1a5352f477&smart=true&width=1740&height=991",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/usa/viajes-y-descansos-en-2027-las-fechas-de-los-feriados-federales-que-caen-en-fin-de-semana-en-eeuu-nnda-nnlt-noticia/",
-   "sintesis": "Tres feriados federales cambiarán de día en 2027 y dejarán fines de semana largos para los empleados federales. Si ya estás armando tu calendario de 2027, vale la pena saber que tres feriados federales coincidirán con el fin de semana.",
-   "puntos": [
-    "Tres feriados federales cambiarán de día en 2027 y dejarán fines de semana largos para los empleados federales.",
-    "Si ya estás armando tu calendario de 2027, vale la pena saber que tres feriados federales coincidirán con el fin de semana.",
-    "Por eso, muchos empleados federales tendrán el día libre en otra fecha, aunque la celebración siga siendo la misma."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Un dato adicional: el Año Nuevo de 2028 cae sábado 1 de enero, pero con la misma regla se mueve al viernes 31 de diciembre de 2027.."
-    },
-    {
-     "v": "31 de diciembre de 2027",
-     "t": "fecha",
-     "c": "Un dato adicional: el Año Nuevo de 2028 cae sábado 1 de enero, pero con la misma regla se mueve al viernes 31 de diciembre de 2027.."
-    },
-    {
-     "v": "31 de mayo",
-     "t": "fecha",
-     "c": "Por ejemplo, el Día de los Caídos será el lunes 31 de mayo.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "144e9f8087",
-   "sector": "economia",
-   "titulo": "Servicio de agua potable en Perú: cinco prioridades para 2027",
-   "resumen": "El Perú tiene un desafío que no se resuelve únicamente destinando más recursos a infraestructura hídrica: conseguir que las inversiones se conviertan en servicios eficientes y sostenibles.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-servicio-agua-potable-peru-cinco-prioridades-para-2027-1105857.aspx",
-   "fecha": "2027-01-02T00:00:00Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/24/001342657W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Perú tiene un desafío que no se resuelve únicamente destinando más recursos a infraestructura hídrica: conseguir que las inversiones se conviertan en servicios eficientes y sostenibles.",
-   "puntos": [
-    "El Perú tiene un desafío que no se resuelve únicamente destinando más recursos a infraestructura hídrica: conseguir que las inversiones se conviertan en servicios eficientes y sostenibles."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-servicio-agua-potable-peru-cinco-prioridades-para-2027-1105857.aspx"
-  },
-  {
-   "id": "43091f23b6",
-   "sector": "economia",
-   "titulo": "Ventas del comercio minorista en Perú crecieron 10,5% en 2026 y superaron los S/ 58.000 millones",
-   "resumen": "El resultado estuvo impulsado por el dinamismo de la demanda interna y el mayor consumo de los hogares. Además, el sector incrementó la generación de empleo y amplió su número de establecimientos operativos",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2027/01/01/ventas-del-comercio-minorista-en-peru-crecieron-105-en-2026-y-superaron-los-s-58000-millones/",
-   "fecha": "2027-01-01T23:54:36Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/ZC2UD46USFEDBAOHIHCS56BTYE.jpg?auth=192b37db909285e3d871ed16e9a52997459f7e62635eb7fbb244d244be8b6cee&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El resultado estuvo impulsado por el dinamismo de la demanda interna y el mayor consumo de los hogares. Además, el sector incrementó la generación de empleo y amplió su número de establecimientos operativos",
-   "puntos": [
-    "El resultado estuvo impulsado por el dinamismo de la demanda interna y el mayor consumo de los hogares.",
-    "Además, el sector incrementó la generación de empleo y amplió su número de establecimientos operativos",
-    "El crecimiento estuvo relacionado con una mayor actividad de compra de los hogares y el movimiento de distintos rubros comerciales ."
-   ],
-   "datos": [
-    {
-     "v": "S/ 58.000 millones",
-     "t": "monto",
-     "c": "Ventas del comercio minorista en Perú crecieron 10,5% en 2026 y superaron los S/ 58.000 millones."
-    },
-    {
-     "v": "10,5%",
-     "t": "porcentaje",
-     "c": "Ventas del comercio minorista en Perú crecieron 10,5% en 2026 y superaron los S/ 58.000 millones."
-    },
-    {
-     "v": "6,1%",
-     "t": "porcentaje",
-     "c": "Este indicador aumentó 6,1% durante 2026, en un contexto marcado por un mayor consumo de los hogares.."
-    },
-    {
-     "v": "9,7%",
-     "t": "porcentaje",
-     "c": "En el caso de las ferreterías y tiendas de acabados, las ventas avanzaron 9,7%."
-    },
-    {
-     "v": "9,6%",
-     "t": "porcentaje",
-     "c": "…también mostró un desempeño positivo, con una variación de 9,6%, impulsado por las compras de artículos relacionados con…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2027/01/01/ventas-del-comercio-minorista-en-peru-crecieron-105-en-2026-y-superaron-los-s-58000-millones/"
-  },
-  {
-   "id": "e4d929d4fc",
-   "sector": "economia",
-   "titulo": "🥂 50 tarjetas de Feliz Año Nuevo 2027 para descargar gratis - imágenes bonitas con felicitaciones y frases originales",
-   "resumen": "Descubre 50 tarjetas de Feliz Año Nuevo 2027 GRATIS con imágenes originales, frases bonitas y mensajes de buenos deseos para descargar y compartir.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/50-tarjetas-de-feliz-ano-nuevo-2027-gratis-imagenes-con-disenos-originales-frases-bonitas-y-felicitaciones-para-descargar-y-compartir-canva-nnda-nnrt-noticia/",
-   "fecha": "2027-01-01T23:40:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/SGMKUM5B4BHWXLCOZUEV6DTZQE.jpg?auth=d6e0b0b62f0fbdb3829da21aca696e18f75354715dff4b178f87212a73af1fa7&width=980&height=528&quality=75&smart=true",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/50-tarjetas-de-feliz-ano-nuevo-2027-gratis-imagenes-con-disenos-originales-frases-bonitas-y-felicitaciones-para-descargar-y-compartir-canva-nnda-nnrt-noticia/",
-   "sintesis": "Descubre 50 tarjetas de Feliz Año Nuevo 2027 GRATIS con imágenes originales, frases bonitas y mensajes de buenos deseos para descargar y compartir. CANVA.COM 30 tarjetas de ¡Feliz Navidad! y próspero Año Nuevo 2026 para editar e imprimir gratis con frases navideñas cortas, bonitas y creativas ESTADOS UNIDOS, 25/12/2025.- \"La llegada de un nuevo año es la oportunidad perfecta para mirar al futuro con optimismo y esperanza.",
-   "puntos": [
-    "Descubre 50 tarjetas de Feliz Año Nuevo 2027 GRATIS con imágenes originales, frases bonitas y mensajes de buenos deseos para descargar y compartir.",
-    "CANVA.COM 30 tarjetas de ¡Feliz Navidad! y próspero Año Nuevo 2026 para editar e imprimir gratis con frases navideñas cortas, bonitas y creativas ESTADOS UNIDOS, 25/12/2025.- \"La llegada de un nuevo año es la oportunidad perfecta para mirar al futuro con optimismo y esperanza.",
-    "El comienzo de un nuevo año es una oportunidad para acercarse a las personas importantes y expresarles los mejores deseos."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "9fe6eb3af7",
-   "sector": "economia",
-   "titulo": "🍾 50 frases de Bienvenido 2027 - mensajes bonitos y originales para Facebook, Instagram y TikTok",
-   "resumen": "Publica una de estas 50 frases originales de Bienvenido 2027 en Facebook, Instagram y TikTok. Textos frescos para acompañar tus fotos y videos del nuevo año.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/50-frases-de-bienvenido-2027-para-facebook-instagram-y-tiktok-mensajes-originales-y-buenos-deseos-para-recibir-el-ano-nuevo-nnda-nnrt-noticia/",
-   "fecha": "2027-01-01T23:35:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/ZF3DQQAMCZG63KBI7Y7BTYQMNA.png?auth=700416b08dc62da8242391fe6ad3e0621ba3d9f6e207b025a8b9ab2086eb2b39&smart=true&width=2320&height=1320",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/50-frases-de-bienvenido-2027-para-facebook-instagram-y-tiktok-mensajes-originales-y-buenos-deseos-para-recibir-el-ano-nuevo-nnda-nnrt-noticia/",
-   "sintesis": "Publica una de estas 50 frases originales de Bienvenido 2027 en Facebook, Instagram y TikTok. Textos frescos para acompañar tus fotos y videos del nuevo año.",
-   "puntos": [
-    "Publica una de estas 50 frases originales de Bienvenido 2027 en Facebook, Instagram y TikTok.",
-    "Textos frescos para acompañar tus fotos y videos del nuevo año."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "8a888fac96",
-   "sector": "salud",
-   "titulo": "🥃 100 saludos de Feliz Año Nuevo 2027 para WhatsApp - mensajes originales y felicitaciones bonitas para dedicar a tus seres queridos",
-   "resumen": "Encuentra 100 saludos de Feliz Año Nuevo 2027 para WhatsApp. Comparte mensajes antes y después de medianoche con familiares y amigos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/100-saludos-de-feliz-ano-nuevo-2027-para-whatsapp-felicitaciones-bonitas-y-mensajes-originales-para-dedicar-a-tus-seres-queridos-nnda-nnrt-noticia/",
-   "fecha": "2027-01-01T23:30:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/LVGXZSYU4VEXFO7SEPR72OQJXA.jpg?auth=88b8c0d55b1d15c582e9c954d3726da7d1439097a06dd7621c2b1ecbdfb3554c&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/100-saludos-de-feliz-ano-nuevo-2027-para-whatsapp-felicitaciones-bonitas-y-mensajes-originales-para-dedicar-a-tus-seres-queridos-nnda-nnrt-noticia/",
-   "sintesis": "Comparte mensajes antes y después de medianoche con familiares y amigos. La elección del mensaje también depende de quién lo recibirá.",
-   "puntos": [
-    "Comparte mensajes antes y después de medianoche con familiares y amigos.",
-    "La elección del mensaje también depende de quién lo recibirá.",
-    "No es lo mismo felicitar a un familiar, escribirle a un amigo de toda la vida, saludar a un compañero de trabajo o enviar unas palabras a alguien con quien se mantiene una relación especial."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Una vez que termina la cuenta regresiva, llegan las felicitaciones y los primeros mensajes del 1 de enero."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "f19d60f830",
+   "id": "5cd6b1f6e0",
    "sector": "mundo",
-   "titulo": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente",
-   "resumen": "Lo precisaron en una carta al Congreso, en la que parecen querer reforzar la justificación ofrecida por Trump para la acción militar del lunes pasado en La Habana",
-   "fuente": "El País América",
-   "url": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
-   "fecha": "2027-01-01T23:28:31Z",
+   "titulo": "Hay al menos 31 muertos en un ataque aéreo a paramilitares en Colombia - The New York Times",
+   "resumen": "Hay al menos 31 muertos en un ataque aéreo a paramilitares en Colombia The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjZuRUEzWGJtZjA3OHJwZUFmdFNqcXdpX3oyUUY3NlVpMjUwUFZNZEJLTUF0NjNkSy15WGxMQi1HUFpTTkliSkxyWWkxZ2h5VmRSZG9sbTBxOFV1VER6bEtPNkZDWnFFeFJCVEM0b25qd0pnR1k0M2Fyb1lxMUE1SjhrUkFwZjJrMktwMFBWMmthWW9KVzlhS1RpRQ?oc=5",
+   "fecha": "2027-01-01T23:44:06Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/L7RHINWZZFODRDTBAW5O6BPRMU.jpg?auth=862a5d46db351e926a54d5a8f051024398eb7decc7f1136cfe092478d093a7c1",
+   "imagen": null,
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -3602,100 +4456,9 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
-   "sintesis": "Lo precisaron en una carta al Congreso, en la que parecen querer reforzar la justificación ofrecida por Trump para la acción militar del lunes pasado en La Habana Las agencias de inteligencia de Estados Unidos dijeron en una carta al Congreso que Cuba intensificó a inicios de 2026 —posiblemente debido a la captura del expresidente Nicolás Maduro en Venezuela— el desarrollo de drones para defenderse de una potencial acción militar de Washington.",
-   "puntos": [
-    "Lo precisaron en una carta al Congreso, en la que parecen querer reforzar la justificación ofrecida por Trump para la acción militar del lunes pasado en La Habana",
-    "Las agencias de inteligencia de Estados Unidos dijeron en una carta al Congreso que Cuba intensificó a inicios de 2026 —posiblemente debido a la captura del expresidente Nicolás Maduro en Venezuela— el desarrollo de drones para defenderse de una potencial acción militar de Washington.",
-    "Sin embargo, los jefes de inteligencia no mencionaron planes de La Habana para algún ataque inminente y admitieron que la isla es incapaz en este momento de producir a gran escala componentes avanzados para sistemas no tripulados."
-   ],
-   "datos": [
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "La misiva, fechada el 31 de diciembre, parece querer reforzar la justificación ofrecida por el…"
-    },
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "…por el director de inteligencia nacional, Jay Clayton, el 28 de diciembre junto a Trump: que Cuba había incrementado la fabricación…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "fcfe10a96f",
-   "sector": "economia",
-   "titulo": "🥂 30 imágenes de Feliz Nochevieja 2026: tarjetas con frases bonitas y felicitaciones para enviar el 31 de diciembre",
-   "resumen": "Descubre 30 imágenes de Feliz Nochevieja 2026 con mensajes, frases y felicitaciones para compartir el 31 de diciembre con familiares, amigos y seres queridos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/30-imagenes-de-feliz-nochevieja-2026-tarjetas-con-frases-bonitas-y-felicitaciones-para-compartir-el-31-de-diciembre-nnda-nnrt-noticia/",
-   "fecha": "2027-01-01T23:25:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/UP4N6SP7NNDNZBRU7RALINUF2I.jpg?auth=927d118928b1447d685093f19a79c53596e3d92d4ad3a78038cff7a19d8acb9c&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Descubre 30 imágenes de Feliz Nochevieja 2026 con mensajes, frases y felicitaciones para compartir el 31 de diciembre con familiares, amigos y seres queridos.",
-   "puntos": [
-    "Descubre 30 imágenes de Feliz Nochevieja 2026 con mensajes, frases y felicitaciones para compartir el 31 de diciembre con familiares, amigos y seres queridos."
-   ],
-   "datos": [
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "🥂 30 imágenes de Feliz Nochevieja 2026: tarjetas con frases bonitas y felicitaciones para enviar el 31 de diciembre."
-    }
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mix/respuestas/30-imagenes-de-feliz-nochevieja-2026-tarjetas-con-frases-bonitas-y-felicitaciones-para-compartir-el-31-de-diciembre-nnda-nnrt-noticia/"
-  },
-  {
-   "id": "3851a381e1",
-   "sector": "nino",
-   "titulo": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbm5fbERnMWJkME9IRVUtbGhieHFFVHgyN1NYempnT1d4ZDBoTFdwa0xzem5pcHBVLUJoMUdhNmdPUE5uWW1iYUFqR19ndk4taDBLa1FSRXYtOGgwZEJ5ejJmRjBiUzlCV0hNeGxtU0ExQ3lkclJOdVhOZFRmYVZmNjhSYzFvX2ZlVG9wZmdmTmxlUGQ3Vy0ta0V2aXcwVGNCUXVmV2UwTFVuU2FGZU5wWUNaUVgycWxGUnBLVC1kaHBrdGhQWUl2azln0gHPAUFVX3lxTE1DRGhsY01oUC1yMnRQLTZfRnJMdDlOdS1hZ1FyaWNlaGh4Y011OEhUMmZvcTM2UnFuRDlHb0lIUEtmb3A0UGlXVWdUUS1lX2J4YmRxRkdtU3JpcnhxM3h4T0F1ZWdlYUxFOE9GZkk5UXFVN0xKRElaVUpqVUFuaEVHekNub2JYZG9PUFBtQU5OX0EtWlJKU2VWbVRNQ0wwMjZ2UU90SnctblY2WXdJUm1pc1BjdE1YbjdzeHFJYTlXRlRTSDEtdmM0UFRNM25xcw?oc=5",
-   "fecha": "2027-01-01T23:08:25Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2027/01/01/6b3830f3487dc75cba085678.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/politica/2027/01/01/por-primera-vez-en-30-anos-academia-diplomatica-frena-su-ingreso-alegando-el-nino-40055",
-   "sintesis": "La medida del canciller Carlos Espá revive el recuerdo del cierre impuesto por la dictadura de Fujimori. Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas.",
-   "puntos": [
-    "La medida del canciller Carlos Espá revive el recuerdo del cierre impuesto por la dictadura de Fujimori.",
-    "Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas.",
-    "Resumen Escuchar Compartir A mediados de diciembre, 33 jóvenes de nueve regiones celebraron su incorporación al Servicio Diplomático, el cuerpo de profesionales que representa al Perú en el exterior."
-   ],
-   "datos": [
-    {
-     "v": "30 años",
-     "t": "cantidad",
-     "c": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño."
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "El 31 de diciembre se enteraron de que tendrán que aguardar, sin saber hasta cuándo.."
-    }
-   ],
-   "acceso": "abierto"
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2027/01/01/espanol/america-latina/colombia-ataque-paramilitares.html",
+   "acceso": "sin_verificar"
   },
   {
    "id": "be7d4f8682",
@@ -3798,51 +4561,6 @@ window.NOTICIAS = {
    "acceso": "restringido"
   },
   {
-   "id": "d770bcc74b",
-   "sector": "deporte",
-   "titulo": "San Martín vs. Atenea EN VIVO: ¿a qué hora juegan y dónde ver la fecha 1 de la fase 2 de la Liga Peruana de Vóley?",
-   "resumen": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317",
-   "fecha": "2027-01-01T22:48:46Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2027/01/01/240824_1944371.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea. Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
-   "puntos": [
-    "Las ‘santas’ debutan en la segunda fase del campeonato peruano frente a Atlético Atenea.",
-    "Conoce todos los detalles del partido, que se disputará en Villa El Salvador.",
-    "La Liga Peruana de Vóley 2026-2027 entra en una nueva etapa y los equipos vuelven a la cancha con la mira puesta en la clasificación a los playoffs."
-   ],
-   "datos": [
-    {
-     "v": "3-0",
-     "t": "marcador",
-     "c": "Las ‘santas’ vencieron por 3-0 a Atenea el pasado 28 de noviembre, durante la primera fase del torneo."
-    },
-    {
-     "v": "28 de noviembre",
-     "t": "fecha",
-     "c": "Las ‘santas’ vencieron por 3-0 a Atenea el pasado 28 de noviembre, durante la primera fase del torneo."
-    },
-    {
-     "v": "2 de enero de 2027",
-     "t": "fecha",
-     "c": "…partido entre San Martín y Atenea se disputará este sábado 2 de enero de 2027 en el Coliseo Lucha Fuentes de Villa El Salvador…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/voley/mas-voley/san-martin-vs-atenea-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-1-fase-2-de-la-liga-peruana-de-voley-2027-via-latina-partidos-de-hoy-noticia-1725317"
-  },
-  {
    "id": "ad5d152bb8",
    "sector": "mundo",
    "titulo": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
@@ -3861,14 +4579,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-ir%C3%A1n/a-80333194",
    "sintesis": "El mandatario Donald Trump amenazó con \"aniquilar\" la economía de Irán, que ya anunció una respuesta \"contundente y decisiva\" a los ataques. Trump también advirtió que cualquier represalia que afectara la infraestructura de seguridad de la región provocaría que la economía iraní quedara \"aniquilada\".",
    "puntos": [
     "El mandatario Donald Trump amenazó con \"aniquilar\" la economía de Irán, que ya anunció una respuesta \"contundente y decisiva\" a los ataques.",
     "Trump también advirtió que cualquier represalia que afectara la infraestructura de seguridad de la región provocaría que la economía iraní quedara \"aniquilada\".",
     "\"Estados Unidos atacó a la República Islámica de Irán con misiles, aviones y drones, en una ofensiva como pocas veces se ha visto en la era militar moderna\", escribió en su red Truth Social."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-ir%C3%A1n/a-80333194"
+   "acceso": "abierto"
   },
   {
    "id": "31e2010e55",
@@ -3938,61 +4656,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "f18d31ff4f",
-   "sector": "mundo",
-   "titulo": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
-   "resumen": "El mandatario anuncia un alza a los aranceles de vehículos y componentes de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años",
-   "fuente": "El País América",
-   "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
-   "fecha": "2027-01-01T20:52:31Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/7WQCWDT2QZPEDHI7OSCXZYHPKA.jpg?auth=c2d0c9b2099f6bd87df51caae852669ccc5af2c5feff8ac1b62e834aa422d921",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
-   "sintesis": "El mandatario anuncia un alza a los aranceles de vehículos y componentes de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años",
-   "puntos": [
-    "El mandatario anuncia un alza a los aranceles de vehículos y componentes de Canadá.",
-    "Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años",
-    "La Administración de Donald Trump intensifica la presión comercial contra varios países nada más arrancar el nuevo año."
-   ],
-   "datos": [
-    {
-     "v": "25%",
-     "t": "porcentaje",
-     "c": "…aranceles a los coches y componentes de Canadá pasarán del 25% al 35%, un porcentaje que, si bien es menor que el 50% con…"
-    },
-    {
-     "v": "35%",
-     "t": "porcentaje",
-     "c": "…a los coches y componentes de Canadá pasarán del 25% al 35%, un porcentaje que, si bien es menor que el 50% con el que…"
-    },
-    {
-     "v": "50%",
-     "t": "porcentaje",
-     "c": "…del 25% al 35%, un porcentaje que, si bien es menor que el 50% con el que amenazó, ha vuelto a encender las alarmas al…"
-    },
-    {
-     "v": "15 años",
-     "t": "cantidad",
-     "c": "Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años."
-    },
-    {
-     "v": "3 de enero",
-     "t": "fecha",
-     "c": "…nueva mayoría en las dos cámaras legislativas a partir del 3 de enero.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "dd9fea1bf8",
    "sector": "mundo",
    "titulo": "Asciende a 72 el número de muertos por avalanchas en Cachemira india",
@@ -4054,41 +4717,6 @@ window.NOTICIAS = {
     "En cambio, el gobierno cubano dice que los drones aéreos y navales fabricados en la instalación militar bombardeada por Estados Unidos tenían fines exclusivamente \"defensivos\"."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "aad18719ea",
-   "sector": "mundo",
-   "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
-   "resumen": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
-   "fuente": "El País América",
-   "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
-   "fecha": "2027-01-01T17:32:52Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/GCEX5IJMMBDXDBX572GTQFQVKI.JPG?auth=9434a9641edfd615e5d34440d64f6d4c91f3d32457dbd60c670d812c8137878f",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar Cuba ha admitido este viernes que al menos uno de los edificios en un complejo militar-industrial alcanzado por bombas estadounidenses en la madrugada del lunes pasado albergaba una instalación de fabricación de drones.",
-   "puntos": [
-    "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
-    "Cuba ha admitido este viernes que al menos uno de los edificios en un complejo militar-industrial alcanzado por bombas estadounidenses en la madrugada del lunes pasado albergaba una instalación de fabricación de drones.",
-    "Pero ha aclarado enseguida que los drones tenían fines estrictamente defensivos."
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Las autoridades cubanas guiaron este viernes 1 de enero, día en el que la isla celebra el 68 aniversario del…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
   },
   {
    "id": "a2e90a3963",
@@ -4179,29 +4807,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/paolo-guerrero-vigente-a-los-42-anos-conmebol-resalto-su-trayectoria-tras-el-titulo-con-alianza-lima-ultimas-noticia/"
-  },
-  {
-   "id": "d27664ae2f",
-   "sector": "politica",
-   "titulo": "Un Senado al servicio del Perú",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oRUpkbkNaNXlEdnc3RlptYU92dnFTVGxqaWx2LVN3WGhhcXlFZy1GbU1ocHZ2SGt2Vy02eGdvT1QzT2t6TUpPc2dzaVFjeFFGb1p3NGhPbW5wakZmODJILWxwTzVaN1BPVE9sY2VkUlJ6UWVmcjJJ?oc=5",
-   "fecha": "2027-01-01T17:05:33Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/06/Alejandro-Munante-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/un-senado-al-servicio-del-peru-2/",
-   "acceso": "sin_verificar"
   },
   {
    "id": "9721f5fe48",
@@ -4331,7 +4936,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2027/01/01/espanol/estados-unidos/trump-prohibe-autos-chinos.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "datos": [
     {
      "v": "15 años",
@@ -4756,39 +5361,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "da22819141",
-   "sector": "politica",
-   "titulo": "Gobiernos regionales y municipales: HOY 1 de enero comienza el periodo 2027-2030 de las nuevas autoridades",
-   "resumen": "Este viernes 1 de enero de 2027 comienza un nuevo periodo de gestión para las autoridades regionales y municipales elegidas en las…",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/politica/gobiernos-regionales-y-municipales-hoy-1-de-enero-comienza-el-periodo-2027-2030-de-las-nuevas-autoridades/",
-   "fecha": "2027-01-01T14:30:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/Proyecto-nuevo-2-1.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://caretas.pe/politica/gobiernos-regionales-y-municipales-hoy-1-de-enero-comienza-el-periodo-2027-2030-de-las-nuevas-autoridades/",
-   "sintesis": "Este viernes 1 de enero de 2027 comienza un nuevo periodo de gestión para las autoridades regionales y municipales elegidas en las…",
-   "puntos": [
-    "Este viernes 1 de enero de 2027 comienza un nuevo periodo de gestión para las autoridades regionales y municipales elegidas en las…"
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Gobiernos regionales y municipales: HOY 1 de enero comienza el periodo 2027-2030 de las nuevas autoridades."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "b8b4b2debd",
    "sector": "mundo",
    "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
@@ -4887,79 +5459,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "88f9e8c728",
-   "sector": "mundo",
-   "titulo": "La Habana: tensa calma tras el ataque de Estados Unidos",
-   "resumen": "Los mercados están abiertos, los cafés, llenos. La Habana parece en calma. Sin embargo, tras los ataques estadounidenses el temor se cierne sobre la capital cubana. ¿Habrá nuevos bombardeos o se impondrá la diplomacia?",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/la-habana-tensa-calma-tras-el-ataque-de-estados-unidos/a-80331665?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2027-01-01T13:11:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80324480_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/la-habana-tensa-calma-tras-el-ataque-de-estados-unidos/a-80331665",
-   "sintesis": "Los mercados están abiertos, los cafés, llenos. Sin embargo, tras los ataques estadounidenses el temor se cierne sobre la capital cubana.",
-   "puntos": [
-    "Los mercados están abiertos, los cafés, llenos.",
-    "Sin embargo, tras los ataques estadounidenses el temor se cierne sobre la capital cubana.",
-    "¿Habrá nuevos bombardeos o se impondrá la diplomacia?"
-   ],
-   "datos": [
-    {
-     "v": "28 años",
-     "t": "cantidad",
-     "c": "Un cambio es necesario, sostiene el hombre de 28 años, pero \"un cambio para mejor, no uno que te haga…"
-    },
-    {
-     "v": "64 años",
-     "t": "cantidad",
-     "c": "\"Sería un acto de agresión no provocado\", comenta a DW el hombre, de 64 años."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "6759eaf149",
-   "sector": "salud",
-   "titulo": "Año Nuevo 2027: mensajes e imágenes para compartir este 1 de enero por WhatsApp",
-   "resumen": "¡Llegó el Año Nuevo 2027! Este viernes 1 de enero, muchas personas aprovechan el inicio del año para enviar saludos a sus…",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/sociedad/ano-nuevo-2027-mensajes-e-imagenes-para-compartir-este-1-de-enero-por-whatsapp/",
-   "fecha": "2027-01-01T13:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/1-80.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://caretas.pe/sociedad/ano-nuevo-2027-mensajes-e-imagenes-para-compartir-este-1-de-enero-por-whatsapp/",
-   "sintesis": "Este viernes 1 de enero, muchas personas aprovechan el inicio del año para enviar saludos a sus…",
-   "puntos": [
-    "Este viernes 1 de enero, muchas personas aprovechan el inicio del año para enviar saludos a sus…"
-   ],
-   "datos": [
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "Año Nuevo 2027: mensajes e imágenes para compartir este 1 de enero por WhatsApp."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "67aed4947a",
    "sector": "mundo",
    "titulo": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
@@ -5014,7 +5513,7 @@ window.NOTICIAS = {
    "fecha": "2027-01-01T11:38:14Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fac9/live/3a74a5e0-0473-11f2-b462-6bbda1ac84cb.jpg",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b65b/live/55311670-0699-11f2-b95c-3b742ce37f43.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -5088,106 +5587,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "7709e237e4",
-   "sector": "mundo",
-   "titulo": "Ucrania acusa a Rusia de violar el alto al fuego más de 5.700 veces",
-   "resumen": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las hostilidades.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-más-de-5-700-veces/a-80330777?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2027-01-01T11:09:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80293002_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-m%C3%A1s-de-5700-veces/a-80330777",
-   "sintesis": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las hostilidades. Antes el Ministerio de Defensa ruso también había acusado a Ucrania de violar la tregua.",
-   "puntos": [
-    "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las hostilidades.",
-    "Antes el Ministerio de Defensa ruso también había acusado a Ucrania de violar la tregua.",
-    "Ya en el anterior cese de las hostilidades, en Navidad, ambas partes se habían responsabilizado de numerosas violaciones."
-   ],
-   "datos": [
-    {
-     "v": "30 de diciembre de 2026",
-     "t": "fecha",
-     "c": "La tregua de 48 horas en la guerra entró en vigor el miércoles 30 de diciembre de 2026 a las 21:01 GMT."
-    },
-    {
-     "v": "7 de enero de 2027",
-     "t": "fecha",
-     "c": "El próximo regirá los días 6 y 7 de enero de 2027 con motivo de la navidad ortodoxa."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "7315031f28",
-   "sector": "mundo",
-   "titulo": "Suda todo en el Año Nuevo",
-   "resumen": "Se están abriendo nuevos spas por toda la ciudad.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/culture/goings-on/sweat-it-out-in-the-new-year",
-   "fecha": "2027-01-01T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b25b6e3e9c3ca8066e38b50/master/pass/SchwetNY_PrintFile.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Sweat It Out in the New Year",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/culture/goings-on/sweat-it-out-in-the-new-year",
-   "sintesis": "Rachel Syme on new spas that are opening all over New York City. The area near the Flatiron Building has lately become Manhattan’s unofficial spa district.",
-   "puntos": [
-    "Rachel Syme on new spas that are opening all over New York City.",
-    "The area near the Flatiron Building has lately become Manhattan’s unofficial spa district.",
-    "Further downtown, you’ll find Lore Bathing Club, in NoHo (with both Finnish and infrared saunas); Furoya, near Union Square (a totally silent sauna, where…"
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "e170208308",
-   "sector": "mundo",
-   "titulo": "Donald Antrim lee V. S. Pritchett",
-   "resumen": "El autor se une a Deborah Treisman para leer y analizar “The Fall”, de V. Pritchett, publicado en The New Yorker en 1970.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett",
-   "fecha": "2027-01-01T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b2ab6e94674d3d6cfb4f4b4/master/pass/Fiction-Podcast-Donald-Antrim-Klub-knjizevnika.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Donald Antrim Reads V. S. Pritchett",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett",
-   "sintesis": "On the Fiction Podcast, Donald Antrim joins Deborah Treisman to read and discuss “The Fall,” by V. Pritchett, which was published in The New Yorker in 1970.",
-   "puntos": [
-    "On the Fiction Podcast, Donald Antrim joins Deborah Treisman to read and discuss “The Fall,” by V.",
-    "Pritchett, which was published in The New Yorker in 1970.",
-    "Search Search Open Navigation Menu Menu Fiction Podcast Donald Antrim Reads V."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "69d55c6d97",
    "sector": "mundo",
    "titulo": "Caricatura diaria: viernes 1 de enero",
@@ -5225,6 +5624,66 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "e170208308",
+   "sector": "mundo",
+   "titulo": "Donald Antrim lee V. S. Pritchett",
+   "resumen": "El autor se une a Deborah Treisman para leer y analizar “The Fall”, de V. Pritchett, publicado en The New Yorker en 1970.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett",
+   "fecha": "2027-01-01T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2ab6e94674d3d6cfb4f4b4/master/pass/Fiction-Podcast-Donald-Antrim-Klub-knjizevnika.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Donald Antrim Reads V. S. Pritchett",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett",
+   "sintesis": "On the Fiction Podcast, Donald Antrim joins Deborah Treisman to read and discuss “The Fall,” by V. Pritchett, which was published in The New Yorker in 1970.",
+   "puntos": [
+    "On the Fiction Podcast, Donald Antrim joins Deborah Treisman to read and discuss “The Fall,” by V.",
+    "Pritchett, which was published in The New Yorker in 1970.",
+    "Search Search Open Navigation Menu Menu Fiction Podcast Donald Antrim Reads V."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "7315031f28",
+   "sector": "mundo",
+   "titulo": "Suda todo en el Año Nuevo",
+   "resumen": "Se están abriendo nuevos spas por toda la ciudad.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/culture/goings-on/sweat-it-out-in-the-new-year",
+   "fecha": "2027-01-01T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b25b6e3e9c3ca8066e38b50/master/pass/SchwetNY_PrintFile.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Sweat It Out in the New Year",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/culture/goings-on/sweat-it-out-in-the-new-year",
+   "sintesis": "Rachel Syme on new spas that are opening all over New York City. The area near the Flatiron Building has lately become Manhattan’s unofficial spa district.",
+   "puntos": [
+    "Rachel Syme on new spas that are opening all over New York City.",
+    "The area near the Flatiron Building has lately become Manhattan’s unofficial spa district.",
+    "Further downtown, you’ll find Lore Bathing Club, in NoHo (with both Finnish and infrared saunas); Furoya, near Union Square (a totally silent sauna, where…"
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "5ac8707a90",
    "sector": "mundo",
    "titulo": "Dieta y salud mental: lo que sabe la ciencia - The New York Times",
@@ -5244,66 +5703,12 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "http://www.nytimes.com/es/2027/01/01/espanol/ciencia-y-tecnologia/dieta-salud-mental.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "sintesis": "Dieta y salud mental: lo que sabe la ciencia The New York Times",
    "puntos": [
     "Dieta y salud mental: lo que sabe la ciencia The New York Times"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "4c303674d4",
-   "sector": "mundo",
-   "titulo": "2026: el año “perro” que vivimos en Venezuela",
-   "resumen": "Tras la captura de Maduro y bajo la tutela de Washington, el chavismo retiene el poder en una transición incierta que no ha traído democracia ni alivio económico",
-   "fuente": "El País América",
-   "url": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
-   "fecha": "2027-01-01T09:30:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/TCLM2CFXGFEX7MPTELQ46SHFDE.JPG?auth=29089609c819116482941bc44e584dd741ed7a60b4463626fc83d24de3b56f9b",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
-   "sintesis": "Tras la captura de Maduro y bajo la tutela de Washington, el chavismo retiene el poder en una transición incierta que no ha traído democracia ni alivio económico",
-   "puntos": [
-    "Tras la captura de Maduro y bajo la tutela de Washington, el chavismo retiene el poder en una transición incierta que no ha traído democracia ni alivio económico"
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "1452f66fcc",
-   "sector": "mundo",
-   "titulo": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
-   "resumen": "El presidente de Estados Unidos no descartó nuevos bombardeos contra la isla, aunque rechazó dar detalles de posibles ataques. También habló sobre Irán y Canadá.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2027-01-01T09:29:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80329854_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/donald-trump-cree-que-el-r%C3%A9gimen-cubano-se-acabar%C3%A1-yendo/a-80330261",
-   "sintesis": "El presidente de Estados Unidos no descartó nuevos bombardeos contra la isla, aunque rechazó dar detalles de posibles ataques. Trump impuso un asfixiante embargo petrolero a Cuba desde enero y la dejó sin su mayor aliado regional, Venezuela, tras la captura del presidente Nicolás Maduro, a comienzos de 2026.",
-   "puntos": [
-    "El presidente de Estados Unidos no descartó nuevos bombardeos contra la isla, aunque rechazó dar detalles de posibles ataques.",
-    "Trump impuso un asfixiante embargo petrolero a Cuba desde enero y la dejó sin su mayor aliado regional, Venezuela, tras la captura del presidente Nicolás Maduro, a comienzos de 2026.",
-    "Y en la madrugada de este lunes, ordenó el ataque a instalaciones industriales militares en la zona portuaria de La Habana ."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "374f8dda5d",
@@ -5324,6 +5729,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o",
    "sintesis": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana. El expresidente de Cuba Raúl Castro envió un mensaje a los habitantes de la isla en el que afirmó que el país saldrá adelante, más allá de los obstáculos.",
    "puntos": [
     "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
@@ -5337,8 +5743,7 @@ window.NOTICIAS = {
      "c": "Se trata de la primera vez que Castro, de 95 años, se pronuncia públicamente tras el ataque de Estados…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o"
+   "acceso": "abierto"
   },
   {
    "id": "0cdce59d39",
@@ -5350,7 +5755,7 @@ window.NOTICIAS = {
    "fecha": "2027-01-01T08:23:53Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0241/live/8e3e6890-05b9-11f2-83aa-1be806eb3ef7.jpg",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3cf3/live/692f30d0-0699-11f2-b95c-3b742ce37f43.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -5359,14 +5764,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o",
    "sintesis": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año. Con fuegos artificiales y luces, ciudades de todo el mundo dieron la bienvenida a 2027.",
    "puntos": [
     "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
     "Con fuegos artificiales y luces, ciudades de todo el mundo dieron la bienvenida a 2027.",
     "Desde las espectaculares imágenes en la Ópera de Sídney, la Lotte World Tower de Seúl, el Big Ben y el London Eye, en Londres, hasta el Taipei 101 o el espectáculo en Times Square, en Nueva York."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o"
+   "acceso": "abierto"
   },
   {
    "id": "44d04c2b57",
@@ -5398,29 +5803,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "200de28915",
-   "sector": "nino",
-   "titulo": "Necesitamos un gobierno que hable claro frente a El Niño",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlRTb3psc1ZxdndyanRpZTByQmxEVERiNDBqMXdnb0x2aEdGS2t0aHlTbmQzelZRbmpjci1DTG9Tcmh2Q0ZKMGtvVlpPWXc3NlRlbENEZVB3Vm9TZWt3VUJsaVVpNFpvZEsweHBPZ2V2RU80aVFsNFd1OTV5aW9jQk1kT3dYOWhqR3pJdml5WGJQalFoaWxF?oc=5",
-   "fecha": "2027-01-01T08:14:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/09/Carlos-de-la-Torre-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/necesitamos-un-gobierno-que-hable-claro-frente-a-el-nino/",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "8a263f849b",
    "sector": "mundo",
    "titulo": "12 predicciones para 2027: cómo será la vida en el nuevo año - The New York Times",
@@ -5440,7 +5822,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2027/01/01/espanol/estilos-de-vida/predicciones-2027.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -5462,8 +5844,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2027/01/01/espanol/opinion/cuba-disidentes-revolucion-castro.html",
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -5491,34 +5873,6 @@ window.NOTICIAS = {
     "China acusó a Washington de adoptar una “típica medida unilateral y proteccionista” y advirtió que defenderá a su industria para “resguardar los intereses nacionales de soberanía, seguridad y desarrollo”.",
     "\"Nos oponemos firmemente a la insistencia del Congreso estadounidense en impulsar esta legislación y tomaremos contramedidas contundentes para resguardar firmemente los intereses nacionales de soberanía, seguridad y desarrollo\", anunció el vocero por medio de un comunicado.",
     "En este no se detallan las medidas, y se limita a indicar que serán anunciadas \"en su debido tiempo\"."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "172cc4d1c6",
-   "sector": "mundo",
-   "titulo": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
-   "resumen": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cmdee277j9npo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T07:31:32Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/598f/live/acb77860-0470-11f2-b462-6bbda1ac84cb.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cmdee277j9npo",
-   "sintesis": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026. Ya sean documentales o explicativos, noticias de última hora o curiosidades, en formato horizontal o vertical tanto de política y economía como de ciencia, cultura o educación, en BBC Mundo cada día buscamos darte lo mejor de nuestro periodismo en video.",
-   "puntos": [
-    "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026.",
-    "Ya sean documentales o explicativos, noticias de última hora o curiosidades, en formato horizontal o vertical tanto de política y economía como de ciencia, cultura o educación, en BBC Mundo cada día buscamos darte lo mejor de nuestro periodismo en video.",
-    "Y esa diversidad de contenidos y formatos es justamente lo que refleja esta playlist con los videos más populares de nuestro canal de YouTube en el año."
    ],
    "acceso": "abierto"
   },
@@ -5609,56 +5963,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "a2ed97e606",
-   "sector": "mundo",
-   "titulo": "Zohran Mamdani, el alcalde que revolucionó Nueva York, arrasó en las redes y sorprendió por su buena relación con Trump",
-   "resumen": "El primer alcalde musulmán y socialista de la ciudad se convierte en una estrella de la izquierda con sus medidas sociales, pero afronta la preocupación por la seguridad tras la muerte de un cocinero chino en el metro",
-   "fuente": "El País América",
-   "url": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
-   "fecha": "2027-01-01T04:45:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/MEP6XQADYFK4ZGA3HVVZIENGJA.jpg?auth=c53b29d6764490961fe6d4906c313ef5ca526c3a60a39d163de366c78a564e1f",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
-   "sintesis": "El primer alcalde musulmán y socialista de la ciudad se convierte en una estrella de la izquierda con sus medidas sociales, pero afronta la preocupación por la seguridad tras la muerte de un cocinero chino en el metro Las dos cuentas de Instagram de Zohran Mamdani, con un total de 19 millones de seguidores, no han tenido un respiro este año.",
-   "puntos": [
-    "El primer alcalde musulmán y socialista de la ciudad se convierte en una estrella de la izquierda con sus medidas sociales, pero afronta la preocupación por la seguridad tras la muerte de un cocinero chino en el metro",
-    "Las dos cuentas de Instagram de Zohran Mamdani, con un total de 19 millones de seguidores, no han tenido un respiro este año.",
-    "Incluso, en plena euforia por la victoria histórica de los Knicks, un muchacho se hizo viral este verano al celebrar al equipo de baloncesto más emblemático de la ciudad con la frase “ My mayor’s Muslim / My bagel’s Jewish ” ( “Mi alcalde es musulmán, mi bagel [panecillo redondo con agujero] es judío”)."
-   ],
-   "datos": [
-    {
-     "v": "19 millones de seguidores",
-     "t": "escala",
-     "c": "Las dos cuentas de Instagram de Zohran Mamdani, con un total de 19 millones de seguidores, no han tenido un respiro este año."
-    },
-    {
-     "v": "35 años",
-     "t": "cantidad",
-     "c": "Un hombre nacido hace 35 años en Uganda, que había obtenido en 2018 la ciudadanía…"
-    },
-    {
-     "v": "365 días",
-     "t": "cantidad",
-     "c": "En estos 365 días, ha sido un alcalde hiperactivo y omnipresente, el reverso…"
-    },
-    {
-     "v": "1 de enero de 2026",
-     "t": "fecha",
-     "c": "“Compañeros neoyorquinos, hoy comienza una nueva era”, dijo pletórico el 1 de enero de 2026, en su discurso de investidura."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "0422ed4835",
    "sector": "politica",
    "titulo": "Perú arranca el 2027 entre la indignación y la emergencia: La factura política de Keiko Fujimori como presidenta (VIDEO)",
@@ -5729,52 +6033,6 @@ window.NOTICIAS = {
      "v": "4.4%",
      "t": "porcentaje",
      "c": "…total de anuncios en 2025; ahora, este porcentaje sube a 4.4%.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "04b77c1ae7",
-   "sector": "politica",
-   "titulo": "Partido Morado se despide tras perder inscripción: “Concluye un ciclo de nuestra historia política”",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLVlFQVhobk5IYjg4QUMxMUh2cWxndDJnN0RqbXd6MVRiRnh6c1J4UFp0VEowT1MwT3FMV0pTT1JkT2hPNzluZUFnTjdVUmxDQXA1bkhGbUJTX2M1LVJIWWdzZ05MVU03NFhlbmE2cGdPVXNHYjJHTzltNk5mdEtoVUIyXzRQVGZRU215M3Bvb2FDTjJLRUJscEtOa2VHazZIUUJmVUVCYTRTUTJJWldtWTNpS1lMd0V1QWh1bDUxRFQ5VVNJVTBubnlOZk5yWTcxTHU1U2xKMGtuaWVMUnlGWUJrYVBjd0gt0gHuAUFVX3lxTE05M0RVZzFiWHJhVVh2VTBHSnVKWmxyTEZDTnVsMXZmcEhZZU9FOUpsWGp4YmVKX2VKak96NmR2VlFQMGxfMFFMOVdLTlZIaFZ5R1ZyQTFIbl9fZ2JYbi1SQzJqcnJocWdJREFKb3JiVXNqd2JuOG9nM3BnS2lNWDVoSkVVUUEzOHg3eVlHU1l4ejh2SlJnVmxMa1N2YjRwQW1fTGtMZlhRYUo4SEw5WklQRVBUM2lIRDBPcWFMY0xtM0NXZXJKZmlnLWdqcDZKbzRiMjlWQklySEdZeEoweXdBMHhHeTQtYTBfM1Q5QkE?oc=5",
-   "fecha": "2027-01-01T02:31:34Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/12/31/6b370fc146352736b20b518f.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/politica/2026/12/31/partido-morado-se-despide-tras-perder-inscripcion-concluye-un-ciclo-de-nuestra-historia-politica-hnews-2297503",
-   "sintesis": "La agrupación política se despidió después de 10 años de vida política. Perdieron su inscripción tras no obtener representación en el Congreso.",
-   "puntos": [
-    "La agrupación política se despidió después de 10 años de vida política.",
-    "Perdieron su inscripción tras no obtener representación en el Congreso.",
-    "Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas."
-   ],
-   "datos": [
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "La agrupación política se despidió después de 10 años de vida política."
-    },
-    {
-     "v": "12 días",
-     "t": "cantidad",
-     "c": "Puedes ver Minedu retira las Palmas Magisteriales a Vizcarra 12 días después de que se confirmara su condena por sobornos"
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "A través de un pronunciamiento publicado este 31 de diciembre, la agrupación comunicó el fin de un ciclo que comenzó…"
     }
    ],
    "acceso": "abierto"
@@ -5960,48 +6218,6 @@ window.NOTICIAS = {
      "v": "4 de enero",
      "t": "fecha",
      "c": "…del inicio de la pretemporada, programada para el lunes 4 de enero con las revisiones médicas al plantel."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "8020f86b46",
-   "sector": "mundo",
-   "titulo": "Trump aumenta los aranceles sobre automóviles y autopartes canadienses al 35%, reavivando la guerra comercial",
-   "resumen": "Sin embargo, la Casa Blanca no cumplió con la amenaza anterior del presidente de duplicar los aranceles a las importaciones de automóviles canadienses. Donald Trump ha aumentado los aranceles a los vehículos de pasajeros y repuestos de automóviles canadienses del 25% al ​​35%, dijo la Casa Blanca el jueves, reavivando una...",
-   "fuente": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "fecha": "2026-12-31T23:20:27Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "traducido": true,
-   "url_medio": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "sintesis": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.",
-   "puntos": [
-    "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports",
-    "⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened.",
-    "Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said."
-   ],
-   "datos": [
-    {
-     "v": "35%",
-     "t": "porcentaje",
-     "c": "Trump aumenta los aranceles sobre automóviles y autopartes canadienses al 35%, reavivando la guerra comercial."
-    },
-    {
-     "v": "25%",
-     "t": "porcentaje",
-     "c": "…passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering…"
     }
    ],
    "acceso": "abierto"
@@ -6377,8 +6593,8 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.facebook.com/diario.expreso/posts/-ni%C3%B1o-costero-2027-enfen-advierte-temperaturas-de-hasta-40-c-y-lluvias-extremas/1640334574790814/",
+   "imagen_intentos": 2,
    "datos": [
     {
      "v": "40 °C",
@@ -6424,6 +6640,41 @@ window.NOTICIAS = {
      "v": "30 de diciembre",
      "t": "fecha",
      "c": "En su Comunicado Oficial N.° 23-2026, publicado el 30 de diciembre, el organismo proyectó que el evento alcanzará su mayor…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "7877dfba58",
+   "sector": "ia",
+   "titulo": "OpenAI y Anthropic: la IA crea matemáticas incomprensibles",
+   "resumen": "",
+   "fuente": "El Ecosistema Startup",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNejZDX3hqMmZ3V2x6a19tMHQteHV5WnJvbFNsVjFwZXA2bHYyeEV4TEFJdE9NNjI2VGZTTW9JVTNmN0x3UlJfR0dXcEtmMlBoWWFhaGE0d2VqUTVSakZNWW9vRHBJNkQzX3VYQm5YRnNRWktHSV9KX2MtaHNFbG5vb293TDFIY0pxcXhPd1FuUnJpUQ?oc=5",
+   "fecha": "2026-12-31T19:36:24Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://ecosistemastartup.com/wp-content/uploads/2026/12/openai-anthropic-ia-matematicas-1200x675.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://ecosistemastartup.com/openai-y-anthropic-la-ia-crea-matematicas-incomprensibles/",
+   "sintesis": "Qué pasó: agentes de IA buscando teoremas, no respuestas Según el reportaje del New York Times que recoge TechCrunch, OpenAI soltó… Según el reportaje del New York Times que recoge TechCrunch , OpenAI soltó a sus agentes de inteligencia artificial este otoño a cazar avances en matemáticas y ciencias de la computación.",
+   "puntos": [
+    "Qué pasó: agentes de IA buscando teoremas, no respuestas Según el reportaje del New York Times que recoge TechCrunch, OpenAI soltó…",
+    "Según el reportaje del New York Times que recoge TechCrunch , OpenAI soltó a sus agentes de inteligencia artificial este otoño a cazar avances en matemáticas y ciencias de la computación.",
+    "Con una mezcla de ambas disciplinas que ya se conoce como \"geometría tensorial\", habrían dado con la hipótesis de Riemann , el problema abierto más famoso de las matemáticas."
+   ],
+   "datos": [
+    {
+     "v": "12 de diciembre de 2026",
+     "t": "fecha",
+     "c": "…a su repositorio público de matemáticas en un commit del 12 de diciembre de 2026, incluyendo pruebas reclamadas de la hipótesis de Riemann…"
     }
    ],
    "acceso": "abierto"
@@ -6595,41 +6846,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/deportes/2026/12/31/mr-peet-revelo-por-que-pedro-gallese-no-fue-anunciado-como-fichaje-universitario-tras-rumores-falta-de-entendimiento/"
-  },
-  {
-   "id": "7147ba38e8",
-   "sector": "deporte",
-   "titulo": "La lesión que cambia los planes de Endrick: estará cuatro meses de baja y se aleja su salida del Real Madrid",
-   "resumen": "El delantero brasileño sufrió una fractura en el primer metatarsiano del pie izquierdo y tendrá que pasar por el quirófano.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/futbol-mundial/endrick-sufrio-una-fractura-en-el-pie-izquierdo-y-sera-operado-cuanto-tiempo-estara-de-baja-noticia-1725164",
-   "fecha": "2026-12-31T18:15:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/31/184818_1944078.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El delantero brasileño sufrió una fractura en el primer metatarsiano del pie izquierdo y tendrá que pasar por el quirófano. Los planes de Endrick para el mercado de invierno dieron un giro inesperado.",
-   "puntos": [
-    "El delantero brasileño sufrió una fractura en el primer metatarsiano del pie izquierdo y tendrá que pasar por el quirófano.",
-    "Los planes de Endrick para el mercado de invierno dieron un giro inesperado.",
-    "La lesión llega justo cuando el atacante tenía previsto buscar una salida del Real Madrid para encontrar la continuidad que no había conseguido en el equipo dirigido por José Mourinho."
-   ],
-   "datos": [
-    {
-     "v": "19 años",
-     "t": "cantidad",
-     "c": "…Real Madrid informó sobre el diagnóstico del atacante de 19 años: “Tras las pruebas realizadas hoy a nuestro jugador…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/futbol-mundial/endrick-sufrio-una-fractura-en-el-pie-izquierdo-y-sera-operado-cuanto-tiempo-estara-de-baja-noticia-1725164"
   },
   {
    "id": "4896e936b2",
@@ -6928,51 +7144,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "5d6b0b3319",
-   "sector": "mundo",
-   "titulo": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-   "resumen": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T16:18:13Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0451/live/ce7efdc0-f7e0-11f1-a177-cdd300155b36.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
-   "puntos": [
-    "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India.",
-    "El arquitecto revela cómo narrará los 5.000 años de historia del país.",
-    "Cuando Kulapat Yantrasast tenía 7 años, una noche se quedó dormido en su habitación y a la mañana siguiente se despertó afuera."
-   ],
-   "datos": [
-    {
-     "v": "1.500 millones de personas",
-     "t": "escala",
-     "c": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India."
-    },
-    {
-     "v": "5.000 años",
-     "t": "cantidad",
-     "c": "El arquitecto revela cómo narrará los 5.000 años de historia del país.."
-    },
-    {
-     "v": "7 años",
-     "t": "cantidad",
-     "c": "Cuando Kulapat Yantrasast tenía 7 años, una noche se quedó dormido en su habitación y a la mañana siguiente se despertó afuera.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/c6d914vv78dyo"
-  },
-  {
    "id": "bbe6037712",
    "sector": "mundo",
    "titulo": "Elon Musk usó la IA de Anthropic para entrenar a su chatbot. Y fue descubierto - The New York Times",
@@ -6992,7 +7163,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/31/espanol/negocios/elon-musk-copia-anthropic-ia.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -7061,37 +7232,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://elbuho.pe/2026/12/carlos-espa-participa-en-el-escudo-de-las-americas-en-respaldo-a-trump-tras-el-ataque-a-cuba-mientras-la-habana-lleva-el-caso-a-la-onu-video/"
-  },
-  {
-   "id": "20a1a165b9",
-   "sector": "nino",
-   "titulo": "Fin de año será con lluvia: Senamhi confirma que estas regiones del Perú recibirán el 2027 con precipitaciones y neblina este 1 y 2 de enero",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ3dHT2RUUFVtR1hzd3FTMFNMVnpRbTlOMnZ5N0MxQ3hzZmFhZHF3ak1HLU1BRTJhNzNhT2RzSXczaVNtN0lZM21IeC03ZlkwQV9pMUpyMldQOVEzOEZsTFJKZmRlVEF5WGNEVG5JajN5b1hsSGl1Q1V3dUhVNjVqVDhMMXBlVUZPNThEdGlYWXdIbEdsWHotQnJ5Nkk5UVZLVUJOQ1pSWkxkYXRKd1hKSHprOVA0eEV1a1NsMWplMW8zOEMwY2l3akl6STVUWXpmWHNJd3JSSUtGYUh2eklXdjNjYjU4TTV0amQxU0dCd05GNEluUFNBVmp1eEV0M29YM0FGMkVsODJ4dGVqTGZnNlBPTXhDZUVjR0HSAZ8CQVVfeXFMTWZnOFNwVlpodDFfMXJjYWpFSTV3SDg0MTh0QWVrNG1nZksxUFJMVEFEd0ZNNEFEWXJRMHFHQ1JQZk9fMHZvTHBSLTVlVDZRLWpQUVdCX1hLMlI3bWhmQTN3TDZFQUM1QWtJRjJtTy1VVmRoOGVlZi1WYmtpUTU0NkcyVXRVNVd2SjhkZ1g0d09vOFNVaTAxRHpEekwwck90ZHhsZmd4Vm1QUTdnb2c5WjBkdHJMaW1zNzRldW05NWRWcDZMbFZYOHlsS1NQNWZsalNOSXNLSHBpbU1kYlVPTFo5N0pITmdzUWZtbHBvS3RkSGMxNXJLNmNESWItN1VvS1pVczZSWHdRNjRlS3FZN1NBMWRtenhzbkhObGJKRFk?oc=5",
-   "fecha": "2026-12-31T14:43:55Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/sociedad/2026/12/31/fin-de-ano-sera-con-lluvia-senamhi-confirma-que-estas-regiones-del-peru-recibiran-el-2027-con-precipitaciones-y-neblina-este-1-y-2-de-enero-1476158",
-   "imagen_intentos": 3,
-   "datos": [
-    {
-     "v": "2 de enero",
-     "t": "fecha",
-     "c": "…recibirán el 2027 con precipitaciones y neblina este 1 y 2 de enero."
-    }
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "2456a2c657",
@@ -7458,28 +7598,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ab11a49364",
-   "sector": "nino",
-   "titulo": "Exitosa Noticias. . 🔴🔵 #MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, la vocera del ENFEN, Rina Gabriel, señaló que el Perú podría enfrentar un fenómeno El Niño costero de intensidad superior a…",
-   "resumen": "",
-   "fuente": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRTVYMlBPZXE1Y2c0eVhaNkhjZHNGR0g2ZFZvUDF2ZGs1a21GNThWbU9MMGplM2dXdTdURmR1RXdudTZ6UkIzYzBISGpQM3o5Z0dlODFIMnNuQUFjanBfTnR1SlBaMWdmRVNkblZQcXFqYXQ3VUxWd1hnR0tFZWUzQ1JYU1FjWWpQbVdzdVdteGhtdVRYXzdVaWVIZDJEX2NYcG40c0lIUE9sM0lFTEtGU21hb2pwRENxSWRwVGtEYkoya2JFaUplRWJENHdBT19wV0s4LTNqbWNXRXVCSzY4VXM2M1Myb2R1YVY3NWpYV0xsWVczSHlGY0c2SDFmME0?oc=5",
-   "fecha": "2026-12-31T11:58:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://scontent-sea5-2.xx.fbcdn.net/v/t15.5256-10/982690282_1705540491280764_7342652358358125760_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=Dl47gXaUJNAQ7kNvwEdtXVc&_nc_oc=Adomf4pJJz0-kI1RSnXzqyayrd7bzI6-4E71esRGEnJvLXRrTSEDPCx4PrlOjOmO6oE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=QpUQOgzTmHTo6lJ_lBcZTg&_nc_ss=7b30f&oh=00_AQZSoA6LO51yJ5rzQuK5Q-MYZiEHZHu8G_krZL2cwPaNfg&oe=6B3E94F0",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/reel/1056327680141223/",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "74da020960",
    "sector": "mundo",
    "titulo": "Caricatura diaria: jueves 31 de diciembre",
@@ -7547,36 +7665,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "dabff68122",
-   "sector": "mundo",
-   "titulo": "“Adiós Sur, Adiós” de Hou Hsiao-hsien hace un regreso esencial",
-   "resumen": "Tres décadas después de su realización, el drama sobre la anomia de los gánsteres del maestro taiwanés finalmente se estrenará en los cines de Estados Unidos.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/culture/the-current-cinema/hou-hsiao-hsiens-goodbye-south-goodbye-makes-an-essential-return",
-   "fecha": "2026-12-31T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b2c4ca2df8273f46c6fdeed/master/pass/Chang%20-%20Goodbye%20South%20Goodbye.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/culture/the-current-cinema/hou-hsiao-hsiens-goodbye-south-goodbye-makes-an-essential-return",
-   "sintesis": "Justin Chang reviews Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, starring Jack Kao, Lim Giong, Annie Shizuka Inoh, and Hsu Kuei-Ying. Search Search Open Navigation Menu Menu The New Yorker The Current Cinema Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return Three decades after it was made, the Taiwanese master’s drama of gangster anomie is finally getting a theatrical release in the United States.",
-   "puntos": [
-    "Justin Chang reviews Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, starring Jack Kao, Lim Giong, Annie Shizuka Inoh, and Hsu Kuei-Ying.",
-    "Search Search Open Navigation Menu Menu The New Yorker The Current Cinema Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return Three decades after it was made, the Taiwanese master’s drama of gangster anomie is finally getting a theatrical release in the United States.",
-    "By Justin Chang December 31, 2026 Save this story Save this story Save this story Save this story The first words you hear in the Taiwanese director Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, are “Hello?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "900b5ca3a4",
    "sector": "mundo",
    "titulo": "Silenciar el ruido de la comida",
@@ -7603,6 +7691,36 @@ window.NOTICIAS = {
     "Shouts & Murmurs by Colin Nissan: All I know is that, when I’m eating ham, I’m literally not even thinking about food.",
     "By Colin Nissan December 31, 2026 Save this story Save this story Save this story Save this story I tried everything to stop intrusive food thoughts from disrupting my health journey, and then I finally found something that works.",
     "I’m not going to sit here and pretend I’m some fancy doctor who understands the science behind GLP-1s and ham."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "dabff68122",
+   "sector": "mundo",
+   "titulo": "“Adiós Sur, Adiós” de Hou Hsiao-hsien hace un regreso esencial",
+   "resumen": "Tres décadas después de su realización, el drama sobre la anomia de los gánsteres del maestro taiwanés finalmente se estrenará en los cines de Estados Unidos.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/culture/the-current-cinema/hou-hsiao-hsiens-goodbye-south-goodbye-makes-an-essential-return",
+   "fecha": "2026-12-31T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2c4ca2df8273f46c6fdeed/master/pass/Chang%20-%20Goodbye%20South%20Goodbye.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/culture/the-current-cinema/hou-hsiao-hsiens-goodbye-south-goodbye-makes-an-essential-return",
+   "sintesis": "Justin Chang reviews Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, starring Jack Kao, Lim Giong, Annie Shizuka Inoh, and Hsu Kuei-Ying. Search Search Open Navigation Menu Menu The New Yorker The Current Cinema Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return Three decades after it was made, the Taiwanese master’s drama of gangster anomie is finally getting a theatrical release in the United States.",
+   "puntos": [
+    "Justin Chang reviews Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, starring Jack Kao, Lim Giong, Annie Shizuka Inoh, and Hsu Kuei-Ying.",
+    "Search Search Open Navigation Menu Menu The New Yorker The Current Cinema Hou Hsiao-hsien’s “Goodbye South, Goodbye” Makes an Essential Return Three decades after it was made, the Taiwanese master’s drama of gangster anomie is finally getting a theatrical release in the United States.",
+    "By Justin Chang December 31, 2026 Save this story Save this story Save this story Save this story The first words you hear in the Taiwanese director Hou Hsiao-hsien’s film “Goodbye South, Goodbye,” from 1996, are “Hello?"
    ],
    "acceso": "abierto"
   },
@@ -7671,34 +7789,6 @@ window.NOTICIAS = {
    "acceso": "restringido"
   },
   {
-   "id": "cbddf5d221",
-   "sector": "mundo",
-   "titulo": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
-   "resumen": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”. Por eso, se propuso reclamarla.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T10:26:28Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60ac/live/8df15bf0-fa32-11f1-b7e9-fba478f7680d.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "seccion_internacional_fuente"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cqglrrzlr839o",
-   "sintesis": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”. Daniel Pink jamás se imaginó que, en un punto de su investigación sobre el arrepentimiento, se sentiría como en un \"confesionario\" gigantesco y global.",
-   "puntos": [
-    "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”.",
-    "Daniel Pink jamás se imaginó que, en un punto de su investigación sobre el arrepentimiento, se sentiría como en un \"confesionario\" gigantesco y global.",
-    "Tras invitar a personas en diferentes países a compartir algún arrepentimiento, el escritor se encontró leyendo historias estremecedoras."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "9dae282169",
    "sector": "mundo",
    "titulo": "Negocié el acuerdo con Cuba que Trump destruyó. ¿Por qué lo hizo? - The New York Times",
@@ -7718,7 +7808,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/31/espanol/opinion/trump-cuba.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -7816,7 +7906,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/31/espanol/america-latina/cuba-funcionarios-guerra-trump.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -7889,7 +7979,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-31T03:31:54Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": null,
+   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/12/30/6b35cc9496c1e97c3500ec51.jpg",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -7900,7 +7990,6 @@ window.NOTICIAS = {
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/opinion/2026/12/30/el-peru-desaprovecho-su-mejor-ano-de-precios-en-decadas-1541100",
-   "imagen_intentos": 5,
    "sintesis": "El oro y el cobre dejaron ingresos extraordinarios, aunque el Estado siguió sin convertirlos en mejores servicios. Tipo de trabajo: Opinión Explica ideas y extrae conclusiones basadas en la interpretación de hechos y datos.",
    "puntos": [
     "El oro y el cobre dejaron ingresos extraordinarios, aunque el Estado siguió sin convertirlos en mejores servicios.",
@@ -8086,6 +8175,28 @@ window.NOTICIAS = {
    "url_medio": "https://andina.pe/agencia/noticia-irtp-lanza-su-canal-streaming-tvperu-digital-1105662.aspx"
   },
   {
+   "id": "89b005a505",
+   "sector": "nino",
+   "titulo": "El Niño Costero seguirá batiendo récords y podría extenderse hasta agosto de 2027",
+   "resumen": "",
+   "fuente": "Gestión",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ1gzakhCa3ZxMG1qc3JZZmRZUkZya0ZHU0JoNzBwcnR6U1pIQWtNMzk3Y1JoaUl1M2diS2Jrd1FPcW5nRmkzLUhNUkF4STQtbEJ4MEF3NmFEeGRvTHlEMWxma1hoOVZXMVpxbUVyUmdSZVNkMUZPT0RKLVQ1Nmh3bERNWUNWeDR3MFBxaHpHWmhIaWNoTkJ2eGhOakktd3VuSU9hV21Sa0FweENYUVFST1BSOVU?oc=5",
+   "fecha": "2026-12-31T01:30:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/S2LAFDFSSNDBLARFDH2WL6LZNY.jpg?auth=f155f755289ae9025e75afab7973288df06e6a047f25cb88a7cf6efba103cf83&width=980&height=528&quality=75&smart=true",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/el-nino-costero-seguira-batiendo-records-y-podria-extenderse-hasta-agosto-de-2027-noticia/",
+   "acceso": "restringido"
+  },
+  {
    "id": "27bf565c7e",
    "sector": "nino",
    "titulo": "El Niño costero podría durar hasta agosto de 2027 y llevar las temperaturas a los 40 °C",
@@ -8171,6 +8282,28 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/lima/actualidad/nina-sufre-ataque-de-perro-bulldog-en-huaycan-ate-noticia-1725070"
   },
   {
+   "id": "07f92f9f5d",
+   "sector": "nino",
+   "titulo": "El Niño Costero alcanzaría intensidad superior a otros eventos extraordinarios en verano",
+   "resumen": "",
+   "fuente": "Agencia Andina",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2RRSFBHc0VJVGZocURidEFlOWQzTldYay1zSDhSLVBiV3JGc3laYnRBeHhITFdKOEdfSkpNUUFXOVFXcUJzUWhCOVJUVFloMldycng4OEE3M3p6SXdmM0ZfV0szMDdxNFhqdEVQWW1TVUR6QXRBNXZtalJyamJVc0VCTFh0NjVMVFRBZ1VLMUx4T2k4Vmh0ajFaNFlEMUNjUl9RWHlzVXg4dEdaekdFRHJRYXRaZzVCbTh4WDdITVVTaG9FQTB2MDhJVXU?oc=5",
+   "fecha": "2026-12-31T00:43:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/03/001336659W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-el-nino-costero-alcanzaria-intensidad-superior-a-otros-eventos-extraordinarios-verano-1105654.aspx",
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "8e9ecc4838",
    "sector": "nino",
    "titulo": "ENFEN advierte lluvias extraordinarias y temperaturas de hasta 40 °C en 2027",
@@ -8240,28 +8373,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "89b005a505",
-   "sector": "nino",
-   "titulo": "El Niño Costero seguirá batiendo récords y podría extenderse hasta agosto de 2027",
-   "resumen": "",
-   "fuente": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ1gzakhCa3ZxMG1qc3JZZmRZUkZya0ZHU0JoNzBwcnR6U1pIQWtNMzk3Y1JoaUl1M2diS2Jrd1FPcW5nRmkzLUhNUkF4STQtbEJ4MEF3NmFEeGRvTHlEMWxma1hoOVZXMVpxbUVyUmdSZVNkMUZPT0RKLVQ1Nmh3bERNWUNWeDR3MFBxaHpHWmhIaWNoTkJ2eGhOakktd3VuSU9hV21Sa0FweENYUVFST1BSOVU?oc=5",
-   "fecha": "2026-12-31T00:27:35Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/S2LAFDFSSNDBLARFDH2WL6LZNY.jpg?auth=f155f755289ae9025e75afab7973288df06e6a047f25cb88a7cf6efba103cf83&width=980&height=528&quality=75&smart=true",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/peru/el-nino-costero-seguira-batiendo-records-y-podria-extenderse-hasta-agosto-de-2027-noticia/",
-   "acceso": "restringido"
   },
   {
    "id": "6f749d7755",
@@ -8415,56 +8526,41 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "a77214f945",
-   "sector": "deporte",
-   "titulo": "Shakira suma cuatro nuevas fechas en Latinoamérica para su gira de 2027",
-   "resumen": "Shakira sumó cuatro conciertos en Latinoamérica para 2027 luego de agotar cinco funciones de su gira mundial, que arranca el 6 de enero en Brasil.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/luces/musica/shakira-suma-cuatro-nuevas-fechas-en-latinoamerica-para-su-gira-de-2027-ultimas-noticia/",
-   "fecha": "2026-12-30T22:49:03Z",
+   "id": "6f7f36bdc0",
+   "sector": "nino",
+   "titulo": "ENFEN prevé un Niño Costero de intensidad superior a \"otros eventos extraordinarios\" en verano: esto dice su último reporte oficial",
+   "resumen": "",
+   "fuente": "RPP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnByMTMteVZFbGd4ejVzNHFIMHlVQVc5TUg4X2VqVFhMWFRVUVdLNmlLZks5SS1kUlBFSVlkSzVBbFBqSjJod1I0ZC0zOFA0S0VGQUtuYWE2WGp5YTBjTTRqVWN3S1RjR0ZJY1gxd2hoWHhrY2x6RkxRSkFRUjFQd2dnQ3dMOXZxTERoSFBWUGNkSlFGOHZiTWRsV0c1dU04WHdzRw?oc=5",
+   "fecha": "2026-12-30T22:42:25Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/JBMPLO7BCJFRBNLFNQS7BNQXBM.png?auth=2d2d316ef8663d71686f634716e8df99a90d59be09fd82aa5c31079ca1143ca2&smart=true&width=900&height=599",
+   "imagen": "https://f.rpp-noticias.io/2026/12/30/552455_1943878.jpg?width=860&quality=80",
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
    },
-   "ambito": "mundo",
+   "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/luces/musica/shakira-suma-cuatro-nuevas-fechas-en-latinoamerica-para-su-gira-de-2027-ultimas-noticia/",
-   "sintesis": "Shakira sumó cuatro conciertos en Latinoamérica para 2027 luego de agotar cinco funciones de su gira mundial, que arranca el 6 de enero en Brasil. La gira abrirá en Brasil , con un show el 6 de enero en Salvador (Arena Fonte Nova) y otro el 9 de enero en Fortaleza (Arena Castelão).",
+   "url_medio": "https://rpp.pe/peru/actualidad/enfen-alerta-nino-costero-extraordinario-en-verano-2027-noticia-1725056",
+   "sintesis": "El ENFEN advierte lluvias récord, calor cercano a los 40 °C en el norte y crecidas máximas de ríos, entre ellos el Rímac y el Chillón, durante febrero y marzo de 2027. Según el reporte oficial del ENFEN , durante el verano de 2027 se prevén lluvias muy superiores a lo normal en gran parte de la vertiente occidental del país, con episodios de fuerte intensidad que podrían marcar nuevos récords próximos a los 300 milímetros en la costa norte.",
    "puntos": [
-    "Shakira sumó cuatro conciertos en Latinoamérica para 2027 luego de agotar cinco funciones de su gira mundial, que arranca el 6 de enero en Brasil.",
-    "La gira abrirá en Brasil , con un show el 6 de enero en Salvador (Arena Fonte Nova) y otro el 9 de enero en Fortaleza (Arena Castelão).",
-    "Luego, viajará a Venezuela para dar tres conciertos en Caracas, en el Estadio Monumental Simón Bolívar."
+    "El ENFEN advierte lluvias récord, calor cercano a los 40 °C en el norte y crecidas máximas de ríos, entre ellos el Rímac y el Chillón, durante febrero y marzo de 2027.",
+    "Según el reporte oficial del ENFEN , durante el verano de 2027 se prevén lluvias muy superiores a lo normal en gran parte de la vertiente occidental del país, con episodios de fuerte intensidad que podrían marcar nuevos récords próximos a los 300 milímetros en la costa norte.",
+    "De acuerdo con el informe, a inicios del otoño de 2027, los excesos de lluvia persistirán principalmente en el norte, aunque con una tendencia decreciente propia de la estación."
    ],
    "datos": [
     {
-     "v": "16 años",
-     "t": "cantidad",
-     "c": "…Guatemala, Costa Rica, Puerto Rico y Panamá , casi 16 años después de su última visita en 2011 con la gira Sale el…"
+     "v": "40 °C",
+     "t": "temperatura",
+     "c": "El ENFEN advierte lluvias récord, calor cercano a los 40 °C en el norte y crecidas máximas de ríos, entre ellos el…"
     },
     {
-     "v": "6 de enero",
+     "v": "30 de diciembre",
      "t": "fecha",
-     "c": "…agotar cinco funciones de su gira mundial, que arranca el 6 de enero en Brasil.."
-    },
-    {
-     "v": "15 de enero",
-     "t": "fecha",
-     "c": "…World Tour” de 2027, añadiendo conciertos en Venezuela (15 de enero en Caracas), Costa Rica (30 de enero en San José), Puerto…"
-    },
-    {
-     "v": "30 de enero",
-     "t": "fecha",
-     "c": "…en Venezuela (15 de enero en Caracas), Costa Rica (30 de enero en San José), Puerto Rico (6 de febrero) y Panamá (12 de…"
-    },
-    {
-     "v": "6 de febrero",
-     "t": "fecha",
-     "c": "…Costa Rica (30 de enero en San José), Puerto Rico (6 de febrero) y Panamá (12 de febrero) tras agotar cinco funciones…"
+     "c": "…del Fenómeno El Niño (ENFEN) advirtió este miércoles 30 de diciembre que El Niño Costero alcanzará durante el…."
     }
    ],
    "acceso": "abierto"
@@ -8588,51 +8684,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "eb5fe4fb09",
-   "sector": "mundo",
-   "titulo": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
-   "resumen": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T20:53:34Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bf3f/live/db36beb0-048b-11f2-b462-6bbda1ac84cb.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
-   "puntos": [
-    "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico.",
-    "En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
-    "Su nombre es Jesús Eloísa González y tiene 74 años."
-   ],
-   "datos": [
-    {
-     "v": "74 años",
-     "t": "cantidad",
-     "c": "Su nombre es Jesús Eloísa González y tiene 74 años."
-    },
-    {
-     "v": "19 de diciembre",
-     "t": "fecha",
-     "c": "…de Ecuador, en la provincia de Manabí, desde el pasado 19 de diciembre.."
-    },
-    {
-     "v": "18 de diciembre",
-     "t": "fecha",
-     "c": "Ella no olvida la mañana del 18 de diciembre, cuando se les vino sobre el barrio el agua con lodo del cerro.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/cx1llp0peeepo"
-  },
-  {
    "id": "0d7dc1806b",
    "sector": "investigacion",
    "titulo": "El Ministerio Público desactivó el Equipo Especial Lava Jato: qué pasó con las investigaciones de Odebrecht",
@@ -8666,60 +8717,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/30/el-ministerio-publico-desactivo-el-equipo-especial-lava-jato-que-paso-con-las-investigaciones-de-odebrecht/"
-  },
-  {
-   "id": "19687cda9b",
-   "sector": "deporte",
-   "titulo": "Fichajes de la Liga 1 2027 hoy: altas, bajas, renovaciones y rumores del mercado de pases",
-   "resumen": "El mercado de pases de la Liga 1 trae novedades con Alianza Lima, Universitario, Sporting Cristal y los demás clubes reforzándose de cara a la próxima temporada. Revisa las altas, bajas y rumores de los equipos para el 2027.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/fichajes-liga-1-2027-en-vivo-gratis-altas-bajas-rumores-y-renovaciones-confirmadas-del-mercado-de-pases-con-alianza-lima-universitario-sporting-cristal-noticia/",
-   "fecha": "2026-12-30T20:05:57Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/B53FMW3YPVF2JMTS6P5IHWDKJU.jpg?auth=6da23628a302dc2b1ddef528fc9199021cb7db461ea3b1a98bf5c7779fcadb2e&smart=true&width=1600&height=900",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El mercado de pases de la Liga 1 trae novedades con Alianza Lima, Universitario, Sporting Cristal y los demás clubes reforzándose de cara a la próxima temporada. Revisa las altas, bajas y rumores de los equipos para el 2027.",
-   "puntos": [
-    "El mercado de pases de la Liga 1 trae novedades con Alianza Lima, Universitario, Sporting Cristal y los demás clubes reforzándose de cara a la próxima temporada.",
-    "Revisa las altas, bajas y rumores de los equipos para el 2027.",
-    "El mercado de pases de la Liga 1 sigue su curso con Alianza Lima, Universitario, Sporting Cristal y el resto de clubes reforzándose para encarar la temporada 2027 con un mejor plantel."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/fichajes-liga-1-2027-en-vivo-gratis-altas-bajas-rumores-y-renovaciones-confirmadas-del-mercado-de-pases-con-alianza-lima-universitario-sporting-cristal-noticia/"
-  },
-  {
-   "id": "77b60a38b3",
-   "sector": "deporte",
-   "titulo": "Exigencia máxima: Sporting Cristal sigue con su pretemporada 2027 en La Florida",
-   "resumen": "Sporting Cristal, con sus fichajes, continúa sus entrenamientos con la mira puesta en el inicio de la Liga1 2027.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/sporting-cristal-sigue-con-su-pretemporada-2027-en-la-florida-fotos-noticia-1725034",
-   "fecha": "2026-12-30T19:50:42Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/30/portada_3353049.jpg?width=860&quality=80",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Sporting Cristal, con sus fichajes, continúa sus entrenamientos con la mira puesta en el inicio de la Liga1 2027.",
-   "puntos": [
-    "Sporting Cristal, con sus fichajes, continúa sus entrenamientos con la mira puesta en el inicio de la Liga1 2027."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/sporting-cristal-sigue-con-su-pretemporada-2027-en-la-florida-fotos-noticia-1725034"
   },
   {
    "id": "536a9ba40e",
@@ -8928,6 +8925,41 @@ window.NOTICIAS = {
     "Entre las escenas mostradas figuran el primer plano de un robot con ojos luminosos, un caracol interactuando con un dispositivo tecnológico sobre una hoja, una criatura robótica junto a dinosaurios en un entorno natural, una estación espacial entre nubes y un androide jugando al bádminton en una pista cubierta."
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "613307ddd9",
+   "sector": "economia",
+   "titulo": "El cambio climático agudiza los eventos meteorológicos extremos en un año marcado por El Niño y olas de calor | ESTUDIO",
+   "resumen": "Científicos del World Weather Attribution (WWA) analizaron 24 fenómenos meteorológicos ocurridos en 2026 en todo el planeta. El hallazgo: 19 de ellos tenían una clara señal de cambio climático.",
+   "fuente": "La Mula",
+   "url": "https://mongabay-latam.lamula.pe/2026/12/30/el-cambio-climatico-agudiza-los-eventos-meteorologicos-extremos-en-un-ano-marcado-por-el-nino-y-olas-de-calor-estudio/mongabaylatam/",
+   "fecha": "2026-12-30T17:40:11Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://lamula.pe/media/uploads/t/fd6067621caa3dfc2d60d5b50da69431.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Científicos del World Weather Attribution (WWA) analizaron 24 fenómenos meteorológicos ocurridos en 2026 en todo el planeta. El hallazgo: 19 de ellos tenían una clara señal de cambio climático.",
+   "puntos": [
+    "Científicos del World Weather Attribution (WWA) analizaron 24 fenómenos meteorológicos ocurridos en 2026 en todo el planeta.",
+    "El hallazgo: 19 de ellos tenían una clara señal de cambio climático.",
+    "“Ha sido otro año de fenómenos meteorológicos y climáticos extremos sin precedentes”, sentencia el World Weather Attribution (WWA) en su informe anual sobre la relación entre el cambio climático y los fenómenos meteorológicos extremos."
+   ],
+   "datos": [
+    {
+     "v": "2 °C",
+     "t": "temperatura",
+     "c": "…de los que se tiene registro, con temperaturas diarias de 2 °C por encima de los niveles preindustriales durante todos…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://mongabay-latam.lamula.pe/2026/12/30/el-cambio-climatico-agudiza-los-eventos-meteorologicos-extremos-en-un-ano-marcado-por-el-nino-y-olas-de-calor-estudio/mongabaylatam/"
   },
   {
    "id": "0406403af5",
@@ -9182,7 +9214,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://minart.pe/2026/12/30/impulsan-la-digitalizacion-del-abastecimiento-minero-en-el-peru-con-inteligencia-artificial-y-mas-de-250-mil-productos-y-servicios-para-la-industria-minera/",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -9272,34 +9304,6 @@ window.NOTICIAS = {
      "t": "porcentaje",
      "c": "Por su parte, Claude fue la plataforma con mayor crecimiento proporcional de su cuota, al pasar de aproximadamente un 2% a cerca del 9%.."
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ad4f7bac31",
-   "sector": "ia",
-   "titulo": "Google afirma que un hacker accedió al código de dos modelos de IA",
-   "resumen": "",
-   "fuente": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQm1pSnVCNklnaUJvWFp0NGJPWXdXVjVlOFpvQk1sSlhIN3dSZmRjdHY0TEVTeHVDdXdzVHpZSlVldFZIMUNiMlZMbFEwTkJiTTByN045bW16X21kUlFVa3RfLUNzQkxEZVh3Y3k3bkFtd1NUSi1UWm5RSmlKRFJETEVmQ0pmOWVOTkYyQ1M1OUp0cFB3TTVmbDQ3Wkh3WGdxcWYwRTJIUFFZdkZzdVM3U1ljWEQzUnFuZTVOU1lPVXdPaWM?oc=5",
-   "fecha": "2026-12-30T12:26:27Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.rfi.fr/media/display/a3b46cb8-04f8-11f2-bc13-dda51d11c6f2/w:1280/p:16x9/008e14395c5b247d72ed19b6516d67f8a614f495.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.rfi.fr/es/m%C3%A1s-noticias/20261230-google-afirma-que-un-hacker-accedi%C3%B3-al-c%C3%B3digo-de-dos-modelos-de-ia",
-   "sintesis": "Un hacker no identificado accedió y copió el código de dos modelos de inteligencia artificial (IA) de Google, conocidos como Gemini 4 Hydrogen y Carbon, en un \"entorno de pruebas\" alojado en la nube,… En vivo En vivo es Français English Español Português Português do Brasil Hausa Kiswahili Mandenkan Fulfulde România Русский Українською Tiếng Việt ភាសាខ្មែរ 华语 華語 Հայերեն فارسی Configuración Gestionar mis consentimientos Menú Menú Menú Menú Cerrar #EEUU ataca a Cuba Noticiero en español Podcasts En vivo Secciones",
-   "puntos": [
-    "Un hacker no identificado accedió y copió el código de dos modelos de inteligencia artificial (IA) de Google, conocidos como Gemini 4 Hydrogen y Carbon, en un \"entorno de pruebas\" alojado en la nube,…",
-    "En vivo En vivo es Français English Español Português Português do Brasil Hausa Kiswahili Mandenkan Fulfulde România Русский Українською Tiếng Việt ភាសាខ្មែរ 华语 華語 Հայերեն فارسی Configuración Gestionar mis consentimientos Menú Menú Menú Menú Cerrar #EEUU ataca a Cuba Noticiero en español Podcasts En vivo Secciones",
-    "Primera modificación: 30/12/2026 - 13:26 Última modificación: 31/12/2026 - 09:56"
    ],
    "acceso": "abierto"
   },
@@ -9454,6 +9458,46 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "8fa9d0b90f",
+   "sector": "mundo",
+   "titulo": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo",
+   "resumen": "Una de cada dos personas que contraen el virus muere. Aunque cuatro provincias están a punto de ser declaradas libres de ébola, la violencia armada y la desconfianza de las comunidades dificultan los esfuerzos por contener la epidemia en el este del país. “Necesitamos la paz…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542342",
+   "fecha": "2026-12-30T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/07-12-2026-UNOCHA-DR-Congo-ebola.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Una de cada dos personas que contraen el virus muere. Aunque cuatro provincias están a punto de ser declaradas libres de ébola, la violencia armada y la desconfianza de las comunidades dificultan los esfuerzos por contener la epidemia en el este del país.",
+   "puntos": [
+    "Una de cada dos personas que contraen el virus muere.",
+    "Aunque cuatro provincias están a punto de ser declaradas libres de ébola, la violencia armada y la desconfianza de las comunidades dificultan los esfuerzos por contener la epidemia en el este del país.",
+    "“Necesitamos la paz para detener el ébola”, insiste la OMS."
+   ],
+   "datos": [
+    {
+     "v": "14.000 casos",
+     "t": "cantidad",
+     "c": "El brote de ébola supera los 14.000 casos y las 7000 muertes en la República Democrática del Congo."
+    },
+    {
+     "v": "28 de diciembre",
+     "t": "fecha",
+     "c": "El último informe de situación, correspondiente al 28 de diciembre, identifica una nueva zona sanitaria afectada, Kamango, en…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542342"
+  },
+  {
    "id": "0482316fff",
    "sector": "tecnologia",
    "titulo": "Universidades de Lima, Junín y La Libertad lideran el desarrollo de inventos en el Perú",
@@ -9479,28 +9523,6 @@ window.NOTICIAS = {
    ],
    "acceso": "sin_verificar",
    "url_medio": "https://andina.pe/agencia/noticia-universidades-lima-junin-y-libertad-lideran-desarrollo-inventos-el-peru-1105541.aspx"
-  },
-  {
-   "id": "4e2ba432d0",
-   "sector": "ia",
-   "titulo": "Google sufre el robo de su código más avanzado de inteligencia artificial en un ciberataque navideño",
-   "resumen": "",
-   "fuente": "Yahoo en Español Vida y Estilo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnFDblZKVnhla0xBWUE3aEllZktjNEJNQkZGbzJKVFRTaU9xcVhmZ2NrNXNhaXNhaUYxNUl4ZUV5NUdhQ3M3bm92VHc5dTRFX05reDNEb2RzNUM5UVdsTmpDdXo0WHdQSEluRENIMU12ZXVZU0EwaVgyNUl3N3RfRnNhU0tDWl9iaE5Gb1QwNWVUN3M?oc=5",
-   "fecha": "2026-12-30T11:30:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/c4e669348add332ac7604892322de9f2cc08ff9b638354d80a7f948b04e9cd07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_video_latam_studio_198%2Fa726dc704592135020f8171f746fc22f.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://es-us.vida-estilo.yahoo.com/google-sufre-robo-c%C3%B3digo-avanzado-113000136.html",
-   "acceso": "restringido"
   },
   {
    "id": "a1b7a8cafb",
@@ -9567,59 +9589,50 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "83681bab58",
-   "sector": "ia",
-   "titulo": "Inversiones tecnológicas",
-   "resumen": "",
-   "fuente": "El Peruano",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FVkM4UHJuamRrQjROZTlRakJpdVpEQnk1NnZlUG5CekNKRkxpWE1SN213c1pRYUNhdUlEMHE4Y3MtRGdXQXNaNjlzT0t1M19DbTRpVmlqR21OcEM2VUNNTXJiZG1yeE5SZlBxcVJKT3lMUQ?oc=5",
-   "fecha": "2026-12-30T10:00:00Z",
-   "tipo": "comercial",
+   "id": "0248ad46b0",
+   "sector": "mundo",
+   "titulo": "Los mejores consejos sobre longevidad que recibimos este año - The New York Times",
+   "resumen": "Los mejores consejos sobre longevidad que recibimos este año The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU09VZFN5UWJJZkNzc1FWR1pZcTFUdHMya1lSSDd1RkVfblBjU0JVU3hVaDROeWJsRzBEOUxFU1dtMHZjNGFNbnM5Q3gzYjhWQXhabGowa3R5VWpWNzZTU3I0Yi1uWkRmLW1WRTdWUHQ4R1dlNW1zcEJLakJDdWI1cjVzQ21HX3hURDNvNTN4ZnVnaVN5RGlkWUN2UHpmWjEySlBEbl9ZRDlXcU1KOGxMczZ3Z21mZFNOU0xPV2FtUTR2UHdZcmc?oc=5",
+   "fecha": "2026-12-30T10:02:50Z",
+   "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://elperuano.pe/fotografia/thumbnail/2026/12/30/000404809M.jpg",
+   "imagen": null,
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
    },
-   "ambito": "pendiente",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://www.elperuano.pe/noticia/312215-ciberseguridad-y-regulacion-son-retos-para-el-509-de-lideres-empresariales-en-peru",
-   "sintesis": "El 50.9% de los lideres empresariales en el Peru identifica las amenazas de ciberseguridad y las exigencias regulatorias como desafios para sus iniciativas tecnologicas, segun el estudio Mercado de IT Services, desarrollado para SONDA. Asimismo, mas del 42% de los tomadores de decisiones peruanos considera la productividad como uno de sus principales objetivos de inversion tecnologica.",
-   "puntos": [
-    "El 50.9% de los lideres empresariales en el Peru identifica las amenazas de ciberseguridad y las exigencias regulatorias como desafios para sus iniciativas tecnologicas, segun el estudio Mercado de IT Services, desarrollado para SONDA.",
-    "Asimismo, mas del 42% de los tomadores de decisiones peruanos considera la productividad como uno de sus principales objetivos de inversion tecnologica.",
-    "Año de la Esperanza y el Fortalecimiento de la Democracia MIÉRCOLES 30 de diciembre de 2026 Ciencia y Tecnología CON MIRAS A 2027 Ciberseguridad y regulación son retos para el 50,9% de líderes empresariales en Perú Uno de los desafíos será modernizar las plataformas tecnológicas."
-   ],
-   "datos": [
-    {
-     "v": "50.9%",
-     "t": "porcentaje",
-     "c": "El 50.9% de los lideres empresariales en el Peru identifica las…"
-    },
-    {
-     "v": "42%",
-     "t": "porcentaje",
-     "c": "Asimismo, mas del 42% de los tomadores de decisiones peruanos considera la…"
-    },
-    {
-     "v": "50,9%",
-     "t": "porcentaje",
-     "c": "…MIRAS A 2027 Ciberseguridad y regulación son retos para el 50,9% de líderes empresariales en Perú Uno de los desafíos será…"
-    },
-    {
-     "v": "10%",
-     "t": "porcentaje",
-     "c": "…(TI) mantendría un crecimiento anual promedio superior al 10% hacia el cierre de la década.."
-    },
-    {
-     "v": "30 de diciembre de 2026",
-     "t": "fecha",
-     "c": "…Esperanza y el Fortalecimiento de la Democracia MIÉRCOLES 30 de diciembre de 2026 Ciencia y Tecnología CON MIRAS A 2027 Ciberseguridad y…"
-    }
-   ],
-   "acceso": "abierto"
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/30/espanol/estilos-de-vida/los-mejores-consejos-sobre-longevidad-que-recibimos-este-ano.html",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "5d2ac2a02d",
+   "sector": "mundo",
+   "titulo": "En un retiro privado, el jefe de IA de Meta llamó a los humanos ‘retrasados’ a los que la IA suplantará - The New York Times",
+   "resumen": "En un retiro privado, el jefe de IA de Meta llamó a los humanos ‘retrasados’ a los que la IA suplantará The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0dCQnlhMnZPUk9id1pCdHVob2N3ZXhkeDItX1ZMaU41U0FLS3hMQVRjeG8tXzlmaUlkMERjQWk3X050VXRtaTlLR0hURUtPb1lUWjhQMUtaZmc2cU54ZDlaTS1hOFJXNWhqZmlXZW1hUDY3a0NWOHMycEhaOWstTXpXRzJhalZ1TzY1MEZkZlRLLVg1bmc?oc=5",
+   "fecha": "2026-12-30T08:30:05Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/30/espanol/ciencia-y-tecnologia/jefe-ia-meta-futuro.html",
+   "acceso": "sin_verificar"
   },
   {
    "id": "5bf49fed13",
@@ -9670,85 +9683,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/30/mas-de-100-comerciantes-de-san-juan-de-lurigancho-denuncian-a-esposos-por-presunta-estafa-de-mas-de-s1-millon-con-juntas-de-ahorro/"
-  },
-  {
-   "id": "afd0954c41",
-   "sector": "investigacion",
-   "titulo": "Los Olivos tiene basura acumulada desde antes de Navidad en sus calles: Reclamos por falta de recojo",
-   "resumen": "Vecinos de distintas zonas del distrito denunciaron residuos en avenidas, calles y bermas. El problema también se registra en Chorrillos, donde persisten los pedidos para normalizar la limpieza pública",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/30/los-olivos-tiene-basura-acumulada-desde-antes-de-navidad-en-sus-calles-reclamos-por-falta-de-recojo/",
-   "fecha": "2026-12-30T02:47:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/GIBWJFP4DREQJDCNRP5CXNBQX4.jpg?auth=c348b56cf4f078b5fead0b7577bf23e00dd478302e503e0c41b5032a36c2482e&smart=true&width=1600&height=974",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Vecinos de distintas zonas del distrito denunciaron residuos en avenidas, calles y bermas. El problema también se registra en Chorrillos, donde persisten los pedidos para normalizar la limpieza pública",
-   "puntos": [
-    "Vecinos de distintas zonas del distrito denunciaron residuos en avenidas, calles y bermas.",
-    "El problema también se registra en Chorrillos, donde persisten los pedidos para normalizar la limpieza pública",
-    "Vecinos denuncian acumulación de basura en Lima Norte."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/30/los-olivos-tiene-basura-acumulada-desde-antes-de-navidad-en-sus-calles-reclamos-por-falta-de-recojo/"
-  },
-  {
-   "id": "1625259437",
-   "sector": "investigacion",
-   "titulo": "Reportajes e investigaciones de Convoca que impactaron en 2026: elecciones, poder y economías ilegales",
-   "resumen": "",
-   "fuente": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeG4wSUNzTXV3ajBCblF4NFlTbEJXS0lfSDU0QXRQdUdtaWhEUkFITlJUYXB1LWFHVEZwMDYxZVJkeklEdklPelg1TmVWZkw0Z1FVeFYydVJKLXhNZU1qVXF1S0RxLS1SaDVaMkVoLTRwU0cwdUk2aTRQMXRCRlkzOGRnSC1XY3FLX00xNG5aNFpQM19jY0NzU3NCbGNWeGdTeDZBVjR0dGpRRnE0bnlYSGdwd0M?oc=5",
-   "fecha": "2026-12-29T21:53:57Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://convoca.pe/sites/default/files/2026-12/MEJORES%20REPORTAJES.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://convoca.pe/agenda-propia/reportajes-e-investigaciones-de-convoca-que-impactaron-en-2026-elecciones-poder-y",
-   "sintesis": "Presentamos doce informes periodísticos de Convoca.pe que marcaron la agenda en 2026. Destacan los artículos publicados como parte de la nueva serie transfronteriza Dorada Opacidad, que en este año se concentró en exponer la conexiones entre las redes criminales y la corrupción que facilitan el tráfico de oro en Perú y Venezuela.",
-   "puntos": [
-    "Presentamos doce informes periodísticos de Convoca.pe que marcaron la agenda en 2026.",
-    "Destacan los artículos publicados como parte de la nueva serie transfronteriza Dorada Opacidad, que en este año se concentró en exponer la conexiones entre las redes criminales y la corrupción que facilitan el tráfico de oro en Perú y Venezuela.",
-    "También resaltan los reportajes de Los Resistentes, que pasó de ser una mapa interactivo de casos de violencia contra defensores ambientales a un observatorio con más de 200 casos documentados sobre las agresiones que enfrentan 6 tipos de defensores de derechos…"
-   ],
-   "datos": [
-    {
-     "v": "200 casos",
-     "t": "cantidad",
-     "c": "…contra defensores ambientales a un observatorio con más de 200 casos documentados sobre las agresiones que enfrentan 6 tipos de…"
-    },
-    {
-     "v": "14.900 hectáreas",
-     "t": "cantidad",
-     "c": "Las superficies declaradas suman 14.900 hectáreas, solicitadas entre 2018 y agosto de 2026."
-    },
-    {
-     "v": "3 de enero",
-     "t": "fecha",
-     "c": "Muchos pensaron que la captura de Nicolás Maduro, el 3 de enero, y la presunta ejecución de alias Niño Guerrero, el 9 de…"
-    },
-    {
-     "v": "9 de junio",
-     "t": "fecha",
-     "c": "…enero, y la presunta ejecución de alias Niño Guerrero, el 9 de junio, acabarían con el ecosistema criminal que en los últimos…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "266fdb7685",
@@ -10100,6 +10034,102 @@ window.NOTICIAS = {
    "url_medio": "https://andina.pe/agencia/noticia-aprovecha-uni-ofrecera-81-cursos-gratuitos-capacitacion-tecnologica-el-verano-2027-1105350.aspx"
   },
   {
+   "id": "0b9cc3becf",
+   "sector": "ia",
+   "titulo": "Perú.- Transformación digital: ¿qué deben conocer las empresas sobre su avance en el Perú?",
+   "resumen": "",
+   "fuente": "notiperú",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2gzemlqbEswaXAwZjNxN1ZOdGZlQ3ZJenJsaS1mTVptY2lUS0IzSk9neDVQWVctbElzT2JRc2l6cXFhTkZ6c24zMjFNd0ZqaGxKOUswZXBwNXJmOFpHOXNXUkNMUmZ0XzF0QmZUZmJOaDFFU3ZsbFFmYkRTTnFzZnNJM1lvT1J6V1NZUlVsSDc4QmFLeXBNbFV5cWRYazJEaHhscE40VGtQSzV3UFBwR0hKcjlvRWZFRlFpZjBDV2J4U3lFaUE?oc=5",
+   "fecha": "2026-12-29T08:10:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261229091029_1200.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.notiperu.com.pe/economia/noticia-peru-transformacion-digital-deben-conocer-empresas-avance-peru-20261229091029.html",
+   "sintesis": "La transformación digital se ha convertido en uno de los principales desafíos para las empresas que... Sin embargo, su avance depende de factores como el tamaño del negocio, las características de cada actividad económica y la capacidad para incorporar nuevas herramientas en sus operaciones.",
+   "puntos": [
+    "La transformación digital se ha convertido en uno de los principales desafíos para las empresas que...",
+    "Sin embargo, su avance depende de factores como el tamaño del negocio, las características de cada actividad económica y la capacidad para incorporar nuevas herramientas en sus operaciones.",
+    "Según el estudio Nuevos horizontes de la madurez digital en el Perú 2024, elaborado por EY, el país alcanzó 61,46 puntos sobre 100 en su índice de madurez digital."
+   ],
+   "datos": [
+    {
+     "v": "60%",
+     "t": "porcentaje",
+     "c": "…de Comercio de Lima (CCL) en junio de 2026, alrededor del 60% de las pequeñas y medianas empresas todavía no ha…"
+    },
+    {
+     "v": "61,46 puntos",
+     "t": "cantidad",
+     "c": "…digital en el Perú 2024, elaborado por EY, el país alcanzó 61,46 puntos sobre 100 en su índice de madurez digital."
+    },
+    {
+     "v": "68,69 puntos",
+     "t": "cantidad",
+     "c": "Entre los sectores evaluados, servicios profesionales obtuvo 68,69 puntos, telecomunicaciones 66 y energía e hidrocarburos 65,39."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "6ae041b03f",
+   "sector": "investigacion",
+   "titulo": "Reportajes de Convoca que impactaron en 2026: elecciones, poder y economías ilegales",
+   "resumen": "",
+   "fuente": "Convoca",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGpoOEhnaW01YTNqV3ZrdENsbWlvc1lVdHkzdzB3NlpDeTVPMmFfdXNXUU1iN0huSlVkTTB5enozZmc2WkFublNpNW90MkZHV3dtVkdwQ1FfLUhEVGV5LWJDY0ZKWUJDWXAxQl9fN18xU3IyQ2VLTUpBenBycHNCNUNZdXU5dHgtRmlXdkRpQTNrcTMtcUdXRDVIMkl0a2pHUHZSY3J3Mzk4YUJzMUdwSThLX0JYdw?oc=5",
+   "fecha": "2026-12-29T08:00:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://convoca.pe/sites/default/files/2026-12/MEJORES%20REPORTAJES.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://convoca.pe/agenda-propia/reportajes-de-convoca-que-impactaron-en-2026-elecciones-poder-y-economias-ilegales",
+   "sintesis": "Presentamos doce informes periodísticos de Convoca.pe que marcaron la agenda en 2026. Destacan los artículos publicados como parte de la nueva serie transfronteriza Dorada Opacidad, que en este año se concentró en exponer la conexiones entre las redes criminales y la corrupción que facilitan el tráfico de oro en Perú y Venezuela.",
+   "puntos": [
+    "Presentamos doce informes periodísticos de Convoca.pe que marcaron la agenda en 2026.",
+    "Destacan los artículos publicados como parte de la nueva serie transfronteriza Dorada Opacidad, que en este año se concentró en exponer la conexiones entre las redes criminales y la corrupción que facilitan el tráfico de oro en Perú y Venezuela.",
+    "También resaltan los reportajes de Los Resistentes, que pasó de ser una mapa interactivo de casos de violencia contra defensores ambientales a un observatorio con más de 200 casos documentados sobre las agresiones que enfrentan 6 tipos de defensores de derechos…"
+   ],
+   "datos": [
+    {
+     "v": "200 casos",
+     "t": "cantidad",
+     "c": "…contra defensores ambientales a un observatorio con más de 200 casos documentados sobre las agresiones que enfrentan 6 tipos de…"
+    },
+    {
+     "v": "14.900 hectáreas",
+     "t": "cantidad",
+     "c": "Las superficies declaradas suman 14.900 hectáreas, solicitadas entre 2018 y agosto de 2026."
+    },
+    {
+     "v": "3 de enero",
+     "t": "fecha",
+     "c": "Muchos pensaron que la captura de Nicolás Maduro, el 3 de enero, y la presunta ejecución de alias Niño Guerrero, el 9 de…"
+    },
+    {
+     "v": "9 de junio",
+     "t": "fecha",
+     "c": "…enero, y la presunta ejecución de alias Niño Guerrero, el 9 de junio, acabarían con el ecosistema criminal que en los últimos…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "c93da9f605",
    "sector": "salud",
    "titulo": "El Ministerio de Salud reduce sus direcciones especializadas entre alertas de pacientes y expertos",
@@ -10133,6 +10163,41 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "dabbbbb0cc",
+   "sector": "nino",
+   "titulo": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
+   "resumen": "El calentamiento excepcional del mar asociado a El Niño Costero coincide con una disminución de la diversidad y abundancia de algas rojas en tres sectores de la costa de Pisco, según los primeros resultados de un monitoreo ci",
+   "fuente": "La Mula",
+   "url": "https://mongabay-latam.lamula.pe/2026/12/28/peru-cientificos-y-recolectores-se-unen-para-monitorear-la-perdida-de-praderas-de-macroalgas-por-el-nino/mongabaylatam/",
+   "fecha": "2026-12-29T02:59:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://lamula.pe/media/uploads/t/560652e87909cdc0663402adda0ec7da.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El calentamiento excepcional del mar asociado a El Niño Costero coincide con una disminución de la diversidad y abundancia de algas rojas en tres sectores de la costa de Pisco, según los primeros resultados de un monitoreo científico y comunitario. Bajo el sol de la playa La Lobería, en Pisco, un grupo de recolectores se sienta alrededor de tres lonas extendidas sobre las piedras.",
+   "puntos": [
+    "El calentamiento excepcional del mar asociado a El Niño Costero coincide con una disminución de la diversidad y abundancia de algas rojas en tres sectores de la costa de Pisco, según los primeros resultados de un monitoreo científico y comunitario.",
+    "Bajo el sol de la playa La Lobería, en Pisco, un grupo de recolectores se sienta alrededor de tres lonas extendidas sobre las piedras.",
+    "Detrás de ellos, un pequeño vehículo de carga les ofrece apenas un poco de sombra."
+   ],
+   "datos": [
+    {
+     "v": "2.2 millones de casos",
+     "t": "escala",
+     "c": "Leer más: El dengue avanza en Latinoamérica de la mano de El Niño: más de 800 muertos y 2.2 millones de casos."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://mongabay-latam.lamula.pe/2026/12/28/peru-cientificos-y-recolectores-se-unen-para-monitorear-la-perdida-de-praderas-de-macroalgas-por-el-nino/mongabaylatam/"
   },
   {
    "id": "60d35a20f3",
@@ -10556,41 +10621,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "2081338e07",
-   "sector": "investigacion",
-   "titulo": "La tormenta perfecta: corrupción, informalidad e indiferencia ciudadana",
-   "resumen": "",
-   "fuente": "La Mula",
-   "url": "https://mj.lamula.pe/2026/12/26/la-tormenta-perfecta-corrupcion-informalidad-e-indiferencia-ciudadana/punto0/",
-   "fecha": "2026-12-27T01:17:26Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://lamula.pe/media/uploads/t/4fe9e78ad6d317352ee1ae5cf7af0bee.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://mj.lamula.pe/2026/12/26/la-tormenta-perfecta-corrupcion-informalidad-e-indiferencia-ciudadana/punto0/",
-   "sintesis": "Las autoridades incompetentes son el fiel reflejo de nuestra propia sociedad: una comunidad enferma, plagada de transgresores y funcionarios corruptos, definida por una indiferencia cínica. Basta con que caigan las primeras lluvias fuertes para que toda esa podredumbre salga a flote, literalmente, entre calles inundadas y obras colapsadas.",
-   "puntos": [
-    "Las autoridades incompetentes son el fiel reflejo de nuestra propia sociedad: una comunidad enferma, plagada de transgresores y funcionarios corruptos, definida por una indiferencia cínica.",
-    "Basta con que caigan las primeras lluvias fuertes para que toda esa podredumbre salga a flote, literalmente, entre calles inundadas y obras colapsadas.",
-    "Resulta indignante ver a personas con mucho dinero y nula educación."
-   ],
-   "datos": [
-    {
-     "v": "1.000.000 millón de seguidores",
-     "t": "escala",
-     "c": "Contamos con más de 1.000.000 millón de seguidores y un equipo editorial que publica las historias y noticias que influyen en tu día a día."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "96a19de7e4",
    "sector": "tecnologia",
    "titulo": "Pamela López lanza dardo a Christian Cueva por dejar sin regalos de Navidad a sus hijos",
@@ -10743,34 +10773,6 @@ window.NOTICIAS = {
    "url_medio": "https://elcomercio.pe/tecnologia/actualidad/la-tecnologia-en-el-2027-y-un-reto-para-la-ia-el-proximo-ano-deberia-realmente-resolver-problemas-reales-inteligencia-artficiali-noticia/"
   },
   {
-   "id": "ec1c06c66a",
-   "sector": "ia",
-   "titulo": "Cinco propósitos para convivir mejor con la Inteligencia Artificial",
-   "resumen": "",
-   "fuente": "El Comercio Perú",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTNpWVVQU1pnUmxKc2pGRGhSRkhuenotVVlWTkhEQnI4TmFkekhBTF8tNlJLY2VOeThLam9MVDVJS2NHbUZkSmNtRDNuamNBeUx4S3JCVENmT2xVbzJRZkoxYUg1SkFrcDZGX3BjQVhQVGRvd2xsc0IwVENPTmtZX0taM0FBTGFPWnVQaVBkLTczRUtHdUh5NGFmUlNlOFRwdm5OWUNvSVhOZFpDc09z0gHDAUFVX3lxTE9lNks2ZmUxNFd4UUQzcmx6SG9NZ1YzUmRrSUdDOEh5T0hMNTR4MlgtWFdubDJ5YVNtRHc5eUR6WS1VZzFlVXRCUzZocmlnbG1zamVHZFpYU1JySkNKemJUZmNuaVVyQm1FREVBM0RfdUdyTWxrUVM1RGV3T3Ztc29kUFBsSkE4bVlwZS1Qa0Q2Vm9RRHpuRjI1a0EyZTJwc1BnTldfR0R0ZVhTVUdkX0FnT2JEbENXaWs2dHRTRVNwX2ppVQ?oc=5",
-   "fecha": "2026-12-26T14:54:35Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/CRGSC6PXR5GTFGV4JL7ZGDQYLE.jpg?auth=117ec272acbf8fc316e1c3ff7a3b38a5e8d59bf647db03dba2cc7b7cda538a3a&width=980&height=528&quality=75&smart=true",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/eldominical/cinco-propositos-para-convivir-mejor-con-la-inteligencia-artificial-noticia/",
-   "sintesis": "Citamos algunas recomendaciones tomadas de la guía de la Asociación Estadounidense de Psicología para actuar de manera más segura. “La IA puede sonar segura de sí misma, incluso cuando está equivocada”.",
-   "puntos": [
-    "Citamos algunas recomendaciones tomadas de la guía de la Asociación Estadounidense de Psicología para actuar de manera más segura.",
-    "“La IA puede sonar segura de sí misma, incluso cuando está equivocada”.",
-    "“Pídele a la IA que cuestione tu forma de pensar o que te ofrezca perspectivas alternativas, por ejemplo”."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "2622ef2e30",
    "sector": "tecnologia",
    "titulo": "La Libertad: Policía Nacional captura a dos personas investigadas por presunta extorsión en Trujillo y Pacasmayo",
@@ -10814,42 +10816,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://rpp.pe/peru/actualidad/la-libertad-policia-nacional-captura-a-dos-personas-investigadas-por-presunta-extorsion-en-trujillo-y-pacasmayo-noticia-1724410"
-  },
-  {
-   "id": "931165bbb9",
-   "sector": "investigacion",
-   "titulo": "Exprocuradora del caso Lava Jato: colaboración eficaz fue clave y Toledo no califica a arresto domiciliario",
-   "resumen": "",
-   "fuente": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3VGalp3RkdMemkzZzRxdHBUY0NPdDlFUS1mdlFvdDFfblFFNFIzMldzRUs3cFZjaEZoc3BWMFY2Vnl1bWRaLS1xbHZhZ3VWOXBBSkxFZmtQQUpocFJwM1VCeldBOUlmRWRBUUlnM29mcFlDVkEwMjAtNDY0dEVIbVlhLWprR0JlRVFHRFdxeDNsZ0lzWjRYR3FyblJfZXNMbTJMVkhYWmNUcE02MGs0TWVZQVZPUHM?oc=5",
-   "fecha": "2026-12-25T08:00:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://convoca.pe/sites/default/files/2026-12/Odebrecht_Lima.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://convoca.pe/agenda-propia/exprocuradora-del-caso-lava-jato-colaboracion-eficaz-fue-clave-y-toledo-no-califica",
-   "sintesis": "Internacionalmente Perú ha sido reconocido como un país que lucha contra la impunidad a raíz de los procesos de investigación que realizó a expresidentes y altos funcionarios acusados de recibir coimas de empresas constructoras brasileñas, remarcó en el programa Convoca en vivo la exprocuradora ad hoc del caso Lava Jato, Silvana Carrión. Destacó que la colaboración eficaz fue fundamental en ese proceso .",
-   "puntos": [
-    "Internacionalmente Perú ha sido reconocido como un país que lucha contra la impunidad a raíz de los procesos de investigación que realizó a expresidentes y altos funcionarios acusados de recibir coimas de empresas constructoras brasileñas, remarcó en el programa Convoca en vivo la exprocuradora ad hoc del caso Lava Jato, Silvana Carrión.",
-    "Destacó que la colaboración eficaz fue fundamental en ese proceso .",
-    "Conversamos con ella al cumplirse una década desde que el Departamento de Justicia de Estados Unidos reveló que más de 70 altos funcionarios de la constructora Odebrecht confesaron el pago de sobornos para conseguir la concesión de obras en 12 países de América Latina y África."
-   ],
-   "datos": [
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "Al cumplirse 10 años de las confesiones, en Estados Unidos, de funcionarios de…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "db5096a43f",
@@ -11057,6 +11023,34 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "372e49dae8",
+   "sector": "nino",
+   "titulo": "ENFEN prevé que parte del invierno de 2027 podría ser cálido por persistencia del calentamiento del mar",
+   "resumen": "",
+   "fuente": "RPP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3QwNHVyeEN4eGVaWWRSenF3cFJiTlljSDQ1N3hUeDJfTjhoLUJEWVVRVkNfWFVvZkpoQ0s0NFlDTVRqMkc3MDlHNVA0M3UybEJQb05ES1Y4YkZmZ1pYUXJBclVkOC1MWVRUd3UtcDJaS3U5X0JwbWcwMEhGU0pXWk9qQl92X2VKQVF4bGM2Y0k1NkVuTENMMWJxUFdrd0NLemx3VTFWWUc?oc=5",
+   "fecha": "2026-12-22T08:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/16/fenbite-1940022mp4_1940023.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/actualidad/vocera-del-enfen-parte-del-invierno-2027-podria-ser-calido-noticia-1723054",
+   "sintesis": "La vocera del organismo, Rina Gabriel, explicó en RPP que el mar peruano podría mantenerse más caliente de lo normal hasta julio, aunque el calentamiento disminuiría gradualmente. Esta condición también favorecería la continuidad de temperaturas elevadas durante el otoño y parte del invierno.",
+   "puntos": [
+    "La vocera del organismo, Rina Gabriel, explicó en RPP que el mar peruano podría mantenerse más caliente de lo normal hasta julio, aunque el calentamiento disminuiría gradualmente.",
+    "Esta condición también favorecería la continuidad de temperaturas elevadas durante el otoño y parte del invierno.",
+    "Parte del invierno de 2027 podría presentar temperaturas más cálidas de lo habitual debido a que el mar peruano todavía se mantendría por encima de sus valores normales, advirtió Rina Gabriel, vocera del Estudio Nacional del Fenómeno El Niño (ENFEN), durante una entrevista en el programa Encendidos de RPP."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "b6bc0aacf1",
    "sector": "salud",
    "titulo": "El cazador del dengue",
@@ -11088,35 +11082,6 @@ window.NOTICIAS = {
      "t": "cantidad",
      "c": "…la primera semana de diciembre, el Perú había registrado 154 875 casos confirmados y probables de dengue y 193 muertes por la…"
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "f08d5c2c79",
-   "sector": "investigacion",
-   "titulo": "Juego de destronos",
-   "resumen": "¿Cómo podemos considerar el año 2026 ahora que termina? Veámoslo ahora desde lo que más se discute: la política del balance de fuerzas y poderes. Quién ganó, quién perdió, qué significa.",
-   "fuente": "IDL-Reporteros",
-   "url": "https://www.idl-reporteros.pe/juego-de-destronos-2/",
-   "fecha": "2026-12-18T23:01:10Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.idl-reporteros.pe/juego-de-destronos-2/",
-   "imagen_intentos": 6,
-   "sintesis": "El tiempo de los años ocurre de diferentes formas. Hay años intrascendentes que pasan como una modorra de tarde; y",
-   "puntos": [
-    "El tiempo de los años ocurre de diferentes formas.",
-    "Hay años intrascendentes que pasan como una modorra de tarde; y",
-    "Pero hay otros febriles y enérgicos, con causas que movilizan y pasiones que encienden fuegos y contrafuegos de todo orden y resultado, que movilizan hacia adelante a las sociedades pero otras veces las condenan a la suma cero de los fuegos fanáticos que llevan a una implacable oscuridad."
    ],
    "acceso": "abierto"
   },
@@ -11179,14 +11144,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/digesa-recomendo-levantar-la-suspension-del-glifosato-cuatro-dias-despues-de-reunirse-con-dos-ministros/",
    "sintesis": "Documentos obtenidos por Salud con lupa revelan que el Senasa había concluido la reevaluación técnica de cinco plaguicidas por orden del Tribunal… Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
    "puntos": [
     "Documentos obtenidos por Salud con lupa revelan que el Senasa había concluido la reevaluación técnica de cinco plaguicidas por orden del Tribunal…",
     "Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
     "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?"
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/digesa-recomendo-levantar-la-suspension-del-glifosato-cuatro-dias-despues-de-reunirse-con-dos-ministros/"
+   "acceso": "abierto"
   },
   {
    "id": "6dacec0d1a",
@@ -11242,6 +11207,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/piura-vuelve-a-inundarse-los-sistemas-de-evacuacion-de-aguas-de-lluvia-que-costaron-s67-millones-presentan-fallas-desde-2025/",
    "sintesis": "En plena epidemia de dengue, miles de familias de Piura sufren inundaciones recurrentes, permanecen aisladas en sus viviendas y carecen de agua potable. Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
    "puntos": [
     "En plena epidemia de dengue, miles de familias de Piura sufren inundaciones recurrentes, permanecen aisladas en sus viviendas y carecen de agua potable.",
@@ -11260,8 +11226,7 @@ window.NOTICIAS = {
      "c": "…Niño…. -Por Salud con lupa 14 diciembre, 2026 E l viernes 27 de noviembre, el agua llegaba hasta las rodillas en las calles de la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/piura-vuelve-a-inundarse-los-sistemas-de-evacuacion-de-aguas-de-lluvia-que-costaron-s67-millones-presentan-fallas-desde-2025/"
+   "acceso": "abierto"
   },
   {
    "id": "bb64d4e174",
@@ -11342,6 +11307,69 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
+   "id": "5c0e2362f6",
+   "sector": "salud",
+   "titulo": "Megadengue, Superniño… y minigobierno",
+   "resumen": "",
+   "fuente": "Hildebrandt en sus trece",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VbHhoeUNOQWdyYmxDMlFNY3lvNkV2a0xuRC03NXV1djV1V18wUXBVVjF5UXUyaXQtUnFaSkdWanNUODJfTVZ6S2VlYmIzajdZV0pidmVfUWNhdHBvZ3JTYk9fZ3g0eG1VZTN5SkpR?oc=5",
+   "fecha": "2026-12-04T07:29:49Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.hildebrandtensustrece.com/storage/archivo/i1W3RBIq3yN58wiXNVABuNopTfKjwjst51bu1g6z.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3172",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "fe5deba90d",
+   "sector": "investigacion",
+   "titulo": "La devastación minera se agudizó en 2026 en Latinoamérica: ríos contaminados, comunidades desplazadas y mafias",
+   "resumen": "La expansión de la minería ilegal en América Latina está dejando una profunda crisis ambiental y humanitaria. Durante 2026, los reportajes e investigaciones de Mongabay Latam documentaron cómo el avance de esta actividad, vinculada en muchos casos al crimen organizado y a…",
+   "fuente": "Mongabay Latam",
+   "url": "https://es.mongabay.com/2027/01/devastacion-minera-2026-latinoamerica-rios-contaminados-comunidades-desplazadas-mafias/",
+   "fecha": null,
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2023/06/06013337/mineria-ilegal-Bermejo2-768x512.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La minería ilegal está obligando a comunidades indígenas, afrodescendientes y campesinas de Colombia, Ecuador y Perú a abandonar sus territorios. Una investigación de Mongabay Latam encontró que se duplicaron los territorios afectados de esas comunidades en las cuencas de los ríos Atrato (Colombia), Napo (Ecuador) y Pachitea (Perú).",
+   "puntos": [
+    "La minería ilegal está obligando a comunidades indígenas, afrodescendientes y campesinas de Colombia, Ecuador y Perú a abandonar sus territorios.",
+    "Una investigación de Mongabay Latam encontró que se duplicaron los territorios afectados de esas comunidades en las cuencas de los ríos Atrato (Colombia), Napo (Ecuador) y Pachitea (Perú).",
+    "Los expertos advierten que el desplazamiento comienza con el control del territorio, continúa con las amenazas contra quienes se oponen y termina con familias obligadas a huir."
+   ],
+   "datos": [
+    {
+     "v": "350 personas",
+     "t": "cantidad",
+     "c": "Otras 350 personas permanecen confinadas, sin acceso a cultivos, pesca ni movilidad."
+    },
+    {
+     "v": "683 hectáreas",
+     "t": "cantidad",
+     "c": "La actividad minera en la provincia creció de 100 a 683 hectáreas entre 2020 y 2024.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://es.mongabay.com/2027/01/devastacion-minera-2026-latinoamerica-rios-contaminados-comunidades-desplazadas-mafias/"
+  },
+  {
    "id": "5abaeeec70",
    "sector": "economia",
    "titulo": "La estrategia de Dominga: financiar organizaciones que marchan a favor del proyecto minero",
@@ -11366,41 +11394,6 @@ window.NOTICIAS = {
     "Aunque el proyecto minero-portuario Dominga ha sido rechazado tres veces por las autoridades ambientales de Chile, la empresa Andes Iron ha logrado mantener viva la iniciativa con una ofensiva judicial acompañada de una estrategia política y comunicacional para instalar la idea…"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "5d51425612",
-   "sector": "economia",
-   "titulo": "El cambio climático agudiza los eventos meteorológicos extremos en un año marcado por El Niño y olas de calor | ESTUDIO",
-   "resumen": "“Ha sido otro año de fenómenos meteorológicos y climáticos extremos sin precedentes”, sentencia el World Weather Attribution (WWA) en su informe anual sobre la relación entre el cambio climático y los fenómenos meteorológicos extremos. El reporte indica que “la influencia del…",
-   "fuente": "Mongabay Latam",
-   "url": "https://es.mongabay.com/2026/12/cambio-climatico-agudiza-eventos-meteorologicos-extremos-el-nino-olas-calor-estudio/",
-   "fecha": null,
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/10/20010532/El-Nino-1-Balao-12-10-768x512.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Para este reporte, los expertos analizaron 24 fenómenos en seis continentes . Como resultado de este estudio encontraron que 19 de ellos tenían una clara señal de cambio climático , es decir que los cambios en el clima estaban influenciando en su intensidad.",
-   "puntos": [
-    "Para este reporte, los expertos analizaron 24 fenómenos en seis continentes .",
-    "Como resultado de este estudio encontraron que 19 de ellos tenían una clara señal de cambio climático , es decir que los cambios en el clima estaban influenciando en su intensidad.",
-    "“ La situación ha sido grave y dramática para los millones o incluso miles de millones de personas que han sufrido a causa de los fenómenos meteorológicos extremos que hemos analizado”, comenta la climatóloga alemana Friederike Otto, profesora en el Instituto Grantham de Investigación sobre el Cambio Climático y el Medio Ambiente del Imperial College de Londres."
-   ],
-   "datos": [
-    {
-     "v": "2 °C",
-     "t": "temperatura",
-     "c": "…de los que se tiene registro , con temperaturas diarias de 2 °C por encima de los niveles preindustriales durante todos…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://es.mongabay.com/2026/12/cambio-climatico-agudiza-eventos-meteorologicos-extremos-el-nino-olas-calor-estudio/"
   }
  ],
  "imagenes_editorial": {
@@ -12103,26 +12096,10 @@ window.NOTICIAS = {
   "numero": "23-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2027-01-02T07:43:16Z",
+  "comprobado": "2027-01-02T16:15:07Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-24T17:42:02Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 378,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
   {
    "t": "2026-12-24T23:26:48Z",
    "fuentes_ok": 28,
@@ -12637,6 +12614,24 @@ window.NOTICIAS = {
     "OjoPúblico",
     "La Mula",
     "Google Noticias · IA en el mundo"
+   ]
+  },
+  {
+   "t": "2027-01-02T16:13:43Z",
+   "fuentes_ok": 26,
+   "fuentes": 28,
+   "nuevas": 352,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "IDL-Reporteros",
+    "OjoPúblico"
    ]
   }
  ]
